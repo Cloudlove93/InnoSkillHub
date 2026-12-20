@@ -49,7 +49,7 @@ InnoSkillHub 是一个公开目录，不拥有第三方 Skill 的版权，也不
 
 ## 4. 观察池与候选的区别
 
-- `catalog/observed.json` 的 476 个观察身份（4 平台 Top-100 + 教育定向）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
+- `catalog/observed.json` 的 475 个观察身份（4 平台 Top-100 + 教育定向）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
 - `license_hints` 只是平台提示，不等于许可确认；不得据此复制源码。
 - 只有 `catalog/index.json` 中的 `high_quality_candidate` 才经过四门禁并有公开源码。
 

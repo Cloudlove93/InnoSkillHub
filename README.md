@@ -7,11 +7,11 @@
 </p>
 
 > [!NOTE]
-> 数据批次 `edu-20261220-v02-token-pilot-full` · 最近更新 `2026-12-20T06:57:43.158882+00:00`。这是抓取/筛选/展示目录，**不是质量评分/Bench**；已发布状态只到 `high_quality_candidate`，本阶段 0 次 LLM rubric/judge、0 次候选代码执行。
+> 数据批次 `edu-20261220-v02-token-pilot-full` · 最近更新 `2026-12-20T12:32:51.054857+00:00`。这是抓取/筛选/展示目录，**不是质量评分/Bench**；已发布状态只到 `high_quality_candidate`，本阶段 0 次 LLM rubric/judge、0 次候选代码执行。
 
 <p align="center">
-  <img src="docs/assets/stat-global.svg" width="210" alt="380 个全平台总榜身份">
-  <img src="docs/assets/stat-observed.svg" width="210" alt="476 个观察池身份">
+  <img src="docs/assets/stat-global.svg" width="210" alt="379 个全平台总榜身份">
+  <img src="docs/assets/stat-observed.svg" width="210" alt="475 个观察池身份">
   <img src="docs/assets/stat-published.svg" width="210" alt="29 个已发布源码候选">
   <img src="docs/assets/stat-domains.svg" width="210" alt="9 个领域，教育 10 主类，科研 9 子类">
 </p>
@@ -26,14 +26,14 @@
 
 | 层级 | 数量 | 里面有什么 | 源码 | 门禁 |
 |---|---:|---|---|---|
-| **全平台总榜** | **380** 个身份 | 4 平台 Top-100（400 条原始行）按严格身份聚合；看跨平台、名次、热度、更新和权威 | 不发布 | `not_evaluated` |
-| **观察池** | **476** 个身份 | Top-100 + 教育定向 100 条；只保留元数据/来源链接 | 不发布 | `not_evaluated` |
+| **全平台总榜** | **379** 个身份 | 4 平台 Top-100（400 条原始行）按严格身份聚合；看跨平台、名次、热度、更新和权威 | 不发布 | `not_evaluated` |
+| **观察池** | **475** 个身份 | Top-100 + 教育定向 100 条；只保留元数据/来源链接 | 不发布 | `not_evaluated` |
 | **已发布候选** | **29** 条 | 四门禁通过且许可允许再分发；状态固定 `high_quality_candidate` | 仅第三类开源源 | 四门禁通过 |
 
 ```mermaid
 flowchart LR
-    A["4 平台 Top-100<br/>400 条原始行"] --> C["严格身份合并<br/>380 个身份"]
-    B["教育定向 100 条"] --> D["观察池<br/>476 个身份"]
+    A["4 平台 Top-100<br/>400 条原始行"] --> C["严格身份合并<br/>379 个身份"]
+    B["教育定向 100 条"] --> D["观察池<br/>475 个身份"]
     C --> E["全平台总榜"]
     C --> D
     D --> F["规则分类 / 去重 / 信号"]
@@ -46,7 +46,7 @@ flowchart LR
 
 <img src="docs/assets/top-global.svg" alt="全平台总榜 Top 10" width="100%">
 
-跨平台分布：2 平台 **12** 个、3 平台 **4** 个、4 平台 **0** 个。总榜不使用仓库 star，避免 monorepo 整仓 star 误导；也不按教育/教师加分。完整数据见 [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json)，权重见 [`docs/ranking.md`](docs/ranking.md)。
+跨平台分布：2 平台 **13** 个、3 平台 **4** 个、4 平台 **0** 个。总榜不使用仓库 star，避免 monorepo 整仓 star 误导；也不按教育/教师加分。完整数据见 [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json)，权重见 [`docs/ranking.md`](docs/ranking.md)。
 
 <details>
 <summary>Top 10 链接列表（点击展开）</summary>
@@ -66,7 +66,17 @@ flowchart LR
 
 </details>
 
-## 9 个领域（不是只有教育；不设 general 域）
+## 历史趋势与领域分榜
+
+<img src="docs/assets/history-summary.svg" alt="历史趋势摘要" width="100%">
+
+历史趋势基于 **3** 个真实每日快照（2026-12-18 → 2026-12-20）：较上一快照新上榜 **3**、上升 **83**、下降 **57**、下榜 **3**。
+
+趋势来自真实的跨日 Top-100 快照，不用假曲线、不插值；表中 `NEW`、`▲/▼` 和 sparkline 都来自快照之间的排名变化。每个领域页是独立**领域分榜**：用同一套跨平台信号在该领域内排序（`domain_rank`），不改变全平台总榜。
+
+资料：[`catalog/history.json`](catalog/history.json)、[`docs/history-trends.md`](docs/history-trends.md)、[`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json)。
+
+## 9 个领域（每个都是独立分榜；不设 general 域）
 
 <img src="docs/assets/domain-distribution.svg" alt="9 个领域的观察池与全平台总榜分布" width="100%">
 
@@ -77,12 +87,14 @@ flowchart LR
 | **办公** | 103 | 86 | — | 8 | [`office.md`](domains/office.md) |
 | **研发 / 软件** | 48 | 48 | — | 6 | [`software.md`](domains/software.md) |
 | **数据与 AI** | 17 | 12 | — | 7 | [`data_ai.md`](domains/data_ai.md) |
-| **创意与媒体** | 69 | 69 | — | 6 | [`creative.md`](domains/creative.md) |
+| **创意与媒体** | 68 | 68 | — | 6 | [`creative.md`](domains/creative.md) |
 | **商业与运营** | 55 | 52 | — | 6 | [`business.md`](domains/business.md) |
 | **安全与合规** | 7 | 7 | — | 5 | [`security.md`](domains/security.md) |
 | **智能体与通用工具** | 72 | 71 | — | 5 | [`agent_tools.md`](domains/agent_tools.md) |
 
-证据不足的观察条目保持 `unsorted`：**27** 个（5.67%），不硬塞。跨领域能力只写 `also_general` 标签，不设 `general` 主类或通用 lane。
+证据不足的观察条目保持 `unsorted`：**27** 个（5.68%），不硬塞。跨领域能力只写 `also_general` 标签，不设 `general` 主类或通用 lane。
+
+> 点任一领域进入分榜：教育内科研看 `research_teaching`，通用科研在独立 `research` 分榜（再细分 9 个子类）；分榜不是质量分。
 
 ## 教育专区：10 个主类
 
@@ -142,15 +154,18 @@ flowchart LR
 | 目录/文件 | 用途 |
 |---|---|
 | [`catalog/index.json`](catalog/index.json) | 29 个已过四门禁的 `high_quality_candidate` |
-| [`catalog/observed.json`](catalog/observed.json) | 476 个观察身份（无源码、未门禁） |
-| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，严格身份聚合） |
-| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 9 个领域 + unsorted 的观察榜 |
+| [`catalog/observed.json`](catalog/observed.json) | 475 个观察身份（无源码、未门禁） |
+| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，严格身份聚合，含历史趋势字段） |
+| [`catalog/history.json`](catalog/history.json) | 真实每日快照、趋势计数与下榜记录 |
+| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 9 个领域 + unsorted 的领域分榜（domain_rank） |
 | [`catalog/taxonomy.json`](catalog/taxonomy.json) | 9 个领域、教育 10 主类、科研 9 子类 |
 | [`catalog/ranking-config.json`](catalog/ranking-config.json) | 总榜权重 + 已发布教育候选权重 |
 | [`domains/`](domains/README.md) | 9 个领域页 |
 | [`categories/`](categories/README.md) | 教育 10 主类页 |
 | [`skills/`](skills/README.md) | 第一/二/三类内容；目前只有第三类 29 条有源码 |
-| [`docs/search/index.html`](docs/search/index.html) | GitHub Pages 在线搜索/总榜/筛选页 |
+| [`docs/search/index.html`](docs/search/index.html) | GitHub Pages 在线搜索/总榜/领域分榜/筛选页 |
+| [`docs/history-trends.md`](docs/history-trends.md) | 历史趋势与领域分榜口径 |
+| [`docs/data/details/`](docs/data/details/) | 按领域懒加载的完整观察元数据（首屏不加载） |
 | [`scripts/build_display.py`](scripts/build_display.py) | 重建 README、领域页、分类页、榜单、图表和页面数据 |
 | [`scripts/validate_catalog.py`](scripts/validate_catalog.py) | 发布前 fail-closed 校验 |
 
@@ -163,4 +178,4 @@ flowchart LR
 - 仓库 star 与平台安装/下载量分开；跨平台指标不简单相加；同名不同作者不合并。
 - **本阶段未做质量评分/Bench**：0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。
 
-更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)
+更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/history-trends.md`](docs/history-trends.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)

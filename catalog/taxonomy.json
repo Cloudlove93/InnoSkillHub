@@ -292,11 +292,11 @@
           "label": "其他创意"
         }
       ],
-      "observed_count": 69,
-      "global_leaderboard_count": 69,
+      "observed_count": 68,
+      "global_leaderboard_count": 68,
       "subcategory_observed_counts": {
         "image_generation": 8,
-        "video_audio": 35,
+        "video_audio": 34,
         "design_visual": 13,
         "writing_copy": 10,
         "media_processing": 0,

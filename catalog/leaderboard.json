@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T06:57:43.158882+00:00",
+  "generated_at": "2026-12-20T12:32:51.054857+00:00",
   "scope": "published_education_candidate_board",
   "is_quality_score": false,
   "note": "已发布教育候选榜：抓取/门禁/热度信号排序，不是质量分/Bench；不影响全平台总榜。",

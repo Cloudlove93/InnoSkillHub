@@ -6,9 +6,21 @@
 
 - 4 平台 Top-100：400 条原始行（ClawHub / SkillHub / ModelScope / Skills.sh 各 100）
 - 教育定向检索：100 条
-- 合并后观察池：476 个身份（其中仅定向发现、未入 Top-100 的 96 个）
-- 全平台总榜身份：380 个（来自 400 条 Top-100）
-- 证据不足保持 `unsorted`：27 个（5.67%）
+- 合并后观察池：475 个身份（其中仅定向发现、未入 Top-100 的 96 个）
+- 全平台总榜身份：379 个（来自 400 条 Top-100）
+- 证据不足保持 `unsorted`：27 个（5.68%）
+
+## 历史快照
+
+当前共有 **3** 个真实每日快照；上一快照新上榜 **3**、下榜 **3**。策略：one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history。
+
+| 日期 | 快照 run | 平台行 | 身份数 | 当前 |
+|---|---|---:|---:|---|
+| 2026-12-18 | `edu-20261218-v02-pilot` | 400 | 372 | 否 |
+| 2026-12-19 | `edu-20261219-v02-fetch-fix-discovery-r3` | 400 | 379 | 否 |
+| 2026-12-20 | `edu-20261220-v02-token-pilot-full` | 400 | 379 | 是 |
+
+> 历史趋势来自本项目真实 4 平台 Top-100 每日快照（每个 UTC 日取最新完整快照）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。
 
 ## 观察池 vs 已发布候选
 
@@ -45,38 +57,38 @@
 | 21 | [视频号爆款文案生成（体验版）【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-viral-script-generator) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 · SkillHub #14 | 14 | 0.719 |
 | 22 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 智能体与通用工具 / 其他智能体与个人助手 | 1/4 · SkillHub #3 | 3 | 0.718 |
 | 23 | [Weather](https://clawhub.ai/steipete/skills/weather) | 智能体与通用工具 / 浏览器 / 搜索 | 2/4 · ClawHub #9、ModelScope #36 | 9 | 0.713 |
-| 24 | [防骗大师.Skill](https://skillhub.cn/skills/anti-fraud) | 智能体与通用工具 / 通讯 / 消息 / 电话 | 1/4 · SkillHub #7 | 7 | 0.705 |
-| 25 | [爆款内容预检（付费版）【零一数科·出品】](https://skillhub.cn/skills/lingyi-content-quality-check) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 · SkillHub #20 | 20 | 0.703 |
-| 26 | [文案去AI味+真人点评](https://skillhub.cn/skills/lingyi-copy-de-ai-human-eval) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #23 | 23 | 0.695 |
-| 27 | [文章去AI味工具](https://skillhub.cn/skills/unclecheng-reduce-ai-perception-v2) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #11 | 11 | 0.693 |
-| 28 | [anti-fraud](https://skillhub.cn/skills/anti-fraud) | 智能体与通用工具 / 通讯 / 消息 / 电话 | 1/4 · SkillHub #12 | 12 | 0.690 |
-| 29 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 智能体与通用工具 / 其他智能体与个人助手 | 1/4 · SkillHub #13 | 13 | 0.687 |
-| 30 | [腾讯文档在线协作自动化](https://skillhub.cn/skills/tencent-docs) | 办公 / 文档 / Word | 1/4 · SkillHub #26 | 26 | 0.686 |
-| 31 | [Word / DOCX](https://clawhub.ai/ivangdavila/skills/word-docx) | 办公 / 文档 / Word | 2/4 · ClawHub #22、SkillHub #99 | 22 | 0.684 |
-| 32 | [反诈专家](https://skillhub.cn/skills/anti-fraud) | 安全与合规 / 合规 / 隐私 / 凭证 | 1/4 · SkillHub #15 | 15 | 0.682 |
-| 33 | [parenting-expert](https://skillhub.cn/skills/parenting-expert) | 智能体与通用工具 / 其他智能体与个人助手 | 1/4 · SkillHub #16 | 16 | 0.679 |
-| 34 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公 / 文档 / Word | 1/4 · SkillHub #17 | 17 | 0.676 |
-| 35 | [Excel / XLSX](https://clawhub.ai/ivangdavila/skills/excel-xlsx) | 办公 / 表格 / Excel | 2/4 · ClawHub #30、SkillHub #88 | 30 | 0.673 |
-| 36 | [天机商查(完全免费)](https://skillhub.cn/skills/tianji-business-search) | 商业与运营 / 销售 / CRM / 招投标 | 1/4 · SkillHub #18 | 18 | 0.673 |
-| 37 | [OneSkills](https://modelscope.cn/skills/OneScience/oneskills) | 科研 / 科研项目、专利与成果管理 | 1/4 · ModelScope #2 | 2 | 0.671 |
-| 38 | [AI定制歌曲｜送人的生日歌·婚礼表白歌·Suno写歌](https://skillhub.cn/skills/dev-god) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · SkillHub #31 | 31 | 0.671 |
-| 39 | [Agent Browser](https://skillhub.cn/skills/agent-browser) | 智能体与通用工具 / 浏览器 / 搜索 | 1/4 · SkillHub #19 | 19 | 0.670 |
-| 40 | [李白.Skill](https://skillhub.cn/skills/libai) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #21 | 21 | 0.665 |
-| 41 | [ppt-generator-skill](https://skillhub.cn/skills/ppt-generator-skill) | 办公 / 演示 / PPT | 1/4 · SkillHub #22 | 22 | 0.662 |
-| 42 | [秘书材料星公文写作-妙笔skill](https://skillhub.cn/skills/gongwen-writting-2) | 办公 / 文档 / Word | 1/4 · SkillHub #35 | 35 | 0.660 |
-| 43 | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | 创意与媒体 / 视觉 / UI 设计 | 1/4 · Skills.sh #3 | 3 | 0.658 |
-| 44 | [天机商查(完全免费)](https://skillhub.cn/skills/tiandao-tianji-business-search) | 商业与运营 / 销售 / CRM / 招投标 | 1/4 · SkillHub #24 | 24 | 0.657 |
-| 45 | [hyperframes-cli](https://skills.sh/heygen-com/hyperframes/hyperframes-cli) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #4 | 4 | 0.654 |
-| 46 | [全能金融爬虫](https://skillhub.cn/skills/cnfinancialscraper) | 数据与 AI / 数据分析与指标 | 1/4 · SkillHub #25 | 25 | 0.654 |
-| 47 | [AIGC过程存证](https://skillhub.cn/skills/aigccertspro) | 安全与合规 / 合规 / 隐私 / 凭证 | 1/4 · SkillHub #38 | 38 | 0.653 |
-| 48 | [hyperframes](https://skills.sh/heygen-com/hyperframes/hyperframes) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #5 | 5 | 0.651 |
-| 49 | [skill-creator](https://modelscope.cn/skills/@anthropics/skill-creator) | 智能体与通用工具 / Skill 发现 / 创建 / 记忆 | 1/4 · ModelScope #6 | 6 | 0.650 |
-| 50 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公 / 办公自动化与套件集成 | 1/4 · SkillHub #27 | 27 | 0.648 |
-| 51 | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #6 | 6 | 0.647 |
-| 52 | [WPS全家桶·办公管家.Skill](https://skillhub.cn/skills/wps-office-suite) | 办公 / 文档 / Word | 1/4 · SkillHub #28 | 28 | 0.645 |
-| 53 | [grill-me](https://skills.sh/mattpocock/skills/grill-me) | 待分类 / 证据不足，暂不硬分类 | 1/4 · Skills.sh #7 | 7 | 0.643 |
-| 54 | [libai-skill](https://skillhub.cn/skills/libai) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #29 | 29 | 0.642 |
-| 55 | [remotion-best-practices](https://skills.sh/remotion-dev/skills/remotion-best-practices) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #25 | 25 | 0.642 |
+| 24 | [remotion-best-practices](https://skills.sh/remotion-dev/skills/remotion-best-practices) | 创意与媒体 / 视频 / 音频 / 动画 | 2/4 · Skills.sh #25、ModelScope #73 | 25 | 0.705 |
+| 25 | [防骗大师.Skill](https://skillhub.cn/skills/anti-fraud) | 智能体与通用工具 / 通讯 / 消息 / 电话 | 1/4 · SkillHub #7 | 7 | 0.705 |
+| 26 | [爆款内容预检（付费版）【零一数科·出品】](https://skillhub.cn/skills/lingyi-content-quality-check) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 · SkillHub #20 | 20 | 0.703 |
+| 27 | [文案去AI味+真人点评](https://skillhub.cn/skills/lingyi-copy-de-ai-human-eval) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #23 | 23 | 0.695 |
+| 28 | [文章去AI味工具](https://skillhub.cn/skills/unclecheng-reduce-ai-perception-v2) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #11 | 11 | 0.693 |
+| 29 | [anti-fraud](https://skillhub.cn/skills/anti-fraud) | 智能体与通用工具 / 通讯 / 消息 / 电话 | 1/4 · SkillHub #12 | 12 | 0.690 |
+| 30 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 智能体与通用工具 / 其他智能体与个人助手 | 1/4 · SkillHub #13 | 13 | 0.687 |
+| 31 | [腾讯文档在线协作自动化](https://skillhub.cn/skills/tencent-docs) | 办公 / 文档 / Word | 1/4 · SkillHub #26 | 26 | 0.686 |
+| 32 | [Word / DOCX](https://clawhub.ai/ivangdavila/skills/word-docx) | 办公 / 文档 / Word | 2/4 · ClawHub #22、SkillHub #99 | 22 | 0.684 |
+| 33 | [反诈专家](https://skillhub.cn/skills/anti-fraud) | 安全与合规 / 合规 / 隐私 / 凭证 | 1/4 · SkillHub #15 | 15 | 0.682 |
+| 34 | [parenting-expert](https://skillhub.cn/skills/parenting-expert) | 智能体与通用工具 / 其他智能体与个人助手 | 1/4 · SkillHub #16 | 16 | 0.679 |
+| 35 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公 / 文档 / Word | 1/4 · SkillHub #17 | 17 | 0.676 |
+| 36 | [Excel / XLSX](https://clawhub.ai/ivangdavila/skills/excel-xlsx) | 办公 / 表格 / Excel | 2/4 · ClawHub #30、SkillHub #88 | 30 | 0.673 |
+| 37 | [天机商查(完全免费)](https://skillhub.cn/skills/tianji-business-search) | 商业与运营 / 销售 / CRM / 招投标 | 1/4 · SkillHub #18 | 18 | 0.673 |
+| 38 | [OneSkills](https://modelscope.cn/skills/OneScience/oneskills) | 科研 / 科研项目、专利与成果管理 | 1/4 · ModelScope #2 | 2 | 0.671 |
+| 39 | [AI定制歌曲｜送人的生日歌·婚礼表白歌·Suno写歌](https://skillhub.cn/skills/dev-god) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · SkillHub #31 | 31 | 0.671 |
+| 40 | [Agent Browser](https://skillhub.cn/skills/agent-browser) | 智能体与通用工具 / 浏览器 / 搜索 | 1/4 · SkillHub #19 | 19 | 0.670 |
+| 41 | [李白.Skill](https://skillhub.cn/skills/libai) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #21 | 21 | 0.665 |
+| 42 | [ppt-generator-skill](https://skillhub.cn/skills/ppt-generator-skill) | 办公 / 演示 / PPT | 1/4 · SkillHub #22 | 22 | 0.662 |
+| 43 | [秘书材料星公文写作-妙笔skill](https://skillhub.cn/skills/gongwen-writting-2) | 办公 / 文档 / Word | 1/4 · SkillHub #35 | 35 | 0.660 |
+| 44 | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | 创意与媒体 / 视觉 / UI 设计 | 1/4 · Skills.sh #3 | 3 | 0.658 |
+| 45 | [天机商查(完全免费)](https://skillhub.cn/skills/tiandao-tianji-business-search) | 商业与运营 / 销售 / CRM / 招投标 | 1/4 · SkillHub #24 | 24 | 0.657 |
+| 46 | [hyperframes-cli](https://skills.sh/heygen-com/hyperframes/hyperframes-cli) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #4 | 4 | 0.654 |
+| 47 | [全能金融爬虫](https://skillhub.cn/skills/cnfinancialscraper) | 数据与 AI / 数据分析与指标 | 1/4 · SkillHub #25 | 25 | 0.654 |
+| 48 | [AIGC过程存证](https://skillhub.cn/skills/aigccertspro) | 安全与合规 / 合规 / 隐私 / 凭证 | 1/4 · SkillHub #38 | 38 | 0.653 |
+| 49 | [hyperframes](https://skills.sh/heygen-com/hyperframes/hyperframes) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #5 | 5 | 0.651 |
+| 50 | [skill-creator](https://modelscope.cn/skills/@anthropics/skill-creator) | 智能体与通用工具 / Skill 发现 / 创建 / 记忆 | 1/4 · ModelScope #6 | 6 | 0.650 |
+| 51 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公 / 办公自动化与套件集成 | 1/4 · SkillHub #27 | 27 | 0.648 |
+| 52 | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · Skills.sh #6 | 6 | 0.647 |
+| 53 | [WPS全家桶·办公管家.Skill](https://skillhub.cn/skills/wps-office-suite) | 办公 / 文档 / Word | 1/4 · SkillHub #28 | 28 | 0.645 |
+| 54 | [grill-me](https://skills.sh/mattpocock/skills/grill-me) | 待分类 / 证据不足，暂不硬分类 | 1/4 · Skills.sh #7 | 7 | 0.643 |
+| 55 | [libai-skill](https://skillhub.cn/skills/libai) | 创意与媒体 / 文案 / 写作 / 润色 | 1/4 · SkillHub #29 | 29 | 0.642 |
 | 56 | [电商零售·商品种草短视频成片·过程存证](https://skillhub.cn/skills/aigcvid01) | 商业与运营 / 财务 / 法务 / 合同 | 1/4 · SkillHub #42 | 42 | 0.641 |
 | 57 | [reddit-automation](https://skills.sh/flowkit-labs/skills/reddit-automation) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 · Skills.sh #8 | 8 | 0.640 |
 | 58 | [经营分析skill](https://skillhub.cn/skills/parenting-expert) | 商业与运营 / 运营 / 人事 / 行政 | 1/4 · SkillHub #30 | 30 | 0.639 |
@@ -103,7 +115,7 @@
 | 79 | [标书写作专家【百炼标书】](https://skillhub.cn/skills/biaoshu-bailian) | 商业与运营 / 销售 / CRM / 招投标 | 1/4 · SkillHub #52 | 52 | 0.613 |
 | 80 | [律师助手](https://skillhub.cn/skills/qilinbashe) | 商业与运营 / 财务 / 法务 / 合同 | 1/4 · SkillHub #40 | 40 | 0.612 |
 
-> 这里列出总榜前 80 条；完整 380 条见 [`catalog/global-leaderboard.json`](../catalog/global-leaderboard.json) 或在线搜索页。
+> 这里列出总榜前 80 条；完整 379 条见 [`catalog/global-leaderboard.json`](../catalog/global-leaderboard.json) 或在线搜索页。
 
 ## 9 个领域覆盖（观察池）
 
@@ -114,7 +126,7 @@
 | 办公 | 103 | 86 | 8 | [`domains/office.md`](../domains/office.md) |
 | 研发 / 软件 | 48 | 48 | 6 | [`domains/software.md`](../domains/software.md) |
 | 数据与 AI | 17 | 12 | 7 | [`domains/data_ai.md`](../domains/data_ai.md) |
-| 创意与媒体 | 69 | 69 | 6 | [`domains/creative.md`](../domains/creative.md) |
+| 创意与媒体 | 68 | 68 | 6 | [`domains/creative.md`](../domains/creative.md) |
 | 商业与运营 | 55 | 52 | 6 | [`domains/business.md`](../domains/business.md) |
 | 安全与合规 | 7 | 7 | 5 | [`domains/security.md`](../domains/security.md) |
 | 智能体与通用工具 | 72 | 71 | 5 | [`domains/agent_tools.md`](../domains/agent_tools.md) |
@@ -122,6 +134,6 @@
 ## 已知边界
 
 - ModelScope 的“榜”是从公开目录本地计算的下载排序，不是官方榜。
-- 跨平台身份严格匹配，宁可少算也不把不同作者的同名 Skill 合并。当前小跑没有 4/4 平台身份。
+- 跨平台身份严格匹配，但该合并的有证据条目会合并（含 repo+同名）；不同作者的同名 Skill 不合并。当前小跑没有 4/4 平台身份。
 - Skills.sh 本轮已能通过公开 `/api/skills/all-time/` 接口取得 Top-100；早期 `/api/v1/skills` 的 401 不再作为本轮阻塞。
 - 发现池只是一轮小跑；后续 4×500 扩量需要先汇报后再跑。

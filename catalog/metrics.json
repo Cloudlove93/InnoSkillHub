@@ -1,6 +1,6 @@
 {
   "run_id": "edu-20261220-v02-token-pilot-full",
-  "generated_at": "2026-12-20T06:57:43.158882+00:00",
+  "generated_at": "2026-12-20T12:32:51.054857+00:00",
   "finished_at": "2026-12-20T05:48:57.066225+00:00",
   "platforms": {
     "clawhub": {
@@ -210,13 +210,13 @@
     ]
   },
   "observed_pool": {
-    "identities": 476,
+    "identities": 475,
     "raw_rows": 500,
     "platform_top_rows": 400,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 459,
-      "2": 13,
+      "1": 457,
+      "2": 14,
       "3": 4,
       "4": 0
     },
@@ -226,23 +226,23 @@
       "office": 103,
       "software": 48,
       "data_ai": 17,
-      "creative": 69,
+      "creative": 68,
       "business": 55,
       "security": 7,
       "agent_tools": 72,
       "unsorted": 27
     },
     "unsorted": 27,
-    "unsorted_rate": 0.0567,
+    "unsorted_rate": 0.0568,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "global_leaderboard": {
     "raw_rows": 400,
-    "identities": 380,
+    "identities": 379,
     "cross_platform_counts": {
-      "1": 364,
-      "2": 12,
+      "1": 362,
+      "2": 13,
       "3": 4,
       "4": 0
     },
@@ -252,7 +252,7 @@
       "office": 86,
       "software": 48,
       "data_ai": 12,
-      "creative": 69,
+      "creative": 68,
       "business": 52,
       "security": 7,
       "agent_tools": 71,
@@ -266,6 +266,27 @@
       "authority": 0.1
     },
     "is_quality_score": false
+  },
+  "history": {
+    "has_history": true,
+    "current_snapshot_id": "edu-20261220-v02-token-pilot-full",
+    "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+    "snapshot_count": 3,
+    "counts": {
+      "current_identities": 379,
+      "previous_identities": 379,
+      "new": 3,
+      "removed": 3,
+      "up": 83,
+      "down": 57,
+      "flat": 236,
+      "no_history": 0,
+      "coverage_up": 0,
+      "coverage_down": 0,
+      "coverage_flat": 376,
+      "unmatched_current_items": 0
+    },
+    "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"
   },
   "taxonomy_version": "portfolio-v1"
 }

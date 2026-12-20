@@ -1,12 +1,15 @@
-# 办公
+# 办公分榜
 
-> 返回总览：[README](../README.md) · 全部领域：[domains/README.md](README.md)
+> 返回总览：[README](../README.md) · 全部领域：[domains/README.md](README.md) · 全平台总榜：[`catalog/global-leaderboard.json`](../catalog/global-leaderboard.json)
 
 通用文档、表格、演示、PDF、邮件日历、项目协作和办公自动化。
+
+> 这是**领域分榜**：用同一套跨平台信号在本领域内排序（`domain_rank`），不改变全平台总榜，也不是质量分。观察池只展示元数据，未跑源码门禁、不发布源码。
 
 - 观察池：**103** 条（全平台总榜命中 86 条）
 - 已发布源码候选：**0** 条
 - 子类：8 个
+- 历史趋势：3 个每日快照；上一期新上榜 **0**、上升 **17**、下降 **10**
 
 ## 子类
 
@@ -21,91 +24,111 @@
 | 办公自动化与套件集成 | 8 | 8 | 0 |
 | 其他办公 | 0 | 0 | 0 |
 
-## 观察池（元数据，不是候选）
+## 领域分榜
 
-| # | Skill | 子类 | 平台 / 名次 | 跨平台 | 总榜信号 | 来源 |
-|---:|---|---|---|---:|---:|---|
-| #7 | [腾讯文档 TENCENT DOCS](https://skillhub.cn/skills/tencent-docs) | 文档 / Word | SkillHub #1 | 1/4 | 0.760 | SkillHub:tencent-adm/tencent-docs |
-| #12 | [ima-skills](https://skillhub.cn/skills/ima-skills) | 项目 / 知识库 / 文件管理 | SkillHub #6 | 1/4 | 0.743 | SkillHub:tencent-adm/ima-skills |
-| #30 | [腾讯文档在线协作自动化](https://skillhub.cn/skills/tencent-docs) | 文档 / Word | SkillHub #26 | 1/4 | 0.686 | SkillHub:org-b6kzcl68/tencent-docs |
-| #31 | [Word / DOCX](https://clawhub.ai/ivangdavila/skills/word-docx) | 文档 / Word | ClawHub #22、SkillHub #99 | 2/4 | 0.684 | ClawHub:ivangdavila/word-docx |
-| #34 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 文档 / Word | SkillHub #17 | 1/4 | 0.676 | SkillHub:user_1a470ba8/wps-office-suite |
-| #35 | [Excel / XLSX](https://clawhub.ai/ivangdavila/skills/excel-xlsx) | 表格 / Excel | ClawHub #30、SkillHub #88 | 2/4 | 0.673 | ClawHub:ivangdavila/excel-xlsx |
-| #41 | [ppt-generator-skill](https://skillhub.cn/skills/ppt-generator-skill) | 演示 / PPT | SkillHub #22 | 1/4 | 0.662 | SkillHub:user_3b34947d/ppt-generator-skill |
-| #42 | [秘书材料星公文写作-妙笔skill](https://skillhub.cn/skills/gongwen-writting-2) | 文档 / Word | SkillHub #35 | 1/4 | 0.660 | SkillHub:tec-wins/gongwen-writting-2 |
-| #50 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公自动化与套件集成 | SkillHub #27 | 1/4 | 0.648 | SkillHub:user_814dbe54/wps-office-suite |
-| #52 | [WPS全家桶·办公管家.Skill](https://skillhub.cn/skills/wps-office-suite) | 文档 / Word | SkillHub #28 | 1/4 | 0.645 | SkillHub:user_185644ed/wps-office-suite |
-| #65 | [Summarize](https://skillhub.cn/skills/summarize) | 文档 / Word | SkillHub #33 | 1/4 | 0.631 | SkillHub:clawhub_paudyyin/summarize |
-| #67 | [PPT master](https://skillhub.cn/skills/ai-ppt-skill) | 演示 / PPT | SkillHub #34 | 1/4 | 0.628 | SkillHub:user_741c61d8/ai-ppt-skill |
-| #70 | [docx](https://modelscope.cn/skills/@anthropics/docx) | 文档 / Word | ModelScope #13 | 1/4 | 0.623 | anthropics/skills/skills/docx |
-| #71 | [深知公文写作](https://skillhub.cn/skills/dknowc-official-doc-writer-skillhub) | 文档 / Word | SkillHub #36 | 1/4 | 0.623 | SkillHub:user_c9faff27/dknowc-official-doc-writer-skillhub |
-| #74 | [Gog](https://clawhub.ai/steipete/skills/gog) | 邮件 / 日历 / 会议 | ClawHub #6 | 1/4 | 0.620 | ClawHub:steipete/gog |
-| #82 | [百度网盘官方skill (baidu-drive)](https://modelscope.cn/skills/BaiduDrive/baidu-drive) | 项目 / 知识库 / 文件管理 | ModelScope #17 | 1/4 | 0.611 | baidu-netdisk/bdpan-storage/skills/baidu-netdisk |
-| #83 | [PollyReach](https://clawhub.ai/pollyreach/skills/pollyreach) | 项目 / 知识库 / 文件管理 | ClawHub #20 | 1/4 | 0.610 | ClawHub:pollyreach/pollyreach |
-| #90 | [腾讯会议MCP](https://skillhub.cn/skills/tencent-meeting-mcp) | 邮件 / 日历 / 会议 | SkillHub #57 | 1/4 | 0.600 | SkillHub:tencent-adm/tencent-meeting-mcp |
-| #115 | [lark-doc](https://skills.sh/open.feishu.cn/lark-doc) | 文档 / Word | Skills.sh #30 | 1/4 | 0.566 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-doc |
-| #116 | [pdf](https://modelscope.cn/skills/@anthropics/pdf) | PDF / OCR | ModelScope #32、Skills.sh 搜索#1 | 2/4 | 0.566 | anthropics/skills/skills/pdf |
-| #117 | [Agently Mail](https://skillhub.cn/skills/agently-mail) | 邮件 / 日历 / 会议 | SkillHub #70 | 1/4 | 0.565 | SkillHub:tencent-adm/agently-mail |
-| #118 | [lark-shared](https://skills.sh/open.feishu.cn/lark-shared) | 办公自动化与套件集成 | Skills.sh #31 | 1/4 | 0.563 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-shared |
-| #120 | [kdocs skill](https://skillhub.cn/skills/kdocs-skill) | 文档 / Word | SkillHub #58 | 1/4 | 0.563 | SkillHub:user_5ea84866/kdocs-skill |
-| #122 | [lark-drive](https://skills.sh/open.feishu.cn/lark-drive) | 项目 / 知识库 / 文件管理 | Skills.sh #32 | 1/4 | 0.560 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-drive |
-| #125 | [lark-sheets](https://skills.sh/open.feishu.cn/lark-sheets) | 表格 / Excel | Skills.sh #33 | 1/4 | 0.557 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-sheets |
-| #128 | [lark-base](https://skills.sh/open.feishu.cn/lark-base) | 项目 / 知识库 / 文件管理 | Skills.sh #34 | 1/4 | 0.554 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-base |
-| #132 | [lark-wiki](https://skills.sh/open.feishu.cn/lark-wiki) | 文档 / Word | Skills.sh #35 | 1/4 | 0.551 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-wiki |
-| #133 | [xlsx](https://modelscope.cn/skills/@anthropics/xlsx) | 表格 / Excel | ModelScope #37 | 1/4 | 0.550 | anthropics/skills/skills/xlsx |
-| #135 | [lark-im](https://skills.sh/open.feishu.cn/lark-im) | 办公自动化与套件集成 | Skills.sh #36 | 1/4 | 0.548 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-im |
-| #136 | [Planning with Files](https://clawhub.ai/othmanadi/skills/planning-with-files) | 项目 / 知识库 / 文件管理 | ClawHub #57 | 1/4 | 0.547 | ClawHub:othmanadi/planning-with-files |
-| #138 | [lark-calendar](https://skills.sh/open.feishu.cn/lark-calendar) | 邮件 / 日历 / 会议 | Skills.sh #37 | 1/4 | 0.545 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-calendar |
-| #141 | [lark-approval](https://skills.sh/open.feishu.cn/lark-approval) | 项目 / 知识库 / 文件管理 | Skills.sh #38 | 1/4 | 0.542 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-approval |
-| #143 | [lark-contact](https://skills.sh/open.feishu.cn/lark-contact) | 办公自动化与套件集成 | Skills.sh #39 | 1/4 | 0.539 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-contact |
-| #145 | [lark-task](https://skills.sh/open.feishu.cn/lark-task) | 项目 / 知识库 / 文件管理 | Skills.sh #40 | 1/4 | 0.536 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-task |
-| #148 | [lark-slides](https://skills.sh/open.feishu.cn/lark-slides) | 演示 / PPT | Skills.sh #41 | 1/4 | 0.533 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-slides |
-| #152 | [lark-mail](https://skills.sh/open.feishu.cn/lark-mail) | 邮件 / 日历 / 会议 | Skills.sh #42 | 1/4 | 0.531 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-mail |
-| #154 | [lark-whiteboard](https://skills.sh/open.feishu.cn/lark-whiteboard) | 演示 / PPT | Skills.sh #43 | 1/4 | 0.528 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-whiteboard |
-| #155 | [PRD需求文档撰写](https://modelscope.cn/skills/@github/prd) | 文档 / Word | ModelScope #45 | 1/4 | 0.526 | github/awesome-copilot/skills/prd |
-| #156 | [lark-event](https://skills.sh/open.feishu.cn/lark-event) | 项目 / 知识库 / 文件管理 | Skills.sh #44 | 1/4 | 0.525 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-event |
-| #160 | [Nano Pdf](https://clawhub.ai/steipete/skills/nano-pdf) | PDF / OCR | ClawHub #14 | 1/4 | 0.521 | ClawHub:steipete/nano-pdf |
-| #161 | [中文公文写作](https://skillhub.cn/skills/chinese-official-writing) | 文档 / Word | SkillHub #87 | 1/4 | 0.520 | SkillHub:user_f3d82da7/chinese-official-writing |
-| #163 | [PDF和图片文字提取](https://skillhub.cn/skills/pdf-image-text-extractor) | PDF / OCR | SkillHub #74 | 1/4 | 0.519 | SkillHub:user_5f9c21aa/pdf-image-text-extractor |
-| #164 | [lark-openapi-explorer](https://skills.sh/open.feishu.cn/lark-openapi-explorer) | 办公自动化与套件集成 | Skills.sh #46 | 1/4 | 0.519 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-openapi-explorer |
-| #165 | [Obsidian](https://clawhub.ai/steipete/skills/obsidian) | 项目 / 知识库 / 文件管理 | ClawHub #15 | 1/4 | 0.517 | ClawHub:steipete/obsidian |
-| #166 | [lark-attendance](https://skills.sh/open.feishu.cn/lark-attendance) | 项目 / 知识库 / 文件管理 | Skills.sh #47 | 1/4 | 0.516 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-attendance |
-| #170 | [lark-skill-maker](https://skills.sh/open.feishu.cn/lark-skill-maker) | 办公自动化与套件集成 | Skills.sh #48 | 1/4 | 0.513 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-skill-maker |
-| #171 | [ppt](https://skillhub.cn/skills/666-v2) | 演示 / PPT | SkillHub #77 | 1/4 | 0.512 | SkillHub:user_f9ab891e/666-v2 |
-| #173 | [lark-workflow-meeting-summary](https://skills.sh/open.feishu.cn/lark-workflow-meeting-summary) | 邮件 / 日历 / 会议 | Skills.sh #49 | 1/4 | 0.510 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-workflow-meeting-summary |
-| #174 | [Notion](https://clawhub.ai/steipete/skills/notion) | 项目 / 知识库 / 文件管理 | ClawHub #18 | 1/4 | 0.509 | ClawHub:steipete/notion |
-| #176 | [lark-workflow-standup-report](https://skills.sh/open.feishu.cn/lark-workflow-standup-report) | 办公自动化与套件集成 | Skills.sh #50 | 1/4 | 0.507 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-workflow-standup-report |
-| #191 | [lark-okr](https://skills.sh/open.feishu.cn/lark-okr) | 项目 / 知识库 / 文件管理 | Skills.sh #54 | 1/4 | 0.495 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-okr |
-| #193 | [Pdf](https://clawhub.ai/awspace/skills/pdf) | PDF / OCR | ClawHub #48 | 1/4 | 0.494 | ClawHub:awspace/pdf |
-| #200 | [gmail](https://clawhub.ai/byungkyu/skills/gmail) | 邮件 / 日历 / 会议 | ClawHub #73 | 1/4 | 0.486 | ClawHub:byungkyu/gmail |
-| #211 | [lark-markdown](https://skills.sh/open.feishu.cn/lark-markdown) | 文档 / Word | Skills.sh #59 | 1/4 | 0.479 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-markdown |
-| #217 | [lark-minutes](https://skills.sh/open.feishu.cn/lark-minutes) | 邮件 / 日历 / 会议 | Skills.sh #60 | 1/4 | 0.476 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-minutes |
-| #220 | [lark-vc](https://skills.sh/open.feishu.cn/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #61 | 1/4 | 0.473 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc |
-| #230 | [Feishu Evolver Wrapper](https://clawhub.ai/autogame-17/skills/feishu-evolver-wrapper) | 办公自动化与套件集成 | ClawHub #33 | 1/4 | 0.467 | ClawHub:autogame-17/feishu-evolver-wrapper |
-| #254 | [Trello](https://clawhub.ai/steipete/skills/trello) | 项目 / 知识库 / 文件管理 | ClawHub #65 | 1/4 | 0.448 | ClawHub:steipete/trello |
-| #260 | [imap-smtp-email](https://clawhub.ai/gzlicanyi/skills/imap-smtp-email) | 邮件 / 日历 / 会议 | ClawHub #50 | 1/4 | 0.439 | ClawHub:gzlicanyi/imap-smtp-email |
-| #265 | [Powerpoint / PPTX](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | 演示 / PPT | ClawHub #44 | 1/4 | 0.434 | ClawHub:ivangdavila/powerpoint-pptx |
-| #266 | [GrammarAI-AI产品设计知识库](https://modelscope.cn/skills/WenjiaWang/grammar-ai) | 项目 / 知识库 / 文件管理 | ModelScope #55 | 1/4 | 0.432 | ModelScope:WenjiaWang/WenjiaWang/grammar-ai |
-| #270 | [pptx-generator](https://modelscope.cn/skills/@MiniMax-AI/pptx-generator) | 演示 / PPT | ModelScope #31 | 1/4 | 0.427 | MiniMax-AI/skills/skills/pptx-generator |
-| #272 | [深知公文写作](https://modelscope.cn/skills/Dknowc/dknowc-official-doc-writer-modelscope) | 文档 / Word | ModelScope #85 | 1/4 | 0.425 | ModelScope:DylanZZX/Dknowc/dknowc-official-doc-writer-modelscope |
-| #273 | [Himalaya](https://clawhub.ai/lamelas/skills/himalaya) | 邮件 / 日历 / 会议 | ClawHub #47 | 1/4 | 0.425 | ClawHub:lamelas/himalaya |
-| #274 | [ppt生成大师](https://modelscope.cn/skills/@cyangzhou/ppt) | 演示 / PPT | ModelScope #33 | 1/4 | 0.422 | cyangzhou/-2--project-yunshu-/skills/ppt |
-| #278 | [minimax-docx](https://modelscope.cn/skills/@MiniMax-AI/minimax-docx) | 文档 / Word | ModelScope #35 | 1/4 | 0.415 | MiniMax-AI/skills/skills/minimax-docx |
-| #279 | [Markdown Converter](https://clawhub.ai/steipete/skills/markdown-converter) | 文档 / Word | ClawHub #51 | 1/4 | 0.414 | ClawHub:steipete/markdown-converter |
-| #303 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | 项目 / 知识库 / 文件管理 | Skills.sh #92 | 1/4 | 0.381 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-apps |
-| #309 | [Caldav Calendar](https://clawhub.ai/asleep123/skills/caldav-calendar) | 邮件 / 日历 / 会议 | ClawHub #92 | 1/4 | 0.376 | ClawHub:asleep123/caldav-calendar |
-| #315 | [minimax-xlsx](https://modelscope.cn/skills/@MiniMax-AI/minimax-xlsx) | 表格 / Excel | ModelScope #51 | 1/4 | 0.369 | MiniMax-AI/skills/skills/minimax-xlsx |
-| #317 | [dashiai-ppt](https://modelscope.cn/skills/xiaolv/dashiai-ppt) | 演示 / PPT | ModelScope #56 | 1/4 | 0.368 | chuspeeism/dashiAI-ppt-skill/skills/dashiai-ppt |
-| #321 | [会议行动助手Skill](https://modelscope.cn/skills/WEIAIb/meeting-action-copilot-skill) | 邮件 / 日历 / 会议 | ModelScope #76 | 1/4 | 0.365 | ModelScope:WEIAIb/WEIAIb/meeting-action-copilot-skill |
-| #325 | [minimax-pdf](https://modelscope.cn/skills/@MiniMax-AI/minimax-pdf) | 文档 / Word | ModelScope #54 | 1/4 | 0.360 | MiniMax-AI/skills/skills/minimax-pdf |
-| #329 | [lark-vc-agent](https://skills.sh/open.feishu.cn/lark-vc-agent) | 邮件 / 日历 / 会议 | Skills.sh #100 | 1/4 | 0.357 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc-agent |
-| #334 | [xlsx](https://modelscope.cn/skills/cxhl77/xlsx) | 表格 / Excel | ModelScope #58 | 1/4 | 0.349 | ModelScope:cxhl77/cxhl77/xlsx |
-| #337 | [Apple Notes](https://clawhub.ai/steipete/skills/apple-notes) | 项目 / 知识库 / 文件管理 | ClawHub #78 | 1/4 | 0.342 | ClawHub:steipete/apple-notes |
-| #338 | [个人知识库智能管家 — 基于本地 RAG 的私有知识问答系统](https://modelscope.cn/skills/jeffky/knowledge-base-agent) | 文档 / Word | ModelScope #61 | 1/4 | 0.342 | ModelScope:jeffky/jeffky/knowledge-base-agent |
-| #341 | [docx](https://modelscope.cn/skills/@k-dense-ai/docx) | 文档 / Word | ModelScope #62 | 1/4 | 0.339 | k-dense-ai/claude-scientific-skills/scientific-skills/docx |
-| #346 | [AgentMail](https://clawhub.ai/adboio/skills/agentmail) | 邮件 / 日历 / 会议 | ClawHub #82 | 1/4 | 0.331 | ClawHub:adboio/agentmail |
-| #347 | [党政机关公文生成](https://modelscope.cn/skills/@NanjingHJLP/party-government-document-generator) | 文档 / Word | ModelScope #65 | 1/4 | 0.330 | NanjingHJLP/hjlp-skills/skills/party-government-document-generator |
+| 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 信号 | 趋势 | 来源 |
+|---:|---|---|---|---:|---:|---|---|
+| #1 | [腾讯文档 TENCENT DOCS](https://skillhub.cn/skills/tencent-docs) | 文档 / Word | SkillHub #1 | 1/4 | 0.760 | – | SkillHub:tencent-adm/tencent-docs |
+| #2 | [ima-skills](https://skillhub.cn/skills/ima-skills) | 项目 / 知识库 / 文件管理 | SkillHub #6 | 1/4 | 0.743 | – | SkillHub:tencent-adm/ima-skills |
+| #3 | [腾讯文档在线协作自动化](https://skillhub.cn/skills/tencent-docs) | 文档 / Word | SkillHub #26 | 1/4 | 0.686 | – | SkillHub:org-b6kzcl68/tencent-docs |
+| #4 | [Word / DOCX](https://clawhub.ai/ivangdavila/skills/word-docx) | 文档 / Word | ClawHub #22、SkillHub #99 | 2/4 | 0.684 | – | ClawHub:ivangdavila/word-docx |
+| #5 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 文档 / Word | SkillHub #17 | 1/4 | 0.676 | – | SkillHub:user_1a470ba8/wps-office-suite |
+| #6 | [Excel / XLSX](https://clawhub.ai/ivangdavila/skills/excel-xlsx) | 表格 / Excel | ClawHub #30、SkillHub #88 | 2/4 | 0.673 | – | ClawHub:ivangdavila/excel-xlsx |
+| #7 | [ppt-generator-skill](https://skillhub.cn/skills/ppt-generator-skill) | 演示 / PPT | SkillHub #22 | 1/4 | 0.662 | – | SkillHub:user_3b34947d/ppt-generator-skill |
+| #8 | [秘书材料星公文写作-妙笔skill](https://skillhub.cn/skills/gongwen-writting-2) | 文档 / Word | SkillHub #35 | 1/4 | 0.660 | – | SkillHub:tec-wins/gongwen-writting-2 |
+| #9 | [WPS Office 全家桶](https://skillhub.cn/skills/wps-office-suite) | 办公自动化与套件集成 | SkillHub #27 | 1/4 | 0.648 | – | SkillHub:user_814dbe54/wps-office-suite |
+| #10 | [WPS全家桶·办公管家.Skill](https://skillhub.cn/skills/wps-office-suite) | 文档 / Word | SkillHub #28 | 1/4 | 0.645 | – | SkillHub:user_185644ed/wps-office-suite |
+| #11 | [Summarize](https://skillhub.cn/skills/summarize) | 文档 / Word | SkillHub #33 | 1/4 | 0.631 | – | SkillHub:clawhub_paudyyin/summarize |
+| #12 | [PPT master](https://skillhub.cn/skills/ai-ppt-skill) | 演示 / PPT | SkillHub #34 | 1/4 | 0.628 | – | SkillHub:user_741c61d8/ai-ppt-skill |
+| #13 | [docx](https://modelscope.cn/skills/@anthropics/docx) | 文档 / Word | ModelScope #13 | 1/4 | 0.623 | – | anthropics/skills/skills/docx |
+| #14 | [深知公文写作](https://skillhub.cn/skills/dknowc-official-doc-writer-skillhub) | 文档 / Word | SkillHub #36 | 1/4 | 0.623 | – | SkillHub:user_c9faff27/dknowc-official-doc-writer-skillhub |
+| #15 | [Gog](https://clawhub.ai/steipete/skills/gog) | 邮件 / 日历 / 会议 | ClawHub #6 | 1/4 | 0.620 | – | ClawHub:steipete/gog |
+| #16 | [百度网盘官方skill (baidu-drive)](https://modelscope.cn/skills/BaiduDrive/baidu-drive) | 项目 / 知识库 / 文件管理 | ModelScope #17 | 1/4 | 0.611 | – | baidu-netdisk/bdpan-storage/skills/baidu-netdisk |
+| #17 | [PollyReach](https://clawhub.ai/pollyreach/skills/pollyreach) | 项目 / 知识库 / 文件管理 | ClawHub #20 | 1/4 | 0.610 | – | ClawHub:pollyreach/pollyreach |
+| #18 | [腾讯会议MCP](https://skillhub.cn/skills/tencent-meeting-mcp) | 邮件 / 日历 / 会议 | SkillHub #57 | 1/4 | 0.600 | – | SkillHub:tencent-adm/tencent-meeting-mcp |
+| #19 | [lark-doc](https://skills.sh/open.feishu.cn/lark-doc) | 文档 / Word | Skills.sh #30 | 1/4 | 0.566 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-doc |
+| #20 | [pdf](https://modelscope.cn/skills/@anthropics/pdf) | PDF / OCR | ModelScope #32、Skills.sh 搜索#1 | 2/4 | 0.566 | – | anthropics/skills/skills/pdf |
+| #21 | [Agently Mail](https://skillhub.cn/skills/agently-mail) | 邮件 / 日历 / 会议 | SkillHub #70 | 1/4 | 0.565 | – | SkillHub:tencent-adm/agently-mail |
+| #22 | [lark-shared](https://skills.sh/open.feishu.cn/lark-shared) | 办公自动化与套件集成 | Skills.sh #31 | 1/4 | 0.563 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-shared |
+| #23 | [kdocs skill](https://skillhub.cn/skills/kdocs-skill) | 文档 / Word | SkillHub #58 | 1/4 | 0.563 | – | SkillHub:user_5ea84866/kdocs-skill |
+| #24 | [lark-drive](https://skills.sh/open.feishu.cn/lark-drive) | 项目 / 知识库 / 文件管理 | Skills.sh #32 | 1/4 | 0.560 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-drive |
+| #25 | [lark-sheets](https://skills.sh/open.feishu.cn/lark-sheets) | 表格 / Excel | Skills.sh #33 | 1/4 | 0.557 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-sheets |
+| #26 | [lark-base](https://skills.sh/open.feishu.cn/lark-base) | 项目 / 知识库 / 文件管理 | Skills.sh #34 | 1/4 | 0.554 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-base |
+| #27 | [lark-wiki](https://skills.sh/open.feishu.cn/lark-wiki) | 文档 / Word | Skills.sh #35 | 1/4 | 0.551 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-wiki |
+| #28 | [xlsx](https://modelscope.cn/skills/@anthropics/xlsx) | 表格 / Excel | ModelScope #37 | 1/4 | 0.550 | – | anthropics/skills/skills/xlsx |
+| #29 | [lark-im](https://skills.sh/open.feishu.cn/lark-im) | 办公自动化与套件集成 | Skills.sh #36 | 1/4 | 0.548 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-im |
+| #30 | [Planning with Files](https://clawhub.ai/othmanadi/skills/planning-with-files) | 项目 / 知识库 / 文件管理 | ClawHub #57 | 1/4 | 0.547 | – | ClawHub:othmanadi/planning-with-files |
+| #31 | [lark-calendar](https://skills.sh/open.feishu.cn/lark-calendar) | 邮件 / 日历 / 会议 | Skills.sh #37 | 1/4 | 0.545 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-calendar |
+| #32 | [lark-approval](https://skills.sh/open.feishu.cn/lark-approval) | 项目 / 知识库 / 文件管理 | Skills.sh #38 | 1/4 | 0.542 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-approval |
+| #33 | [lark-contact](https://skills.sh/open.feishu.cn/lark-contact) | 办公自动化与套件集成 | Skills.sh #39 | 1/4 | 0.539 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-contact |
+| #34 | [lark-task](https://skills.sh/open.feishu.cn/lark-task) | 项目 / 知识库 / 文件管理 | Skills.sh #40 | 1/4 | 0.536 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-task |
+| #35 | [lark-slides](https://skills.sh/open.feishu.cn/lark-slides) | 演示 / PPT | Skills.sh #41 | 1/4 | 0.533 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-slides |
+| #36 | [lark-mail](https://skills.sh/open.feishu.cn/lark-mail) | 邮件 / 日历 / 会议 | Skills.sh #42 | 1/4 | 0.531 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-mail |
+| #37 | [lark-whiteboard](https://skills.sh/open.feishu.cn/lark-whiteboard) | 演示 / PPT | Skills.sh #43 | 1/4 | 0.528 | ▲1 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-whiteboard |
+| #38 | [PRD需求文档撰写](https://modelscope.cn/skills/@github/prd) | 文档 / Word | ModelScope #45 | 1/4 | 0.526 | ▼1 | github/awesome-copilot/skills/prd |
+| #39 | [lark-event](https://skills.sh/open.feishu.cn/lark-event) | 项目 / 知识库 / 文件管理 | Skills.sh #44 | 1/4 | 0.525 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-event |
+| #40 | [Nano Pdf](https://clawhub.ai/steipete/skills/nano-pdf) | PDF / OCR | ClawHub #14 | 1/4 | 0.521 | – | ClawHub:steipete/nano-pdf |
+| #41 | [中文公文写作](https://skillhub.cn/skills/chinese-official-writing) | 文档 / Word | SkillHub #87 | 1/4 | 0.520 | – | SkillHub:user_f3d82da7/chinese-official-writing |
+| #42 | [PDF和图片文字提取](https://skillhub.cn/skills/pdf-image-text-extractor) | PDF / OCR | SkillHub #74 | 1/4 | 0.519 | ▲2 | SkillHub:user_5f9c21aa/pdf-image-text-extractor |
+| #43 | [lark-openapi-explorer](https://skills.sh/open.feishu.cn/lark-openapi-explorer) | 办公自动化与套件集成 | Skills.sh #46 | 1/4 | 0.519 | ▼1 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-openapi-explorer |
+| #44 | [Obsidian](https://clawhub.ai/steipete/skills/obsidian) | 项目 / 知识库 / 文件管理 | ClawHub #15 | 1/4 | 0.517 | ▼1 | ClawHub:steipete/obsidian |
+| #45 | [lark-attendance](https://skills.sh/open.feishu.cn/lark-attendance) | 项目 / 知识库 / 文件管理 | Skills.sh #47 | 1/4 | 0.516 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-attendance |
+| #46 | [lark-skill-maker](https://skills.sh/open.feishu.cn/lark-skill-maker) | 办公自动化与套件集成 | Skills.sh #48 | 1/4 | 0.513 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-skill-maker |
+| #47 | [ppt](https://skillhub.cn/skills/666-v2) | 演示 / PPT | SkillHub #77 | 1/4 | 0.512 | – | SkillHub:user_f9ab891e/666-v2 |
+| #48 | [lark-workflow-meeting-summary](https://skills.sh/open.feishu.cn/lark-workflow-meeting-summary) | 邮件 / 日历 / 会议 | Skills.sh #49 | 1/4 | 0.510 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-workflow-meeting-summary |
+| #49 | [Notion](https://clawhub.ai/steipete/skills/notion) | 项目 / 知识库 / 文件管理 | ClawHub #18 | 1/4 | 0.509 | – | ClawHub:steipete/notion |
+| #50 | [lark-workflow-standup-report](https://skills.sh/open.feishu.cn/lark-workflow-standup-report) | 办公自动化与套件集成 | Skills.sh #50 | 1/4 | 0.507 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-workflow-standup-report |
+| #51 | [lark-okr](https://skills.sh/open.feishu.cn/lark-okr) | 项目 / 知识库 / 文件管理 | Skills.sh #54 | 1/4 | 0.495 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-okr |
+| #52 | [Pdf](https://clawhub.ai/awspace/skills/pdf) | PDF / OCR | ClawHub #48 | 1/4 | 0.494 | – | ClawHub:awspace/pdf |
+| #53 | [gmail](https://clawhub.ai/byungkyu/skills/gmail) | 邮件 / 日历 / 会议 | ClawHub #73 | 1/4 | 0.486 | – | ClawHub:byungkyu/gmail |
+| #54 | [lark-markdown](https://skills.sh/open.feishu.cn/lark-markdown) | 文档 / Word | Skills.sh #59 | 1/4 | 0.479 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-markdown |
+| #55 | [lark-minutes](https://skills.sh/open.feishu.cn/lark-minutes) | 邮件 / 日历 / 会议 | Skills.sh #60 | 1/4 | 0.476 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-minutes |
+| #56 | [lark-vc](https://skills.sh/open.feishu.cn/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #61 | 1/4 | 0.473 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc |
+| #57 | [Feishu Evolver Wrapper](https://clawhub.ai/autogame-17/skills/feishu-evolver-wrapper) | 办公自动化与套件集成 | ClawHub #33 | 1/4 | 0.467 | – | ClawHub:autogame-17/feishu-evolver-wrapper |
+| #58 | [Trello](https://clawhub.ai/steipete/skills/trello) | 项目 / 知识库 / 文件管理 | ClawHub #65 | 1/4 | 0.448 | – | ClawHub:steipete/trello |
+| #59 | [imap-smtp-email](https://clawhub.ai/gzlicanyi/skills/imap-smtp-email) | 邮件 / 日历 / 会议 | ClawHub #50 | 1/4 | 0.439 | – | ClawHub:gzlicanyi/imap-smtp-email |
+| #60 | [Powerpoint / PPTX](https://clawhub.ai/ivangdavila/skills/powerpoint-pptx) | 演示 / PPT | ClawHub #44 | 1/4 | 0.434 | – | ClawHub:ivangdavila/powerpoint-pptx |
+| #61 | [GrammarAI-AI产品设计知识库](https://modelscope.cn/skills/WenjiaWang/grammar-ai) | 项目 / 知识库 / 文件管理 | ModelScope #55 | 1/4 | 0.432 | – | ModelScope:WenjiaWang/WenjiaWang/grammar-ai |
+| #62 | [pptx-generator](https://modelscope.cn/skills/@MiniMax-AI/pptx-generator) | 演示 / PPT | ModelScope #31 | 1/4 | 0.427 | – | MiniMax-AI/skills/skills/pptx-generator |
+| #63 | [深知公文写作](https://modelscope.cn/skills/Dknowc/dknowc-official-doc-writer-modelscope) | 文档 / Word | ModelScope #85 | 1/4 | 0.425 | – | ModelScope:DylanZZX/Dknowc/dknowc-official-doc-writer-modelscope |
+| #64 | [Himalaya](https://clawhub.ai/lamelas/skills/himalaya) | 邮件 / 日历 / 会议 | ClawHub #47 | 1/4 | 0.425 | – | ClawHub:lamelas/himalaya |
+| #65 | [ppt生成大师](https://modelscope.cn/skills/@cyangzhou/ppt) | 演示 / PPT | ModelScope #33 | 1/4 | 0.422 | – | cyangzhou/-2--project-yunshu-/skills/ppt |
+| #66 | [minimax-docx](https://modelscope.cn/skills/@MiniMax-AI/minimax-docx) | 文档 / Word | ModelScope #35 | 1/4 | 0.415 | – | MiniMax-AI/skills/skills/minimax-docx |
+| #67 | [Markdown Converter](https://clawhub.ai/steipete/skills/markdown-converter) | 文档 / Word | ClawHub #51 | 1/4 | 0.414 | – | ClawHub:steipete/markdown-converter |
+| #68 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | 项目 / 知识库 / 文件管理 | Skills.sh #92 | 1/4 | 0.381 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-apps |
+| #69 | [Caldav Calendar](https://clawhub.ai/asleep123/skills/caldav-calendar) | 邮件 / 日历 / 会议 | ClawHub #92 | 1/4 | 0.376 | – | ClawHub:asleep123/caldav-calendar |
+| #70 | [minimax-xlsx](https://modelscope.cn/skills/@MiniMax-AI/minimax-xlsx) | 表格 / Excel | ModelScope #51 | 1/4 | 0.369 | – | MiniMax-AI/skills/skills/minimax-xlsx |
+| #71 | [dashiai-ppt](https://modelscope.cn/skills/xiaolv/dashiai-ppt) | 演示 / PPT | ModelScope #56 | 1/4 | 0.368 | ▲1 | chuspeeism/dashiAI-ppt-skill/skills/dashiai-ppt |
+| #72 | [会议行动助手Skill](https://modelscope.cn/skills/WEIAIb/meeting-action-copilot-skill) | 邮件 / 日历 / 会议 | ModelScope #76 | 1/4 | 0.365 | ▲1 | ModelScope:WEIAIb/WEIAIb/meeting-action-copilot-skill |
+| #73 | [minimax-pdf](https://modelscope.cn/skills/@MiniMax-AI/minimax-pdf) | 文档 / Word | ModelScope #54 | 1/4 | 0.360 | ▲1 | MiniMax-AI/skills/skills/minimax-pdf |
+| #74 | [lark-vc-agent](https://skills.sh/open.feishu.cn/lark-vc-agent) | 邮件 / 日历 / 会议 | Skills.sh #100 | 1/4 | 0.357 | ▼3 | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc-agent |
+| #75 | [xlsx](https://modelscope.cn/skills/cxhl77/xlsx) | 表格 / Excel | ModelScope #58 | 1/4 | 0.349 | – | ModelScope:cxhl77/cxhl77/xlsx |
+| #76 | [Apple Notes](https://clawhub.ai/steipete/skills/apple-notes) | 项目 / 知识库 / 文件管理 | ClawHub #78 | 1/4 | 0.342 | ▲1 | ClawHub:steipete/apple-notes |
+| #77 | [个人知识库智能管家 — 基于本地 RAG 的私有知识问答系统](https://modelscope.cn/skills/jeffky/knowledge-base-agent) | 文档 / Word | ModelScope #61 | 1/4 | 0.342 | ▼1 | ModelScope:jeffky/jeffky/knowledge-base-agent |
+| #78 | [docx](https://modelscope.cn/skills/@k-dense-ai/docx) | 文档 / Word | ModelScope #62 | 1/4 | 0.339 | – | k-dense-ai/claude-scientific-skills/scientific-skills/docx |
+| #79 | [AgentMail](https://clawhub.ai/adboio/skills/agentmail) | 邮件 / 日历 / 会议 | ClawHub #82 | 1/4 | 0.331 | – | ClawHub:adboio/agentmail |
+| #80 | [党政机关公文生成](https://modelscope.cn/skills/@NanjingHJLP/party-government-document-generator) | 文档 / Word | ModelScope #65 | 1/4 | 0.330 | – | NanjingHJLP/hjlp-skills/skills/party-government-document-generator |
+| #81 | [Excel业务分析报告与PPT](https://modelscope.cn/skills/majichuan/sheet-to-report) | 演示 / PPT | ModelScope #95 | 1/4 | 0.328 | – | majichuan/sheet-to-report |
+| #82 | [本地会议纪要智能提取](https://modelscope.cn/skills/gsym236998/local-meeting-minutes) | 邮件 / 日历 / 会议 | ModelScope #84 | 1/4 | 0.322 | – | yigenfeng0707-netizen/local-meeting-minutes |
+| #83 | [pptx-skill](https://modelscope.cn/skills/OpenScientificSkills/pptx-skill) | 演示 / PPT | ModelScope #91 | 1/4 | 0.312 | – | aipoch/medical-research-skills |
+| #84 | [description: 将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。](https://clawhub.ai/wwlyzzyorg/skills/ppt-generator) | 演示 / PPT | ClawHub #93 | 1/4 | 0.302 | – | ClawHub:wwlyzzyorg/ppt-generator |
+| #85 | [Baidu Wenku AIPPT](https://clawhub.ai/ide-rea/skills/ai-ppt-generator) | 演示 / PPT | ClawHub #97 | 1/4 | 0.292 | – | ClawHub:ide-rea/ai-ppt-generator |
+| #86 | [pptx](https://modelscope.cn/skills/lichaoyang1998/pptx) | 演示 / PPT | ModelScope #92 | 1/4 | 0.258 | – | anthropics/skills/skills/pptx |
+| #87 | [document](https://modelscope.cn/skills/@dvdsgl/document) | 文档 / Word | ModelScope 搜索#1 | 1/4 | — | — | dvdsgl/claude-canvas/canvas/skills/document |
+| #88 | [document-analysis](https://modelscope.cn/skills/@majiayu000/document-analysis) | 文档 / Word | ModelScope 搜索#4 | 1/4 | — | — | majiayu000/claude-skill-registry/skills/data/document-analysis |
+| #89 | [document-format-skills](https://modelscope.cn/skills/@kagurananaga/document-format-skills) | 文档 / Word | ModelScope 搜索#2 | 1/4 | — | — | kagurananaga/document-format-skills |
+| #90 | [Excel](https://clawhub.ai/agisearch/skills/excel-pro) | 表格 / Excel | ClawHub 搜索#3 | 1/4 | — | — | ClawHub:agisearch/excel-pro |
+| #91 | [Excel](https://clawhub.ai/fhbillwer/skills/ws-excel) | 表格 / Excel | ClawHub 搜索#4 | 1/4 | — | — | ClawHub:fhbillwer/ws-excel |
+| #92 | [Excel](https://clawhub.ai/oomol/skills/oo-excel) | 表格 / Excel | ClawHub 搜索#5 | 1/4 | — | — | ClawHub:oomol/oo-excel |
+| #93 | [excel去重清洗](https://clawhub.ai/dont4getme-2/skills/excel) | 表格 / Excel | ClawHub 搜索#2 | 1/4 | — | — | ClawHub:dont4getme-2/excel |
+| #94 | [Google Workspace 集成（gog）](https://skillhub.cn/skills/user-c7f826a3-gog) | 邮件 / 日历 / 会议 | SkillHub 搜索#1 | 1/4 | — | — | SkillHub:indiv-seafish/user-c7f826a3-gog |
+| #95 | [Markdown To Ppt](https://clawhub.ai/darbling/skills/md-to-slides) | 演示 / PPT | ClawHub 搜索#4 | 1/4 | — | — | ClawHub:darbling/md-to-slides |
+| #96 | [pdf](https://clawhub.ai/paudyyin/skills/pdf) | PDF / OCR | ClawHub 搜索#4 | 1/4 | — | — | ClawHub:paudyyin/pdf |
+| #97 | [PDF处理工具](https://clawhub.ai/thcjp/skills/pdf) | PDF / OCR | ClawHub 搜索#3 | 1/4 | — | — | ClawHub:thcjp/pdf |
+| #98 | [ppt](https://clawhub.ai/zhj7860/skills/ppt) | 演示 / PPT | ClawHub 搜索#1 | 1/4 | — | — | ClawHub:zhj7860/ppt |
+| #99 | [Ppt Design Master](https://clawhub.ai/mxp0125-rgb/skills/ppt-design-master) | 演示 / PPT | ClawHub 搜索#3 | 1/4 | — | — | ClawHub:mxp0125-rgb/ppt-design-master |
+| #100 | [PPT Generator](https://clawhub.ai/tobewin/skills/pptx-generator) | 演示 / PPT | ClawHub 搜索#2 | 1/4 | — | — | ClawHub:tobewin/pptx-generator |
 
-> 仅展示前 80 条；完整数据见 [`catalog/observed.json`](../catalog/observed.json)。
+> 仅展示分榜前 100 条；完整数据见 [`catalog/domain-leaderboards.json`](../catalog/domain-leaderboards.json) 和 [`catalog/observed.json`](../catalog/observed.json)。
 
-> 观察池只保留平台元数据与来源链接，未跑源码门禁、未复制源码；不是 `high_quality_candidate`。
+> 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-100 的条目不强行计算排名。

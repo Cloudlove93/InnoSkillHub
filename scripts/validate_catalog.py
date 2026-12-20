@@ -37,7 +37,7 @@ CLASSES = {"inno-spark-only", "commercial-apply", "open-source"}
 LICENSE_STATUSES = {"verified_file", "frontmatter_declared"}
 CANDIDATE_STATUS = "high_quality_candidate"
 MATCH_BASES = {
-    "single_entry", "same_platform_id", "repo_path", "repo_skill_slug",
+    "single_entry", "same_platform_id", "repo_path", "repo_skill_slug", "repo_skill_name",
     "raw_identity", "registry_mirror_owner", "publisher_platform_slug",
 }
 REQUIRED_PUBLISHED = {
@@ -283,6 +283,17 @@ def check_global_board(board: dict, observed: dict, config: dict, errors: list[s
     for item in items:
         if item.get("match_basis") not in MATCH_BASES:
             errors.append(f"global {item.get('id')}: invalid match_basis {item.get('match_basis')!r}")
+        if item.get("previous_rank") is not None and item.get("global_rank") is not None and item.get("rank_change") is not None:
+            if int(item.get("rank_change")) != int(item["previous_rank"]) - int(item["global_rank"]):
+                errors.append(f"global {item.get('id')}: rank_change does not equal previous_rank - global_rank")
+        if item.get("trend") not in (None, "up", "down", "flat", "new", "no_history"):
+            errors.append(f"global {item.get('id')}: invalid trend {item.get('trend')!r}")
+        if "history" in item:
+            history = item.get("history")
+            if not isinstance(history, list):
+                errors.append(f"global {item.get('id')}: history must be a list")
+            elif history and not any(isinstance(x, dict) and x.get("present") for x in history):
+                errors.append(f"global {item.get('id')}: history has no present point")
         if "name_only" in str(item.get("match_basis") or ""):
             errors.append(f"global {item.get('id')}: name-only merge forbidden")
         if not 1 <= int(item.get("global_cross_platform_count") or 0) <= 4:
@@ -334,19 +345,52 @@ def check_metrics(metrics: dict, published: dict, observed: dict, global_board: 
         errors.append("metrics: global leaderboard identities mismatch")
 
 
+def check_history(history: dict, published: dict, observed: dict, global_board: dict, errors: list[str]) -> None:
+    if not isinstance(history, dict) or not history:
+        errors.append("catalog/history.json is empty or malformed")
+        return
+    snapshots = history.get("snapshots") or []
+    if not snapshots:
+        errors.append("history: no snapshots")
+        return
+    days = [s.get("day") for s in snapshots]
+    if len(days) != len(set(days)):
+        errors.append("history: more than one snapshot for the same UTC day")
+    current = [s for s in snapshots if s.get("is_current")]
+    if len(current) != 1:
+        errors.append("history: exactly one current snapshot required")
+    if current and current[0].get("run_id") != published.get("run_id"):
+        errors.append("history: current snapshot does not match published run_id")
+    counts = history.get("counts") or {}
+    if counts.get("current_identities") != len(global_board.get("items") or []):
+        errors.append("history: current_identities does not match global leaderboard")
+    if len(snapshots) > 1 and not history.get("previous_snapshot_id"):
+        errors.append("history: previous_snapshot_id missing with multiple snapshots")
+    for snap in snapshots:
+        if not snap.get("day") or not snap.get("run_id") or snap.get("platform_rows", 0) <= 0:
+            errors.append(f"history: malformed snapshot {snap.get('run_id')!r}")
+        if snap.get("identities", 0) <= 0:
+            errors.append(f"history: snapshot {snap.get('run_id')!r} has no identities")
+    for item in global_board.get("items") or []:
+        if counts.get("current_identities") and item.get("in_global_leaderboard") and not item.get("history"):
+            errors.append(f"global {item.get('id')}: missing history series")
+            break
+
+
 def check_required_files(taxonomy: dict, errors: list[str]) -> None:
     required = [
         "README.md", "NOTICE.md", "LICENSE",
         "docs/assets/hero-banner.svg", "docs/assets/stat-global.svg",
         "docs/assets/stat-observed.svg", "docs/assets/stat-published.svg",
-        "docs/assets/stat-domains.svg", "docs/assets/top-global.svg",
+        "docs/assets/stat-domains.svg", "docs/assets/top-global.svg", "docs/assets/history-summary.svg",
         "docs/assets/domain-distribution.svg", "docs/assets/education-categories.svg",
         "docs/assets/favicon.svg",
         "catalog/index.json", "catalog/observed.json", "catalog/global-leaderboard.json",
-        "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
+        "catalog/history.json", "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
         "catalog/ranking-config.json", "catalog/compatibility.json", "catalog/metrics.json",
         "catalog/leaderboard.json",
-        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/design-research.md", "docs/compatibility.md",
+        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/design-research.md",
+        "docs/history-trends.md", "docs/compatibility.md",
         "docs/license-policy.md", "docs/usage.md",
         "docs/templates/inno-spark-only.md", "docs/templates/commercial-apply.md",
         "docs/templates/open-source.md",
@@ -364,6 +408,15 @@ def check_required_files(taxonomy: dict, errors: list[str]) -> None:
     for sub in edu.get("subcategories") or []:
         if isinstance(sub, dict) and not (ROOT / "categories" / f"{sub.get('id')}.md").is_file():
             errors.append(f"missing education category page: categories/{sub.get('id')}.md")
+    for domain in list(taxonomy.get("domain_order") or []) + ["unsorted"]:
+        detail = ROOT / "docs" / "data" / "details" / f"{domain}.json"
+        if not detail.is_file():
+            errors.append(f"missing lazy detail file: docs/data/details/{domain}.json")
+        else:
+            try:
+                json.loads(detail.read_text(encoding="utf-8"))
+            except ValueError as exc:
+                errors.append(f"invalid detail JSON docs/data/details/{domain}.json: {exc}")
 
 
 def check_security_and_links(errors: list[str]) -> None:
@@ -434,10 +487,11 @@ def main() -> int:
     published = load_json(CATALOG / "index.json", errors, "catalog/index.json")
     observed = load_json(CATALOG / "observed.json", errors, "catalog/observed.json")
     global_board = load_json(CATALOG / "global-leaderboard.json", errors, "catalog/global-leaderboard.json")
+    history = load_json(CATALOG / "history.json", errors, "catalog/history.json")
     domain_boards = load_json(CATALOG / "domain-leaderboards.json", errors, "catalog/domain-leaderboards.json")
     config = load_json(CATALOG / "ranking-config.json", errors, "catalog/ranking-config.json")
     metrics = load_json(CATALOG / "metrics.json", errors, "catalog/metrics.json")
-    if errors or not all([taxonomy, published, observed, global_board, domain_boards, config, metrics]):
+    if errors or not all([taxonomy, published, observed, global_board, history, domain_boards, config, metrics]):
         print("VALIDATION FAILED", file=sys.stderr)
         for error in errors[:100]:
             print("-", error, file=sys.stderr)
@@ -447,6 +501,7 @@ def main() -> int:
     class_counts, pub_count = check_published(published, taxonomy, errors)
     check_observed(observed, taxonomy, errors)
     check_global_board(global_board, observed, config, errors)
+    check_history(history, published, observed, global_board, errors)
     check_domain_boards(domain_boards, observed, errors)
     check_metrics(metrics, published, observed, global_board, errors)
     check_required_files(taxonomy, errors)

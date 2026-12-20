@@ -27,11 +27,11 @@
 <rect x="900" y="38" width="250" height="52" rx="14" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="64" r="5" fill="#5eead4"/>
 <text x="934" y="61" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">全平台总榜</text>
-<text x="1132" y="70" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">380 个身份</text>
+<text x="1132" y="70" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">379 个身份</text>
 <rect x="900" y="102" width="250" height="52" rx="14" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="128" r="5" fill="#93c5fd"/>
 <text x="934" y="125" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">观察池</text>
-<text x="1132" y="134" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">476 个身份</text>
+<text x="1132" y="134" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">475 个身份</text>
 <rect x="900" y="166" width="250" height="52" rx="14" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="192" r="5" fill="#fde68a"/>
 <text x="934" y="189" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">已发布源码</text>

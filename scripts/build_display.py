@@ -29,6 +29,8 @@ DOMAIN_DIR = ROOT / "domains"
 CATEGORY_DIR = ROOT / "categories"
 SKILLS = ROOT / "skills"
 ASSETS_DIR = ROOT / "docs" / "assets"
+DATA_DIR = ROOT / "docs" / "data"
+DETAILS_DIR = DATA_DIR / "details"
 
 DOMAIN_COLORS = {
     "education": "#2dd4bf",
@@ -122,6 +124,12 @@ def write_text(path: Path, text: str) -> None:
 def write_json(path: Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_json_compact(path: Path, value) -> None:
+    """Minified machine-readable payload for Pages (keeps 4x500 payloads small)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
 def clean(value, limit: int = 1200) -> str:
@@ -274,6 +282,30 @@ def ensure_structure(published: dict, observed: dict, global_board: dict, taxono
             item["weights_used"] = g.get("weights_used")
     observed["items"] = obs_items
 
+    # Domain sub-board ranks use the same global signal within each domain;
+    # they never feed back into the global leaderboard.
+    domain_rank_by_id: dict[str, int] = {}
+    for domain in taxonomy.get("domain_order") or []:
+        group = [item for item in obs_items if item.get("domain") == domain]
+        group.sort(key=lambda item: (
+            0 if item.get("in_global_leaderboard") else 1,
+            item.get("global_rank") if item.get("global_rank") is not None else 9999,
+            -(item.get("global_signal_score") or 0.0),
+            item.get("best_rank") if item.get("best_rank") is not None else 9999,
+            str(item.get("display_name") or "").casefold(),
+        ))
+        for idx, item in enumerate(group, 1):
+            item["domain_rank"] = idx
+            domain_rank_by_id[str(item.get("id"))] = idx
+    for item in obs_items:
+        if not item.get("domain"):
+            item["domain_rank"] = None
+    for item in global_items:
+        if str(item.get("id")) in domain_rank_by_id:
+            item["domain_rank"] = domain_rank_by_id[str(item.get("id"))]
+        elif not item.get("domain"):
+            item["domain_rank"] = None
+
     pub_items = published.get("items") or []
     for item in pub_items:
         components = item.get("published_signal_components") or {}
@@ -328,7 +360,7 @@ def _write_svg(name: str, body: str, width: int, height: int, label: str) -> Non
     (ASSETS_DIR / name).write_text(svg, encoding="utf-8")
 
 
-def write_visual_assets(published: dict, observed: dict, global_board: dict, taxonomy: dict) -> None:
+def write_visual_assets(published: dict, observed: dict, global_board: dict, taxonomy: dict, history: dict | None = None) -> None:
     """Generate README/Pages SVG cards and charts from the catalog data."""
     obs_counts = observed.get("counts") or {}
     pub_items = published.get("items") or []
@@ -503,7 +535,59 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
     edu_svg.append(_svg_text(34, 586, "未设 general 子类；跨领域只打 also_general 标签", size=11, fill="#7f91a6"))
     _write_svg("education-categories.svg", "\n".join(edu_svg), 1200, 600, "教育 10 主类的已发布候选分布")
 
-    # 6) Favicon
+    # 6) History summary card
+    history = history or {}
+    hsnaps = history.get("snapshots") or []
+    hcounts = history.get("counts") or {}
+    hist = [
+        '<rect width="1200" height="270" rx="22" fill="#0d1a2b"/>',
+        _svg_text(34, 43, "历史趋势 · 真实每日快照", size=25, fill="#ffffff", weight=700),
+        _svg_text(34, 68, "每个 UTC 日取最新完整 4 平台快照 · 无历史点不插值 · 不是质量分", size=12, fill="#93a4b8"),
+    ]
+    if len(hsnaps) > 1:
+        hist.extend([
+            _svg_text(34, 108, f"当前 {hcounts.get('current_identities', 0)} 个身份 · 上一快照 {hcounts.get('previous_identities', 0)} 个", size=13, fill="#dbeafe", weight=600),
+            _svg_text(34, 132, "快照日期与身份数", size=10, fill="#71849a"),
+        ])
+        xs = [62, 172, 282]
+        for i, snap in enumerate(hsnaps[:3]):
+            x = xs[i] if i < len(xs) else 62 + i * 110
+            hist.append(f'<rect x="{x}" y="148" width="82" height="70" rx="10" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.1"/>')
+            hist.append(_svg_text(x + 41, 173, str(snap.get("identities", 0)), size=20, fill="#ffffff", weight=700, anchor="middle"))
+            hist.append(_svg_text(x + 41, 193, str(snap.get("day", ""))[5:], size=10, fill="#8caebe", anchor="middle"))
+        hist.extend([
+            f'<rect x="40" y="234" width="100" height="26" rx="13" fill="#0f766e" opacity="0.24"/>',
+            _svg_text(90, 252, f"NEW {hcounts.get('new', '—')}", size=11, fill="#5eead4", weight=700, anchor="middle"),
+            f'<rect x="152" y="234" width="98" height="26" rx="13" fill="#14532d" opacity="0.45"/>',
+            _svg_text(201, 252, f"UP {hcounts.get('up', '—')}", size=11, fill="#86efac", weight=700, anchor="middle"),
+            f'<rect x="262" y="234" width="112" height="26" rx="13" fill="#7f1d1d" opacity="0.42"/>',
+            _svg_text(318, 252, f"DOWN {hcounts.get('down', '—')}", size=11, fill="#fca5a5", weight=700, anchor="middle"),
+            f'<rect x="386" y="234" width="120" height="26" rx="13" fill="#334155" opacity="0.6"/>',
+            _svg_text(446, 252, f"REMOVED {hcounts.get('removed', '—')}", size=11, fill="#cbd5e1", weight=700, anchor="middle"),
+        ])
+        movers = [x for x in (global_board.get("items") or []) if x.get("is_new") or (x.get("rank_change") or 0) != 0]
+        movers.sort(key=lambda x: (0 if x.get("is_new") else 1, -abs(int(x.get("rank_change") or 0)), str(x.get("display_name") or "").casefold()))
+        hist.extend([
+            '<line x1="590" y1="92" x2="590" y2="258" stroke="#22344a"/>',
+            _svg_text(620, 104, "当前快照变动较大的条目", size=11, fill="#93a4b8", weight=600),
+        ])
+        for i, item in enumerate(movers[:5]):
+            y = 128 + i * 27
+            name = _short(item.get("display_name") or "skill", 33)
+            hist.append(_svg_text(620, y, name, size=12, fill="#e2e8f0"))
+            if item.get("is_new"):
+                badge = "NEW"
+                color = "#5eead4"
+            else:
+                change = int(item.get("rank_change") or 0)
+                badge = ("▲" + str(change)) if change > 0 else ("▼" + str(abs(change)))
+                color = "#86efac" if change > 0 else "#fca5a5"
+            hist.append(_svg_text(1138, y, badge, size=11, fill=color, weight=700, anchor="end"))
+    else:
+        hist.append(_svg_text(34, 130, "当前仅有一期快照，后续周期会自动累计真实趋势。", size=15, fill="#dbeafe"))
+    _write_svg("history-summary.svg", "\n".join(hist), 1200, 270, "真实每日快照历史趋势摘要")
+
+    # 7) Favicon
     favicon = [
         '<rect width="64" height="64" rx="15" fill="#0b2537"/>',
         '<rect x="14" y="15" width="36" height="8" rx="4" fill="#2dd4bf"/>',
@@ -513,7 +597,7 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
     _write_svg("favicon.svg", "\n".join(favicon), 64, 64, "InnoSkillHub")
 
 
-def render_readme(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict) -> str:
+def render_readme(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict, history: dict | None = None) -> str:
     pub_items = sorted_published(published.get("items") or [])
     obs_items = observed.get("items") or []
     global_items = global_board.get("items") or []
@@ -527,6 +611,21 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
     cross = obs_counts.get("global_cross_platform_counts") or {}
     frontmatter_items = [i for i in pub_items if i.get("license_status") == "frontmatter_declared"]
     frontmatter_note = "、".join(f"`{md(i.get('slug') or i.get('display_name'))}`" for i in frontmatter_items) or "无"
+    history = history or {}
+    snapshots = history.get("snapshots") or []
+    hcounts = history.get("counts") or {}
+    first_day = snapshots[0].get("day") if snapshots else None
+    last_day = snapshots[-1].get("day") if snapshots else None
+    if len(snapshots) > 1:
+        history_line = (
+            f"历史趋势基于 **{len(snapshots)}** 个真实每日快照（{first_day} → {last_day}）："
+            f"较上一快照新上榜 **{hcounts.get('new') if hcounts.get('new') is not None else '—'}**、"
+            f"上升 **{hcounts.get('up') if hcounts.get('up') is not None else '—'}**、"
+            f"下降 **{hcounts.get('down') if hcounts.get('down') is not None else '—'}**、"
+            f"下榜 **{hcounts.get('removed') if hcounts.get('removed') is not None else '—'}**。"
+        )
+    else:
+        history_line = "历史趋势需要至少两个每日快照，当前仅有一期；后续周期会自动累计。"
 
     lines = [
         '<div align="center">',
@@ -603,7 +702,17 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         "",
         "</details>",
         "",
-        "## 9 个领域（不是只有教育；不设 general 域）",
+        "## 历史趋势与领域分榜",
+        "",
+        '<img src="docs/assets/history-summary.svg" alt="历史趋势摘要" width="100%">',
+        "",
+        history_line,
+        "",
+        "趋势来自真实的跨日 Top-100 快照，不用假曲线、不插值；表中 `NEW`、`▲/▼` 和 sparkline 都来自快照之间的排名变化。每个领域页是独立**领域分榜**：用同一套跨平台信号在该领域内排序（`domain_rank`），不改变全平台总榜。",
+        "",
+        "资料：[`catalog/history.json`](catalog/history.json)、[`docs/history-trends.md`](docs/history-trends.md)、[`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json)。",
+        "",
+        "## 9 个领域（每个都是独立分榜；不设 general 域）",
         "",
         '<img src="docs/assets/domain-distribution.svg" alt="9 个领域的观察池与全平台总榜分布" width="100%">',
         "",
@@ -623,6 +732,8 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
     lines.extend([
         "",
         f"证据不足的观察条目保持 `unsorted`：**{obs_counts.get('unsorted', 0)}** 个（{float(obs_counts.get('unsorted_rate') or 0):.2%}），不硬塞。跨领域能力只写 `also_general` 标签，不设 `general` 主类或通用 lane。",
+        "",
+        "> 点任一领域进入分榜：教育内科研看 `research_teaching`，通用科研在独立 `research` 分榜（再细分 9 个子类）；分榜不是质量分。",
         "",
         "## 教育专区：10 个主类",
         "",
@@ -678,14 +789,17 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         "|---|---|",
         f"| [`catalog/index.json`](catalog/index.json) | {len(pub_items)} 个已过四门禁的 `high_quality_candidate` |",
         f"| [`catalog/observed.json`](catalog/observed.json) | {obs_counts.get('identities', 0)} 个观察身份（无源码、未门禁） |",
-        "| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，严格身份聚合） |",
-        "| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 9 个领域 + unsorted 的观察榜 |",
+        "| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，严格身份聚合，含历史趋势字段） |",
+        "| [`catalog/history.json`](catalog/history.json) | 真实每日快照、趋势计数与下榜记录 |",
+        "| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 9 个领域 + unsorted 的领域分榜（domain_rank） |",
         "| [`catalog/taxonomy.json`](catalog/taxonomy.json) | 9 个领域、教育 10 主类、科研 9 子类 |",
         "| [`catalog/ranking-config.json`](catalog/ranking-config.json) | 总榜权重 + 已发布教育候选权重 |",
         "| [`domains/`](domains/README.md) | 9 个领域页 |",
         "| [`categories/`](categories/README.md) | 教育 10 主类页 |",
         f"| [`skills/`](skills/README.md) | 第一/二/三类内容；目前只有第三类 {classes.get('open-source', 0)} 条有源码 |",
-        "| [`docs/search/index.html`](docs/search/index.html) | GitHub Pages 在线搜索/总榜/筛选页 |",
+        "| [`docs/search/index.html`](docs/search/index.html) | GitHub Pages 在线搜索/总榜/领域分榜/筛选页 |",
+        "| [`docs/history-trends.md`](docs/history-trends.md) | 历史趋势与领域分榜口径 |",
+        "| [`docs/data/details/`](docs/data/details/) | 按领域懒加载的完整观察元数据（首屏不加载） |",
         "| [`scripts/build_display.py`](scripts/build_display.py) | 重建 README、领域页、分类页、榜单、图表和页面数据 |",
         "| [`scripts/validate_catalog.py`](scripts/validate_catalog.py) | 发布前 fail-closed 校验 |",
         "",
@@ -698,51 +812,79 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         "- 仓库 star 与平台安装/下载量分开；跨平台指标不简单相加；同名不同作者不合并。",
         "- **本阶段未做质量评分/Bench**：0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。",
         "",
-        "更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)",
+        "更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/history-trends.md`](docs/history-trends.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)",
         "",
     ])
     return "\n".join(lines)
 
 
-def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict) -> str:
+def trend_mark(item: dict, *, domain: bool = False) -> str:
+    if domain:
+        change = item.get("domain_rank_change")
+        is_new = item.get("domain_is_new")
+        trend = item.get("domain_trend")
+    else:
+        change = item.get("rank_change")
+        is_new = item.get("is_new")
+        trend = item.get("trend")
+    if is_new or trend == "new":
+        return "NEW"
+    if change is None:
+        return "—"
+    if change > 0:
+        return f"▲{change}"
+    if change < 0:
+        return f"▼{abs(change)}"
+    return "–"
+
+
+def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict, history: dict | None = None) -> str:
     meta = (taxonomy.get("domains") or {}).get(domain) or {}
     label = meta.get("label") or domain
-    obs_items = [i for i in observed.get("items") or [] if i.get("domain") == domain]
-    pub_items = sorted_published([i for i in published.get("items") or [] if i.get("domain") == domain])
-    # Keep global-top items first, then targeted-only discoveries.
+    history = history or {}
+    obs_items = [i for i in (observed.get("items") or []) if i.get("domain") == domain]
+    pub_items = sorted_published([i for i in (published.get("items") or []) if i.get("domain") == domain])
     obs_items = sorted(obs_items, key=lambda x: (
+        x.get("domain_rank") if x.get("domain_rank") is not None else 9999,
         0 if x.get("in_global_leaderboard") else 1,
         -(x.get("global_signal_score") or 0.0),
-        x.get("best_rank") if x.get("best_rank") is not None else 9999,
         str(x.get("display_name") or "").casefold(),
     ))
     subcats = meta.get("subcategories") or []
+    snapshots = history.get("snapshots") or []
+    domain_history = (history.get("domain_counts") or {}).get(domain) or {}
     lines = [
-        f"# {label}",
+        f"# {label}分榜",
         "",
-        f"> 返回总览：[README](../README.md) · 全部领域：[domains/README.md](README.md)",
+        f"> 返回总览：[README](../README.md) · 全部领域：[domains/README.md](README.md) · 全平台总榜：[`catalog/global-leaderboard.json`](../catalog/global-leaderboard.json)",
         "",
         meta.get("description") or "",
+        "",
+        "> 这是**领域分榜**：用同一套跨平台信号在本领域内排序（`domain_rank`），不改变全平台总榜，也不是质量分。观察池只展示元数据，未跑源码门禁、不发布源码。",
         "",
         f"- 观察池：**{len(obs_items)}** 条（全平台总榜命中 {sum(1 for x in obs_items if x.get('in_global_leaderboard'))} 条）",
         f"- 已发布源码候选：**{len(pub_items)}** 条",
         f"- 子类：{len(subcats)} 个",
+    ]
+    if len(snapshots) > 1:
+        lines.append(
+            f"- 历史趋势：{len(snapshots)} 个每日快照；上一期新上榜 **{domain_history.get('new', 0)}**、上升 **{domain_history.get('up', 0)}**、下降 **{domain_history.get('down', 0)}**"
+        )
+    lines.extend([
         "",
         "## 子类",
         "",
         "| 子类 | 观察池 | 全平台总榜 | 已发布候选 |",
         "|---|---:|---:|---:|",
-    ]
+    ])
     for sub in subcats:
         sid, slabel = sub["id"], sub["label"]
         o = sum(1 for i in obs_items if i.get("subcategory") == sid)
         g = sum(1 for i in obs_items if i.get("subcategory") == sid and i.get("in_global_leaderboard"))
         p = sum(1 for i in pub_items if i.get("subcategory") == sid)
-        if domain == "education":
-            cell = f"[{md(slabel)}](../categories/{sid}.md)"
-        else:
-            cell = md(slabel)
+        cell = f"[{md(slabel)}](../categories/{sid}.md)" if domain == "education" else md(slabel)
         lines.append(f"| {cell} | {o} | {g} | {p} |")
+
     if pub_items:
         lines.extend([
             "",
@@ -752,29 +894,37 @@ def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict) 
             "|---|---|---|---:|",
         ])
         for item in pub_items:
-            lines.append(f"| [{md(item.get('display_name') or item.get('slug'))}](../{skill_link(item)}) | {md(item.get('subcategory_label') or '')} | {md(license_status_pill(item))} | {item.get('published_signal_score', 0):.3f} |")
+            lines.append(
+                f"| [{md(item.get('display_name') or item.get('slug'))}](../{skill_link(item)}) | {md(item.get('subcategory_label') or '')} | "
+                f"{md(license_status_pill(item))} | {item.get('published_signal_score', 0):.3f} |"
+            )
+
     lines.extend([
         "",
-        "## 观察池（元数据，不是候选）",
+        "## 领域分榜",
         "",
-        "| # | Skill | 子类 | 平台 / 名次 | 跨平台 | 总榜信号 | 来源 |",
-        "|---:|---|---|---|---:|---:|---|",
+        "| 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 信号 | 趋势 | 来源 |",
+        "|---:|---|---|---|---:|---:|---|---|",
     ])
-    for idx, item in enumerate(obs_items[:80], 1):
+    for item in obs_items[:100]:
         name = md(item.get("display_name") or "skill")
         url = primary_source_url(item)
         name_cell = f"[{name}]({html.escape(url)})" if url else name
         score = f"{item.get('global_signal_score'):.3f}" if item.get("global_signal_score") is not None else "—"
-        rank = f"#{item.get('global_rank')}" if item.get("global_rank") else "定向/未入总榜"
+        rank = f"#{item.get('domain_rank')}" if item.get("domain_rank") is not None else "—"
+        trend = trend_mark(item, domain=True)
         lines.append(
             f"| {rank} | {name_cell} | {md(item.get('subcategory_label') or '待分类')} | {md(platform_score_text(item, 3))} | "
-            f"{item.get('cross_platform_count', 0)}/4 | {score} | {md(source_short(item))} |"
+            f"{item.get('cross_platform_count', 0)}/4 | {score} | {trend} | {md(source_short(item))} |"
         )
     if not obs_items:
-        lines.append("| — | 暂无观察条目 | — | — | — | — | — |")
-    if len(obs_items) > 80:
-        lines.extend(["", f"> 仅展示前 80 条；完整数据见 [`catalog/observed.json`](../catalog/observed.json)。"])
-    lines.extend(["", "> 观察池只保留平台元数据与来源链接，未跑源码门禁、未复制源码；不是 `high_quality_candidate`。"])
+        lines.append("| — | 暂无观察条目 | — | — | — | — | — | — |")
+    if len(obs_items) > 100:
+        lines.extend(["", f"> 仅展示分榜前 100 条；完整数据见 [`catalog/domain-leaderboards.json`](../catalog/domain-leaderboards.json) 和 [`catalog/observed.json`](../catalog/observed.json)。"])
+    lines.extend([
+        "",
+        "> 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-100 的条目不强行计算排名。",
+    ])
     return "\n".join(lines) + "\n"
 
 
@@ -917,7 +1067,7 @@ def render_skill(item: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_ranking(config: dict, global_board: dict, published: dict, observed: dict) -> str:
+def render_ranking(config: dict, global_board: dict, published: dict, observed: dict, history: dict | None = None) -> str:
     gw = (config.get("global_leaderboard") or {}).get("weights") or {}
     pw = (config.get("published_candidate_board") or {}).get("weights") or {}
     gdefs = (config.get("global_leaderboard") or {}).get("definitions") or {}
@@ -925,6 +1075,9 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
     global_items = global_board.get("items") or []
     pub_items = sorted_published(published.get("items") or [])
     obs_counts = observed.get("counts") or {}
+    history = history or {}
+    snapshots = history.get("snapshots") or []
+    hcounts = history.get("counts") or {}
     lines = [
         "# 榜单、权重与跨平台身份口径",
         "",
@@ -944,15 +1097,29 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
         f"当前样本跨平台分布：2 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('2', 0)}**、3 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('3', 0)}**、4 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('4', 0)}**。不同作者的同名 Skill 不合并；同名数量仍保留在数据里供人工查看。",
         "",
         "**为什么没有仓库 star 分量：** 平台 Top 条目大多没有可比的单 Skill star，monorepo 整仓 star 会把整个仓库的热度误算到单个 Skill；因此仓库 star 只单独展示，并在已发布教育候选榜中占 10%，不进入全平台总榜。",
-        "**为什么只有一个总榜权重：** 不按领域强行调权重；9 个领域页共用同一套跨平台信号做过滤，只有已发布教育候选榜单独使用教育交付物分量，且不参与全平台总榜。",
+        "**为什么只有一个总榜权重：** 不按领域强行调权重；9 个领域页共用同一套跨平台信号，并各自计算领域分榜 `domain_rank`，只有已发布教育候选榜单独使用教育交付物分量，且不参与全平台总榜。",
         "",
-        "### 跨平台身份匹配规则（保守）",
+        "### 跨平台身份匹配规则（保守，但该合并的合并）",
         "",
         "1. 同 GitHub `repo` + 同 `repo_path`/skill slug；",
-        "2. 同发布者 + 同平台 skill slug（包括 SkillHub `clawhub_*` 镜像账号）；",
-        "3. 同平台原生 ID（仅用于合并同一平台 Top-100 与定向搜索的同一条目；同 slug 不同作者不合并）；",
-        "4. ModelScope 的 `source_developer` / `raw_identity` 和 Skills.sh 的 repo 信息用于回源匹配；",
-        "5. **绝不按名称单独合并**。比如 `agent-browser`、`skill-creator` 在多个平台有不同作者，本榜不会虚构 4/4 平台命中。",
+        "2. 同 GitHub `repo` + 同 Skill 名称（允许平台 slug 改名，例如 `remotion` 与 `remotion-best-practices`）；",
+        "3. 同发布者 + 同平台 skill slug（包括 SkillHub `clawhub_*` 镜像账号）；",
+        "4. 同平台原生 ID（仅合并同一平台 Top-100 与定向搜索的同一条目；同 slug 不同作者不合并）；",
+        "5. ModelScope 的 `source_developer` / `raw_identity` 和 Skills.sh 的 repo/upstream_source 用于回源匹配；",
+        "6. **绝不按名称单独合并**。没有 repo、发布者或原生映射的同名条目保留为不同身份，并在页面提示同名数量。",
+        "",
+        "### 历史趋势与领域分榜",
+        "",
+        ("历史趋势来自 " + str(len(snapshots)) + " 个真实每日快照（每个 UTC 日取最新完整 4 平台快照；当前日使用当前 run）。"
+         + f"当前日较上一快照：新上榜 **{hcounts.get('new') if hcounts.get('new') is not None else '—'}**、上升 **{hcounts.get('up') if hcounts.get('up') is not None else '—'}**、下降 **{hcounts.get('down') if hcounts.get('down') is not None else '—'}**、下榜 **{hcounts.get('removed') if hcounts.get('removed') is not None else '—'}**。"
+         if len(snapshots) > 1 else
+         "当前只有一期快照，历史趋势待后续周期累计；不会用假曲线补历史。"),
+        "",
+        "- `history`：每个当前身份在每日快照中的 `rank` / `domain_rank` / `score` / `coverage` 序列，只含真实观测点。",
+        "- `rank_change` / `domain_rank_change`：上一快照名次 − 当前名次；正数=上升，负数=下降；`is_new` 表示上一快照不在榜。",
+        "- `domain_rank`：同领域内的独立分榜排名；不改变全平台总榜，也不改变分数。",
+        "- 每日快照选择、快照清单和注意事项见 [`docs/history-trends.md`](../docs/history-trends.md) 与 [`catalog/history.json`](../catalog/history.json)。",
+        "- 修改总榜权重后需要重新导出才能重算历史趋势；`build_display.py` 只重算当前分数，不会伪造历史。",
         "",
         "## 2. 已发布教育候选榜（只用于教育候选页）",
         "",
@@ -999,10 +1166,13 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
     return "\n".join(lines)
 
 
-def render_discovery(observed: dict, global_board: dict, taxonomy: dict) -> str:
+def render_discovery(observed: dict, global_board: dict, taxonomy: dict, history: dict | None = None) -> str:
     counts = observed.get("counts") or {}
     global_items = global_board.get("items") or []
     domains = taxonomy.get("domains") or {}
+    history = history or {}
+    snapshots = history.get("snapshots") or []
+    hcounts = history.get("counts") or {}
     lines = [
         "# 发现池与全平台总榜",
         "",
@@ -1016,6 +1186,22 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict) -> str:
         f"- 全平台总榜身份：{counts.get('global_leaderboard_identities', 0)} 个（来自 400 条 Top-100）",
         f"- 证据不足保持 `unsorted`：{counts.get('unsorted', 0)} 个（{float(counts.get('unsorted_rate') or 0):.2%}）",
         "",
+        "## 历史快照",
+        "",
+        ("当前共有 **" + str(len(snapshots)) + "** 个真实每日快照；上一快照新上榜 **" + str(hcounts.get('new') if hcounts.get('new') is not None else '—') + "**、下榜 **" + str(hcounts.get('removed') if hcounts.get('removed') is not None else '—') + "**。策略：" + str(history.get('policy') or '待累计') + "。"
+         if snapshots else "当前只有一期快照，历史趋势待后续周期累计。"),
+        "",
+        "| 日期 | 快照 run | 平台行 | 身份数 | 当前 |",
+        "|---|---|---:|---:|---|",
+    ]
+    for snap in snapshots:
+        lines.append(f"| {md(snap.get('day'))} | `{md(snap.get('run_id'))}` | {snap.get('platform_rows', 0)} | {snap.get('identities', 0)} | {'是' if snap.get('is_current') else '否'} |")
+    if not snapshots:
+        lines.append("| — | — | — | — | — |")
+    lines.extend([
+        "",
+        f"> {md(history.get('caveat') or '按真实快照计算，不插值、不按同名单独合并。')}",
+        "",
         "## 观察池 vs 已发布候选",
         "",
         "| 层级 | 文件 | 状态 | 是否发布源码 | 是否已跑门禁 |",
@@ -1028,7 +1214,7 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict) -> str:
         "",
         "| # | Skill | 领域 / 子类 | 出现平台 | 最佳名次 | 信号 |",
         "|---:|---|---|---|---:|---:|",
-    ]
+    ])
     for item in global_items[:80]:
         name = md(item.get("display_name") or "skill")
         url = primary_source_url(item)
@@ -1060,12 +1246,87 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict) -> str:
         "## 已知边界",
         "",
         "- ModelScope 的“榜”是从公开目录本地计算的下载排序，不是官方榜。",
-        "- 跨平台身份严格匹配，宁可少算也不把不同作者的同名 Skill 合并。当前小跑没有 4/4 平台身份。",
+        "- 跨平台身份严格匹配，但该合并的有证据条目会合并（含 repo+同名）；不同作者的同名 Skill 不合并。当前小跑没有 4/4 平台身份。",
         "- Skills.sh 本轮已能通过公开 `/api/skills/all-time/` 接口取得 Top-100；早期 `/api/v1/skills` 的 401 不再作为本轮阻塞。",
         "- 发现池只是一轮小跑；后续 4×500 扩量需要先汇报后再跑。",
         "",
     ])
     return "\n".join(lines)
+
+
+def render_history_doc(history: dict, taxonomy: dict) -> str:
+    history = history or {}
+    snapshots = history.get("snapshots") or []
+    counts = history.get("counts") or {}
+    domains = taxonomy.get("domains") or {}
+    lines = [
+        "# 历史趋势与领域分榜",
+        "",
+        "本页解释 `catalog/history.json`、条目中的 `history`/`rank_change`/`domain_rank` 字段，以及搜索页的趋势列和领域分榜。**它不是质量评分/Bench。**",
+        "",
+        "## 快照策略",
+        "",
+        "- 每个 UTC 日只取最新完整 4 平台快照；平台行数必须与当前快照一致；当前日固定使用当前 run；不会把同日多次 smoke/refresh 混成多个趋势点。",
+        "- 只选择与当前快照平台行数相同的历史快照（当前为 4 平台 × Top-100）。",
+        "- 没有历史点时保持缺席，不插值、不生成假 sparkline。",
+        "- 平台榜单本身、采集修复和回源变化都会反映到真实趋势里；趋势不是对“模型质量”的评价。",
+        "",
+        "## 本次快照",
+        "",
+        "| 日期 | 快照 run | as_of | 平台行 | 身份数 | 当前 |",
+        "|---|---|---|---:|---:|---|",
+    ]
+    for snap in snapshots:
+        lines.append(
+            f"| {md(snap.get('day'))} | `{md(snap.get('run_id'))}` | `{md(snap.get('as_of'))}` | "
+            f"{snap.get('platform_rows', 0)} | {snap.get('identities', 0)} | {'是' if snap.get('is_current') else '否'} |"
+        )
+    if not snapshots:
+        lines.append("| — | — | — | — | — | — |")
+    lines.extend([
+        "",
+        "## 当前变化",
+        "",
+        f"- 当前身份：**{counts.get('current_identities', 0)}** · 上一快照身份：**{counts.get('previous_identities', '—')}**",
+        f"- 新上榜：**{counts.get('new', '—')}** · 下榜：**{counts.get('removed', '—')}**",
+        f"- 上升：**{counts.get('up', '—')}** · 下降：**{counts.get('down', '—')}** · 持平：**{counts.get('flat', '—')}**",
+        f"- 覆盖增加：**{counts.get('coverage_up', 0)}** · 覆盖减少：**{counts.get('coverage_down', 0)}** · 覆盖持平：**{counts.get('coverage_flat', 0)}**",
+        "",
+        "## 字段口径",
+        "",
+        "- `history`：每个当前身份在每日快照中的紧凑序列：`day`、`present`、`rank`（全平台名次）、`domain_rank`（领域分榜名次）、`score`（信号分）、`coverage`（出现平台数）。",
+        "- `previous_rank` / `rank_change`：上一快照全榜名次与 `上一快照名次 - 当前名次`；正数=上升，负数=下降。",
+        "- `is_new`：上一快照不在榜（不是“第一次被采集”，而是“相对上一快照新上榜”）。",
+        "- `previous_coverage` / `coverage_change`：跨平台出现数变化。",
+        "- `domain_rank` / `domain_previous_rank` / `domain_rank_change` / `domain_is_new` / `domain_trend`：领域分榜的同类字段；仅在实际领域中计算，`unsorted` 不强行分榜。",
+        "- `appeared_in_snapshots`、`first_seen_day`：当前身份在本次窗口内出现过的快照数与最早日期。",
+        "- `platform_rank_changes`：各平台上次/本次榜单名次与变化（详情抽屉显示）。",
+        "",
+        "## 领域分榜",
+        "",
+        "搜索页的“领域分榜”和 `domains/<domain>.md` 使用 `domain_rank`：",
+        "",
+        "- 领域内使用与全平台总榜**相同的抓取信号口径**，只是只在当前领域内排序；不另外编造领域权重。",
+        "- 教育领域仍有 10 个主类，教育科研在 `research_teaching`；通用科研在独立 `research` 分榜的 9 个子类中。",
+        "- 领域分榜包含观察池中的 Top-100 与教育定向条目；只有进入全平台 Top-100 的条目才有历史趋势，定向-only 条目显示 `—`。",
+        "- 领域分榜不是质量分，也不改变全平台总榜名次。",
+        "",
+        "## 与全平台总榜的关系",
+        "",
+        "- 全平台总榜：`catalog/global-leaderboard.json`，`global_rank` 与 `global_signal_score`。",
+        "- 领域分榜：`catalog/domain-leaderboards.json` 与 `domains/<domain>.md`，`domain_rank`。",
+        "- 已发布教育候选：`catalog/index.json` / `catalog/leaderboard.json`，状态只到 `high_quality_candidate`，不参与总榜历史趋势。",
+        "",
+        f"> {md(history.get('caveat') or '历史只来自真实快照，不插值、不按同名合并。')}",
+        "",
+        "## 边界",
+        "",
+        "- 本阶段不跑 LLM rubric、adapter、B/S、judge、Bench，不计算最终质量分。",
+        "- 修改总榜权重后，需要重新导出才能重算历史趋势；`scripts/build_display.py` 不会伪造历史重算。",
+        "- 4×500 扩量前先检查快照体积；搜索页已把列表数据和按领域详情拆开懒加载。",
+        "",
+    ])
+    return "\n".join(lines).rstrip() + "\n"
 
 
 def render_compatibility(compat: dict) -> str:
@@ -1141,20 +1402,61 @@ def search_published_projection(item: dict) -> dict:
 
 
 def search_observed_projection(item: dict) -> dict:
+    """Compact list/search record for the Pages payload.
+
+    Full descriptions and complete platform-entry details are loaded lazily
+    from docs/data/details/<domain>.json when a row's drawer is opened.  This
+    keeps the initial payload small enough for a future 4x500 crawl.
+    """
+    desc = str(item.get("description") or "")
+    if len(desc) > 260:
+        desc = desc[:259] + "…"
+    entries = []
+    for entry in item.get("platform_entries") or []:
+        entries.append({
+            k: entry.get(k) for k in (
+                "platform", "platform_id", "owner", "source_developer", "source_url",
+                "raw_rank", "search_rank", "downloads", "installs", "platform_stars", "sample_scopes",
+            ) if k in entry
+        })
     keys = (
-        "id", "status", "display_name", "normalized_name", "description", "domain", "subcategory",
-        "domain_label", "subcategory_label", "classification_status", "classification_confidence",
-        "classification_method", "classification_evidence", "source_platforms", "global_platforms",
-        "cross_platform_count", "global_cross_platform_count", "in_global_leaderboard", "sample_scopes",
-        "best_rank", "best_rank_platform", "best_rank_metric", "global_rank", "global_signal_score",
-        "global_signal_components", "weights_used", "freshness_age_days", "match_basis", "match_confidence",
-        "repo", "repo_path", "license_hints", "license_status", "gate_status", "has_source",
-        "published_candidate_id", "published_path", "platform_entries", "same_name_identity_count",
+        "id", "status", "display_name", "domain", "subcategory", "domain_label", "subcategory_label",
+        "classification_status", "source_platforms", "global_platforms", "cross_platform_count",
+        "global_cross_platform_count", "in_global_leaderboard", "best_rank", "best_rank_platform",
+        "best_rank_metric", "global_rank", "domain_rank", "global_signal_score", "global_signal_components",
+        "freshness_age_days", "match_basis", "match_confidence", "repo", "repo_path", "license_hints",
+        "license_status", "gate_status", "has_source", "published_candidate_id", "published_path",
+        "same_name_identity_count", "history", "previous_rank", "rank_change", "is_new", "trend",
+        "previous_coverage", "coverage_change", "domain_previous_rank", "domain_rank_change",
+        "domain_is_new", "domain_trend", "appeared_in_snapshots", "first_seen_day", "platform_rank_changes",
     )
-    return {k: item.get(k) for k in keys if k in item}
+    out = {k: item.get(k) for k in keys if k in item}
+    out["description"] = desc
+    out["platform_entries"] = entries
+    out["has_detail"] = True
+    return out
 
 
-def search_projection(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict) -> dict:
+def detail_observed_projection(item: dict) -> dict:
+    """Full observed record used by the lazy detail files."""
+    out = dict(item)
+    out.pop("normalized_name", None)
+    # Keep descriptions bounded for browser rendering; upstream metadata can be
+    # very long but the drawer does not need more than a few thousand chars.
+    desc = str(out.get("description") or "")
+    out["description"] = desc[:4000] + ("…" if len(desc) > 4000 else "")
+    return out
+
+
+def search_projection(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict,
+                      metrics: dict, compatibility: dict, history: dict | None = None) -> dict:
+    history = history or {}
+    history_payload = {
+        k: history.get(k) for k in (
+            "current_snapshot_id", "previous_snapshot_id", "previous_day", "has_history",
+            "policy", "caveat", "snapshots", "counts", "domain_counts",
+        ) if k in history
+    }
     return {
         "schema_version": 2,
         "site": "InnoSkillHub",
@@ -1169,6 +1471,7 @@ def search_projection(published: dict, observed: dict, global_board: dict, taxon
             "published": metrics.get("published"),
             "observed_pool": metrics.get("observed_pool"),
             "global_leaderboard": metrics.get("global_leaderboard"),
+            "history": metrics.get("history"),
             "platforms": metrics.get("platforms"),
             "external_model_tokens": 0,
             "candidate_code_executions": 0,
@@ -1183,8 +1486,32 @@ def search_projection(published: dict, observed: dict, global_board: dict, taxon
             "counts": global_board.get("counts"),
             "top_ids": [x.get("id") for x in (global_board.get("items") or [])],
         },
+        "history": history_payload,
+        "data_files": {"search": "data/index.json", "details": "data/details/", "history": "catalog/history.json"},
         "compatibility": compatibility.get("items") or [],
     }
+
+
+def write_search_data(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict,
+                      metrics: dict, compatibility: dict, history: dict) -> None:
+    """Write compact search payload plus lazy per-domain detail files."""
+    domain_order = list(taxonomy.get("domain_order") or [])
+    detail_maps = {d: {} for d in domain_order + ["unsorted"]}
+    for item in observed.get("items") or []:
+        key = str(item.get("domain") or "unsorted")
+        if key not in detail_maps:
+            key = "unsorted"
+        detail_maps[key][str(item.get("id"))] = detail_observed_projection(item)
+    DETAILS_DIR.mkdir(parents=True, exist_ok=True)
+    expected = {f"{d}.json" for d in detail_maps}
+    for old in DETAILS_DIR.glob("*.json"):
+        if old.name not in expected:
+            old.unlink()
+    for domain, mapping in detail_maps.items():
+        write_json_compact(DETAILS_DIR / f"{domain}.json", mapping)
+    write_json_compact(DATA_DIR / "index.json", search_projection(
+        published, observed, global_board, taxonomy, config, metrics, compatibility, history,
+    ))
 
 
 def main() -> int:
@@ -1195,6 +1522,7 @@ def main() -> int:
     config = load_json(CATALOG / "ranking-config.json", {})
     compatibility = load_json(CATALOG / "compatibility.json", {"items": []})
     metrics = load_json(CATALOG / "metrics.json", {})
+    history = load_json(CATALOG / "history.json", {})
     domain_boards = load_json(CATALOG / "domain-leaderboards.json", {})
 
     if not published.get("items"):
@@ -1279,14 +1607,14 @@ def main() -> int:
     })
 
     # Render human-readable pages.
-    write_visual_assets(published, observed, global_board, taxonomy)
-    write_text(ROOT / "README.md", render_readme(published, observed, global_board, taxonomy, config, metrics, compatibility))
+    write_visual_assets(published, observed, global_board, taxonomy, history)
+    write_text(ROOT / "README.md", render_readme(published, observed, global_board, taxonomy, config, metrics, compatibility, history))
     write_text(DOMAIN_DIR / "README.md", "# 9 个领域\n\n" + "\n".join(
         f"- [{(taxonomy.get('domains') or {}).get(d, {}).get('label', d)}]({d}.md) — 子类 {len(((taxonomy.get('domains') or {}).get(d, {}) or {}).get('subcategories') or [])} 个"
         for d in (taxonomy.get("domain_order") or [])
     ) + "\n\n> 不设 `general` 领域；证据不足保持 `unsorted`，跨领域能力只写 `also_general` 标签。\n")
     for domain in taxonomy.get("domain_order") or []:
-        write_text(DOMAIN_DIR / f"{domain}.md", render_domain(domain, taxonomy, observed, published))
+        write_text(DOMAIN_DIR / f"{domain}.md", render_domain(domain, taxonomy, observed, published, history))
 
     edu_subcats = ((taxonomy.get("domains") or {}).get("education") or {}).get("subcategories") or []
     write_text(CATEGORY_DIR / "README.md", "# 教育 10 个主类\n\n" + "\n".join(
@@ -1300,11 +1628,12 @@ def main() -> int:
         path = ROOT / item["path"]
         write_text(path / "README.md", render_skill(item))
 
-    write_text(ROOT / "docs/ranking.md", render_ranking(config, global_board, published, observed))
-    write_text(ROOT / "docs/discovery.md", render_discovery(observed, global_board, taxonomy))
+    write_text(ROOT / "docs/ranking.md", render_ranking(config, global_board, published, observed, history))
+    write_text(ROOT / "docs/history-trends.md", render_history_doc(history, taxonomy))
+    write_text(ROOT / "docs/discovery.md", render_discovery(observed, global_board, taxonomy, history))
     write_text(ROOT / "docs/compatibility.md", render_compatibility(compatibility))
     write_text(ROOT / "NOTICE.md", render_notice(pub_items, observed))
-    write_json(ROOT / "docs/data/index.json", search_projection(published, observed, global_board, taxonomy, config, metrics, compatibility))
+    write_search_data(published, observed, global_board, taxonomy, config, metrics, compatibility, history)
     print(f"built {len(pub_items)} published candidates, {len(obs_items)} observed identities, {len(global_board.get('items') or [])} global leaderboard identities")
     return 0
 

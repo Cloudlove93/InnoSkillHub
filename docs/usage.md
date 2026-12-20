@@ -6,9 +6,10 @@ InnoSkillHub 是面向 **9 个领域** 的 Skill 公开发现目录：既有 4 �
 
 ```text
 catalog/index.json               # 已过四门禁的 high_quality_candidate（29 条）
-catalog/observed.json            # 观察池：4×Top-100 + 教育定向，共 476 身份（无源码）
-catalog/global-leaderboard.json  # 全平台总榜：400 条原始行 → 380 严格身份
-catalog/domain-leaderboards.json # 9 个领域 + unsorted 的观察榜
+catalog/observed.json            # 观察池：4×Top-100 + 教育定向，共 475 身份（无源码）
+catalog/global-leaderboard.json  # 全平台总榜：400 条原始行 → 379 严格身份（含历史趋势字段）
+catalog/history.json             # 真实每日快照、rank_change/new/down 与移除记录
+catalog/domain-leaderboards.json # 9 个领域 + unsorted 的领域分榜（domain_rank）
 catalog/leaderboard.json         # 已发布教育候选榜（不是全平台总榜）
 catalog/taxonomy.json            # 9 个领域与子类（教育 10、科研 9）
 catalog/ranking-config.json      # 全局权重 + 教育候选权重
@@ -16,7 +17,10 @@ catalog/compatibility.json       # 兼容/待核验（不发布源码）
 catalog/metrics.json             # 平台/任务/门禁统计
 domains/<domain>.md              # 9 个领域页
 categories/<education_subcat>.md # 教育 10 个主类页（兼容旧入口）
-docs/search/index.html           # GitHub Pages 搜索/总榜/筛选页
+docs/search/index.html           # GitHub Pages 搜索/总榜/领域分榜/趋势/详情抽屉
+docs/data/index.json             # 首屏紧凑列表数据（不含完整描述/详情）
+docs/data/details/<domain>.json  # 点击详情时按领域懒加载的完整元数据
+docs/history-trends.md           # 历史趋势口径、快照策略与字段说明
 docs/assets/                     # build_display.py 自动生成的 SVG 横幅/统计卡/图表
 docs/templates/                  # 三类内容模板
 skills/inno-spark-only/          # 第一类：不公开源码，注册 InnoSpark 使用
@@ -47,7 +51,7 @@ scripts/validate_catalog.py      # 发布前 fail-closed 校验
 
 ### 全平台总榜 `global_leaderboard`
 
-只取 4 平台 Top-100（400 条原始行），按严格身份聚合为 380 个身份。权重：
+只取 4 平台 Top-100（400 条原始行），按严格身份聚合为 379 个身份。权重：
 
 | 分量 | 权重 | 说明 |
 |---|---:|---|

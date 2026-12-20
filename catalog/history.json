@@ -1,0 +1,186 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-20T12:32:51.054857+00:00",
+  "current_snapshot_id": "edu-20261220-v02-token-pilot-full",
+  "current_as_of": "2026-12-20T05:29:45.425600+00:00",
+  "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+  "previous_day": "2026-12-19",
+  "has_history": true,
+  "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
+  "caveat": "历史趋势来自本项目真实 4 平台 Top-100 每日快照（每个 UTC 日取最新完整快照）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
+  "snapshots": [
+    {
+      "id": "edu-20261218-v02-pilot",
+      "run_id": "edu-20261218-v02-pilot",
+      "day": "2026-12-18",
+      "as_of": "2026-12-18T17:01:13.766261+00:00",
+      "platform_rows": 400,
+      "platform_row_counts": {
+        "clawhub": 100,
+        "skillhub": 100,
+        "modelscope": 100,
+        "skills_sh": 100
+      },
+      "identities": 372,
+      "is_current": false,
+      "content_sha256": "e7a6f5237cb4e787e2e5b77bca525e838c48a3984e8266b7e342156b846dfcec"
+    },
+    {
+      "id": "edu-20261219-v02-fetch-fix-discovery-r3",
+      "run_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+      "day": "2026-12-19",
+      "as_of": "2026-12-19T15:49:29.201174+00:00",
+      "platform_rows": 400,
+      "platform_row_counts": {
+        "clawhub": 100,
+        "skillhub": 100,
+        "modelscope": 100,
+        "skills_sh": 100
+      },
+      "identities": 379,
+      "is_current": false,
+      "content_sha256": "41a3eba9605c5bec3e95f52c3242bc12d4d9a36bf2f86d45c1bbc1631c091750"
+    },
+    {
+      "id": "edu-20261220-v02-token-pilot-full",
+      "run_id": "edu-20261220-v02-token-pilot-full",
+      "day": "2026-12-20",
+      "as_of": "2026-12-20T05:29:45.425600+00:00",
+      "platform_rows": 400,
+      "platform_row_counts": {
+        "clawhub": 100,
+        "skillhub": 100,
+        "modelscope": 100,
+        "skills_sh": 100
+      },
+      "identities": 379,
+      "is_current": true,
+      "content_sha256": "1c9476c39c296e0c608df57d10e76b4b46d2f9e9531596c56c374a00190fa384"
+    }
+  ],
+  "counts": {
+    "current_identities": 379,
+    "previous_identities": 379,
+    "new": 3,
+    "removed": 3,
+    "up": 83,
+    "down": 57,
+    "flat": 236,
+    "no_history": 0,
+    "coverage_up": 0,
+    "coverage_down": 0,
+    "coverage_flat": 376,
+    "unmatched_current_items": 0
+  },
+  "domain_counts": {
+    "agent_tools": {
+      "total": 71,
+      "new": 0,
+      "up": 21,
+      "down": 10,
+      "flat": 40,
+      "no_history": 0
+    },
+    "security": {
+      "total": 7,
+      "new": 0,
+      "up": 0,
+      "down": 2,
+      "flat": 5,
+      "no_history": 0
+    },
+    "creative": {
+      "total": 68,
+      "new": 2,
+      "up": 12,
+      "down": 11,
+      "flat": 43,
+      "no_history": 0
+    },
+    "software": {
+      "total": 48,
+      "new": 0,
+      "up": 14,
+      "down": 4,
+      "flat": 30,
+      "no_history": 0
+    },
+    "office": {
+      "total": 86,
+      "new": 0,
+      "up": 17,
+      "down": 10,
+      "flat": 59,
+      "no_history": 0
+    },
+    "business": {
+      "total": 52,
+      "new": 1,
+      "up": 5,
+      "down": 10,
+      "flat": 36,
+      "no_history": 0
+    },
+    "research": {
+      "total": 11,
+      "new": 0,
+      "up": 4,
+      "down": 4,
+      "flat": 3,
+      "no_history": 0
+    },
+    "data_ai": {
+      "total": 12,
+      "new": 0,
+      "up": 3,
+      "down": 3,
+      "flat": 6,
+      "no_history": 0
+    },
+    "unsorted": {
+      "total": 23,
+      "new": 0,
+      "up": 7,
+      "down": 2,
+      "flat": 14,
+      "no_history": 0
+    },
+    "education": {
+      "total": 1,
+      "new": 0,
+      "up": 0,
+      "down": 1,
+      "flat": 0,
+      "no_history": 0
+    }
+  },
+  "removed": [
+    {
+      "display_name": "azure-messaging",
+      "domain": "software",
+      "domain_label": "研发 / 软件",
+      "previous_rank": 277,
+      "previous_score": 0.4185,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-19"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 320,
+      "previous_score": 0.3657,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-19"
+    },
+    {
+      "display_name": "image-to-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 323,
+      "previous_score": 0.3627,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-19"
+    }
+  ]
+}
