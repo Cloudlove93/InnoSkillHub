@@ -56,9 +56,19 @@ REQUIRED_OBSERVED = {
     "source_platforms", "cross_platform_count", "platform_entries", "gate_status", "has_source",
 }
 ABS_PATH_RE = re.compile(r"(?:^|\s)/(?:inspire|home|root|tmp)/")
+# Detect credential-shaped strings without flagging ordinary hyphenated skill
+# slugs (for example a forensic skill named
+# ``acquiring-disk-image-with-dd-and-dcfldd`` contains ``sk-image-...`` as a
+# substring).  Require a token boundary and either the classic alphanumeric
+# `sk-` shape or an explicit project/service-account prefix.
 TOKEN_RE = re.compile(
-    r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
-    r"sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}"
+    r"(?<![A-Za-z0-9_-])(?:"
+    r"gh[pousr]_[A-Za-z0-9]{20,}|"
+    r"github_pat_[A-Za-z0-9_]{20,}|"
+    r"sk-(?:proj-|svcacct-|admin-)[A-Za-z0-9_-]{16,}|"
+    r"sk-[A-Za-z0-9]{20,}|"
+    r"AKIA[0-9A-Z]{16}"
+    r")(?![A-Za-z0-9_-])"
 )
 MD_LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 
