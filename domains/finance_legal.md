@@ -9,7 +9,7 @@
 - 观察池：**23** 条（全平台总榜命中 23 条）
 - 已发布源码候选：**0** 条
 - 子类：5 个
-- 历史趋势：3 个每日快照；上一期新上榜 **0**、上升 **3**、下降 **1**
+- 历史趋势：3 个每日快照；上一期新上榜 **0**、上升 **6**、下降 **4**
 
 ## 子类
 
@@ -33,19 +33,19 @@
 | #6 | [金融票据·以图搜图检索](https://skillhub.cn/skills/aigc-vcr-05-01) | 财务 / 会计 / 发票 | SkillHub #43 | 1/4 | 认证发布者 | — | 0.638 | – | SkillHub:cic/aigc-vcr-05-01 |
 | #7 | [律师助手](https://skillhub.cn/skills/qilinbashe) | 法律 / 合同 / 诉讼 | SkillHub #40 | 1/4 | 社区 / 个人 | — | 0.612 | – | SkillHub:user_cd0fcd93/qilinbashe |
 | #8 | [包拯.SKILL](https://skillhub.cn/skills/baozheng) | 法律 / 合同 / 诉讼 | SkillHub #47 | 1/4 | 社区 / 个人 | — | 0.592 | – | SkillHub:indiv-ebandao/baozheng |
-| #9 | [小包公智能法律专家](https://modelscope.cn/skills/xbgai123/xiaobaogongai-law) | 法律 / 合同 / 诉讼 | ModelScope #3 | 1/4 | 社区 / 个人 | 0 | 0.585 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-law |
+| #9 | [小包公智能法律专家](https://modelscope.cn/skills/xbgai123/xiaobaogongai-law) | 法律 / 合同 / 诉讼 | ModelScope #3 | 1/4 | 社区 / 个人 | 0 | 0.584 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-law |
 | #10 | [小包公智能合同起草](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-drafting) | 法律 / 合同 / 诉讼 | ModelScope #4 | 1/4 | 社区 / 个人 | 0 | 0.582 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-drafting |
 | #11 | [腾讯自选股-股票行情服务](https://skillhub.cn/skills/westock-data) | 股票 / 量化 / 金融数据 | SkillHub #71 | 1/4 | 认证发布者 | — | 0.562 | – | SkillHub:tencent-adm/westock-data |
 | #12 | [小包公智能合同审查](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-review) | 法律 / 合同 / 诉讼 | ModelScope #9 | 1/4 | 社区 / 个人 | 0 | 0.559 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-review |
-| #13 | [小包公合同自动纠错工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-error) | 法律 / 合同 / 诉讼 | ModelScope #10 | 1/4 | 社区 / 个人 | 0 | 0.557 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-error |
+| #13 | [小包公合同自动纠错工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-error) | 法律 / 合同 / 诉讼 | ModelScope #10 | 1/4 | 社区 / 个人 | 0 | 0.556 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-error |
 | #14 | [小包公合同自动排版工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-typesetting) | 法律 / 合同 / 诉讼 | ModelScope #11 | 1/4 | 社区 / 个人 | 0 | 0.554 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-typesetting |
 | #15 | [小包公合同风险评估工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-risk) | 法律 / 合同 / 诉讼 | ModelScope #12 | 1/4 | 社区 / 个人 | 0 | 0.551 | – | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-risk |
 | #16 | [baozheng-skills](https://skillhub.cn/skills/baozheng) | 法律 / 合同 / 诉讼 | SkillHub #91 | 1/4 | 社区 / 个人 | — | 0.475 | – | SkillHub:user_814dbe54/baozheng |
 | #17 | [Stock Analysis](https://clawhub.ai/udiedrichsen/skills/stock-analysis) | 股票 / 量化 / 金融数据 | ClawHub #43 | 1/4 | 社区 / 个人 | — | 0.437 | – | ClawHub:udiedrichsen/stock-analysis |
 | #18 | [local-docguard-skill](https://modelscope.cn/skills/Lethehong/docguard-skill) | 法律 / 合同 / 诉讼 | ModelScope #60 | 1/4 | 社区 / 个人 | 0 | 0.408 | – | Leterhong/docguard-skill |
 | #19 | [OCR 财务提取 Skill](https://modelscope.cn/skills/WEIAIb/ocr-finance-skill) | 财务 / 会计 / 发票 | ModelScope #46 | 1/4 | 社区 / 个人 | 0 | 0.382 | – | ModelScope:WEIAIb/WEIAIb/ocr-finance-skill |
-| #20 | [天衍量化作战助手](https://modelscope.cn/skills/bnpysse/tianyan-quant-helper) | 股票 / 量化 / 金融数据 | ModelScope #94 | 1/4 | 社区 / 个人 | 0 | 0.336 | – | ModelScope:bnpysse/bnpysse/tianyan-quant-helper |
-| #21 | [tushare-finance](https://modelscope.cn/skills/@leoyeai/tushare-finance) | 股票 / 量化 / 金融数据 | ModelScope #63 | 1/4 | 社区 / 个人 | 0 | 0.336 | – | leoyeai/openclaw-master-skills/skills/tushare-finance |
+| #20 | [天衍量化作战助手](https://modelscope.cn/skills/bnpysse/tianyan-quant-helper) | 股票 / 量化 / 金融数据 | ModelScope #91 | 1/4 | 社区 / 个人 | 0 | 0.344 | – | ModelScope:bnpysse/bnpysse/tianyan-quant-helper |
+| #21 | [tushare-finance](https://modelscope.cn/skills/@leoyeai/tushare-finance) | 股票 / 量化 / 金融数据 | ModelScope #62 | 1/4 | 社区 / 个人 | 0 | 0.339 | – | leoyeai/openclaw-master-skills/skills/tushare-finance |
 | #22 | [Stock Watcher](https://clawhub.ai/robin797860/skills/stock-watcher) | 股票 / 量化 / 金融数据 | ClawHub #81 | 1/4 | 社区 / 个人 | — | 0.334 | – | ClawHub:robin797860/stock-watcher |
 | #23 | [glmv-stock-analyst](https://modelscope.cn/skills/@zai-org/glmv-stock-analyst) | 股票 / 量化 / 金融数据 | ModelScope #74 | 1/4 | 社区 / 个人 | 142 | 0.306 | – | zai-org/GLM-skills/skills/glmv-stock-analyst |
 

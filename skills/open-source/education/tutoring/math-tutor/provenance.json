@@ -42,6 +42,6 @@
   "security_status": "pass",
   "static_quality_status": "pass",
   "collected_at": "2026-12-20T05:48:57.066225+00:00",
-  "run_id": "edu-20261220-v02-portfolio-v2",
+  "run_id": "edu-20261220-v02-token-pilot-full",
   "source_link": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/math-tutor"
 }

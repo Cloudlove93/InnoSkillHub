@@ -14,18 +14,18 @@
 
 | 场景组 | 领域 | 观察池 | 全平台总榜 | 子类数 |
 |---|---|---:|---:|---:|
-| 学习与科研 | **教育** (`education`) | 61 | 2 | 10 |
-| 学习与科研 | **科研** (`research`) | 20 | 11 | 9 |
-| 工作与研发 | **办公** (`office`) | 103 | 86 | 8 |
+| 学习与科研 | **教育** (`education`) | 58 | 2 | 10 |
+| 学习与科研 | **科研** (`research`) | 18 | 11 | 9 |
+| 工作与研发 | **办公** (`office`) | 105 | 86 | 8 |
 | 工作与研发 | **研发 / 软件** (`software`) | 48 | 48 | 6 |
-| 工作与研发 | **数据与 AI** (`data_ai`) | 12 | 7 | 7 |
+| 工作与研发 | **数据与 AI** (`data_ai`) | 13 | 7 | 7 |
 | 工作与研发 | **智能体与工具** (`agent_tools`) | 70 | 69 | 5 |
-| 内容与商业 | **创意与媒体** (`creative`) | 70 | 70 | 6 |
-| 内容与商业 | **商业与运营** (`business`) | 37 | 34 | 6 |
+| 内容与商业 | **创意与媒体** (`creative`) | 71 | 70 | 6 |
+| 内容与商业 | **商业与运营** (`business`) | 35 | 34 | 6 |
 | 内容与商业 | **金融与法务** (`finance_legal`) | 23 | 23 | 5 |
 | 专业与生活 | **安全与合规** (`security`) | 4 | 4 | 5 |
-| 专业与生活 | **工程与制造** (`engineering`) | 3 | 1 | 5 |
-| 专业与生活 | **生活与健康** (`lifestyle`) | 13 | 13 | 7 |
+| 专业与生活 | **工程与制造** (`engineering`) | 1 | 1 | 5 |
+| 专业与生活 | **生活与健康** (`lifestyle`) | 14 | 13 | 7 |
 
 ## 各领域与子类
 
@@ -35,16 +35,16 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `courseware` | 课件 / PPT | 3 |
-| `lesson_design` | 教案与教学设计 | 10 |
-| `assessment` | 出题 / 作业 / 测评 | 7 |
-| `grading` | 批改与反馈 | 8 |
-| `tutoring` | 辅导与答疑 | 13 |
-| `document` | 文档与讲义 | 3 |
+| `courseware` | 课件 / PPT | 1 |
+| `lesson_design` | 教案与教学设计 | 11 |
+| `assessment` | 出题 / 作业 / 测评 | 3 |
+| `grading` | 批改与反馈 | 10 |
+| `tutoring` | 辅导与答疑 | 12 |
+| `document` | 文档与讲义 | 5 |
 | `data_visual` | 成绩 / 学情数据与图表 | 0 |
-| `communication_admin` | 家校沟通与教务 | 11 |
-| `research_teaching` | 教研与教育科研 | 1 |
-| `tools_integration` | 教学工具与平台集成 | 5 |
+| `communication_admin` | 家校沟通与教务 | 4 |
+| `research_teaching` | 教研与教育科研 | 3 |
+| `tools_integration` | 教学工具与平台集成 | 9 |
 
 ### 科研 (`research`)
 
@@ -52,11 +52,11 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `literature_review` | 文献检索与综述 | 6 |
+| `literature_review` | 文献检索与综述 | 5 |
 | `paper_reading` | 论文阅读与解析 | 0 |
 | `experiment_design` | 实验设计与方法 | 0 |
 | `scientific_writing` | 科研写作与投稿 | 2 |
-| `citation_management` | 引用与文献管理 | 6 |
+| `citation_management` | 引用与文献管理 | 5 |
 | `peer_review` | 同行评审与审稿 | 0 |
 | `research_data` | 科研数据、复现与计算 | 1 |
 | `research_projects` | 科研项目、专利与成果管理 | 4 |
@@ -68,12 +68,12 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `documents` | 文档 / Word | 26 |
+| `documents` | 文档 / Word | 25 |
 | `spreadsheets` | 表格 / Excel | 9 |
 | `presentations` | 演示 / PPT | 20 |
-| `pdf_ocr` | PDF / OCR | 6 |
-| `email_calendar_meetings` | 邮件 / 日历 / 会议 | 17 |
-| `project_admin` | 项目 / 知识库 / 文件管理 | 18 |
+| `pdf_ocr` | PDF / OCR | 9 |
+| `email_calendar_meetings` | 邮件 / 日历 / 会议 | 18 |
+| `project_admin` | 项目 / 知识库 / 文件管理 | 17 |
 | `office_automation` | 办公自动化与套件集成 | 7 |
 | `other` | 其他办公 | 0 |
 
@@ -102,7 +102,7 @@
 | `llm_agents` | LLM / 提示词 / 智能体框架 | 2 |
 | `evaluation` | 评测 / Benchmark | 2 |
 | `databases` | 数据库与 SQL | 0 |
-| `other` | 其他数据与 AI | 0 |
+| `other` | 其他数据与 AI | 1 |
 
 ### 创意与媒体 (`creative`)
 
@@ -112,7 +112,7 @@
 |---|---|---:|
 | `image_generation` | 图像生成与编辑 | 8 |
 | `video_audio` | 视频 / 音频 / 动画 | 35 |
-| `design_visual` | 视觉 / UI 设计 | 13 |
+| `design_visual` | 视觉 / UI 设计 | 14 |
 | `writing_copy` | 文案 / 写作 / 润色 | 10 |
 | `media_processing` | 媒体处理与转写 | 1 |
 | `other` | 其他创意 | 3 |
@@ -123,12 +123,12 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `marketing_growth` | 营销 / 增长 / 社媒 | 13 |
+| `marketing_growth` | 营销 / 增长 / 社媒 | 12 |
 | `sales_crm` | 销售 / CRM | 5 |
 | `bidding_procurement` | 招投标 / 采购 / 商机 | 5 |
 | `customer_support` | 客服与支持 | 7 |
 | `operations_hr` | 运营 / 人事 / 行政 | 6 |
-| `other` | 其他商业 | 1 |
+| `other` | 其他商业 | 0 |
 
 ### 金融与法务 (`finance_legal`)
 
@@ -161,8 +161,8 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
 | `skill_meta` | Skill 发现 / 创建 / 记忆 | 24 |
-| `browser_search` | 浏览器 / 搜索 | 29 |
-| `automation_integration` | 自动化 / 连接器 / 工作流 | 12 |
+| `browser_search` | 浏览器 / 搜索 | 28 |
+| `automation_integration` | 自动化 / 连接器 / 工作流 | 13 |
 | `communication` | 通讯 / 消息 / 电话 | 4 |
 | `other` | 其他智能体工具 | 1 |
 
@@ -172,8 +172,8 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `process_safety` | 过程安全 / HAZOP | 1 |
-| `reliability_maintenance` | 可靠性与维护 / RCM | 1 |
+| `process_safety` | 过程安全 / HAZOP | 0 |
+| `reliability_maintenance` | 可靠性与维护 / RCM | 0 |
 | `product_quality` | 产品与质量核验 | 1 |
 | `industrial_automation` | 制造与工业自动化 | 0 |
 | `other` | 其他工程 | 0 |
@@ -184,7 +184,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `parenting_family` | 育儿 / 家庭 | 4 |
+| `parenting_family` | 育儿 / 家庭 | 5 |
 | `health_wellness` | 健康 / 睡眠 / 饮食 | 1 |
 | `consumer_safety` | 消费防骗 / 权益 | 3 |
 | `home_living` | 家居 / 智能家居 / 天气 | 3 |
@@ -192,4 +192,4 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | `leisure_culture` | 文化 / 娱乐 | 1 |
 | `other` | 其他生活服务 | 0 |
 
-待分类：**11** 个（2.32%）。
+待分类：**14** 个（2.95%）。

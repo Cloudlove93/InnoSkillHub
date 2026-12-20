@@ -47,6 +47,6 @@
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
   "collected_at": "2026-12-20T05:48:57.066225+00:00",
-  "run_id": "edu-20261220-v02-portfolio-v2",
+  "run_id": "edu-20261220-v02-token-pilot-full",
   "source_link": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx"
 }

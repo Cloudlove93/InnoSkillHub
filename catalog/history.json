@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T15:02:02.090361+00:00",
-  "current_snapshot_id": "edu-20261220-v02-portfolio-v2",
-  "current_as_of": "2026-12-20T05:29:45.425600+00:00",
+  "generated_at": "2026-12-20T16:50:01.418847+00:00",
+  "current_snapshot_id": "edu-20261220-v02-daily-3",
+  "current_as_of": "2026-12-20T16:36:49.303425+00:00",
   "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
   "previous_day": "2026-12-19",
   "has_history": true,
@@ -42,10 +42,10 @@
       "content_sha256": "41a3eba9605c5bec3e95f52c3242bc12d4d9a36bf2f86d45c1bbc1631c091750"
     },
     {
-      "id": "edu-20261220-v02-portfolio-v2",
-      "run_id": "edu-20261220-v02-portfolio-v2",
+      "id": "edu-20261220-v02-daily-3",
+      "run_id": "edu-20261220-v02-daily-3",
       "day": "2026-12-20",
-      "as_of": "2026-12-20T05:29:45.425600+00:00",
+      "as_of": "2026-12-20T16:36:49.303425+00:00",
       "platform_rows": 400,
       "platform_row_counts": {
         "clawhub": 100,
@@ -55,7 +55,7 @@
       },
       "identities": 379,
       "is_current": true,
-      "content_sha256": "1c9476c39c296e0c608df57d10e76b4b46d2f9e9531596c56c374a00190fa384"
+      "content_sha256": "51dc10a8470eb578d5d300d13ca205e2458992c89ec0fb5b29f3f23a7921b5b6"
     }
   ],
   "counts": {
@@ -63,9 +63,9 @@
     "previous_identities": 379,
     "new": 3,
     "removed": 3,
-    "up": 80,
-    "down": 59,
-    "flat": 237,
+    "up": 110,
+    "down": 108,
+    "flat": 158,
     "no_history": 0,
     "coverage_up": 0,
     "coverage_down": 0,
@@ -76,89 +76,89 @@
     "agent_tools": {
       "total": 69,
       "new": 0,
-      "up": 22,
-      "down": 9,
-      "flat": 38,
+      "up": 25,
+      "down": 22,
+      "flat": 22,
       "no_history": 0
     },
     "security": {
       "total": 4,
       "new": 0,
-      "up": 0,
+      "up": 1,
       "down": 1,
-      "flat": 3,
+      "flat": 2,
       "no_history": 0
     },
     "creative": {
       "total": 70,
       "new": 2,
-      "up": 14,
-      "down": 10,
-      "flat": 44,
+      "up": 19,
+      "down": 16,
+      "flat": 33,
       "no_history": 0
     },
     "software": {
       "total": 48,
       "new": 0,
-      "up": 11,
-      "down": 4,
-      "flat": 33,
+      "up": 9,
+      "down": 22,
+      "flat": 17,
       "no_history": 0
     },
     "office": {
       "total": 86,
       "new": 0,
-      "up": 17,
-      "down": 13,
-      "flat": 56,
+      "up": 28,
+      "down": 18,
+      "flat": 40,
       "no_history": 0
     },
     "finance_legal": {
       "total": 23,
       "new": 0,
-      "up": 3,
-      "down": 1,
-      "flat": 19,
+      "up": 6,
+      "down": 4,
+      "flat": 13,
       "no_history": 0
     },
     "business": {
       "total": 34,
       "new": 1,
-      "up": 2,
+      "up": 6,
       "down": 10,
-      "flat": 21,
+      "flat": 17,
       "no_history": 0
     },
     "lifestyle": {
       "total": 13,
       "new": 0,
-      "up": 1,
-      "down": 4,
-      "flat": 8,
+      "up": 3,
+      "down": 5,
+      "flat": 5,
       "no_history": 0
     },
     "research": {
       "total": 11,
       "new": 0,
-      "up": 3,
-      "down": 4,
-      "flat": 4,
+      "up": 4,
+      "down": 6,
+      "flat": 1,
       "no_history": 0
     },
     "unsorted": {
       "total": 11,
       "new": 0,
-      "up": 2,
+      "up": 5,
       "down": 1,
-      "flat": 8,
+      "flat": 5,
       "no_history": 0
     },
     "data_ai": {
       "total": 7,
       "new": 0,
       "up": 3,
-      "down": 1,
-      "flat": 3,
+      "down": 2,
+      "flat": 2,
       "no_history": 0
     },
     "education": {
@@ -172,9 +172,9 @@
     "engineering": {
       "total": 1,
       "new": 0,
-      "up": 1,
+      "up": 0,
       "down": 0,
-      "flat": 0,
+      "flat": 1,
       "no_history": 0
     }
   },
