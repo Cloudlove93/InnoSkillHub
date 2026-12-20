@@ -381,6 +381,7 @@ def render_skill(item: dict) -> str:
 
 def render_ranking(config: dict, items: list[dict]) -> str:
     weights = config.get("weights") or DEFAULT_WEIGHTS
+    pct = lambda key: f"{float(weights.get(key, 0)):.0%}"
     meanings = {
         "education_fit": "教育/教师匹配：主类、教师受众、是否 also_general、课件输出格式与可编辑性",
         "source_authority": "来源权威：official_org / benchmark_author / known_maintainer / community",
@@ -407,12 +408,12 @@ def render_ranking(config: dict, items: list[dict]) -> str:
         "",
         "## 为什么这样设计",
         "",
-        "- **教育/教师匹配 35%**：这是教育库，不让通用编程/高星 PPT 库压过教师真正要用的课件、教案、测评和辅导。课件里原生可编辑 PPTX 优先于 HTML 或图片式输出。",
-        "- **来源权威 20%**：官方/基准作者、已知维护者、社区分开；高权威也不能跳过许可、安全和规范门禁。",
-        "- **新鲜度 15%**：默认 120 天，稳定/精选 180 天，T1 可到 365 天；教师/PPT 窄领域 T3/T4 专项按 365 天窗口保留，但只影响抓取信号，不代替许可/安全检查。",
-        "- **门禁完整度 15%**：spec、license、security、static 全过才进入公开候选；SkillSpector partial caveat 的候选稍微降权。",
-        "- **仓库信号 5%**：只使用仓库 star 的对数，不把它当单 Skill 的下载量。",
-        "- **平台热度 10%**：只使用 ClawHub/SkillHub/ModelScope/Skills.sh 的平台下载/安装量，缺失时跳过该分量。",
+        f"- **教育/教师匹配 {pct('education_fit')}**：这是教育库，优先教师真正要用的课件、教案、测评和辅导；通用编程/高星通用 PPT 不应压过教师专项。课件里原生可编辑 PPTX 优先于 HTML 或图片式输出。",
+        f"- **来源权威 {pct('source_authority')}**：官方/基准作者、已知维护者、社区分开；高权威也不能跳过许可、安全和规范门禁。",
+        f"- **新鲜度 {pct('freshness')}**：默认 120 天，稳定/精选 180 天，T1 可到 365 天；教师/PPT 窄领域 T3/T4 专项按 365 天窗口保留，只影响抓取信号，不代替许可/安全检查。",
+        f"- **门禁完整度 {pct('gate_strength')}**：spec、license、security、static 全过才进入公开候选；SkillSpector partial caveat 的候选稍微降权。",
+        f"- **仓库信号 {pct('repo_signal')}**：只使用仓库 star 的对数，不把它当单 Skill 的下载量。",
+        f"- **平台热度 {pct('skill_popularity')}**：只使用 ClawHub/SkillHub/ModelScope/Skills.sh 的平台下载/安装量，缺失时跳过该分量。",
         "",
         "## 口径与限制",
         "",
