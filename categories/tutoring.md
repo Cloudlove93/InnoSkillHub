@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**6** 条
-- 教育观察池：**12** 条（未门禁，只有元数据）
+- 教育观察池：**13** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -20,6 +20,7 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
+| [teach](https://skills.sh/mattpocock/skills/teach) | Skills.sh #27 | 1/4 | mattpocock/skills |
 | [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | ModelScope #70 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
 | [python-tutor](https://clawhub.ai/ogiksuckie/skills/python-tutor) | ClawHub 搜索#4 | 1/4 | ClawHub:ogiksuckie/python-tutor |
 | [socratic](https://modelscope.cn/skills/@corygabrielsen/socratic) | ModelScope 搜索#1 | 1/4 | corygabrielsen/skills/socratic |

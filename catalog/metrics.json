@@ -1,6 +1,6 @@
 {
-  "run_id": "edu-20261220-v02-token-pilot-full",
-  "generated_at": "2026-12-20T12:32:51.054857+00:00",
+  "run_id": "edu-20261220-v02-portfolio-v2",
+  "generated_at": "2026-12-20T14:43:58.807787+00:00",
   "finished_at": "2026-12-20T05:48:57.066225+00:00",
   "platforms": {
     "clawhub": {
@@ -156,13 +156,13 @@
     "warnings": 0
   },
   "source_health": {
-    "total": 252,
-    "enabled": 227,
+    "total": 279,
+    "enabled": 240,
     "health": {
+      "pending": 18,
       "active": 222,
-      "stale": 16,
-      "pending": 5,
-      "disabled": 9
+      "disabled": 24,
+      "stale": 15
     }
   },
   "external_model_tokens": 0,
@@ -186,8 +186,11 @@
       "data_ai": 0,
       "creative": 0,
       "business": 0,
+      "finance_legal": 0,
       "security": 0,
-      "agent_tools": 0
+      "agent_tools": 0,
+      "engineering": 0,
+      "lifestyle": 0
     },
     "education_subcategory_counts": {
       "courseware": 8,
@@ -221,21 +224,68 @@
       "4": 0
     },
     "domain_counts": {
-      "education": 58,
+      "education": 61,
       "research": 20,
       "office": 103,
       "software": 48,
-      "data_ai": 17,
-      "creative": 68,
-      "business": 55,
-      "security": 7,
-      "agent_tools": 72,
-      "unsorted": 27
+      "data_ai": 14,
+      "creative": 70,
+      "business": 35,
+      "finance_legal": 23,
+      "security": 4,
+      "agent_tools": 70,
+      "engineering": 3,
+      "lifestyle": 13,
+      "unsorted": 11
     },
-    "unsorted": 27,
-    "unsorted_rate": 0.0568,
+    "unsorted": 11,
+    "unsorted_rate": 0.0232,
+    "authority_counts": {
+      "official_org": 40,
+      "verified_publisher": 50,
+      "community": 385
+    },
+    "repo_star_band_counts": {
+      "1000+": 10,
+      "100-999": 11,
+      "20-99": 2,
+      "<20": 105,
+      "unknown": 347
+    },
+    "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
+  },
+  "github": {
+    "repositories": 61,
+    "sampled_skills": 225,
+    "domain_counts": {
+      "office": 19,
+      "creative": 1,
+      "software": 8,
+      "research": 1,
+      "agent_tools": 4,
+      "security": 1,
+      "data_ai": 1,
+      "business": 2,
+      "education": 24
+    },
+    "authority_counts": {
+      "official_org": 7,
+      "known_maintainer": 5,
+      "community": 49
+    },
+    "star_band_counts": {
+      "1000+": 25,
+      "100-999": 16,
+      "20-99": 10,
+      "<20": 10
+    },
+    "query_count": 28,
+    "discovered_repos": 183,
+    "new_sources": 27,
+    "api_blocked": true,
+    "token_present": false
   },
   "global_leaderboard": {
     "raw_rows": 400,
@@ -247,16 +297,31 @@
       "4": 0
     },
     "domain_counts": {
-      "education": 1,
+      "education": 2,
       "research": 11,
       "office": 86,
       "software": 48,
-      "data_ai": 12,
-      "creative": 68,
-      "business": 52,
-      "security": 7,
-      "agent_tools": 71,
-      "unsorted": 23
+      "data_ai": 9,
+      "creative": 70,
+      "business": 32,
+      "finance_legal": 23,
+      "security": 4,
+      "agent_tools": 69,
+      "engineering": 1,
+      "lifestyle": 13,
+      "unsorted": 11
+    },
+    "authority_counts": {
+      "official_org": 40,
+      "verified_publisher": 39,
+      "community": 300
+    },
+    "repo_star_band_counts": {
+      "1000+": 10,
+      "100-999": 4,
+      "20-99": 1,
+      "<20": 85,
+      "unknown": 279
     },
     "weights": {
       "platform_coverage": 0.3,
@@ -269,7 +334,7 @@
   },
   "history": {
     "has_history": true,
-    "current_snapshot_id": "edu-20261220-v02-token-pilot-full",
+    "current_snapshot_id": "edu-20261220-v02-portfolio-v2",
     "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
     "snapshot_count": 3,
     "counts": {
@@ -277,9 +342,9 @@
       "previous_identities": 379,
       "new": 3,
       "removed": 3,
-      "up": 83,
-      "down": 57,
-      "flat": 236,
+      "up": 80,
+      "down": 59,
+      "flat": 237,
       "no_history": 0,
       "coverage_up": 0,
       "coverage_down": 0,
@@ -288,5 +353,5 @@
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"
   },
-  "taxonomy_version": "portfolio-v1"
+  "taxonomy_version": "portfolio-v2"
 }

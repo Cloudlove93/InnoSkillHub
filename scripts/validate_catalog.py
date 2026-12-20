@@ -2,9 +2,10 @@
 """Fail-closed validation for the public InnoSkillHub catalog.
 
 Validates:
-* the 9-domain / granular research taxonomy (no ``general`` domain),
+* the 12-domain / granular research taxonomy (no ``general`` domain),
 * published ``high_quality_candidate`` entries and their source/license files,
-* metadata-only observed pool and 4-platform global leaderboard,
+* metadata-only observed pool, native per-platform boards and GitHub board,
+* 4-platform global leaderboard with authority/star fields kept separate,
 * ranking weights (global board has no education/teacher bias),
 * required generated pages/templates and security hygiene (no tokens, no
   internal absolute paths, no symlinks).
@@ -22,7 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
 DOMAIN_ORDER = (
     "education", "research", "office", "software", "data_ai",
-    "creative", "business", "security", "agent_tools",
+    "creative", "business", "finance_legal", "security", "agent_tools",
+    "engineering", "lifestyle",
 )
 EDUCATION_SUBCATEGORIES = {
     "courseware", "lesson_design", "assessment", "grading", "tutoring",
@@ -33,6 +35,9 @@ RESEARCH_SUBCATEGORIES = {
     "citation_management", "peer_review", "research_data", "research_projects", "other",
 }
 PLATFORMS = {"clawhub", "skillhub", "modelscope", "skills_sh"}
+PLATFORM_BOARDS = {"clawhub", "skillhub", "modelscope", "skills_sh", "github"}
+AUTHORITIES = {"official_org", "verified_publisher", "curated_registry", "known_maintainer", "community"}
+STAR_BANDS = {"1000+", "100-999", "20-99", "<20", "unknown"}
 CLASSES = {"inno-spark-only", "commercial-apply", "open-source"}
 LICENSE_STATUSES = {"verified_file", "frontmatter_declared"}
 CANDIDATE_STATUS = "high_quality_candidate"
@@ -114,6 +119,10 @@ def check_taxonomy(taxonomy: dict, errors: list[str]) -> None:
         subs = meta.get("subcategories") or []
         if not subs or any(not isinstance(s, dict) or not s.get("id") or not s.get("label") for s in subs):
             errors.append(f"taxonomy: {domain} has malformed subcategories")
+    groups = taxonomy.get("groups") or []
+    grouped = [d for g in groups for d in (g.get("domains") or [])]
+    if set(grouped) != set(DOMAIN_ORDER) or len(grouped) != len(DOMAIN_ORDER):
+        errors.append("taxonomy: groups must cover every domain exactly once")
 
 
 def check_published(catalog: dict, taxonomy: dict, errors: list[str]) -> tuple[Counter, int]:
@@ -251,6 +260,12 @@ def check_observed(observed: dict, taxonomy: dict, errors: list[str]) -> None:
             errors.append(f"{iid}: cross_platform_count mismatch")
         if item.get("match_basis") not in MATCH_BASES:
             errors.append(f"{iid}: unexpected match_basis {item.get('match_basis')!r}")
+        if item.get("authority") not in AUTHORITIES:
+            errors.append(f"{iid}: invalid authority {item.get('authority')!r}")
+        if item.get("star_band") not in STAR_BANDS:
+            errors.append(f"{iid}: invalid star_band {item.get('star_band')!r}")
+        if item.get("repo_stars") is not None and item.get("repo_stars_scope") != "repository":
+            errors.append(f"{iid}: repo_stars must be repository-scoped")
     counts = observed.get("counts") or {}
     if counts.get("platform_top_rows") != 400 or top_entry_count != 400:
         # Allow future 4x500 runs, but require raw row count consistency.
@@ -303,12 +318,22 @@ def check_global_board(board: dict, observed: dict, config: dict, errors: list[s
             errors.append(f"global {item.get('id')}: missing signal components")
         if "education_fit" in comps or "education_fit" in (item.get("weights_used") or {}):
             errors.append(f"global {item.get('id')}: education_fit must not affect the global leaderboard")
+        if "repo_stars" in comps or "repo_stars" in (item.get("weights_used") or {}):
+            errors.append(f"global {item.get('id')}: repo_stars must not affect the global leaderboard")
+        if item.get("authority") not in AUTHORITIES:
+            errors.append(f"global {item.get('id')}: invalid authority {item.get('authority')!r}")
+        if item.get("star_band") not in STAR_BANDS:
+            errors.append(f"global {item.get('id')}: invalid star_band {item.get('star_band')!r}")
+        if item.get("repo_stars") is not None and item.get("repo_stars_scope") != "repository":
+            errors.append(f"global {item.get('id')}: repo_stars must be repository-scoped")
     gw = (config.get("global_leaderboard") or {}).get("weights") or {}
     if "education_fit" in gw or "teacher_fit" in gw:
         errors.append("ranking config: global leaderboard weights must not include education_fit/teacher_fit")
     check_weights(gw, "ranking-config global_leaderboard", errors)
     pw = (config.get("published_candidate_board") or {}).get("weights") or {}
     check_weights(pw, "ranking-config published_candidate_board", errors)
+    ghw = (config.get("github_leaderboard") or {}).get("weights") or {}
+    check_weights(ghw, "ranking-config github_leaderboard", errors)
     if config.get("is_quality_score") is not False:
         errors.append("ranking config: is_quality_score must be false")
 
@@ -326,7 +351,65 @@ def check_domain_boards(boards: dict, observed: dict, errors: list[str]) -> None
             errors.append(f"domain-leaderboards {key}: count {got} != observed {want}")
 
 
-def check_metrics(metrics: dict, published: dict, observed: dict, global_board: dict, errors: list[str]) -> None:
+def check_platform_boards(boards: dict, observed: dict, github: dict, errors: list[str]) -> None:
+    platforms = boards.get("platforms") or {}
+    if set(platforms) != PLATFORM_BOARDS:
+        errors.append(f"platform-leaderboards mismatch: {sorted(platforms)}")
+        return
+    for platform in PLATFORMS:
+        board = platforms.get(platform) or {}
+        items = board.get("items") or []
+        if board.get("count") != len(items):
+            errors.append(f"platform-leaderboards {platform}: count mismatch")
+        top_rows = int((observed.get("counts") or {}).get("platform_top_rows") or 0)
+        if top_rows and top_rows == 400 and len(items) != 100:
+            errors.append(f"platform-leaderboards {platform}: items {len(items)} != 100 for 4x100 pilot")
+        ranks = [x.get("platform_rank") for x in items]
+        if ranks != sorted(ranks):
+            errors.append(f"platform-leaderboards {platform}: not sorted by native rank")
+        if len(set(ranks)) != len(ranks):
+            errors.append(f"platform-leaderboards {platform}: duplicate native ranks")
+    gb = platforms.get("github") or {}
+    if gb.get("count") not in (None, len(github.get("items") or [])):
+        errors.append("platform-leaderboards github: count does not match github leaderboard")
+
+
+def check_github_board(board: dict, errors: list[str]) -> None:
+    items = board.get("items") or []
+    if not items:
+        errors.append("github leaderboard has no items")
+        return
+    ranks = [x.get("github_rank") for x in items]
+    if ranks != list(range(1, len(items) + 1)):
+        errors.append("github leaderboard ranks are not sequential")
+    scores = [float(x.get("github_signal_score") or 0.0) for x in items]
+    if any(scores[i] < scores[i + 1] - 1e-9 for i in range(len(scores) - 1)):
+        errors.append("github leaderboard is not sorted by signal score")
+    for item in items:
+        repo = item.get("repo")
+        if not repo or "/" not in repo:
+            errors.append(f"github {repo!r}: invalid repository")
+        if item.get("star_scope") != "repository":
+            errors.append(f"github {repo}: star_scope must be repository")
+        if item.get("archived") is not False:
+            errors.append(f"github {repo}: archived must be false")
+        if not re.fullmatch(r"[0-9a-f]{40}", str(item.get("head") or "")):
+            errors.append(f"github {repo}: missing immutable commit head")
+        if item.get("license_status") != "verified_repo_license" or not item.get("license_spdx"):
+            errors.append(f"github {repo}: license must be verified")
+        if item.get("license_scope") not in (None, "repository", "per_skill"):
+            errors.append(f"github {repo}: invalid license_scope {item.get('license_scope')!r}")
+        if item.get("authority") not in AUTHORITIES:
+            errors.append(f"github {repo}: invalid authority {item.get('authority')!r}")
+        if not item.get("sample_skills"):
+            errors.append(f"github {repo}: no sampled SKILL.md")
+    for item in items:
+        for skill in item.get("sample_skills") or []:
+            if skill.get("domain") not in DOMAIN_ORDER:
+                errors.append(f"github skill {skill.get('name')!r}: unclassified domain")
+
+
+def check_metrics(metrics: dict, published: dict, observed: dict, global_board: dict, errors: list[str], github: dict | None = None) -> None:
     for key in ("external_model_tokens", "candidate_code_executions", "llm_rubric_calls", "judge_calls", "bench_runs"):
         if metrics.get(key) != 0:
             errors.append(f"metrics: {key} must be 0, got {metrics.get(key)!r}")
@@ -343,6 +426,12 @@ def check_metrics(metrics: dict, published: dict, observed: dict, global_board: 
     glob = metrics.get("global_leaderboard") or {}
     if glob.get("identities") != len(global_board.get("items") or []):
         errors.append("metrics: global leaderboard identities mismatch")
+    if obs.get("domain_count") != len(DOMAIN_ORDER):
+        errors.append(f"metrics: observed domain_count {obs.get('domain_count')} != {len(DOMAIN_ORDER)}")
+    if github is not None:
+        gh_metrics = metrics.get("github") or {}
+        if gh_metrics.get("repositories") != len(github.get("items") or []):
+            errors.append("metrics: github repositories mismatch")
 
 
 def check_history(history: dict, published: dict, observed: dict, global_board: dict, errors: list[str]) -> None:
@@ -384,12 +473,14 @@ def check_required_files(taxonomy: dict, errors: list[str]) -> None:
         "docs/assets/stat-observed.svg", "docs/assets/stat-published.svg",
         "docs/assets/stat-domains.svg", "docs/assets/top-global.svg", "docs/assets/history-summary.svg",
         "docs/assets/domain-distribution.svg", "docs/assets/education-categories.svg",
-        "docs/assets/favicon.svg",
+        "docs/assets/github-top.svg", "docs/assets/stat-github.svg", "docs/assets/favicon.svg",
         "catalog/index.json", "catalog/observed.json", "catalog/global-leaderboard.json",
         "catalog/history.json", "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
+        "catalog/platform-leaderboards.json", "catalog/github-leaderboard.json",
         "catalog/ranking-config.json", "catalog/compatibility.json", "catalog/metrics.json",
         "catalog/leaderboard.json",
-        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/design-research.md",
+        "docs/data/index.json", "docs/data/platforms.json", "docs/data/github.json",
+        "docs/ranking.md", "docs/discovery.md", "docs/taxonomy.md", "docs/design-research.md",
         "docs/history-trends.md", "docs/compatibility.md",
         "docs/license-policy.md", "docs/usage.md",
         "docs/templates/inno-spark-only.md", "docs/templates/commercial-apply.md",
@@ -489,9 +580,11 @@ def main() -> int:
     global_board = load_json(CATALOG / "global-leaderboard.json", errors, "catalog/global-leaderboard.json")
     history = load_json(CATALOG / "history.json", errors, "catalog/history.json")
     domain_boards = load_json(CATALOG / "domain-leaderboards.json", errors, "catalog/domain-leaderboards.json")
+    platform_boards = load_json(CATALOG / "platform-leaderboards.json", errors, "catalog/platform-leaderboards.json")
+    github_board = load_json(CATALOG / "github-leaderboard.json", errors, "catalog/github-leaderboard.json")
     config = load_json(CATALOG / "ranking-config.json", errors, "catalog/ranking-config.json")
     metrics = load_json(CATALOG / "metrics.json", errors, "catalog/metrics.json")
-    if errors or not all([taxonomy, published, observed, global_board, history, domain_boards, config, metrics]):
+    if errors or not all([taxonomy, published, observed, global_board, history, domain_boards, platform_boards, github_board, config, metrics]):
         print("VALIDATION FAILED", file=sys.stderr)
         for error in errors[:100]:
             print("-", error, file=sys.stderr)
@@ -503,7 +596,9 @@ def main() -> int:
     check_global_board(global_board, observed, config, errors)
     check_history(history, published, observed, global_board, errors)
     check_domain_boards(domain_boards, observed, errors)
-    check_metrics(metrics, published, observed, global_board, errors)
+    check_platform_boards(platform_boards, observed, github_board, errors)
+    check_github_board(github_board, errors)
+    check_metrics(metrics, published, observed, global_board, errors, github_board)
     check_required_files(taxonomy, errors)
     check_security_and_links(errors)
 
@@ -525,7 +620,7 @@ def main() -> int:
         f"cross-platform {glob_counts.get('cross_platform_counts')}, "
         f"classes {dict(class_counts)}"
     )
-    print(f"OK: education 10 subcategories, research {len(RESEARCH_SUBCATEGORIES)} subcategories, no general domain")
+    print(f"OK: {len(DOMAIN_ORDER)} domains, education 10 subcategories, research {len(RESEARCH_SUBCATEGORIES)} subcategories, no general domain, GitHub {len((github_board.get('items') or []))} repos")
     return 0
 
 

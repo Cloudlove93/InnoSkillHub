@@ -52,6 +52,6 @@
   "security_status": "pass",
   "static_quality_status": "pass",
   "collected_at": "2026-12-20T05:48:57.066225+00:00",
-  "run_id": "edu-20261220-v02-token-pilot-full",
+  "run_id": "edu-20261220-v02-portfolio-v2",
   "source_link": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-lesson-prep"
 }

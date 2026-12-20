@@ -42,6 +42,6 @@
   "security_status": "pass",
   "static_quality_status": "pass",
   "collected_at": "2026-12-20T05:48:57.066225+00:00",
-  "run_id": "edu-20261220-v02-token-pilot-full",
+  "run_id": "edu-20261220-v02-portfolio-v2",
   "source_link": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/extract-slide-text"
 }

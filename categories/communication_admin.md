@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**2** 条
-- 教育观察池：**9** 条（未门禁，只有元数据）
+- 教育观察池：**11** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -16,8 +16,10 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
+| [headteacher](https://clawhub.ai/yzdame/skills/headteacher) | ClawHub 搜索#3 | 1/4 | ClawHub:yzdame/headteacher |
 | [学校后勤管理员助手](https://skillhub.cn/skills/ai-hive-role-school-facilities-admin) | SkillHub 搜索#1 | 1/4 | SkillHub:infimind/ai-hive-role-school-facilities-admin |
 | [家校沟通话术台](https://clawhub.ai/sxq0607/skills/edu-parent-talk) | ClawHub 搜索#1 | 1/4 | ClawHub:sxq0607/edu-parent-talk |
+| [排课](https://skillhub.cn/skills/paike-lesson) | SkillHub 搜索#1 | 1/4 | SkillHub:user_f29e80df/paike-lesson |
 | [排课 · 自动排课与课表生成（冲突体检）](https://skillhub.cn/skills/paike-biaosheng) | SkillHub 搜索#3 | 1/4 | SkillHub:user_1361808d/paike-biaosheng |
 | [排课核查](https://skillhub.cn/skills/course-scheduling-plan) | SkillHub 搜索#2 | 1/4 | SkillHub:user_c774f8e9/course-scheduling-plan |
 | [排课表生成·老师教室不冲突](https://skillhub.cn/skills/qianyi-schedule-builder) | SkillHub 搜索#4 | 1/4 | SkillHub:org-9snedl65/qianyi-schedule-builder |

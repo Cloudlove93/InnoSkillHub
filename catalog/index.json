@@ -3,10 +3,10 @@
   "site": "InnoSkillHub",
   "repo_url": "https://github.com/Cloudlove93/InnoSkillHub",
   "pages_url": "https://cloudlove93.github.io/InnoSkillHub/",
-  "generated_at": "2026-12-20T12:32:51.054857+00:00",
-  "run_id": "edu-20261220-v02-token-pilot-full",
+  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "run_id": "edu-20261220-v02-portfolio-v2",
   "note": "本文件只包含已过门槛的 high_quality_candidate；不是质量分/Bench；第三方源码按各自许可。观察池见 catalog/observed.json。",
-  "taxonomy_version": "portfolio-v1",
+  "taxonomy_version": "portfolio-v2",
   "candidate_status": "high_quality_candidate",
   "domain_counts": {
     "education": 29,
@@ -16,8 +16,11 @@
     "data_ai": 0,
     "creative": 0,
     "business": 0,
+    "finance_legal": 0,
     "security": 0,
-    "agent_tools": 0
+    "agent_tools": 0,
+    "engineering": 0,
+    "lifestyle": 0
   },
   "categories": {
     "courseware": {
@@ -141,7 +144,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 0.9,
         "source_authority": 1.0,
@@ -252,7 +255,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 1.0,
@@ -366,7 +369,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 0.9,
         "source_authority": 1.0,
@@ -482,7 +485,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 0.9,
         "source_authority": 1.0,
@@ -597,7 +600,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 0.9,
         "source_authority": 1.0,
@@ -706,7 +709,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -817,7 +820,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -926,7 +929,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1039,7 +1042,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1151,7 +1154,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1264,7 +1267,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1374,7 +1377,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1486,7 +1489,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1595,7 +1598,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1704,7 +1707,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1815,7 +1818,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -1930,7 +1933,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2044,7 +2047,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 0.9,
         "source_authority": 0.75,
@@ -2171,7 +2174,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.75,
@@ -2287,7 +2290,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2399,7 +2402,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2512,7 +2515,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2621,7 +2624,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2730,7 +2733,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2839,7 +2842,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -2954,7 +2957,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -3063,7 +3066,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -3174,7 +3177,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,
@@ -3299,7 +3302,7 @@
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
-      "taxonomy_version": "portfolio-v1",
+      "taxonomy_version": "portfolio-v2",
       "published_signal_components": {
         "gate_strength": 1.0,
         "source_authority": 0.5,

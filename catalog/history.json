@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T12:32:51.054857+00:00",
-  "current_snapshot_id": "edu-20261220-v02-token-pilot-full",
+  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "current_snapshot_id": "edu-20261220-v02-portfolio-v2",
   "current_as_of": "2026-12-20T05:29:45.425600+00:00",
   "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
   "previous_day": "2026-12-19",
@@ -42,8 +42,8 @@
       "content_sha256": "41a3eba9605c5bec3e95f52c3242bc12d4d9a36bf2f86d45c1bbc1631c091750"
     },
     {
-      "id": "edu-20261220-v02-token-pilot-full",
-      "run_id": "edu-20261220-v02-token-pilot-full",
+      "id": "edu-20261220-v02-portfolio-v2",
+      "run_id": "edu-20261220-v02-portfolio-v2",
       "day": "2026-12-20",
       "as_of": "2026-12-20T05:29:45.425600+00:00",
       "platform_rows": 400,
@@ -63,9 +63,9 @@
     "previous_identities": 379,
     "new": 3,
     "removed": 3,
-    "up": 83,
-    "down": 57,
-    "flat": 236,
+    "up": 80,
+    "down": 59,
+    "flat": 237,
     "no_history": 0,
     "coverage_up": 0,
     "coverage_down": 0,
@@ -74,82 +74,106 @@
   },
   "domain_counts": {
     "agent_tools": {
-      "total": 71,
+      "total": 69,
       "new": 0,
-      "up": 21,
-      "down": 10,
-      "flat": 40,
+      "up": 22,
+      "down": 9,
+      "flat": 38,
       "no_history": 0
     },
     "security": {
-      "total": 7,
+      "total": 4,
       "new": 0,
       "up": 0,
-      "down": 2,
-      "flat": 5,
+      "down": 1,
+      "flat": 3,
       "no_history": 0
     },
     "creative": {
-      "total": 68,
+      "total": 70,
       "new": 2,
-      "up": 12,
-      "down": 11,
-      "flat": 43,
+      "up": 14,
+      "down": 10,
+      "flat": 44,
       "no_history": 0
     },
     "software": {
       "total": 48,
       "new": 0,
-      "up": 14,
+      "up": 11,
       "down": 4,
-      "flat": 30,
+      "flat": 33,
       "no_history": 0
     },
     "office": {
       "total": 86,
       "new": 0,
       "up": 17,
-      "down": 10,
-      "flat": 59,
+      "down": 13,
+      "flat": 56,
+      "no_history": 0
+    },
+    "finance_legal": {
+      "total": 23,
+      "new": 0,
+      "up": 3,
+      "down": 1,
+      "flat": 19,
       "no_history": 0
     },
     "business": {
-      "total": 52,
+      "total": 32,
       "new": 1,
-      "up": 5,
-      "down": 10,
-      "flat": 36,
+      "up": 2,
+      "down": 9,
+      "flat": 20,
+      "no_history": 0
+    },
+    "lifestyle": {
+      "total": 13,
+      "new": 0,
+      "up": 1,
+      "down": 4,
+      "flat": 8,
       "no_history": 0
     },
     "research": {
       "total": 11,
       "new": 0,
-      "up": 4,
-      "down": 4,
-      "flat": 3,
-      "no_history": 0
-    },
-    "data_ai": {
-      "total": 12,
-      "new": 0,
       "up": 3,
-      "down": 3,
-      "flat": 6,
+      "down": 4,
+      "flat": 4,
       "no_history": 0
     },
     "unsorted": {
-      "total": 23,
+      "total": 11,
       "new": 0,
-      "up": 7,
+      "up": 2,
+      "down": 1,
+      "flat": 8,
+      "no_history": 0
+    },
+    "data_ai": {
+      "total": 9,
+      "new": 0,
+      "up": 3,
       "down": 2,
-      "flat": 14,
+      "flat": 4,
       "no_history": 0
     },
     "education": {
+      "total": 2,
+      "new": 0,
+      "up": 1,
+      "down": 1,
+      "flat": 0,
+      "no_history": 0
+    },
+    "engineering": {
       "total": 1,
       "new": 0,
-      "up": 0,
-      "down": 1,
+      "up": 1,
+      "down": 0,
       "flat": 0,
       "no_history": 0
     }
@@ -159,7 +183,7 @@
       "display_name": "azure-messaging",
       "domain": "software",
       "domain_label": "研发 / 软件",
-      "previous_rank": 277,
+      "previous_rank": 282,
       "previous_score": 0.4185,
       "previous_coverage": 1,
       "last_seen_day": "2026-12-19"
@@ -168,7 +192,7 @@
       "display_name": "ai-video-generation",
       "domain": "creative",
       "domain_label": "创意与媒体",
-      "previous_rank": 320,
+      "previous_rank": 322,
       "previous_score": 0.3657,
       "previous_coverage": 1,
       "last_seen_day": "2026-12-19"
@@ -177,7 +201,7 @@
       "display_name": "image-to-video",
       "domain": "creative",
       "domain_label": "创意与媒体",
-      "previous_rank": 323,
+      "previous_rank": 325,
       "previous_score": 0.3627,
       "previous_coverage": 1,
       "last_seen_day": "2026-12-19"

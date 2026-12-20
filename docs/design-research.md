@@ -1,72 +1,73 @@
 # 排行榜前端调研与 InnoSkillHub 设计落地
 
-日期：2026-12-20。本文只记录公开页面的版式观察，不复制第三方源码、图片或数据。调研目的是回答“排行榜类页面怎样看起来像一个真正的产品，而不是一堆卡片”。
+日期：2026-12-20。本文记录对公开排行榜页面的只读观察，以及 InnoSkillHub 页面和信息架构的落地方式；不复制第三方源码、图片或数据。
 
-## 1. 调研对象（公开页面，轻量只读）
+## 1. 调研对象
 
-| 来源 | 地址 | 获取结果 | 看到的关键形式 |
+| 来源 | 地址 | 本轮结果 | 关键设计 |
 |---|---|---|---|
-| Skills.sh | <https://skills.sh/> | HTTP 200 | 榜单是**表格/列表**：`# / Skill / 8W Activity / Installs`；顶部有 `All Time / Trending (24h) / Hot` 三个时间/热度标签；搜索框带 `/` 快捷键提示；数字和表头使用等宽字体；安装量右对齐；行内用小 sparkline 表达趋势 |
-| OpenRouter Rankings | <https://openrouter.ai/rankings> | HTTP 200 | 多榜单分区（Top Models、by task、Market Share、Benchmarks）；表格列 `Rank / Model / Author / tokens processed / Change`；有涨跌色、Absolute/Percentage 切换、Show more、搜索/过滤 |
-| Artificial Analysis | <https://artificialanalysis.ai/leaderboards/models> | HTTP 200 | 宽比较表；列很多但有清晰列组（Intelligence / Price / Speed / Latency / Features / Model）；顶部有 Weights / Size / Price / Reasoning / Status 多条件过滤；支持 Expand columns 与表头排序 |
-| GitHub Trending | <https://github.com/trending> | HTTP 200 | 极简列表行：粗体仓库名、描述、语言色点、右侧 star；不依赖卡片，扫读速度快 |
-| SWE-bench Leaderboards | <https://www.swebench.com/> | HTTP 200 | 顶部按 benchmark（Verified / Multimodal / Multilingual / Lite / Full）分段；Compare results；每行是 agent/model 结果和右对齐指标 |
-| ClawHub | <https://clawhub.ai/> | HTTP 200 | 顶部 Featured / Trending / Official / New 内容标签；搜索、分类下拉；技能浏览以列表/网格混合呈现 |
-| LMArena Leaderboard | <https://lmarena.ai/leaderboard> | 20s 超时 | 本轮未取得页面，不绕过、不伪造观察；后续可单独复核 |
+| Skills.sh | <https://skills.sh/> | HTTP 200 | 高密度排行列表；顶部 `All Time / Trending (24h) / Hot` 口径切换；`/` 搜索；主题和 agent 标签；行内小 sparkline；数字用等宽字体 |
+| OpenRouter Rankings | <https://openrouter.ai/rankings> | HTTP 200 | 多榜单分区（Top Models、by task、Market Share、Benchmarks）；`Rank / Model / Author / tokens processed / Change` 表格；时间窗口与涨跌列 |
+| SWE-bench Leaderboards | <https://www.swebench.com/> | HTTP 200 | 按 benchmark 变体分段；Compare results；指标右对齐；详情 viewer 与主榜分离 |
+| GitHub Trending | <https://github.com/trending> | HTTP 200 | 极简仓库列表：粗体仓库名、描述、语言色点、右侧 star；日期/语言筛选 |
+| ClawHub | <https://clawhub.ai/> | HTTP 200 | 顶部 Trending / Official / New 入口；官方创作者区；搜索、分类和排序 |
+| Hugging Face Spaces | <https://huggingface.co/spaces> | HTTP 200 | 卡片发现流 + 排序/筛选；适合探索，不适合作为高密度数值主榜 |
+| Artificial Analysis | <https://artificialanalysis.ai/leaderboards/models> | 本轮连接超时 | 之前观察到宽比较表与多列展开；未把超时结果当新证据 |
+| LMArena | <https://lmarena.ai/leaderboard> | 本轮连接超时 | 未取得页面，不绕过、不伪造观察 |
 
-## 2. 看到的共同规律
+## 2. 共同规律
 
-1. **排行榜主角是“排序列表”，不是营销卡片**。Skills.sh、OpenRouter、SWE-bench 都是高密度行，用户能一眼比较名次和指标。卡片适合“发现/浏览”，不适合主排行榜。
-2. **顶部先切换口径，再做搜索和筛选**。Skills.sh 的 `All Time / Trending / Hot`、SWE-bench 的 benchmark 标签、OpenRouter 的榜单分区，都先明确“现在看的是哪张榜”。
-3. **数字右对齐、等宽、弱化标签**。名次、install/token、百分比、分数用 `tabular-nums` / mono；单位与说明用更小的灰字，不把每个数字包成大号徽章。
-4. **表头是可读的列名，不是装饰**。OpenRouter/AA 用明确列名 + 可排序/可展开列；Skills.sh 用大写小号表头；这比卡片里堆 pill 更容易横向比较。
-5. **筛选是侧边栏，或一行紧凑筛选器**。Artificial Analysis 把 Weights/Size/Price/Reasoning/Status 放在顶部；OpenRouter 用按钮组/下拉；我们的领域有 9 个，适合左侧轻量领域列表 + 折叠的筛选控件。
-6. **真实趋势才画趋势，没有历史就不画假 sparkline**。Skills.sh 的 sparkline 有 8 周真实 install 数据；我们当前只有单次快照，所以只画真实的 score bar、平台覆盖条和名次，不编造历史曲线。
-7. **细节按需展开**。列表保持干净，点击行或“详情”再展开完整来源、平台指标、门禁与许可；不要把所有字段都塞进每张卡片。
-8. **视觉克制**：浅底、细边框、轻 hover、少量强调色、圆角小、间距稳定。Skills.sh 使用 Geist Sans/Mono 风格的字体对比，AA/OpenRouter 使用密集表格与弱分隔线，视觉层级靠字重和灰度而不是彩虹渐变。
+1. **主榜是高密度排序列表**：用户先比较名次和指标，卡片用于浏览和发现，不作为默认主榜。
+2. **先切口径，再筛选**：时间窗口、平台、领域、榜单类型放在最前，避免在一张表里混不同口径。
+3. **指标分列而不是堆徽章**：名次、热度、变化、权威各自成列；数字右对齐、等宽；单位和说明弱化。
+4. **筛选轻量、可组合**：侧边栏或一行紧凑筛选器；搜索有 `/` 快捷键；移动端收起或横向滚动。
+5. **真实趋势才画线**：没有历史就显示 `—`，不插值造 sparkline。
+6. **详情按需展开**：主表保持干净，行点击打开抽屉显示平台明细、信号构成、来源、许可和门禁。
+7. **视觉克制**：浅底、细边框、轻 hover、单主色；Top 3 只用低位强调色，不做夸张领奖台。
 
-## 3. InnoSkillHub 具体落地
+## 3. InnoSkillHub 落地
 
-> 本节设计已落地到 `docs/search/index.html`（2026-12-20 更新）：桌面默认排行榜表格，移动端默认卡片；点击行打开右侧详情抽屉。
+> 已落地到 `docs/search/index.html`（2026-12-20），搜索页采用排行榜产品结构，不依赖外部 CDN/字体/图标库。
 
-### 主视图
+### 顶栏和总览
 
-- 默认就是**全平台总榜表格**：`# | Skill | 领域 | 平台覆盖 | 最佳名次 | 信号 | 详情`。
-- `Skill` 列：粗体名称 + 一行来源/描述；`#` 与数字列用等宽、tabular-nums。
-- `平台覆盖` 列：4 格平台覆盖条 + `3/4`；格子的颜色对应 ClawHub / SkillHub / ModelScope / Skills.sh；hover/点击详情可看每个平台的名次与下载/安装量。
-- `信号` 列：数字 + 真实 `global_signal_score` 条形；没有历史曲线就不画假趋势。
-- 已发布候选切到专门列：`# | Skill | 教育主类 | 许可 | 门禁 | 候选信号`，不把观察池和已通过四门禁的候选混在一起。
+- 顶部五个主标签：`全平台总榜 / 分平台榜 / 领域分榜 / 全部观察池 / 已发布候选`，每个标签带数量。
+- 统计条显示：全平台总榜身份、观察池、GitHub 验证仓库、已发布候选、领域数。
+- 右上角显示最近更新时间与历史快照摘要；不再重复展示技术免责声明。
 
-### 导航和筛选
+### 十二个领域，但分组展示
 
-- 顶部主标签：`全平台总榜 / 观察池 / 已发布候选`，每个标签直接显示数量。
-- 左侧轻量领域列表：9 个领域 + 待分类，带观察数和细 bar；点击即筛选。
-- 紧凑筛选：子类、平台共现、平台、许可；搜索框支持 `/` 快捷键；有“表格 / 卡片”视图切换（移动端默认卡片）。
-- 移动端：表格列压缩，或切到卡片；不横向撑爆屏幕。
+- 领域数从 9 增至 12：新增 `finance_legal`（金融与法务）、`engineering`（工程与制造）、`lifestyle`（生活与健康）。
+- 左侧导航按 4 个场景组排列：学习与科研、工作与研发、内容与商业、专业与生活；组标题是轻量小字，不是额外分类层级。
+- 点击“领域分榜”进入 **领域总览网格**：12 张领域卡，每张显示观察数、总榜数、前 3 名和“进入分榜”；避免一上来堆 12 张长表。
+- 单领域分榜仍使用高密度表格，并保留权威、仓库 star、跨平台覆盖、趋势列。
+
+### 分平台榜与 GitHub 热榜
+
+- `分平台榜` 标签下用一排平台胶囊切换：ClawHub / SkillHub / ModelScope / Skills.sh / GitHub，各自保留自己的 Top-100 名次。
+- GitHub 视图使用仓库级表格：仓库、主领域、仓库 star、权威、技能数、更新、GitHub 信号；点击打开 GitHub 仓库抽屉，显示固定 commit、许可证、领域分布和抽样的 `SKILL.md`。
+- 仓库 star 始终标注为仓库级信号，不当作单 Skill 安装量。
+
+### 权威与高星焦点
+
+- 左侧筛选提供：来源权威（官方组织 / 认证精选 / 机构维护者 / 社区）、仓库 star（1k+ / 100+ / 20+ / 有数据 / 未知）。
+- 列表上方增加“焦点”快捷筛选：`全部 / 官方·认证 / 高星仓库 / 新上榜·上升`。
+- 表格与卡片都显示权威标签和 star 标签；排序菜单支持按权威、star、更新、信号排序。
 
 ### 详情抽屉
 
-- 点击任意排行榜行打开右侧抽屉（移动端为底部面板）：
-  - 名称、状态、领域/子类、描述；
-  - 各平台的原始名次、owner、下载/安装；
-  - 信号分量条（coverage / rank / popularity / freshness / authority）；
-  - 来源、仓库、许可提示、匹配依据；
-  - 已发布候选额外显示四门禁、许可依据、本地 README/source/licenses 链接。
-- 这样列表保持干净，信息又不丢失。
+- 行点击打开右侧抽屉（移动端底部面板）：
+  - 领域/子类、权威、仓库 star、描述；
+  - 历史趋势和真实 sparkline；
+  - 平台增加（各平台名次、热度、更新时间）；
+  - 信号分量条（覆盖、名次、热度、更新、权威）；
+  - 来源、匹配依据、许可线索和上游链接；
+  - 已发布候选额外显示四门禁、许可证据和 README/provenance/licenses 链接。
+- 列表数据与详情数据拆分：首屏只加载紧凑列表，分平台榜、GitHub 榜和详情按需加载。
 
-### 视觉
+## 4. 不采用的部分
 
-- 浅灰白底、白色表面、发丝线边框、单主色 teal + 少量平台/领域点色；不使用大面积渐变和彩虹卡片。
-- Top 3 仅用克制的金/银/铜排名数字与淡底色，不做夸张 Podium。
-- 所有数值和来源都直接来自 `catalog/observed.json`、`catalog/global-leaderboard.json`、`catalog/index.json`，不把“观察池”伪装成候选，不显示伪造的 `verified`/`recommended` 或质量分。
-
-### 不采用的部分
-
-- 不复制 Skills.sh 的 sparkline：我们没有 8 周历史安装数据；用真实分数条和平台覆盖条代替。
-- 不采用“卡片瀑布流当主榜”：卡片保留为可切换视图，主入口仍是榜单表格。
-- 不引入外部 CDN/字体/图标库：页面保持无外部依赖，字体使用系统 sans/mono 回退；SVG 图标由本地 CSS/内联字符/本地生成资源提供。
-
-## 4. 后续可加（需数据支持）
-
-- 跨周期快照后，再加“名次变化 / 7 日新增 / 新上榜”字段，届时才画真实趋势。
-- 若需要“对比模式”，可参考 SWE-bench Compare / AA 多列比较，但必须先有足够稳定字段，不凭 UI 先造功能。
+- 不把卡片瀑布流作为默认主榜；卡片只作为可切换视图。
+- 不把仓库 star 混入全平台总榜；独立 GitHub 榜单独计权。
+- 不引入外部 CDN/字体/图标库，避免 GitHub Pages 依赖不稳定。
+- 不为没有历史数据的条目伪造 sparkline。

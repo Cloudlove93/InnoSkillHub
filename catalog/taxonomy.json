@@ -1,6 +1,6 @@
 {
-  "schema_version": 2,
-  "taxonomy_version": "portfolio-v1",
+  "schema_version": 3,
+  "taxonomy_version": "portfolio-v2",
   "domain_order": [
     "education",
     "research",
@@ -9,8 +9,49 @@
     "data_ai",
     "creative",
     "business",
+    "finance_legal",
     "security",
-    "agent_tools"
+    "agent_tools",
+    "engineering",
+    "lifestyle"
+  ],
+  "groups": [
+    {
+      "id": "learning_research",
+      "label": "学习与科研",
+      "domains": [
+        "education",
+        "research"
+      ]
+    },
+    {
+      "id": "work_engineering",
+      "label": "工作与研发",
+      "domains": [
+        "office",
+        "software",
+        "data_ai",
+        "agent_tools"
+      ]
+    },
+    {
+      "id": "content_business",
+      "label": "内容与商业",
+      "domains": [
+        "creative",
+        "business",
+        "finance_legal"
+      ]
+    },
+    {
+      "id": "professional_life",
+      "label": "专业与生活",
+      "domains": [
+        "security",
+        "engineering",
+        "lifestyle"
+      ]
+    }
   ],
   "domains": {
     "education": {
@@ -58,17 +99,26 @@
           "label": "教学工具与平台集成"
         }
       ],
-      "observed_count": 58,
-      "global_leaderboard_count": 1,
+      "discovery_keywords": [
+        "teacher skills",
+        "lesson-plan skill",
+        "courseware skill",
+        "pptx skill",
+        "worksheet skill",
+        "grading skill",
+        "tutoring skill"
+      ],
+      "observed_count": 61,
+      "global_leaderboard_count": 2,
       "subcategory_observed_counts": {
         "courseware": 3,
         "lesson_design": 10,
         "assessment": 7,
         "grading": 8,
-        "tutoring": 12,
+        "tutoring": 13,
         "document": 3,
         "data_visual": 0,
-        "communication_admin": 9,
+        "communication_admin": 11,
         "research_teaching": 1,
         "tools_integration": 5
       }
@@ -113,6 +163,13 @@
           "id": "other",
           "label": "其他科研"
         }
+      ],
+      "discovery_keywords": [
+        "research skills",
+        "literature review skill",
+        "scientific writing skill",
+        "citation management skill",
+        "academic research skill"
       ],
       "observed_count": 20,
       "global_leaderboard_count": 11,
@@ -165,16 +222,23 @@
           "label": "其他办公"
         }
       ],
+      "discovery_keywords": [
+        "office skills",
+        "excel skill",
+        "pdf skill",
+        "powerpoint skill",
+        "document processing skill"
+      ],
       "observed_count": 103,
       "global_leaderboard_count": 86,
       "subcategory_observed_counts": {
-        "documents": 25,
+        "documents": 26,
         "spreadsheets": 9,
         "presentations": 20,
         "pdf_ocr": 6,
         "email_calendar_meetings": 17,
         "project_admin": 18,
-        "office_automation": 8,
+        "office_automation": 7,
         "other": 0
       }
     },
@@ -207,6 +271,13 @@
           "label": "其他软件"
         }
       ],
+      "discovery_keywords": [
+        "coding skills",
+        "devops skill",
+        "code review skill",
+        "testing skill",
+        "software engineering skill"
+      ],
       "observed_count": 48,
       "global_leaderboard_count": 48,
       "subcategory_observed_counts": {
@@ -214,8 +285,8 @@
         "debugging_testing": 3,
         "code_review": 1,
         "devops_cloud": 27,
-        "architecture_design": 6,
-        "other": 2
+        "architecture_design": 7,
+        "other": 1
       }
     },
     "data_ai": {
@@ -251,11 +322,18 @@
           "label": "其他数据与 AI"
         }
       ],
-      "observed_count": 17,
-      "global_leaderboard_count": 12,
+      "discovery_keywords": [
+        "data analysis skill",
+        "data visualization skill",
+        "machine learning skill",
+        "llm agent skill",
+        "benchmark evaluation skill"
+      ],
+      "observed_count": 14,
+      "global_leaderboard_count": 9,
       "subcategory_observed_counts": {
-        "data_analysis": 5,
-        "data_visualization": 8,
+        "data_analysis": 3,
+        "data_visualization": 7,
         "machine_learning": 0,
         "llm_agents": 2,
         "evaluation": 2,
@@ -292,20 +370,27 @@
           "label": "其他创意"
         }
       ],
-      "observed_count": 68,
-      "global_leaderboard_count": 68,
+      "discovery_keywords": [
+        "video generation skill",
+        "design skill",
+        "image generation skill",
+        "copywriting skill",
+        "media processing skill"
+      ],
+      "observed_count": 70,
+      "global_leaderboard_count": 70,
       "subcategory_observed_counts": {
         "image_generation": 8,
-        "video_audio": 34,
+        "video_audio": 35,
         "design_visual": 13,
         "writing_copy": 10,
-        "media_processing": 0,
+        "media_processing": 1,
         "other": 3
       }
     },
     "business": {
       "label": "商业与运营",
-      "description": "营销增长、销售 CRM、客服、财务法务、招投标和运营人事。",
+      "description": "营销增长、销售 CRM、客服、招投标采购和运营人事。",
       "subcategories": [
         {
           "id": "marketing_growth",
@@ -313,15 +398,15 @@
         },
         {
           "id": "sales_crm",
-          "label": "销售 / CRM / 招投标"
+          "label": "销售 / CRM"
+        },
+        {
+          "id": "bidding_procurement",
+          "label": "招投标 / 采购 / 商机"
         },
         {
           "id": "customer_support",
           "label": "客服与支持"
-        },
-        {
-          "id": "finance_legal",
-          "label": "财务 / 法务 / 合同"
         },
         {
           "id": "operations_hr",
@@ -332,15 +417,64 @@
           "label": "其他商业"
         }
       ],
-      "observed_count": 55,
-      "global_leaderboard_count": 52,
+      "discovery_keywords": [
+        "marketing skill",
+        "sales skill",
+        "customer support skill",
+        "tender bidding skill",
+        "operations skill"
+      ],
+      "observed_count": 35,
+      "global_leaderboard_count": 32,
       "subcategory_observed_counts": {
         "marketing_growth": 13,
-        "sales_crm": 12,
+        "sales_crm": 5,
+        "bidding_procurement": 5,
         "customer_support": 7,
-        "finance_legal": 19,
-        "operations_hr": 3,
+        "operations_hr": 4,
         "other": 1
+      }
+    },
+    "finance_legal": {
+      "label": "金融与法务",
+      "description": "证券量化、财务会计、合同法律、电子印章与存证等专业场景。",
+      "subcategories": [
+        {
+          "id": "markets_finance",
+          "label": "股票 / 量化 / 金融数据"
+        },
+        {
+          "id": "accounting_invoicing",
+          "label": "财务 / 会计 / 发票"
+        },
+        {
+          "id": "legal_contracts",
+          "label": "法律 / 合同 / 诉讼"
+        },
+        {
+          "id": "ip_seals_evidence",
+          "label": "知识产权 / 印章 / 存证"
+        },
+        {
+          "id": "other",
+          "label": "其他金融与法务"
+        }
+      ],
+      "discovery_keywords": [
+        "finance skill",
+        "legal contract skill",
+        "stock analysis skill",
+        "accounting skill",
+        "compliance evidence skill"
+      ],
+      "observed_count": 23,
+      "global_leaderboard_count": 23,
+      "subcategory_observed_counts": {
+        "markets_finance": 9,
+        "accounting_invoicing": 2,
+        "legal_contracts": 10,
+        "ip_seals_evidence": 2,
+        "other": 0
       }
     },
     "security": {
@@ -368,19 +502,25 @@
           "label": "其他安全"
         }
       ],
-      "observed_count": 7,
-      "global_leaderboard_count": 7,
+      "discovery_keywords": [
+        "security audit skill",
+        "cybersecurity skill",
+        "vulnerability scan skill",
+        "privacy compliance skill"
+      ],
+      "observed_count": 4,
+      "global_leaderboard_count": 4,
       "subcategory_observed_counts": {
         "appsec_audit": 1,
         "vulnerability_scan": 2,
         "monitoring_incident": 0,
-        "compliance_privacy": 4,
+        "compliance_privacy": 1,
         "other": 0
       }
     },
     "agent_tools": {
-      "label": "智能体与通用工具",
-      "description": "Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯和个人助手。",
+      "label": "智能体与工具",
+      "description": "Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个人工具。",
       "subcategories": [
         {
           "id": "skill_meta",
@@ -400,17 +540,119 @@
         },
         {
           "id": "other",
-          "label": "其他智能体与个人助手"
+          "label": "其他智能体工具"
         }
       ],
-      "observed_count": 72,
-      "global_leaderboard_count": 71,
+      "discovery_keywords": [
+        "agent skills",
+        "claude skills",
+        "codex skills",
+        "openclaw skills",
+        "browser automation skill",
+        "skill discovery"
+      ],
+      "observed_count": 70,
+      "global_leaderboard_count": 69,
       "subcategory_observed_counts": {
-        "skill_meta": 21,
+        "skill_meta": 24,
         "browser_search": 29,
-        "automation_integration": 11,
-        "communication": 6,
-        "other": 5
+        "automation_integration": 12,
+        "communication": 4,
+        "other": 1
+      }
+    },
+    "engineering": {
+      "label": "工程与制造",
+      "description": "过程安全、可靠性与维护、产品核验、制造与工业自动化。",
+      "subcategories": [
+        {
+          "id": "process_safety",
+          "label": "过程安全 / HAZOP"
+        },
+        {
+          "id": "reliability_maintenance",
+          "label": "可靠性与维护 / RCM"
+        },
+        {
+          "id": "product_quality",
+          "label": "产品与质量核验"
+        },
+        {
+          "id": "industrial_automation",
+          "label": "制造与工业自动化"
+        },
+        {
+          "id": "other",
+          "label": "其他工程"
+        }
+      ],
+      "discovery_keywords": [
+        "engineering skill",
+        "hazop skill",
+        "reliability maintenance skill",
+        "manufacturing skill",
+        "industrial automation skill"
+      ],
+      "observed_count": 3,
+      "global_leaderboard_count": 1,
+      "subcategory_observed_counts": {
+        "process_safety": 1,
+        "reliability_maintenance": 1,
+        "product_quality": 1,
+        "industrial_automation": 0,
+        "other": 0
+      }
+    },
+    "lifestyle": {
+      "label": "生活与健康",
+      "description": "育儿家庭、健康睡眠、消费防骗、家居天气、出行与文化日常。",
+      "subcategories": [
+        {
+          "id": "parenting_family",
+          "label": "育儿 / 家庭"
+        },
+        {
+          "id": "health_wellness",
+          "label": "健康 / 睡眠 / 饮食"
+        },
+        {
+          "id": "consumer_safety",
+          "label": "消费防骗 / 权益"
+        },
+        {
+          "id": "home_living",
+          "label": "家居 / 智能家居 / 天气"
+        },
+        {
+          "id": "travel_local",
+          "label": "出行 / 地图 / 旅行"
+        },
+        {
+          "id": "leisure_culture",
+          "label": "文化 / 娱乐"
+        },
+        {
+          "id": "other",
+          "label": "其他生活服务"
+        }
+      ],
+      "discovery_keywords": [
+        "parenting skill",
+        "health skill",
+        "home assistant skill",
+        "consumer safety skill",
+        "lifestyle skill"
+      ],
+      "observed_count": 13,
+      "global_leaderboard_count": 13,
+      "subcategory_observed_counts": {
+        "parenting_family": 4,
+        "health_wellness": 1,
+        "consumer_safety": 3,
+        "home_living": 3,
+        "travel_local": 1,
+        "leisure_culture": 1,
+        "other": 0
       }
     }
   },
