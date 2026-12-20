@@ -17,6 +17,7 @@ catalog/metrics.json             # 平台/任务/门禁统计
 domains/<domain>.md              # 9 个领域页
 categories/<education_subcat>.md # 教育 10 个主类页（兼容旧入口）
 docs/search/index.html           # GitHub Pages 搜索/总榜/筛选页
+docs/assets/                     # build_display.py 自动生成的 SVG 横幅/统计卡/图表
 docs/templates/                  # 三类内容模板
 skills/inno-spark-only/          # 第一类：不公开源码，注册 InnoSpark 使用
 skills/commercial-apply/         # 第二类：场景 + 源码，商用需申请

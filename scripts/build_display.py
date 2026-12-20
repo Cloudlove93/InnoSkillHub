@@ -28,6 +28,43 @@ CATALOG = ROOT / "catalog"
 DOMAIN_DIR = ROOT / "domains"
 CATEGORY_DIR = ROOT / "categories"
 SKILLS = ROOT / "skills"
+ASSETS_DIR = ROOT / "docs" / "assets"
+
+DOMAIN_COLORS = {
+    "education": "#2dd4bf",
+    "research": "#a78bfa",
+    "office": "#60a5fa",
+    "software": "#94a3b8",
+    "data_ai": "#22d3ee",
+    "creative": "#f472b6",
+    "business": "#fbbf24",
+    "security": "#fb7185",
+    "agent_tools": "#818cf8",
+    "unsorted": "#64748b",
+}
+SVG_DOMAIN_FG = {
+    "education": "#5eead4",
+    "research": "#c4b5fd",
+    "office": "#93c5fd",
+    "software": "#cbd5e1",
+    "data_ai": "#67e8f9",
+    "creative": "#f9a8d4",
+    "business": "#fde68a",
+    "security": "#fda4af",
+    "agent_tools": "#a5b4fc",
+    "unsorted": "#94a3b8",
+}
+RESEARCH_SUBCATEGORY_HINTS = {
+    "literature_review": "检索、综述、证据综合",
+    "paper_reading": "单篇/多篇论文拆解",
+    "experiment_design": "假设、方案、方法协议",
+    "scientific_writing": "论文写作、基金、科研绘图",
+    "citation_management": "引用核查、BibTeX、Zotero",
+    "peer_review": "审稿、回复审稿人",
+    "research_data": "科研数据、复现、生信流水线",
+    "research_projects": "科研项目、伦理、专利成果",
+    "other": "其他科研工作流",
+}
 
 PLATFORM_LABELS = {
     "clawhub": "ClawHub",
@@ -262,6 +299,220 @@ def sorted_published(items: list[dict]) -> list[dict]:
     ))
 
 
+
+def _esc(value) -> str:
+    return html.escape(str(value or ""), quote=True)
+
+
+def _short(value, limit: int = 28) -> str:
+    text = clean(value, limit + 20)
+    return text if len(text) <= limit else text[:limit - 1] + "…"
+
+
+def _svg_text(x, y, text, *, size=14, fill="#e2e8f0", weight=400, anchor="start", opacity=1.0):
+    family = "ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+    return (
+        f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" '
+        f'font-weight="{weight}" fill="{fill}" text-anchor="{anchor}" opacity="{opacity}">'
+        f'{_esc(text)}</text>'
+    )
+
+
+def _write_svg(name: str, body: str, width: int, height: int, label: str) -> None:
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    svg = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
+        f'width="{width}" height="{height}" role="img" aria-label="{_esc(label)}">\n'
+        f'{body}\n</svg>\n'
+    )
+    (ASSETS_DIR / name).write_text(svg, encoding="utf-8")
+
+
+def write_visual_assets(published: dict, observed: dict, global_board: dict, taxonomy: dict) -> None:
+    """Generate README/Pages SVG cards and charts from the catalog data."""
+    obs_counts = observed.get("counts") or {}
+    pub_items = published.get("items") or []
+    global_items = global_board.get("items") or []
+    domains = taxonomy.get("domains") or {}
+    domain_order = taxonomy.get("domain_order") or list(domains)
+
+    # 1) Hero banner
+    hero = [
+        '<defs>',
+        '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">',
+        '<stop offset="0" stop-color="#071a2b"/><stop offset=".58" stop-color="#0b3442"/><stop offset="1" stop-color="#10535c"/>',
+        '</linearGradient>',
+        '<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39c6b5"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>',
+        '</defs>',
+        '<rect width="1200" height="260" rx="24" fill="url(#bg)"/>',
+        '<circle cx="1100" cy="15" r="210" fill="#38bdf8" opacity="0.08"/>',
+        '<circle cx="1010" cy="240" r="140" fill="#34d399" opacity="0.07"/>',
+        '<path d="M760 0 L1200 0 L1200 260 L950 260 Z" fill="#ffffff" opacity="0.035"/>',
+        '<path d="M770 48 C890 16, 1015 28, 1160 90" fill="none" stroke="#7dd3fc" stroke-width="1.5" opacity="0.28"/>',
+        '<path d="M790 210 C910 178, 1040 195, 1170 250" fill="none" stroke="#5eead4" stroke-width="1.5" opacity="0.24"/>',
+        '<circle cx="770" cy="48" r="4" fill="#7dd3fc" opacity="0.8"/>',
+        '<circle cx="1160" cy="90" r="4" fill="#7dd3fc" opacity="0.8"/>',
+        '<circle cx="790" cy="210" r="4" fill="#5eead4" opacity="0.8"/>',
+        _svg_text(48, 52, "INNOSKILLHUB / SKILL DISCOVERY", size=13, fill="#7dd3c7", weight=700),
+        _svg_text(48, 112, "全领域 Skill 总榜与开源目录", size=40, fill="#ffffff", weight=700),
+        _svg_text(48, 150, "4 平台 Top-100 · 9 个领域 · 教育 10 主类 · 科研细分 · 来源与许可可追溯", size=16, fill="#dbeafe", opacity=0.88),
+        _svg_text(48, 190, "不是质量评分 / Bench · 已发布状态只到 high_quality_candidate", size=13, fill="#b9d5df", opacity=0.86),
+        '<rect x="48" y="208" width="154" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
+        _svg_text(125, 227, "4 平台 × Top-100", size=12, fill="#d7eef1", anchor="middle"),
+        '<rect x="212" y="208" width="118" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
+        _svg_text(271, 227, "9 个领域", size=12, fill="#d7eef1", anchor="middle"),
+        '<rect x="340" y="208" width="152" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
+        _svg_text(416, 227, "教育 10 主类", size=12, fill="#d7eef1", anchor="middle"),
+    ]
+    hero_stats = [
+        ("全平台总榜", f"{obs_counts.get('global_leaderboard_identities', 0)} 个身份", "#5eead4"),
+        ("观察池", f"{obs_counts.get('identities', 0)} 个身份", "#93c5fd"),
+        ("已发布源码", f"{len(pub_items)} 个候选", "#fde68a"),
+    ]
+    for idx, (label, value, accent) in enumerate(hero_stats):
+        y = 38 + idx * 64
+        hero.extend([
+            f'<rect x="900" y="{y}" width="250" height="52" rx="14" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>',
+            f'<circle cx="920" cy="{y + 26}" r="5" fill="{accent}"/>',
+            _svg_text(934, y + 23, label, size=12, fill="#b9d5df"),
+            _svg_text(1132, y + 32, value, size=17, fill="#ffffff", weight=700, anchor="end"),
+        ])
+    _write_svg("hero-banner.svg", "\n".join(hero), 1200, 260, "InnoSkillHub 全领域 Skill 总榜与开源目录")
+
+    # 2) Stat cards
+    cards = [
+        ("stat-global.svg", str(obs_counts.get("global_leaderboard_identities", 0)), "全平台总榜身份",
+         f"4 平台 × Top-100 = {obs_counts.get('platform_top_rows', 0)} 行", "#2dd4bf"),
+        ("stat-observed.svg", str(obs_counts.get("identities", 0)), "观察池身份",
+         f"Top-100 + 定向 {obs_counts.get('targeted_rows', 0)}；仅元数据", "#60a5fa"),
+        ("stat-published.svg", str(len(pub_items)), "已发布源码候选",
+         "high_quality_candidate；四门禁通过", "#fbbf24"),
+        ("stat-domains.svg", str(len(domain_order)), "领域",
+         f"教育 {len((domains.get('education') or {}).get('subcategories') or [])} 主类 · 科研 {len((domains.get('research') or {}).get('subcategories') or [])} 子类", "#a78bfa"),
+    ]
+    for filename, value, label, sub, accent in cards:
+        body = [
+            '<rect width="260" height="112" rx="16" fill="#0f1d2e" stroke="#22344a"/>',
+            f'<rect x="0" y="0" width="6" height="112" rx="3" fill="{accent}"/>',
+            _svg_text(22, 52, value, size=38, fill="#ffffff", weight=700),
+            _svg_text(22, 77, label, size=13, fill="#a9bacd", weight=600),
+            _svg_text(22, 98, sub, size=10, fill="#71849a"),
+        ]
+        _write_svg(filename, "\n".join(body), 260, 112, label)
+
+    # 3) Top-10 global leaderboard chart
+    top = [
+        '<rect width="1200" height="600" rx="22" fill="#0d1a2b"/>',
+        '<circle cx="1110" cy="20" r="190" fill="#38bdf8" opacity="0.06"/>',
+        _svg_text(34, 45, "全平台总榜 Top 10", size=26, fill="#ffffff", weight=700),
+        _svg_text(34, 70, "跨平台出现 30% · 平台名次 25% · 平台内热度 20% · 更新 15% · 权威 10%", size=12, fill="#93a4b8"),
+        _svg_text(1166, 45, "不是质量分 / Bench", size=12, fill="#fca5a5", anchor="end"),
+    ]
+    for i, item in enumerate(global_items[:10]):
+        y = 98 + i * 48
+        rank = int(item.get("global_rank") or (i + 1))
+        if rank == 1:
+            badge, badge_fill = "#101827", "#f6c453"
+        elif rank == 2:
+            badge, badge_fill = "#101827", "#cbd5e1"
+        elif rank == 3:
+            badge, badge_fill = "#101827", "#d59a72"
+        else:
+            badge, badge_fill = "#dbeafe", "#1a2d43"
+        score = float(item.get("global_signal_score") or 0.0)
+        bar_w = max(10.0, min(360.0, score * 360.0))
+        dom = str(item.get("domain") or "unsorted")
+        cov = int(item.get("global_cross_platform_count") or 0)
+        top.extend([
+            f'<circle cx="32" cy="{y + 18}" r="13" fill="{badge_fill}"/>',
+            _svg_text(32, y + 23, str(rank), size=12, fill=badge, weight=700, anchor="middle"),
+            _svg_text(56, y + 23, _short(item.get("display_name") or "skill", 30), size=14, fill="#f1f5f9", weight=600),
+            _svg_text(402, y + 23, _short(item.get("domain_label") or "待分类", 13), size=11, fill=SVG_DOMAIN_FG.get(dom, "#94a3b8")),
+            f'<rect x="575" y="{y + 11}" width="360" height="10" rx="5" fill="#17283c"/>',
+            f'<rect x="575" y="{y + 11}" width="{bar_w:.1f}" height="10" rx="5" fill="{DOMAIN_COLORS.get(dom, "#2dd4bf")}" opacity="0.92"/>',
+            _svg_text(946, y + 22, f"{score:.3f}", size=12, fill="#dbeafe", anchor="end"),
+            _svg_text(1030, y + 22, "覆盖", size=10, fill="#71849a"),
+        ])
+        for dot in range(4):
+            fill = "#34d399" if dot < cov else "#263a52"
+            top.append(f'<circle cx="{1071 + dot * 14}" cy="{y + 17}" r="4" fill="{fill}"/>')
+        top.append(_svg_text(1140, y + 22, f"{cov}/4", size=11, fill="#cbd5e1", anchor="end"))
+        if i < 9:
+            top.append(f'<line x1="20" y1="{y + 36}" x2="1180" y2="{y + 36}" stroke="#1c2e44" stroke-width="1"/>')
+    _write_svg("top-global.svg", "\n".join(top), 1200, 600, "全平台总榜前 10 名")
+
+    # 4) Domain distribution chart
+    obs_domains = (obs_counts.get("domain_counts") or {})
+    glob_domains = (obs_counts.get("global_domain_counts") or {})
+    max_obs = max([int(obs_domains.get(d, 0)) for d in domain_order] + [1])
+    domain_svg = [
+        '<rect width="1200" height="600" rx="22" fill="#0d1a2b"/>',
+        _svg_text(34, 45, "9 个领域：观察池 vs 全平台总榜", size=26, fill="#ffffff", weight=700),
+        _svg_text(34, 70, "观察池包含 Top-100 与教育定向；总榜只看 4 平台 Top-100", size=12, fill="#93a4b8"),
+        '<circle cx="842" cy="40" r="5" fill="#2dd4bf"/>',
+        _svg_text(854, 45, "观察池身份", size=12, fill="#cbd5e1"),
+        '<circle cx="956" cy="40" r="5" fill="#fbbf24"/>',
+        _svg_text(968, 45, "全平台总榜", size=12, fill="#cbd5e1"),
+    ]
+    for i, domain in enumerate(domain_order):
+        y = 98 + i * 52
+        obs = int(obs_domains.get(domain, 0))
+        glob = int(glob_domains.get(domain, 0))
+        obs_w = max(0.0, obs / max_obs * 680.0)
+        glob_w = max(0.0, glob / max_obs * 680.0)
+        label = (domains.get(domain) or {}).get("label") or domain
+        domain_svg.extend([
+            f'<rect x="30" y="{y + 12}" width="10" height="22" rx="5" fill="{DOMAIN_COLORS.get(domain, "#2dd4bf")}"/>',
+            _svg_text(50, y + 28, label, size=14, fill="#e2e8f0", weight=600),
+            f'<rect x="218" y="{y + 9}" width="680" height="11" rx="5.5" fill="#17283c"/>',
+            f'<rect x="218" y="{y + 9}" width="{obs_w:.1f}" height="11" rx="5.5" fill="#2dd4bf"/>',
+            f'<rect x="218" y="{y + 25}" width="680" height="11" rx="5.5" fill="#17283c"/>',
+            f'<rect x="218" y="{y + 25}" width="{glob_w:.1f}" height="11" rx="5.5" fill="#fbbf24"/>',
+            _svg_text(918, y + 19, f"观察 {obs}", size=12, fill="#99f6e4"),
+            _svg_text(918, y + 36, f"总榜 {glob}", size=12, fill="#fde68a"),
+        ])
+    domain_svg.append(_svg_text(34, 590, f"unsorted {obs_counts.get('unsorted', 0)} 个（{float(obs_counts.get('unsorted_rate') or 0):.2%}）不硬塞 · 不设 general 领域", size=11, fill="#7f91a6"))
+    _write_svg("domain-distribution.svg", "\n".join(domain_svg), 1200, 600, "9 个领域的观察池与全平台总榜分布")
+
+    # 5) Education subcategory chart
+    edu = (domains.get("education") or {}).get("subcategories") or []
+    # Recompute from items to avoid relying on a derived field.
+    sub_pub = Counter(str(i.get("subcategory") or "") for i in pub_items)
+    sub_obs = Counter(str(i.get("subcategory") or "") for i in (observed.get("items") or []) if i.get("domain") == "education")
+    max_pub = max([sub_pub.get(s.get("id"), 0) for s in edu] + [1])
+    edu_svg = [
+        '<rect width="1200" height="600" rx="22" fill="#0d1a2b"/>',
+        _svg_text(34, 45, "教育 10 主类 · 已发布候选分布", size=26, fill="#ffffff", weight=700),
+        _svg_text(34, 70, "按主导交付物分类；科研教学归 research_teaching；通用科研另设 research 领域", size=12, fill="#93a4b8"),
+        _svg_text(1166, 45, f"共 {len(pub_items)} 条 high_quality_candidate", size=12, fill="#fde68a", anchor="end"),
+    ]
+    for i, sub in enumerate(edu):
+        sid = str(sub.get("id") or "")
+        label = str(sub.get("label") or sid)
+        y = 98 + i * 45
+        count = int(sub_pub.get(sid, 0))
+        observed_count = int(sub_obs.get(sid, 0))
+        bar_w = max(0.0, count / max_pub * 690.0) if count else 0.0
+        edu_svg.extend([
+            _svg_text(34, y + 21, _short(label, 17), size=13, fill="#e2e8f0"),
+            f'<rect x="266" y="{y + 9}" width="690" height="12" rx="6" fill="#17283c"/>',
+            f'<rect x="266" y="{y + 9}" width="{bar_w:.1f}" height="12" rx="6" fill="#2dd4bf"/>',
+            _svg_text(972, y + 21, f"{count} 条", size=12, fill="#99f6e4", weight=600),
+            _svg_text(1042, y + 21, f"观察 {observed_count}", size=11, fill="#94a3b8"),
+        ])
+    edu_svg.append(_svg_text(34, 586, "未设 general 子类；跨领域只打 also_general 标签", size=11, fill="#7f91a6"))
+    _write_svg("education-categories.svg", "\n".join(edu_svg), 1200, 600, "教育 10 主类的已发布候选分布")
+
+    # 6) Favicon
+    favicon = [
+        '<rect width="64" height="64" rx="15" fill="#0b2537"/>',
+        '<rect x="14" y="15" width="36" height="8" rx="4" fill="#2dd4bf"/>',
+        '<rect x="14" y="28" width="25" height="8" rx="4" fill="#93c5fd"/>',
+        '<rect x="14" y="41" width="32" height="8" rx="4" fill="#fbbf24"/>',
+    ]
+    _write_svg("favicon.svg", "\n".join(favicon), 64, 64, "InnoSkillHub")
+
+
 def render_readme(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict) -> str:
     pub_items = sorted_published(published.get("items") or [])
     obs_items = observed.get("items") or []
@@ -273,102 +524,181 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
     pages = published.get("pages_url") or "https://cloudlove93.github.io/InnoSkillHub/"
     generated = published.get("generated_at") or observed.get("generated_at") or ""
     run_id = published.get("run_id") or observed.get("run_id") or metrics.get("run_id") or ""
+    cross = obs_counts.get("global_cross_platform_counts") or {}
+    frontmatter_items = [i for i in pub_items if i.get("license_status") == "frontmatter_declared"]
+    frontmatter_note = "、".join(f"`{md(i.get('slug') or i.get('display_name'))}`" for i in frontmatter_items) or "无"
 
     lines = [
-        "# InnoSkillHub · 全领域 Skill 总榜与开源目录",
+        '<div align="center">',
+        '  <img src="docs/assets/hero-banner.svg" alt="InnoSkillHub 全领域 Skill 总榜与开源目录" width="100%">',
+        '</div>',
+        '',
+        '<p align="center">',
+        f'  <a href="{pages.rstrip("/")}/search/"><b>在线搜索与总榜</b></a> · '
+        '<a href="docs/ranking.md">权重口径</a> · '
+        '<a href="docs/discovery.md">发现池说明</a> · '
+        '<a href="docs/license-policy.md">许可政策</a> · '
+        '<a href="catalog/global-leaderboard.json">总榜 JSON</a>',
+        '</p>',
+        '',
+        f"> [!NOTE]",
+        f"> 数据批次 `{run_id}` · 最近更新 `{generated}`。这是抓取/筛选/展示目录，**不是质量评分/Bench**；已发布状态只到 `high_quality_candidate`，本阶段 0 次 LLM rubric/judge、0 次候选代码执行。",
+        '',
+        '<p align="center">',
+        f'  <img src="docs/assets/stat-global.svg" width="210" alt="{obs_counts.get("global_leaderboard_identities", 0)} 个全平台总榜身份">',
+        f'  <img src="docs/assets/stat-observed.svg" width="210" alt="{obs_counts.get("identities", 0)} 个观察池身份">',
+        f'  <img src="docs/assets/stat-published.svg" width="210" alt="{len(pub_items)} 个已发布源码候选">',
+        f'  <img src="docs/assets/stat-domains.svg" width="210" alt="9 个领域，教育 10 主类，科研 9 子类">',
+        '</p>',
+        '',
+        "## 三句话看懂",
+        '',
+        "- **全平台总榜**：看 4 个平台 Top-100 里“谁同时上榜、名次如何、平台内热度如何”。跨平台出现是强信号，但**不同作者同名不合并**。",
+        f"- **观察池**：看平台上都抓到了什么，包含 {obs_counts.get('targeted_rows', 0)} 条教育定向；只有元数据与来源链接，未跑源码门禁、不复制源码。",
+        "- **已发布候选**：过了规范/许可/安全/静态四门禁、且许可允许再分发的 `high_quality_candidate`，才公开源码并保留来源、版本和许可证。",
+        '',
+        "## 三层数据，不要混在一起",
+        '',
+        "| 层级 | 数量 | 里面有什么 | 源码 | 门禁 |",
+        "|---|---:|---|---|---|",
+        f"| **全平台总榜** | **{obs_counts.get('global_leaderboard_identities', 0)}** 个身份 | 4 平台 Top-100（{obs_counts.get('platform_top_rows', 0)} 条原始行）按严格身份聚合；看跨平台、名次、热度、更新和权威 | 不发布 | `not_evaluated` |",
+        f"| **观察池** | **{obs_counts.get('identities', 0)}** 个身份 | Top-100 + 教育定向 {obs_counts.get('targeted_rows', 0)} 条；只保留元数据/来源链接 | 不发布 | `not_evaluated` |",
+        f"| **已发布候选** | **{len(pub_items)}** 条 | 四门禁通过且许可允许再分发；状态固定 `high_quality_candidate` | 仅第三类开源源 | 四门禁通过 |",
+        '',
+        "```mermaid",
+        "flowchart LR",
+        f'    A["4 平台 Top-100<br/>{obs_counts.get("platform_top_rows", 0)} 条原始行"] --> C["严格身份合并<br/>{obs_counts.get("global_leaderboard_identities", 0)} 个身份"]',
+        f'    B["教育定向 {obs_counts.get("targeted_rows", 0)} 条"] --> D["观察池<br/>{obs_counts.get("identities", 0)} 个身份"]',
+        '    C --> E["全平台总榜"]',
+        '    C --> D',
+        '    D --> F["规则分类 / 去重 / 信号"]',
+        '    F --> G{"spec / license / security / static"}',
+        '    G -->|"通过且许可允许"| H["high_quality_candidate<br/>公开源码候选"]',
+        '    G -->|"未通过或许可不清"| I["待核验 / 不发布源码"]',
+        "```",
+        '',
+        "## 全平台总榜 Top 10",
+        '',
+        '<img src="docs/assets/top-global.svg" alt="全平台总榜 Top 10" width="100%">',
+        '',
+        f"跨平台分布：2 平台 **{cross.get('2', 0)}** 个、3 平台 **{cross.get('3', 0)}** 个、4 平台 **{cross.get('4', 0)}** 个。总榜不使用仓库 star，避免 monorepo 整仓 star 误导；也不按教育/教师加分。完整数据见 [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json)，权重见 [`docs/ranking.md`](docs/ranking.md)。",
+        '',
+        "<details>",
+        "<summary>Top 10 链接列表（点击展开）</summary>",
         "",
-        "面向 **9 个领域** 的公开 Skill 发现目录：既有 4 平台 Top-100 的全领域总榜和观察池，也有通过规范/许可/安全/静态门禁的公开源码候选。**不是质量评分/Bench**，本阶段未运行 LLM rubric、judge，未执行候选代码。",
-        "",
-        f"- **最近更新**：`{generated}`",
-        f"- **数据批次**：`{run_id}`",
-        f"- **全平台总榜输入**：4 平台 × Top-100 = **{obs_counts.get('platform_top_rows', 0)}** 条原始行，严格身份聚合后 **{obs_counts.get('global_leaderboard_identities', 0)}** 个 Skill 身份；跨平台出现 2 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('2', 0)}** 个、3 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('3', 0)}** 个、4 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('4', 0)}** 个（不按同名合并）。",
-        f"- **观察池**：**{obs_counts.get('identities', 0)}** 个身份（含教育定向检索 100 条）；只展示元数据/来源链接，`gate_status=not_evaluated`，不发布源码。",
-        f"- **已发布源码候选**：**{len(pub_items)}** 条 `high_quality_candidate`；第三类开源溯源 {classes.get('open-source', 0)} 条，第一类/第二类当前 {classes.get('inno-spark-only', 0)}/{classes.get('commercial-apply', 0)} 条（等待明确授权内容）。",
-        f"- **在线查询**：<{pages.rstrip('/')}/search/>（全平台总榜 / 9 领域 / 教育 10 子类 / 科研细分 / 观察池筛选）。",
-        "",
-        "## 全平台总榜 Top 15（跨平台与榜单信号，不是质量分）",
-        "",
-        "| # | Skill | 领域 / 子类 | 出现平台 | 最佳名次 | 总榜信号 |",
+        "| # | Skill | 领域 / 子类 | 平台覆盖 | 最佳名次 | 信号 |",
         "|---:|---|---|---|---:|---:|",
     ]
-    for item in global_items[:15]:
+    for item in global_items[:10]:
         name = md(item.get("display_name") or "skill")
         url = primary_source_url(item)
         name_cell = f"[{name}]({html.escape(url)})" if url else name
-        dom = item.get("domain")
-        dom_text = f"{md(item.get('domain_label') or '待分类')} / {md(item.get('subcategory_label') or '—')}"
-        cov = f"{item.get('global_cross_platform_count', 0)}/4 · {platform_score_text(item, 3)}"
         best = item.get("best_rank")
         best_text = f"{best}（{PLATFORM_LABELS.get(str(item.get('best_rank_platform')), str(item.get('best_rank_platform')))}）" if best is not None else "—"
-        lines.append(f"| {item.get('global_rank')} | {name_cell} | {dom_text} | {md(cov)} | {md(best_text)} | {item.get('global_signal_score', 0):.3f} |")
+        lines.append(
+            f"| {item.get('global_rank')} | {name_cell} | {md(item.get('domain_label') or '待分类')} / {md(item.get('subcategory_label') or '—')} | "
+            f"{item.get('global_cross_platform_count', 0)}/4 · {md(platform_score_text(item, 2))} | {md(best_text)} | {item.get('global_signal_score', 0):.3f} |"
+        )
     lines.extend([
         "",
-        "完整总榜：[`catalog/global-leaderboard.json`](catalog/global-leaderboard.json)；观察池：[`catalog/observed.json`](catalog/observed.json)；权重与身份匹配规则：[`docs/ranking.md`](docs/ranking.md)。",
+        "</details>",
         "",
         "## 9 个领域（不是只有教育；不设 general 域）",
         "",
-        "| 领域 | 观察池 | 全平台总榜 | 已发布候选 | 子类 | 入口 |",
+        '<img src="docs/assets/domain-distribution.svg" alt="9 个领域的观察池与全平台总榜分布" width="100%">',
+        "",
+        "| 领域 | 观察池 | 全平台总榜 | 已发布 | 子类 | 入口 |",
         "|---|---:|---:|---:|---:|---|",
     ])
     pub_domain_counts = domain_count_map(pub_items)
     for domain in domain_order:
         meta = domains.get(domain) or {}
         subcats = meta.get("subcategories") or []
+        pub_count = pub_domain_counts.get(domain, 0)
         lines.append(
-            f"| {md(meta.get('label') or domain)} | {(obs_counts.get('domain_counts') or {}).get(domain, 0)} | "
-            f"{(obs_counts.get('global_domain_counts') or {}).get(domain, 0)} | {pub_domain_counts.get(domain, 0)} | {len(subcats)} | "
-            f"[`domains/{domain}.md`](domains/{domain}.md) |"
+            f"| **{md(meta.get('label') or domain)}** | {(obs_counts.get('domain_counts') or {}).get(domain, 0)} | "
+            f"{(obs_counts.get('global_domain_counts') or {}).get(domain, 0)} | {pub_count or '—'} | {len(subcats)} | "
+            f"[`{domain}.md`](domains/{domain}.md) |"
         )
     lines.extend([
         "",
-        f"证据不足的观察条目保持 `unsorted`：**{obs_counts.get('unsorted', 0)}** 条（{float(obs_counts.get('unsorted_rate') or 0):.2%}），不硬塞到任何领域。跨领域能力只打 `also_general` 标签，不设 `general` 主类或通用 lane。",
+        f"证据不足的观察条目保持 `unsorted`：**{obs_counts.get('unsorted', 0)}** 个（{float(obs_counts.get('unsorted_rate') or 0):.2%}），不硬塞。跨领域能力只写 `also_general` 标签，不设 `general` 主类或通用 lane。",
         "",
         "## 教育专区：10 个主类",
         "",
-        "教育里的科研教学归 `research_teaching`；通用科研单独归 `research` 领域并细分为文献、阅读、实验、写作、引用、审稿、科研数据和项目等。",
+        '<img src="docs/assets/education-categories.svg" alt="教育 10 主类的已发布候选分布" width="100%">',
         "",
-        "| 主类 | 已发布候选 | 观察池 | Top 候选 |",
+        "教育里的科研教学归 `research_teaching`；通用科研单独归 `research` 领域。通用型 Skill 只打 `also_general` 标签，不单设类别。",
+        "",
+        "| 教育主类 | 已发布候选 | 观察池 | Top 候选 |",
         "|---|---:|---:|---|",
     ])
-    for sub in (domains.get("education", {}).get("subcategories") or []):
-        sub_id = sub["id"]
-        sub_label = sub["label"]
-        pub_sub = [i for i in pub_items if i.get("subcategory") == sub_id]
-        obs_sub = [i for i in obs_items if i.get("domain") == "education" and i.get("subcategory") == sub_id]
+    for sub in (domains.get("education") or {}).get("subcategories") or []:
+        sid, slabel = sub.get("id"), sub.get("label")
+        pub_sub = [i for i in pub_items if i.get("subcategory") == sid]
+        obs_sub = [i for i in obs_items if i.get("domain") == "education" and i.get("subcategory") == sid]
         top_text = "、".join(f"[{md(i.get('display_name') or i.get('slug'))}]({skill_link(i)})" for i in pub_sub[:3]) or "—"
-        lines.append(f"| [{md(sub_label)}](categories/{sub_id}.md) | {len(pub_sub)} | {len(obs_sub)} | {top_text} |")
+        lines.append(f"| [{md(slabel)}](categories/{sid}.md) | {len(pub_sub)} | {len(obs_sub)} | {top_text} |")
     lines.extend([
         "",
-        "分类页：[`categories/`](categories/README.md)。科研细分域：[`domains/research.md`](domains/research.md)。",
+        "分类页：[`categories/`](categories/README.md) · 教育领域页：[`domains/education.md`](domains/education.md)。",
         "",
-        "## 三类内容与版权规则",
+        "## 科研：独立领域，9 个细分",
         "",
-        "| 类别 | 当前数量 | 展示 | 源码 | 标注 | 说明 |",
-        "|---|---:|---|---|---|---|",
+        "科研不再混在教育里，也不挤成一个“research”大桶：",
+        "",
+        "| 子类 | 中文 | 主要放什么 |",
+        "|---|---|---|",
+    ])
+    for sub in (domains.get("research") or {}).get("subcategories") or []:
+        sid = sub.get("id")
+        lines.append(f"| `{sid}` | {md(sub.get('label'))} | {md(RESEARCH_SUBCATEGORY_HINTS.get(sid, '其他科研工作流'))} |")
+    lines.extend([
+        "",
+        "入口：[`domains/research.md`](domains/research.md)。教育科研看 [`categories/research_teaching.md`](categories/research_teaching.md)。",
+        "",
+        "## 三类内容与许可",
+        "",
+        "| 类别 | 当前数量 | 展示 | 源码 | 标注 |",
+        "|---|---:|---|---|---|",
     ])
     for key, meta in CLASS_META.items():
-        lines.append(f"| {meta['label']} | {classes.get(key, 0)} | 使用场景 | {meta['source']} | **{meta['badge']}** | {meta['description']} |")
+        lines.append(f"| **{meta['label']}** | {classes.get(key, 0)} | 使用场景 | {meta['source']} | **{meta['badge']}** |")
     lines.extend([
         "",
-        "> 第一类、第二类目前没有已授权内容，保持 0 条；没有把第三方开源 Skill 改标签塞进去。第三类里的 `course-scheduling-plan` 为 `frontmatter_declared`（只在 SKILL.md frontmatter 写 MIT，无独立 LICENSE 文件），页面已明确标注，未伪造 LICENSE 文件。",
+        f"> [!IMPORTANT]",
+        f"> 第三类当前 {classes.get('open-source', 0)} 条，其中 {classes.get('open-source', 0) - len(frontmatter_items)} 条有独立 LICENSE 文件，{len(frontmatter_items)} 条是 `frontmatter_declared`（{frontmatter_note}：只在上游 `SKILL.md` frontmatter 声明 MIT，没有独立 LICENSE 文件，页面已明确标注，未伪造 LICENSE 文本）。",
+        "> 第一类/第二类目前都是 0 条，等待明确授权内容；没有把第三方开源 Skill 硬塞进去。顶层 MIT `LICENSE` 只覆盖本项目自有脚本/文档，不重授权第三方源码。",
         "",
-        "## 数据文件与自动化",
+        "规则与模板：[`docs/license-policy.md`](docs/license-policy.md)、[`docs/templates/`](docs/templates/)、[`NOTICE.md`](NOTICE.md)。",
         "",
-        "- `catalog/index.json`：已过门禁的 `high_quality_candidate`（29 条，含公开源码与来源）。",
-        "- `catalog/observed.json`：所有平台 Top-100 + 教育定向元数据观察池（无源码，未门禁）。",
-        "- `catalog/global-leaderboard.json`：全平台总榜（4×Top-100，无领域偏置）。",
-        "- `catalog/domain-leaderboards.json`、`catalog/taxonomy.json`、`catalog/ranking-config.json`、`catalog/metrics.json`。",
-        "- `scripts/build_display.py` 重建 README、领域页、教育分类页、榜单和搜索页数据；`scripts/validate_catalog.py` 做发布前校验。",
-        "- 定时任务：`.github/workflows/rebuild.yml` 每日重建；`validate.yml` 每次 push 校验；`pages.yml` 部署搜索页。",
-        "- 说明：[`docs/usage.md`](docs/usage.md)、[`docs/license-policy.md`](docs/license-policy.md)、[`docs/ranking.md`](docs/ranking.md)、[`docs/discovery.md`](docs/discovery.md)。",
+        "## 仓库里有什么",
         "",
-        "## 口径与边界",
+        "| 目录/文件 | 用途 |",
+        "|---|---|",
+        f"| [`catalog/index.json`](catalog/index.json) | {len(pub_items)} 个已过四门禁的 `high_quality_candidate` |",
+        f"| [`catalog/observed.json`](catalog/observed.json) | {obs_counts.get('identities', 0)} 个观察身份（无源码、未门禁） |",
+        "| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，严格身份聚合） |",
+        "| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 9 个领域 + unsorted 的观察榜 |",
+        "| [`catalog/taxonomy.json`](catalog/taxonomy.json) | 9 个领域、教育 10 主类、科研 9 子类 |",
+        "| [`catalog/ranking-config.json`](catalog/ranking-config.json) | 总榜权重 + 已发布教育候选权重 |",
+        "| [`domains/`](domains/README.md) | 9 个领域页 |",
+        "| [`categories/`](categories/README.md) | 教育 10 主类页 |",
+        f"| [`skills/`](skills/README.md) | 第一/二/三类内容；目前只有第三类 {classes.get('open-source', 0)} 条有源码 |",
+        "| [`docs/search/index.html`](docs/search/index.html) | GitHub Pages 在线搜索/总榜/筛选页 |",
+        "| [`scripts/build_display.py`](scripts/build_display.py) | 重建 README、领域页、分类页、榜单、图表和页面数据 |",
+        "| [`scripts/validate_catalog.py`](scripts/validate_catalog.py) | 发布前 fail-closed 校验 |",
         "",
-        "- **ModelScope**：没有官方下载量榜；本目录按公开目录扫描（当前 `89,612/89,626`，99.98%）本地按下载量排序，明确标注“非官方榜”，14 条无分类项未覆盖。",
-        "- **平台指标与仓库 star 分开**：平台下载/安装量 ≠ 单 Skill 热度 ≠ GitHub 仓库 star；跨平台指标不做简单相加。",
-        "- **观察池不等于候选**：400 条 Top-100 和 100 条定向结果不会冒充 `high_quality_candidate`；未运行源码门禁就不发布源码。",
-        "- **不是质量评分**：全平台总榜和候选榜都只是抓取/发现信号；本阶段未做 LLM rubric、Bench、judge 或候选代码执行。",
-        "- 第三方源码按各自 `skills/open-source/.../licenses/` 下的原许可证使用；顶层 LICENSE 仅覆盖本仓库自有脚本/文档，不重授权第三方内容。",
+        "## 自动更新与边界",
+        "",
+        "- 私有爬虫 `InnoAgent-SkillHarvest` 完成 4 平台 Top-100 + 教育定向、回源、四门禁、去重和分类后，导出 `catalog/` 与合规源码。",
+        "- 本仓库 `scripts/build_display.py` 定期重建展示、SVG 图表和搜索数据；`scripts/validate_catalog.py` 在每次 push 时校验。",
+        "- **ModelScope** 没有官方下载量榜：本批按公开目录扫描（`89,612/89,626`，99.98%）本地按下载量排序，明确标注“非官方榜”，14 条无分类项未覆盖。",
+        "- **Skills.sh** 使用公开 `/api/skills/all-time/` 接口获取 Top-100；旧 `/api/v1/skills` 401 不作为本轮数据来源。",
+        "- 仓库 star 与平台安装/下载量分开；跨平台指标不简单相加；同名不同作者不合并。",
+        "- **本阶段未做质量评分/Bench**：0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。",
+        "",
+        "更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/compatibility.md`](docs/compatibility.md)",
         "",
     ])
     return "\n".join(lines)
@@ -949,6 +1279,7 @@ def main() -> int:
     })
 
     # Render human-readable pages.
+    write_visual_assets(published, observed, global_board, taxonomy)
     write_text(ROOT / "README.md", render_readme(published, observed, global_board, taxonomy, config, metrics, compatibility))
     write_text(DOMAIN_DIR / "README.md", "# 9 个领域\n\n" + "\n".join(
         f"- [{(taxonomy.get('domains') or {}).get(d, {}).get('label', d)}]({d}.md) — 子类 {len(((taxonomy.get('domains') or {}).get(d, {}) or {}).get('subcategories') or [])} 个"

@@ -337,6 +337,11 @@ def check_metrics(metrics: dict, published: dict, observed: dict, global_board: 
 def check_required_files(taxonomy: dict, errors: list[str]) -> None:
     required = [
         "README.md", "NOTICE.md", "LICENSE",
+        "docs/assets/hero-banner.svg", "docs/assets/stat-global.svg",
+        "docs/assets/stat-observed.svg", "docs/assets/stat-published.svg",
+        "docs/assets/stat-domains.svg", "docs/assets/top-global.svg",
+        "docs/assets/domain-distribution.svg", "docs/assets/education-categories.svg",
+        "docs/assets/favicon.svg",
         "catalog/index.json", "catalog/observed.json", "catalog/global-leaderboard.json",
         "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
         "catalog/ranking-config.json", "catalog/compatibility.json", "catalog/metrics.json",
@@ -388,6 +393,12 @@ def check_security_and_links(errors: list[str]) -> None:
         if any(stale in text for stale in stale_paths):
             errors.append(f"stale pre-v2 education path in {path.relative_to(ROOT)}")
 
+    # SVG assets are generated locally; never allow scripts or event handlers.
+    for path in (ROOT / "docs" / "assets").glob("*.svg") if (ROOT / "docs" / "assets").exists() else []:
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r"<script\b|javascript:|onload\s*=|onerror\s*=", text, re.I):
+            errors.append(f"unsafe SVG content in {path.relative_to(ROOT)}")
+
     # Check relative Markdown links in generated human pages. External links,
     # anchors and links inside code are ignored.
     md_files = [ROOT / "README.md", ROOT / "NOTICE.md"]
@@ -399,9 +410,10 @@ def check_security_and_links(errors: list[str]) -> None:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         text = re.sub(r"```.*?```", "", text, flags=re.S)
-        for match in MD_LINK_RE.finditer(text):
-            target = match.group(1).strip().strip("<>")
-            if not target or target.startswith(("#", "http://", "https://", "mailto:", "/")):
+        targets = [m.group(1).strip().strip("<>") for m in MD_LINK_RE.finditer(text)]
+        targets += [m.group(1).strip() for m in re.finditer(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']', text, re.I)]
+        for target in targets:
+            if not target or target.startswith(("#", "http://", "https://", "mailto:", "data:", "/")):
                 continue
             target = unquote(target.split("#", 1)[0])
             if not target:
