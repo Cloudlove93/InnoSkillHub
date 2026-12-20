@@ -110,3 +110,5 @@ scripts/validate_catalog.py      # 发布前 fail-closed 校验
 - **观察池 ≠ 候选**：400 条 Top-100 和 100 条定向不会冒充 `high_quality_candidate`。
 - **排序 ≠ 质量分**：本阶段 0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。
 - 当前是 **4×100 + 定向 100** 小跑；确认后再决定是否跑 4×500。
+
+- 排行榜前端调研与本项目设计落地见 [`docs/design-research.md`](design-research.md)。

@@ -163,4 +163,4 @@ flowchart LR
 - 仓库 star 与平台安装/下载量分开；跨平台指标不简单相加；同名不同作者不合并。
 - **本阶段未做质量评分/Bench**：0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。
 
-更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/compatibility.md`](docs/compatibility.md)
+更多说明：[`docs/usage.md`](docs/usage.md) · [`docs/ranking.md`](docs/ranking.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)

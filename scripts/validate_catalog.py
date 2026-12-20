@@ -346,7 +346,7 @@ def check_required_files(taxonomy: dict, errors: list[str]) -> None:
         "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
         "catalog/ranking-config.json", "catalog/compatibility.json", "catalog/metrics.json",
         "catalog/leaderboard.json",
-        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/compatibility.md",
+        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/design-research.md", "docs/compatibility.md",
         "docs/license-policy.md", "docs/usage.md",
         "docs/templates/inno-spark-only.md", "docs/templates/commercial-apply.md",
         "docs/templates/open-source.md",
