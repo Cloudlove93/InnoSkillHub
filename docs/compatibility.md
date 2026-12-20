@@ -1,6 +1,6 @@
 # 兼容 / 待核验（暂不发布源码）
 
-这里列出**主题相关但暂时没有进入公开源码目录**的来源。我们不要求上游改规范，也不绕过许可、规范和岗位门禁；只展示元数据和上游链接，等补全后再入正式目录。
+这里列出主题相关但暂时没有进入公开源码目录的来源。不要求上游改规范，也不绕过硬门禁；只展示元数据和上游链接。
 
 | 名称/仓库 | 状态 | 原因 | 上游 |
 |---|---|---|---|
@@ -15,12 +15,8 @@
 
 - ModelScope：无官方下载量榜；本目录按公开目录扫描（89612/89626，0.999844）本地计算下载排序，未覆盖 14 条无分类项，不是官方榜。
 - GarethManning/education-agent-skills：CC BY-SA 4.0，仅参考，不发布源码。
+- 观察池：476 个身份（400 条 4 平台 Top-100 + 100 条教育定向）只展示元数据/来源，不发布源码，也未跑源码门禁。
+- 跨平台：严格按 repo+path/slug、同发布者+slug、平台原生 ID 聚合；不按同名合并。全平台总榜 2 平台 12 个、3 平台 4 个、4 平台 0 个。
+- frontmatter-only 许可单独标记为 'frontmatter_declared'，不伪装成已复制独立 LICENSE 文件；详见 docs/license-policy.md。
 
-当前说明：
-
-- `jiangding9/courseware-skill`：缺少 YAML frontmatter，保留为 `needs_spec`；不发布源码。
-- `op7418/NanoBanana-PPT-Skills`：缺少 YAML frontmatter，且属于图片/视频 PPT 路线；保留为 `needs_spec`，不冒充可编辑 PPTX。
-- `gooqijun/primary-math-lesson-plans-skill`：中文名 `小学数学备课` 不符合 skill-validator 小写 kebab-case，且 PPTX/DOCX 附件许可范围不清楚；没有为了保留它绕过硬门禁。
-- `GarethManning/education-agent-skills`：CC BY-SA 4.0，仅参考，不发布源码。
-
-> 待核验不是质量结论，也不是“不能用”；只是本仓库在公开源码/版权边界上采取的保守做法。
+> 待核验不是质量结论；只是公开源码/版权边界的保守处理。全平台观察池在 `catalog/observed.json`，不等于这里的待核验清单，也不等于候选。

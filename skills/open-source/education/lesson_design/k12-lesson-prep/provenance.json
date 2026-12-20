@@ -1,0 +1,57 @@
+{
+  "display_name": "k12-lesson-prep",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "anthropics/k12-teacher-skills",
+  "repo_path": "plugin/skills/k12-lesson-prep",
+  "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+  "source_url": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-lesson-prep",
+  "author": "anthropics",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/upstream/plugin/skills/k12-lesson-prep/LICENSE",
+      "source": "upstream",
+      "upstream_path": "plugin/skills/k12-lesson-prep/LICENSE"
+    },
+    {
+      "path": "licenses/upstream/NOTICE",
+      "source": "upstream",
+      "upstream_path": "NOTICE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "24c759ae6fd839f9a0aec368172ff610d0ac1398eabf6cb1e4d68935d9116d99",
+  "source_files": 2,
+  "source_bytes": 13450,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-lesson-prep"
+}

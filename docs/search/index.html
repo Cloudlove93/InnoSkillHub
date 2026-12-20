@@ -3,252 +3,848 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>InnoSkillHub · 教育 Skill 目录</title>
+  <title>InnoSkillHub · 全领域 Skill 总榜与目录</title>
   <style>
-    :root { --bg:#f6f7f9; --card:#fff; --text:#172033; --muted:#5f6b7a; --line:#dfe4ec; --accent:#14524b; --accent-soft:#e8efed; --warn:#9a5b00; --warn-bg:#fff4dd; --blue:#174ea6; --blue-bg:#eaf2ff; --green:#146c43; --green-bg:#e8f5ee; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+    :root {
+      --bg:#f5f7fa; --card:#fff; --text:#172033; --muted:#657083; --line:#dfe4ec;
+      --accent:#0f5c53; --accent-soft:#e6f1ef; --blue:#1454a3; --blue-bg:#eaf2ff;
+      --green:#146c43; --green-bg:#e7f6ee; --warn:#8a5300; --warn-bg:#fff3d9;
+      --red:#9c2f2f; --red-bg:#fdecec; --purple:#583a92; --purple-bg:#f0ebfb;
+      --shadow:0 1px 2px rgba(20,32,54,.05);
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:14px/1.55 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
     a { color:var(--blue); text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .wrap { max-width:1280px; margin:0 auto; padding:28px 18px 60px; }
-    header { display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:flex-start; margin-bottom:20px; }
-    h1 { margin:0 0 6px; font-size:28px; letter-spacing:.02em; }
-    .sub { color:var(--muted); max-width:820px; }
-    .links { display:flex; gap:12px; flex-wrap:wrap; font-size:13px; }
-    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin:18px 0; }
-    .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
-    .stat b { display:block; font-size:24px; color:var(--accent); }
+    button, select, input { font:inherit; }
+    button { cursor:pointer; }
+    .wrap { max-width:1280px; margin:0 auto; padding:24px 16px 64px; }
+    header { display:flex; gap:18px; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; margin-bottom:16px; }
+    h1 { margin:0 0 6px; font-size:27px; line-height:1.25; letter-spacing:.01em; }
+    .sub { color:var(--muted); max-width:860px; }
+    .links { display:flex; flex-wrap:wrap; gap:8px 14px; font-size:13px; padding-top:4px; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; margin:16px 0; }
+    .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:11px 13px; box-shadow:var(--shadow); }
+    .stat b { display:block; font-size:23px; line-height:1.2; color:var(--accent); }
     .stat span { color:var(--muted); font-size:12px; }
-    .controls { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
+    .notice { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:12px; padding:11px 14px; color:#364254; font-size:13px; margin:12px 0; }
+    .notice strong { color:var(--text); }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:13px; box-shadow:var(--shadow); }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+    .tab { border:1px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:7px 12px; font-size:13px; }
+    .tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .chips { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0 10px; }
+    .chip { border:1px solid var(--line); background:#fafbfc; color:#3c4759; border-radius:999px; padding:4px 10px; font-size:12px; }
+    .chip.active { border-color:var(--blue); background:var(--blue-bg); color:var(--blue); font-weight:600; }
+    .chip small { opacity:.72; margin-left:3px; }
+    .controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); gap:9px; margin-top:8px; }
     label { display:flex; flex-direction:column; gap:4px; font-size:12px; color:var(--muted); }
-    input, select { width:100%; padding:9px 10px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--text); font:inherit; }
-    .bar { display:flex; justify-content:space-between; gap:12px; align-items:center; margin:16px 0 10px; color:var(--muted); font-size:13px; }
+    input, select { width:100%; padding:8px 9px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--text); }
+    input:focus, select:focus { outline:2px solid rgba(20,84,163,.18); border-color:#99b4d9; }
+    .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin:16px 2px 9px; color:var(--muted); font-size:13px; }
+    .bar strong { color:var(--text); }
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:12px; }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; display:flex; flex-direction:column; gap:10px; }
-    .card h2 { font-size:18px; margin:0; line-height:1.25; }
-    .row { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
-    .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:var(--accent-soft); color:var(--accent); }
-    .pill.warn { background:var(--warn-bg); color:var(--warn); }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:9px; box-shadow:var(--shadow); min-width:0; }
+    .card-top { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+    .rank { background:#172033; color:#fff; border-radius:8px; font-size:12px; padding:1px 7px; font-weight:700; }
+    .rank.soft { background:#eef1f5; color:#4f5c70; font-weight:600; }
+    .card h2 { font-size:17px; margin:0; line-height:1.28; overflow-wrap:anywhere; }
+    .pill { display:inline-block; padding:1px 7px; border-radius:999px; font-size:11px; line-height:1.55; background:var(--accent-soft); color:var(--accent); white-space:nowrap; }
     .pill.blue { background:var(--blue-bg); color:var(--blue); }
     .pill.green { background:var(--green-bg); color:var(--green); }
-    .scene { color:var(--text); font-size:14px; }
-    .desc { color:var(--muted); font-size:13px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
-    .meta { color:var(--muted); font-size:12px; display:grid; gap:2px; }
-    .foot { margin-top:auto; padding-top:10px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:10px; font-size:12px; }
-    .notice { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; color:var(--muted); font-size:13px; margin:14px 0; }
-    .empty { grid-column:1/-1; text-align:center; color:var(--muted); padding:40px; background:var(--card); border:1px dashed var(--line); border-radius:12px; }
-    @media (max-width:600px) { h1 { font-size:23px; } .grid { grid-template-columns:1fr; } }
+    .pill.warn { background:var(--warn-bg); color:var(--warn); }
+    .pill.red { background:var(--red-bg); color:var(--red); }
+    .pill.purple { background:var(--purple-bg); color:var(--purple); }
+    .pill.gray { background:#eef1f5; color:#536074; }
+    .pill.dark { background:#263247; color:#fff; }
+    .desc { color:var(--muted); font-size:13px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; overflow-wrap:anywhere; }
+    .metrics { display:flex; flex-wrap:wrap; gap:5px; }
+    .metric { display:inline-flex; align-items:center; gap:4px; background:#f7f9fb; border:1px solid #e7ebf1; border-radius:8px; padding:2px 7px; font-size:11px; color:#425067; max-width:100%; }
+    .metric b { color:#18253a; }
+    .metric a { overflow-wrap:anywhere; }
+    .meta { color:var(--muted); font-size:12px; display:grid; gap:2px; overflow-wrap:anywhere; }
+    .meta b { color:#3b4759; font-weight:600; }
+    .gates { display:flex; flex-wrap:wrap; gap:4px; }
+    .gate { font-size:10px; border-radius:6px; padding:1px 5px; border:1px solid var(--line); color:#5a6678; background:#fafbfc; }
+    .gate.pass { background:var(--green-bg); color:var(--green); border-color:#bfe2cf; }
+    .gate.fail { background:var(--red-bg); color:var(--red); border-color:#efc2c2; }
+    .foot { margin-top:auto; padding-top:9px; border-top:1px solid var(--line); display:flex; gap:11px; flex-wrap:wrap; font-size:12px; }
+    .empty { grid-column:1/-1; text-align:center; color:var(--muted); padding:38px 18px; background:var(--card); border:1px dashed var(--line); border-radius:12px; }
+    .empty button { margin-top:10px; border:1px solid var(--line); background:#fff; border-radius:8px; padding:6px 10px; }
+    .more { display:block; margin:16px auto 0; padding:8px 16px; border-radius:9px; border:1px solid var(--line); background:#fff; color:var(--text); }
+    .loading { padding:40px; text-align:center; color:var(--muted); }
+    @media (max-width:640px) {
+      h1 { font-size:22px; }
+      .grid { grid-template-columns:1fr; }
+      .wrap { padding:18px 11px 50px; }
+      .card { padding:12px; }
+    }
   </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div>
-      <h1>InnoSkillHub · 教育 Skill 目录</h1>
-      <div class="sub">InnoSpark 教育 Skill 抓取/整理/展示目录：按 10 个主类和三类版权策略组织。只展示抓取信号，不做质量评分或 Bench。</div>
+      <h1>InnoSkillHub · 全领域 Skill 总榜与目录</h1>
+      <div class="sub">4 平台 Top-100 全领域总榜 + 观察池 + 教育 10 子类 / 科研细分 + 已过四门禁的公开源码候选。只做抓取、分类、来源与许可展示；<b>不是质量评分，也不做 Bench</b>。</div>
     </div>
-    <div class="links">
-      <a id="repo-link" href="https://github.com/Cloudlove93/InnoSkillHub" target="_blank" rel="noopener">GitHub 仓库</a>
-      <a href="../ranking.md">榜单与权重口径</a>
-      <a href="../license-policy.md">许可与版权</a>
-      <a href="../../catalog/index.json">catalog/index.json</a>
-    </div>
+    <div class="links" id="top-links"></div>
   </header>
 
   <div class="stats" id="stats"></div>
 
   <div class="notice">
-    <strong>三类规则：</strong>第一类只展示使用场景，<b>注册 InnoSpark 使用</b>；第二类展示场景和源码，<b>商用需申请</b>；第三类展示场景和源码，<b>按原许可证使用</b>并保留来源。爬取来的开源 Skill 主要在第三类；许可不清或未过门禁的只列在兼容/待核验页，不公开源码。
+    <strong>先分清两层：</strong>
+    <b>全平台总榜 / 观察池</b>来自 4 平台 Top-100 与教育定向检索，只展示元数据、平台名次和来源链接，未跑源码门禁、不复制源码；
+    <b>已发布候选</b>才是通过 spec / license / security / static 四门禁的 <code>high_quality_candidate</code>，但本阶段仍不做最终质量评分/Bench。
+    跨平台身份只按仓库/发布者/平台原生 ID 严格匹配，<b>绝不按同名合并</b>。ModelScope 为公开目录扫描后本地排序，不是官方榜。
   </div>
 
-  <div class="controls">
-    <label>关键词<input id="q" type="search" placeholder="名称、场景、仓库、许可…"></label>
-    <label>主类<select id="category"><option value="">全部主类</option></select></label>
-    <label>版权分类<select id="class"><option value="">全部三类</option></select></label>
-    <label>许可<select id="license"><option value="">全部许可</option></select></label>
-    <label>受众<select id="audience"><option value="">全部受众</option></select></label>
-    <label>输出格式<select id="format"><option value="">全部格式</option></select></label>
-    <label>可编辑性<select id="editability"><option value="">全部</option></select></label>
-    <label>排序<select id="sort">
-      <option value="signal">抓取信号分</option>
-      <option value="fresh">最近更新</option>
-      <option value="stars">仓库 star</option>
-      <option value="popularity">平台下载/安装</option>
-      <option value="name">名称</option>
-    </select></label>
+  <section class="panel" aria-label="筛选">
+    <div class="tabs" id="view-tabs"></div>
+    <div class="chips" id="domain-chips"></div>
+    <div class="controls">
+      <label>关键词
+        <input id="q" type="search" placeholder="名称、场景、仓库、作者、平台…">
+      </label>
+      <label>领域
+        <select id="domain"><option value="">全部领域</option></select>
+      </label>
+      <label>子类
+        <select id="subcategory"><option value="">全部子类</option></select>
+      </label>
+      <label id="coverage-wrap">平台共现
+        <select id="coverage">
+          <option value="">不限</option>
+          <option value="multi">至少 2 个平台</option>
+          <option value="2">恰好 2 个</option>
+          <option value="3">恰好 3 个</option>
+          <option value="4">4 个平台</option>
+          <option value="1">仅 1 个平台</option>
+        </select>
+      </label>
+      <label>平台
+        <select id="platform">
+          <option value="">全部平台</option>
+        </select>
+      </label>
+      <label id="license-wrap">许可证据
+        <select id="license">
+          <option value="">全部</option>
+          <option value="verified_file">独立 LICENSE 文件</option>
+          <option value="frontmatter_declared">仅 frontmatter 声明</option>
+        </select>
+      </label>
+      <label>排序
+        <select id="sort"></select>
+      </label>
+      <label>&nbsp;
+        <button id="reset" type="button" style="padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--text)">重置筛选</button>
+      </label>
+    </div>
+  </section>
+
+  <div class="bar">
+    <div id="count">正在加载…</div>
+    <div id="updated"></div>
   </div>
 
-  <div class="bar"><span id="count">正在加载…</span><span id="updated"></span></div>
-  <div class="grid" id="grid"></div>
+  <main class="grid" id="grid" aria-live="polite">
+    <div class="loading">正在读取 <code>../data/index.json</code>…</div>
+  </main>
+  <div id="more-wrap"></div>
 </div>
+
 <script>
-const CLASS_LABEL = {
-  "inno-spark-only": "第一类 · 注册 InnoSpark 使用",
-  "commercial-apply": "第二类 · 商用需申请",
-  "open-source": "第三类 · 开源溯源（按原许可）"
-};
-const CLASS_PILL = {"inno-spark-only": "pill warn", "commercial-apply": "pill blue", "open-source": "pill green"};
-const CATEGORY_LABEL = {
-  courseware: "课件 / PPT", lesson_design: "教案与教学设计", assessment: "出题 / 作业 / 测评",
-  grading: "批改与反馈", tutoring: "辅导与答疑", document: "文档处理",
-  data_visual: "数据 / 表格 / 图表", communication_admin: "家校沟通与教务",
-  research_teaching: "教研与科研", tools_integration: "教学工具与平台集成"
-};
-const AUDIENCE_LABEL = {teacher: "教师", student: "学生", both: "师生"};
+(() => {
+  "use strict";
 
-function el(tag, cls, text) {
-  const node = document.createElement(tag);
-  if (cls) node.className = cls;
-  if (text !== undefined && text !== null) node.textContent = String(text);
-  return node;
-}
-function safeUrl(value) {
-  return typeof value === "string" && /^https:\/\//.test(value) ? value : null;
-}
-function values(arr) { return Array.isArray(arr) && arr.length ? arr : ["unknown"]; }
-function popularity(item) {
-  let best = 0;
-  for (const m of (item.platform_metrics || [])) {
-    const v = (typeof m.installs === "number" && m.installs > 0) ? m.installs : (typeof m.downloads === "number" ? m.downloads : 0);
-    if (v > best) best = v;
-  }
-  return best;
-}
-function fillSelect(id, values, labeler) {
-  const sel = document.getElementById(id);
-  for (const v of [...new Set(values)].sort()) {
-    const opt = document.createElement("option");
-    opt.value = v;
-    opt.textContent = labeler ? labeler(v) : v;
-    sel.appendChild(opt);
-  }
-}
-function addLink(parent, text, url, cls) {
-  const safe = safeUrl(url);
-  if (!safe) return;
-  const a = el("a", cls, text);
-  a.href = safe; a.target = "_blank"; a.rel = "noopener";
-  parent.appendChild(a);
-}
-let ALL = [];
-let REPO_URL = "https://github.com/Cloudlove93/InnoSkillHub";
+  const PLATFORM_LABELS = {
+    clawhub: "ClawHub", skillhub: "SkillHub", modelscope: "ModelScope",
+    skills_sh: "Skills.sh", github: "GitHub"
+  };
+  const MODE_LABELS = {
+    global: "全平台总榜", observed: "全部观察池", published: "已发布候选"
+  };
+  const DEFAULT_LIMIT = 60;
+  let DATA = null;
+  let REPO_URL = "https://github.com/Cloudlove93/InnoSkillHub";
+  let TAXONOMY = null;
+  let DOMAINS = {};
+  let DOMAIN_ORDER = [];
+  let PUBLISHED = [];
+  let OBSERVED = [];
+  let state = {
+    view: "global", domain: "", subcategory: "", q: "", coverage: "",
+    platform: "", license: "", sort: "default", limit: DEFAULT_LIMIT
+  };
 
-function renderStats(items) {
-  const counts = {};
-  for (const i of items) counts[i.class] = (counts[i.class] || 0) + 1;
-  const stats = document.getElementById("stats");
-  stats.replaceChildren();
-  const entries = [
-    ["全部条目", items.length],
-    ["第三类 · 开源溯源", counts["open-source"] || 0],
-    ["第一类 · 专属", counts["inno-spark-only"] || 0],
-    ["第二类 · 授权商用", counts["commercial-apply"] || 0],
-    ["主类", new Set(items.map(i => i.primary_category)).size]
-  ];
-  for (const [label, value] of entries) {
-    const d = el("div", "stat");
-    d.appendChild(el("b", "", value));
-    d.appendChild(el("span", "", label));
-    stats.appendChild(d);
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = String(text);
+    return node;
   }
-}
 
-function card(item) {
-  const c = el("article", "card");
-  const top = el("div", "row");
-  top.appendChild(el("span", CLASS_PILL[item.class] || "pill", CLASS_LABEL[item.class] || item.class));
-  top.appendChild(el("span", "pill", CATEGORY_LABEL[item.primary_category] || item.primary_category));
-  if (item.source_tier) top.appendChild(el("span", "pill", item.source_tier.replaceAll("_", " ")));
-  c.appendChild(top);
-  c.appendChild(el("h2", "", item.display_name || item.slug));
-  c.appendChild(el("div", "scene", item.scene || ""));
-  if (item.description) c.appendChild(el("div", "desc", item.description));
-  const meta = el("div", "meta");
-  meta.appendChild(el("div", "", `许可：${values(item.license).join(", ")} · 格式：${values(item.output_format).join(", ")} · 可编辑性：${item.editability || "unknown"}`));
-  meta.appendChild(el("div", "", `受众：${values(item.audience).map(a => AUDIENCE_LABEL[a] || a).join("/")} · 更新：${item.freshness_days ?? "未知"} 天 · 仓库 star：${item.repo_stars ?? "未知"}`));
-  meta.appendChild(el("div", "", `信号分：${((item.ranking || {}).signal_score ?? 0).toFixed(3)}（不是质量分）`));
-  c.appendChild(meta);
-  const foot = el("div", "foot");
-  addLink(foot, "上游来源", item.source_url);
-  if (item.repo) addLink(foot, "原仓库", "https://github.com/" + item.repo);
-  if (item.source_url || item.repo) {
-    const base = REPO_URL.replace(/\/$/, "");
-    addLink(foot, "目录说明", `${base}/blob/main/${item.path}/README.md`);
-    if (item.has_source) addLink(foot, "源码", `${base}/tree/main/${item.path}/source/`);
-  }
-  c.appendChild(foot);
-  return c;
-}
-
-function apply() {
-  const q = document.getElementById("q").value.trim().toLowerCase();
-  const category = document.getElementById("category").value;
-  const klass = document.getElementById("class").value;
-  const license = document.getElementById("license").value;
-  const audience = document.getElementById("audience").value;
-  const format = document.getElementById("format").value;
-  const editability = document.getElementById("editability").value;
-  const sort = document.getElementById("sort").value;
-  let rows = ALL.filter(item => {
-    if (category && item.primary_category !== category) return false;
-    if (klass && item.class !== klass) return false;
-    if (license && !values(item.license).includes(license)) return false;
-    if (audience && !values(item.audience).includes(audience)) return false;
-    if (format && !values(item.output_format).includes(format)) return false;
-    if (editability && (item.editability || "unknown") !== editability) return false;
-    if (q) {
-      const hay = [item.display_name, item.scene, item.description, item.repo, item.repo_path, item.author, ...(item.license || []), ...(item.tags || [])].join(" ").toLowerCase();
-      if (!hay.includes(q)) return false;
+  function safeUrl(value) {
+    try {
+      const url = new URL(String(value || ""), window.location.href);
+      return (url.protocol === "http:" || url.protocol === "https:") ? url.href : "";
+    } catch (_) {
+      return "";
     }
-    return true;
-  });
-  rows.sort((a, b) => {
-    if (sort === "signal") return ((b.ranking || {}).signal_score || 0) - ((a.ranking || {}).signal_score || 0);
-    if (sort === "fresh") return (a.freshness_days ?? 9999) - (b.freshness_days ?? 9999);
-    if (sort === "stars") return (b.repo_stars ?? -1) - (a.repo_stars ?? -1);
-    if (sort === "popularity") return popularity(b) - popularity(a);
-    return String(a.display_name || "").localeCompare(String(b.display_name || ""), "zh-CN");
-  });
-  const grid = document.getElementById("grid");
-  grid.replaceChildren();
-  for (const item of rows) grid.appendChild(card(item));
-  if (!rows.length) grid.appendChild(el("div", "empty", "没有匹配的 Skill。试试放宽筛选条件。"));
-  document.getElementById("count").textContent = `显示 ${rows.length} / ${ALL.length} 条`;
-}
+  }
 
-async function init() {
-  try {
-    const response = await fetch("../data/index.json", {cache: "no-store"});
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const data = await response.json();
-    ALL = data.items || [];
-    REPO_URL = data.repo_url || REPO_URL;
-    const repoLink = document.getElementById("repo-link");
-    if (safeUrl(REPO_URL)) repoLink.href = REPO_URL;
-    document.getElementById("updated").textContent = "数据生成：" + (data.generated_at || "未知");
-    renderStats(ALL);
-    fillSelect("category", ALL.map(i => i.primary_category), v => CATEGORY_LABEL[v] || v);
-    fillSelect("class", ALL.map(i => i.class), v => CLASS_LABEL[v] || v);
-    fillSelect("license", ALL.flatMap(i => i.license || []));
-    fillSelect("audience", ALL.flatMap(i => i.audience || []), v => AUDIENCE_LABEL[v] || v);
-    fillSelect("format", ALL.flatMap(i => i.output_format || []));
-    fillSelect("editability", ALL.map(i => i.editability || "unknown"));
-    const params = new URLSearchParams(location.search);
-    for (const key of ["q", "category", "class", "license", "audience", "format", "editability", "sort"]) {
-      if (params.has(key)) document.getElementById(key).value = params.get(key);
+  function addLink(parent, label, url, external = true) {
+    const href = safeUrl(url);
+    if (!href) return;
+    const a = el("a", "", label);
+    a.href = href;
+    if (external) {
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
     }
-    for (const id of ["q", "category", "class", "license", "audience", "format", "editability", "sort"]) {
+    parent.appendChild(a);
+  }
+
+  function fmtNumber(value) {
+    const n = Number(value);
+    if (!Number.isFinite(n)) return "—";
+    if (n >= 1e8) return (n / 1e8).toFixed(1).replace(/\.0$/, "") + "亿";
+    if (n >= 1e4) return (n / 1e4).toFixed(1).replace(/\.0$/, "") + "万";
+    return Math.round(n).toLocaleString("zh-CN");
+  }
+
+  function platformLabel(key) {
+    return PLATFORM_LABELS[key] || key || "unknown";
+  }
+
+  function effectiveCoverage(item) {
+    if (state.view === "global") return Number(item.global_cross_platform_count || 0);
+    return Number(item.cross_platform_count || 0);
+  }
+
+  function primaryEntry(item) {
+    const entries = Array.isArray(item.platform_entries) ? item.platform_entries.slice() : [];
+    entries.sort((a, b) => {
+      const ra = a.raw_rank == null ? 9999 : Number(a.raw_rank);
+      const rb = b.raw_rank == null ? 9999 : Number(b.raw_rank);
+      if (ra !== rb) return ra - rb;
+      return String(a.platform || "").localeCompare(String(b.platform || ""));
+    });
+    return entries[0] || null;
+  }
+
+  function primarySourceUrl(item) {
+    if (item.source_url) return item.source_url;
+    const entry = primaryEntry(item);
+    if (entry && entry.source_url) return entry.source_url;
+    if (item.repo) return "https://github.com/" + item.repo;
+    return "";
+  }
+
+  function licenseText(item) {
+    const list = Array.isArray(item.license) ? item.license : [];
+    return list.length ? list.join(", ") : "待确认";
+  }
+
+  function licensePill(item) {
+    const label = licenseText(item);
+    if (item.license_status === "frontmatter_declared") {
+      return { text: label + " · 仅 frontmatter 声明（无独立 LICENSE 文件）", cls: "pill warn" };
+    }
+    if (item.license_status === "verified_file") {
+      return { text: label + " · 独立 LICENSE 文件", cls: "pill green" };
+    }
+    return { text: label + " · " + (item.license_status || "unknown"), cls: "pill warn" };
+  }
+
+  function gatePill(name, value) {
+    const ok = value === "pass";
+    return el("span", "gate " + (ok ? "pass" : "fail"), name + ":" + (value || "unknown"));
+  }
+
+  function metricText(entry) {
+    const platform = entry.platform;
+    if (platform === "skills_sh" && Number(entry.installs) > 0) {
+      return "安装 " + fmtNumber(entry.installs);
+    }
+    if (Number(entry.downloads) > 0) return "下载 " + fmtNumber(entry.downloads);
+    if (Number(entry.installs) > 0) return "安装 " + fmtNumber(entry.installs);
+    if (Number(entry.platform_stars) > 0) return "星 " + fmtNumber(entry.platform_stars);
+    return "无公开指标";
+  }
+
+  function platformChip(entry, isGlobal) {
+    const span = el("span", "metric");
+    const label = platformLabel(entry.platform);
+    let rank = "";
+    if (entry.raw_rank != null) rank = " #" + entry.raw_rank;
+    else if (entry.search_rank != null) rank = " 搜索#" + entry.search_rank;
+    const text = el("span", "", label + rank + " · " + metricText(entry));
+    const url = safeUrl(entry.source_url);
+    if (url) {
+      const a = el("a", "", text.textContent);
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      span.appendChild(a);
+    } else {
+      span.appendChild(text);
+    }
+    return span;
+  }
+
+  function buildObservedCard(item) {
+    const card = el("article", "card");
+
+    const top = el("div", "card-top");
+    if (item.global_rank) top.appendChild(el("span", "rank", "#" + item.global_rank));
+    else top.appendChild(el("span", "rank soft", item.in_global_leaderboard ? "观察" : "定向发现"));
+    if (item.classification_status === "unsorted") {
+      top.appendChild(el("span", "pill warn", "待分类"));
+    } else {
+      top.appendChild(el("span", "pill blue", item.domain_label || "未分类"));
+      if (item.subcategory_label) top.appendChild(el("span", "pill", item.subcategory_label));
+    }
+    if (item.in_global_leaderboard) {
+      const n = Number(item.global_cross_platform_count || 0);
+      top.appendChild(el("span", "pill " + (n >= 2 ? "purple" : "gray"), "全平台 " + n + "/4"));
+    } else {
+      top.appendChild(el("span", "pill gray", "定向观察"));
+    }
+    if (item.cross_platform_count > item.global_cross_platform_count) {
+      top.appendChild(el("span", "pill gray", "观察 " + item.cross_platform_count + "/4"));
+    }
+    if (item.published_candidate_id) top.appendChild(el("span", "pill green", "已有已发布源码"));
+    top.appendChild(el("span", "pill gray", "仅元数据 · 未门禁"));
+    card.appendChild(top);
+
+    const h2 = el("h2");
+    const primaryUrl = safeUrl(primarySourceUrl(item));
+    if (primaryUrl) {
+      const a = el("a", "", item.display_name || "skill");
+      a.href = primaryUrl;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      h2.appendChild(a);
+    } else {
+      h2.textContent = item.display_name || "skill";
+    }
+    card.appendChild(h2);
+
+    if (item.description) card.appendChild(el("div", "desc", item.description));
+
+    const metrics = el("div", "metrics");
+    const entries = Array.isArray(item.platform_entries) ? item.platform_entries.slice() : [];
+    entries.sort((a, b) => {
+      const ra = a.raw_rank == null ? 9999 : Number(a.raw_rank);
+      const rb = b.raw_rank == null ? 9999 : Number(b.raw_rank);
+      return ra - rb || String(a.platform || "").localeCompare(String(b.platform || ""));
+    });
+    entries.slice(0, 5).forEach(entry => metrics.appendChild(platformChip(entry, !!item.in_global_leaderboard)));
+    if (entries.length > 5) metrics.appendChild(el("span", "metric", "+" + (entries.length - 5) + " 平台条目"));
+    if (metrics.childNodes.length) card.appendChild(metrics);
+
+    const meta = el("div", "meta");
+    if (item.global_signal_score != null) {
+      const score = el("div", "", "全平台信号：");
+      score.appendChild(el("b", "", Number(item.global_signal_score).toFixed(3)));
+      score.appendChild(document.createTextNode("（不是质量分）"));
+      meta.appendChild(score);
+    }
+    if (item.best_rank != null) {
+      meta.appendChild(el("div", "", "最佳名次：" + item.best_rank + "（" + platformLabel(item.best_rank_platform) + "）"));
+    }
+    if (item.repo) meta.appendChild(el("div", "", "仓库：" + item.repo + (item.repo_path ? "/" + item.repo_path : "")));
+    else if (entries.length) {
+      const e0 = entries[0];
+      const pub = e0.source_developer || e0.owner || "unknown";
+      meta.appendChild(el("div", "", "发布者：" + platformLabel(e0.platform) + ":" + pub + (e0.platform_id ? "/" + e0.platform_id : "")));
+    }
+    const hints = Array.isArray(item.license_hints) ? item.license_hints : [];
+    meta.appendChild(el("div", "", "许可提示：" + (hints.length ? hints.join(", ") + "（平台提示，未核验）" : "无提示/待核验")));
+    if (item.same_name_identity_count > 1) {
+      meta.appendChild(el("div", "", "同名条目：" + item.same_name_identity_count + " 个不同身份（未自动合并）"));
+    }
+    if (item.match_basis && item.match_basis !== "single_entry") {
+      meta.appendChild(el("div", "", "跨平台匹配依据：" + item.match_basis + "（置信度 " + (item.match_confidence ?? "—") + "）"));
+    }
+    card.appendChild(meta);
+
+    const foot = el("div", "foot");
+    addLink(foot, "上游来源", primarySourceUrl(item));
+    if (item.repo) addLink(foot, "GitHub 仓库", "https://github.com/" + item.repo);
+    if (item.published_path) {
+      addLink(foot, "已发布候选页", REPO_URL.replace(/\/$/, "") + "/blob/main/" + item.published_path + "/README.md");
+    }
+    addLink(foot, "目录数据", REPO_URL.replace(/\/$/, "") + "/blob/main/catalog/observed.json");
+    card.appendChild(foot);
+    return card;
+  }
+
+  function buildPublishedCard(item) {
+    const card = el("article", "card");
+    const top = el("div", "card-top");
+    top.appendChild(el("span", "pill green", "high_quality_candidate"));
+    const lp = licensePill(item);
+    top.appendChild(el("span", lp.cls, lp.text));
+    top.appendChild(el("span", "pill " + (item.has_source ? "green" : "warn"), item.has_source ? "公开源码" : "无源码"));
+    top.appendChild(el("span", "pill blue", item.domain_label || "教育"));
+    top.appendChild(el("span", "pill", item.subcategory_label || item.primary_category_label || ""));
+    card.appendChild(top);
+
+    const h2 = el("h2");
+    const readmeUrl = safeUrl(REPO_URL.replace(/\/$/, "") + "/blob/main/" + (item.path || "") + "/README.md");
+    if (readmeUrl) {
+      const a = el("a", "", item.display_name || item.slug || "skill");
+      a.href = readmeUrl;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      h2.appendChild(a);
+    } else {
+      h2.textContent = item.display_name || item.slug || "skill";
+    }
+    card.appendChild(h2);
+
+    if (item.description) card.appendChild(el("div", "desc", item.description));
+
+    const meta = el("div", "meta");
+    const score = el("div", "", "教育候选信号：");
+    score.appendChild(el("b", "", Number(item.published_signal_score || 0).toFixed(3)));
+    score.appendChild(document.createTextNode("（只用于教育候选页，不是质量分）"));
+    meta.appendChild(score);
+    if (item.author) meta.appendChild(el("div", "", "作者/组织：" + item.author));
+    if (item.repo) meta.appendChild(el("div", "", "仓库：" + item.repo + (item.repo_path ? "/" + item.repo_path : "")));
+    if (item.license_basis) meta.appendChild(el("div", "", "许可依据：" + item.license_basis));
+    if (item.source_tier) meta.appendChild(el("div", "", "来源层级：" + item.source_tier + " · authority：" + (item.authority || "unknown")));
+    if (item.repo_stars != null) meta.appendChild(el("div", "", "仓库 star：" + fmtNumber(item.repo_stars) + "（仓库级，不是单 Skill 热度）"));
+    if (item.freshness_days != null) meta.appendChild(el("div", "", "更新：" + item.freshness_days + " 天前"));
+    card.appendChild(meta);
+
+    const gates = el("div", "gates");
+    const gateMap = item.gates || {};
+    Object.keys(gateMap).forEach(k => gates.appendChild(gatePill(k, gateMap[k])));
+    card.appendChild(gates);
+
+    const foot = el("div", "foot");
+    addLink(foot, "上游来源", item.source_url);
+    if (item.repo) addLink(foot, "GitHub 仓库", "https://github.com/" + item.repo);
+    if (item.path) addLink(foot, "目录说明", REPO_URL.replace(/\/$/, "") + "/blob/main/" + item.path + "/README.md");
+    if (item.has_source && item.path) addLink(foot, "源码", REPO_URL.replace(/\/$/, "") + "/tree/main/" + item.path + "/source/");
+    addLink(foot, "许可政策", REPO_URL.replace(/\/$/, "") + "/blob/main/docs/license-policy.md");
+    card.appendChild(foot);
+    return card;
+  }
+
+  function currentRows() {
+    let rows;
+    if (state.view === "published") {
+      rows = PUBLISHED.slice();
+    } else {
+      rows = (state.view === "global" ? OBSERVED.filter(x => x.in_global_leaderboard) : OBSERVED).slice();
+    }
+
+    const q = state.q.trim().toLowerCase();
+    rows = rows.filter(item => {
+      if (state.view === "published") {
+        if (state.domain && item.domain !== state.domain) return false;
+        if (state.subcategory && (item.domain + "|" + item.subcategory) !== state.subcategory) return false;
+        if (state.license && item.license_status !== state.license) return false;
+        if (state.platform && item.source_platform !== state.platform &&
+            !(item.platform_metrics || []).some(m => m.platform === state.platform)) return false;
+        if (q) {
+          const hay = [item.display_name, item.description, item.domain_label, item.subcategory_label,
+            item.repo, item.repo_path, item.author, ...(item.license || []), ...(item.tags || [])].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }
+
+      if (state.domain === "__unsorted__") {
+        if (item.classification_status !== "unsorted") return false;
+      } else if (state.domain && item.domain !== state.domain) {
+        return false;
+      }
+      if (state.subcategory && (item.domain + "|" + item.subcategory) !== state.subcategory) return false;
+      const coverage = effectiveCoverage(item);
+      if (state.coverage === "multi" && coverage < 2) return false;
+      if (state.coverage && state.coverage !== "multi" && coverage !== Number(state.coverage)) return false;
+      if (state.platform) {
+        const plats = state.view === "global" ? (item.global_platforms || []) : (item.source_platforms || []);
+        if (!plats.includes(state.platform)) return false;
+      }
+      if (q) {
+        const owners = (item.platform_entries || []).map(e => [e.owner, e.platform_id, e.platform].join(" ")).join(" ");
+        const hay = [item.display_name, item.description, item.domain_label, item.subcategory_label,
+          item.repo, item.repo_path, owners, ...(item.source_platforms || []), ...(item.license_hints || [])].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const byName = (a, b) => String(a.display_name || "").localeCompare(String(b.display_name || ""), "zh-CN");
+    if (state.view === "published") {
+      if (state.sort === "fresh") rows.sort((a, b) => (a.freshness_days ?? 9999) - (b.freshness_days ?? 9999));
+      else if (state.sort === "stars") rows.sort((a, b) => (b.repo_stars ?? -1) - (a.repo_stars ?? -1));
+      else if (state.sort === "name") rows.sort(byName);
+      else rows.sort((a, b) => (b.published_signal_score || 0) - (a.published_signal_score || 0) || byName(a, b));
+      return rows;
+    }
+
+    if (state.sort === "signal") {
+      rows.sort((a, b) => (b.global_signal_score || 0) - (a.global_signal_score || 0) || byName(a, b));
+    } else if (state.sort === "coverage") {
+      rows.sort((a, b) => effectiveCoverage(b) - effectiveCoverage(a) || (b.global_signal_score || 0) - (a.global_signal_score || 0));
+    } else if (state.sort === "bestrank") {
+      rows.sort((a, b) => (a.best_rank ?? 9999) - (b.best_rank ?? 9999) || byName(a, b));
+    } else if (state.sort === "fresh") {
+      rows.sort((a, b) => (a.freshness_age_days ?? 9999) - (b.freshness_age_days ?? 9999) || byName(a, b));
+    } else if (state.sort === "name") {
+      rows.sort(byName);
+    } else if (state.view === "global") {
+      rows.sort((a, b) => (a.global_rank ?? 9999) - (b.global_rank ?? 9999) || byName(a, b));
+    } else {
+      rows.sort((a, b) =>
+        (a.in_global_leaderboard ? 0 : 1) - (b.in_global_leaderboard ? 0 : 1) ||
+        (a.global_rank ?? 9999) - (b.global_rank ?? 9999) ||
+        (b.global_signal_score || 0) - (a.global_signal_score || 0) ||
+        byName(a, b));
+    }
+    return rows;
+  }
+
+  function updateSortOptions() {
+    const select = document.getElementById("sort");
+    const desired = state.sort || select.value || "default";
+    const options = state.view === "published"
+      ? [["default", "候选信号（默认）"], ["fresh", "最近更新"], ["stars", "仓库 star"], ["name", "名称"]]
+      : [["default", state.view === "global" ? "全平台名次（默认）" : "总榜优先（默认）"],
+         ["signal", "总榜信号"], ["coverage", "跨平台数量"], ["bestrank", "最佳平台名次"], ["fresh", "最近更新"], ["name", "名称"]];
+    select.replaceChildren();
+    options.forEach(([value, label]) => {
+      const o = document.createElement("option");
+      o.value = value;
+      o.textContent = label;
+      select.appendChild(o);
+    });
+    select.value = options.some(x => x[0] === desired) ? desired : "default";
+    state.sort = select.value;
+  }
+
+  function updateControls() {
+    document.querySelectorAll("#view-tabs .tab").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.view === state.view);
+    });
+    document.querySelectorAll("#domain-chips .chip").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.domain === state.domain);
+    });
+    const coverageWrap = document.getElementById("coverage-wrap");
+    const licenseWrap = document.getElementById("license-wrap");
+    const platformSelect = document.getElementById("platform");
+    coverageWrap.style.opacity = state.view === "published" ? ".45" : "1";
+    document.getElementById("coverage").disabled = state.view === "published";
+    licenseWrap.style.display = state.view === "published" ? "" : "none";
+    if (state.view === "published") {
+      if (state.platform && state.platform !== "github" && state.platform !== "skillhub") {
+        state.platform = "";
+        platformSelect.value = "";
+      }
+      platformSelect.querySelectorAll("option").forEach(o => {
+        if (o.value && o.value !== "github" && o.value !== "skillhub") o.hidden = true;
+      });
+    } else {
+      platformSelect.querySelectorAll("option").forEach(o => { o.hidden = false; });
+    }
+  }
+
+  function fillSubcategories() {
+    const select = document.getElementById("subcategory");
+    select.replaceChildren();
+    const all = document.createElement("option");
+    all.value = "";
+    all.textContent = "全部子类";
+    select.appendChild(all);
+    const targetDomains = state.domain && state.domain !== "__unsorted__" ? [state.domain] : DOMAIN_ORDER;
+    targetDomains.forEach(domain => {
+      const meta = DOMAINS[domain] || {};
+      const group = document.createElement("optgroup");
+      group.label = meta.label || domain;
+      (meta.subcategories || []).forEach(sub => {
+        const o = document.createElement("option");
+        o.value = domain + "|" + sub.id;
+        o.textContent = sub.label;
+        group.appendChild(o);
+      });
+      select.appendChild(group);
+    });
+    if (state.subcategory) {
+      const exists = Array.from(select.options).some(o => o.value === state.subcategory);
+      if (!exists) state.subcategory = "";
+    }
+    select.value = state.subcategory;
+  }
+
+  function renderStats() {
+    const m = DATA.metrics || {};
+    const g = m.global_leaderboard || {};
+    const o = m.observed_pool || {};
+    const p = m.published || {};
+    const cross = g.cross_platform_counts || {};
+    const crossMulti = Number(cross["2"] || 0) + Number(cross["3"] || 0) + Number(cross["4"] || 0);
+    const cards = [
+      [String(g.identities || 0) + " 个身份", "全平台总榜（4 平台 × " + (((DATA.global_leaderboard || {}).scope || {}).requested_per_platform || 100) + " = " + (g.raw_rows || 0) + " 行）"],
+      [String(crossMulti), "跨平台上榜身份（2/3/4 平台）"],
+      [String(o.identities || 0), "观察池身份（含 100 条定向）"],
+      [String(p.identities ?? PUBLISHED.length), "已发布源码候选"],
+      [String(o.unsorted || 0), "待分类（unsorted）"],
+      ["0", "LLM rubric / Bench / 代码执行"]
+    ];
+    const stats = document.getElementById("stats");
+    stats.replaceChildren();
+    cards.forEach(([big, label]) => {
+      const div = el("div", "stat");
+      div.appendChild(el("b", "", big));
+      div.appendChild(el("span", "", label));
+      stats.appendChild(div);
+    });
+  }
+
+  function renderTabsAndChips() {
+    const tabs = document.getElementById("view-tabs");
+    tabs.replaceChildren();
+    const counts = {
+      global: OBSERVED.filter(x => x.in_global_leaderboard).length,
+      observed: OBSERVED.length,
+      published: PUBLISHED.length
+    };
+    ["global", "observed", "published"].forEach(view => {
+      const btn = el("button", "tab", MODE_LABELS[view] + " · " + counts[view]);
+      btn.type = "button";
+      btn.dataset.view = view;
+      btn.addEventListener("click", () => {
+        state.view = view;
+        state.limit = DEFAULT_LIMIT;
+        if (view === "published" && state.domain && state.domain !== "education") {
+          state.domain = "";
+          document.getElementById("domain").value = "";
+        }
+        updateSortOptions();
+        updateControls();
+        fillSubcategories();
+        render();
+      });
+      tabs.appendChild(btn);
+    });
+
+    const chips = document.getElementById("domain-chips");
+    chips.replaceChildren();
+    const observedCounts = ((DATA.metrics || {}).observed_pool || {}).domain_counts || {};
+    const pubCounts = ((DATA.metrics || {}).published || {}).domain_counts || {};
+    const allChip = el("button", "chip", "全部领域");
+    allChip.type = "button";
+    allChip.dataset.domain = "";
+    allChip.addEventListener("click", () => setDomain(""));
+    chips.appendChild(allChip);
+    DOMAIN_ORDER.forEach(domain => {
+      const meta = DOMAINS[domain] || {};
+      const count = Number(observedCounts[domain] || 0);
+      const pub = Number(pubCounts[domain] || 0);
+      const btn = el("button", "chip", (meta.label || domain));
+      btn.type = "button";
+      btn.dataset.domain = domain;
+      btn.title = "观察池 " + count + " · 已发布 " + pub + " · 子类 " + (meta.subcategories || []).length;
+      const small = el("small", "", " " + count);
+      btn.appendChild(small);
+      btn.addEventListener("click", () => setDomain(domain));
+      chips.appendChild(btn);
+    });
+    const unsorted = el("button", "chip", "待分类");
+    unsorted.type = "button";
+    unsorted.dataset.domain = "__unsorted__";
+    unsorted.appendChild(el("small", "", " " + Number(observedCounts.unsorted || 0)));
+    unsorted.addEventListener("click", () => setDomain("__unsorted__"));
+    chips.appendChild(unsorted);
+  }
+
+  function setDomain(domain) {
+    state.domain = domain || "";
+    state.subcategory = "";
+    state.limit = DEFAULT_LIMIT;
+    const select = document.getElementById("domain");
+    select.value = state.domain;
+    fillSubcategories();
+    updateControls();
+    render();
+  }
+
+  function render() {
+    updateControls();
+    const rows = currentRows();
+    const grid = document.getElementById("grid");
+    grid.replaceChildren();
+    const shown = rows.slice(0, state.limit);
+    shown.forEach(item => {
+      grid.appendChild(state.view === "published" ? buildPublishedCard(item) : buildObservedCard(item));
+    });
+    if (!rows.length) {
+      const empty = el("div", "empty", "没有匹配的条目。");
+      if (state.view === "published" && state.domain && state.domain !== "education") {
+        empty.appendChild(el("div", "", "当前领域还没有已发布源码候选；可以先看观察池。"));
+        const btn = el("button", "", "切到观察池");
+        btn.type = "button";
+        btn.addEventListener("click", () => {
+          state.view = "observed";
+          updateSortOptions();
+          renderTabsAndChips();
+          updateControls();
+          fillSubcategories();
+          render();
+        });
+        empty.appendChild(btn);
+      }
+      grid.appendChild(empty);
+    }
+    const label = state.view === "global" ? "全平台总榜" : state.view === "published" ? "已发布候选" : "观察池";
+    document.getElementById("count").textContent =
+      label + "：显示 " + shown.length + " / " + rows.length + " 条" +
+      (state.domain === "__unsorted__" ? " · 待分类" : state.domain ? " · " + (DOMAINS[state.domain]?.label || state.domain) : "");
+    const moreWrap = document.getElementById("more-wrap");
+    moreWrap.replaceChildren();
+    if (rows.length > shown.length) {
+      const btn = el("button", "more", "加载更多（还剩 " + (rows.length - shown.length) + " 条）");
+      btn.type = "button";
+      btn.addEventListener("click", () => {
+        state.limit += DEFAULT_LIMIT;
+        render();
+      });
+      moreWrap.appendChild(btn);
+    }
+  }
+
+  function resetFilters() {
+    state = { view: "global", domain: "", subcategory: "", q: "", coverage: "", platform: "", license: "", sort: "default", limit: DEFAULT_LIMIT };
+    document.getElementById("q").value = "";
+    document.getElementById("domain").value = "";
+    document.getElementById("coverage").value = "";
+    document.getElementById("platform").value = "";
+    document.getElementById("license").value = "";
+    updateSortOptions();
+    fillSubcategories();
+    updateControls();
+    render();
+    history.replaceState(null, "", location.pathname);
+  }
+
+  function readQuery() {
+    const p = new URLSearchParams(location.search);
+    if (["global", "observed", "published"].includes(p.get("view"))) state.view = p.get("view");
+    state.domain = p.get("domain") || "";
+    state.subcategory = p.get("subcategory") || "";
+    state.q = p.get("q") || "";
+    state.coverage = p.get("coverage") || "";
+    state.platform = p.get("platform") || "";
+    state.license = p.get("license") || "";
+    state.sort = p.get("sort") || "default";
+    document.getElementById("q").value = state.q;
+    document.getElementById("domain").value = state.domain;
+    document.getElementById("coverage").value = state.coverage;
+    document.getElementById("platform").value = state.platform;
+    document.getElementById("license").value = state.license;
+  }
+
+  function wireEvents() {
+    const apply = () => {
+      state.q = document.getElementById("q").value;
+      state.domain = document.getElementById("domain").value;
+      state.subcategory = document.getElementById("subcategory").value;
+      state.coverage = document.getElementById("coverage").value;
+      state.platform = document.getElementById("platform").value;
+      state.license = document.getElementById("license").value;
+      state.sort = document.getElementById("sort").value;
+      state.limit = DEFAULT_LIMIT;
+      fillSubcategories();
+      render();
+    };
+    ["q", "subcategory", "coverage", "platform", "license", "sort"].forEach(id => {
       document.getElementById(id).addEventListener("input", apply);
       document.getElementById(id).addEventListener("change", apply);
-    }
-    apply();
-  } catch (err) {
-    document.getElementById("count").textContent = "加载失败：" + err.message;
-    const grid = document.getElementById("grid");
-    grid.replaceChildren(el("div", "empty", "无法读取 ../data/index.json。请在 GitHub Pages 或仓库中打开；也可以直接看 ../../catalog/index.json。"));
+    });
+    document.getElementById("domain").addEventListener("change", () => {
+      state.domain = document.getElementById("domain").value;
+      state.subcategory = "";
+      fillSubcategories();
+      apply();
+    });
+    document.getElementById("reset").addEventListener("click", resetFilters);
   }
-}
-init();
+
+  function fillStaticLinks() {
+    const links = document.getElementById("top-links");
+    links.replaceChildren();
+    addLink(links, "GitHub 仓库", REPO_URL);
+    addLink(links, "榜单权重口径", REPO_URL.replace(/\/$/, "") + "/blob/main/docs/ranking.md");
+    addLink(links, "发现池说明", REPO_URL.replace(/\/$/, "") + "/blob/main/docs/discovery.md");
+    addLink(links, "许可与版权", REPO_URL.replace(/\/$/, "") + "/blob/main/docs/license-policy.md");
+    addLink(links, "catalog JSON", REPO_URL.replace(/\/$/, "") + "/blob/main/catalog/index.json");
+    const d = el("a", "", "data/index.json");
+    d.href = "../data/index.json";
+    links.appendChild(d);
+  }
+
+  async function init() {
+    try {
+      const response = await fetch("../data/index.json", { cache: "no-store" });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      DATA = await response.json();
+      REPO_URL = DATA.repo_url || REPO_URL;
+      TAXONOMY = DATA.taxonomy || {};
+      DOMAINS = TAXONOMY.domains || {};
+      DOMAIN_ORDER = TAXONOMY.domain_order || Object.keys(DOMAINS);
+      PUBLISHED = DATA.published || [];
+      OBSERVED = DATA.observed || [];
+
+      fillStaticLinks();
+      const platformSelect = document.getElementById("platform");
+      const pOpts = ["", "clawhub", "skillhub", "modelscope", "skills_sh"];
+      platformSelect.replaceChildren();
+      pOpts.forEach(p => {
+        const o = document.createElement("option");
+        o.value = p;
+        o.textContent = p ? platformLabel(p) : "全部平台";
+        platformSelect.appendChild(o);
+      });
+      const domainSelect = document.getElementById("domain");
+      DOMAIN_ORDER.forEach(d => {
+        const o = document.createElement("option");
+        o.value = d;
+        o.textContent = DOMAINS[d]?.label || d;
+        domainSelect.appendChild(o);
+      });
+      const unsorted = document.createElement("option");
+      unsorted.value = "__unsorted__";
+      unsorted.textContent = "待分类（unsorted）";
+      domainSelect.appendChild(unsorted);
+
+      readQuery();
+      renderTabsAndChips();
+      updateSortOptions();
+      fillSubcategories();
+      updateControls();
+      wireEvents();
+      renderStats();
+      document.getElementById("updated").textContent =
+        "数据生成：" + (DATA.generated_at || "未知") + (DATA.metrics?.published?.identities != null ? " · 已发布 " + DATA.metrics.published.identities : "");
+      render();
+    } catch (err) {
+      document.getElementById("count").textContent = "加载失败：" + err.message;
+      const grid = document.getElementById("grid");
+      grid.replaceChildren(el("div", "empty", "无法读取 ../data/index.json。请在 GitHub Pages 或本地静态服务器打开此页。"));
+    }
+  }
+
+  init();
+})();
 </script>
 </body>
 </html>

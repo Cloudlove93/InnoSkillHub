@@ -1,13 +1,95 @@
 {
-  "name": "crawl_signal_score_v1",
-  "note": "抓取信号排序，不是质量分/Bench；缺失分量按剩余权重归一化。",
+  "schema_version": 2,
   "is_quality_score": false,
-  "weights": {
-    "education_fit": 0.45,
-    "source_authority": 0.15,
-    "freshness": 0.15,
-    "gate_strength": 0.1,
-    "repo_signal": 0.05,
-    "skill_popularity": 0.1
+  "note": "两套排序都是抓取/发现信号，不是质量分/Bench；缺失分量按剩余权重归一化。",
+  "global_leaderboard": {
+    "name": "platform_presence_signal_v2",
+    "scope": "4 平台 Top-100（400 条原始行）按严格身份聚合；无领域偏置，不以教育/教师加权。",
+    "weights": {
+      "platform_coverage": 0.3,
+      "platform_rank": 0.25,
+      "platform_popularity": 0.2,
+      "freshness": 0.15,
+      "authority": 0.1
+    },
+    "missing_component_policy": "按剩余权重归一化；不在 Top-100 的定向发现不进入总榜。",
+    "definitions": {
+      "platform_coverage": "在 4 个平台 Top-100 中出现的平台数 / 4；仅严格身份匹配，不按同名合并。",
+      "platform_rank": "各平台名次归一化（1 - (rank-1)/99）后：0.6*best + 0.4*mean。",
+      "platform_popularity": "各平台内下载/安装量按平台最大值取 log 归一化，再对有指标的平台取平均；不跨平台相加。",
+      "freshness": "1 - 最近更新时间距今 / 180 天（以快照采集时间 as_of 计算）。",
+      "authority": "平台官方标记 1.0；平台认证 0.85；其余 0.5；不跳过门禁但仅用于观察总榜。",
+      "repo_star_policy": "全平台总榜不使用仓库 star：多数平台 Top 条目没有单 Skill star，monorepo 整仓 star 会误导；仓库 star 仅记录/展示，并在已发布教育候选榜占 10%。"
+    }
+  },
+  "published_candidate_board": {
+    "name": "education_candidate_signal_v2",
+    "scope": "仅 29+ 个已过门槛的 high_quality_candidate；教育候选榜，不影响全平台总榜。",
+    "weights": {
+      "gate_strength": 0.25,
+      "source_authority": 0.2,
+      "freshness": 0.2,
+      "skill_popularity": 0.15,
+      "repo_signal": 0.1,
+      "education_deliverable": 0.1
+    },
+    "missing_component_policy": "按剩余权重归一化。",
+    "definitions": {
+      "gate_strength": "spec/license/security/static 四门禁；全过 1.0（SkillSpector partial 0.9）。",
+      "source_authority": "official_org / benchmark_author / known_maintainer / community 等来源权威。",
+      "freshness": "1 - 更新天数 / 新鲜度窗口；T1 或窄领域可按 365 天；稳定窗口默认 180 天。",
+      "skill_popularity": "平台 Skill 安装/下载量 log10(1+v)/7；缺失时跳过。",
+      "repo_signal": "仓库级 star log10(1+stars)/5；只代表仓库，不等于单 Skill 热度。",
+      "education_deliverable": "仅教育候选使用的交付物匹配：核心教育类、教师受众、课件可编辑性；also_general 略降权。"
+    }
+  },
+  "domain_balance": {
+    "policy": "全平台总榜不按领域加减分；领域页只做同权重过滤，不为每个领域临时编造权重。教育交付物权重只用于已发布教育候选榜。"
+  },
+  "cross_platform_identity": {
+    "rule": "先 repo+repo_path/skill slug，再同发布者+平台 skill slug，再同平台原生 ID；绝不按名称单独合并。",
+    "mirror_owner_prefixes": [
+      "clawhub_",
+      "skillhub_"
+    ],
+    "name_collision_policy": "同名不同发布者保留为不同身份，页面标出同名数量；不制造虚假的跨平台命中。"
+  },
+  "taxonomy": {
+    "domain_order": [
+      "education",
+      "research",
+      "office",
+      "software",
+      "data_ai",
+      "creative",
+      "business",
+      "security",
+      "agent_tools"
+    ],
+    "education_subcategories": [
+      "courseware",
+      "lesson_design",
+      "assessment",
+      "grading",
+      "tutoring",
+      "document",
+      "data_visual",
+      "communication_admin",
+      "research_teaching",
+      "tools_integration"
+    ],
+    "research_subcategories": [
+      "literature_review",
+      "paper_reading",
+      "experiment_design",
+      "scientific_writing",
+      "citation_management",
+      "peer_review",
+      "research_data",
+      "research_projects",
+      "other"
+    ],
+    "no_general_domain": true,
+    "unsorted_policy": "证据不足保持 unsorted；不硬塞领域，也不设 general 通用 lane。"
   }
 }

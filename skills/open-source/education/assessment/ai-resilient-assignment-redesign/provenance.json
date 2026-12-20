@@ -1,0 +1,47 @@
+{
+  "display_name": "ai-resilient-assignment-redesign",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "pblsketch/k-teacher-skills",
+  "repo_path": "skills/ai-era/ai-resilient-assignment-redesign",
+  "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+  "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/ai-era/ai-resilient-assignment-redesign",
+  "author": "pblsketch",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "8dc0ac1df2d1b738167d6636835b5e2ecb86710d9783c08df756be76e1069599",
+  "source_files": 2,
+  "source_bytes": 9922,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/ai-era/ai-resilient-assignment-redesign"
+}

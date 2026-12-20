@@ -1,11 +1,24 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "site": "InnoSkillHub",
   "repo_url": "https://github.com/Cloudlove93/InnoSkillHub",
   "pages_url": "https://cloudlove93.github.io/InnoSkillHub/",
-  "generated_at": "2026-12-20T06:30:30.039995+00:00",
+  "generated_at": "2026-12-20T06:57:43.158882+00:00",
   "run_id": "edu-20261220-v02-token-pilot-full",
-  "note": "本目录是抓取/整理/展示数据；signal_score 不是质量分/Bench；第三方源码按各自许可。",
+  "note": "本文件只包含已过门槛的 high_quality_candidate；不是质量分/Bench；第三方源码按各自许可。观察池见 catalog/observed.json。",
+  "taxonomy_version": "portfolio-v1",
+  "candidate_status": "high_quality_candidate",
+  "domain_counts": {
+    "education": 29,
+    "research": 0,
+    "office": 0,
+    "software": 0,
+    "data_ai": 0,
+    "creative": 0,
+    "business": 0,
+    "security": 0,
+    "agent_tools": 0
+  },
   "categories": {
     "courseware": {
       "label": "课件 / PPT",
@@ -28,11 +41,11 @@
       "count": 6
     },
     "document": {
-      "label": "文档处理",
+      "label": "文档与讲义",
       "count": 2
     },
     "data_visual": {
-      "label": "数据 / 表格 / 图表",
+      "label": "成绩 / 学情数据与图表",
       "count": 1
     },
     "communication_admin": {
@@ -40,7 +53,7 @@
       "count": 2
     },
     "research_teaching": {
-      "label": "教研与科研",
+      "label": "教研与教育科研",
       "count": 1
     },
     "tools_integration": {
@@ -55,6 +68,11 @@
       "slug": "k12-check-for-understanding",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "lesson_design",
+      "subcategory_label": "教案与教学设计",
       "primary_category": "lesson_design",
       "primary_category_label": "教案与教学设计",
       "audience": [
@@ -94,7 +112,9 @@
       "license": [
         "Apache-2.0"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE",
         "licenses/package/NOTICE",
@@ -117,26 +137,44 @@
       "skill_installs": null,
       "crawl_rank": 0.9334,
       "package_manifest_sha256": "b98c28091453f40d8ce671ff5e0c7cc3fe660e2d15790e5d0988f39b0e6d3213",
-      "path": "skills/open-source/lesson_design/k12-check-for-understanding",
+      "path": "skills/open-source/education/lesson_design/k12-check-for-understanding",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 0.9,
+        "source_authority": 1.0,
+        "freshness": 0.9671,
+        "repo_signal": 0.5695,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.8946,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.9595,
+        "signal_score": 0.8946,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 0.9,
           "source_authority": 1.0,
           "freshness": 0.9671,
-          "gate_strength": 0.9,
-          "repo_signal": 0.5695
+          "repo_signal": 0.5695,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -145,6 +183,11 @@
       "slug": "k12-lesson-prep",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "lesson_design",
+      "subcategory_label": "教案与教学设计",
       "primary_category": "lesson_design",
       "primary_category_label": "教案与教学设计",
       "audience": [
@@ -181,7 +224,9 @@
       "license": [
         "Apache-2.0"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE",
         "licenses/upstream/plugin/skills/k12-lesson-prep/LICENSE",
@@ -203,26 +248,44 @@
       "skill_installs": null,
       "crawl_rank": 0.9334,
       "package_manifest_sha256": "24c759ae6fd839f9a0aec368172ff610d0ac1398eabf6cb1e4d68935d9116d99",
-      "path": "skills/open-source/lesson_design/k12-lesson-prep",
+      "path": "skills/open-source/education/lesson_design/k12-lesson-prep",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 1.0,
+        "freshness": 0.9671,
+        "repo_signal": 0.5695,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.924,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.9706,
+        "signal_score": 0.924,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 1.0,
           "freshness": 0.9671,
-          "gate_strength": 1.0,
-          "repo_signal": 0.5695
+          "repo_signal": 0.5695,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -231,8 +294,13 @@
       "slug": "docx",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "document",
+      "subcategory_label": "文档与讲义",
       "primary_category": "document",
-      "primary_category_label": "文档处理",
+      "primary_category_label": "文档与讲义",
       "audience": [
         "both"
       ],
@@ -251,7 +319,7 @@
         "docx",
         "also_general"
       ],
-      "scene": "文档处理：Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or",
+      "scene": "文档与讲义：Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or",
       "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
       "source_platform": "github",
       "platform_id": "anthropics/skills/skills/docx",
@@ -271,7 +339,9 @@
       "license": [
         "Apache-2.0"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE.txt",
         "licenses/upstream/skills/docx/LICENSE.txt",
@@ -292,26 +362,44 @@
       "skill_installs": null,
       "crawl_rank": 0.9089,
       "package_manifest_sha256": "2d8c045d86ef6cf1e15e25f3894f658e21e9ada87929dfaf3fe0e90c841ae157",
-      "path": "skills/open-source/document/docx",
+      "path": "skills/open-source/education/document/docx",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 0.9,
+        "source_authority": 1.0,
+        "freshness": 0.9945,
+        "repo_signal": 1.0,
+        "education_deliverable": 0.65
+      },
+      "published_signal_score": 0.9281,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.813,
+        "signal_score": 0.9281,
         "signal_components": {
-          "education_fit": 0.65,
+          "gate_strength": 0.9,
           "source_authority": 1.0,
           "freshness": 0.9945,
-          "gate_strength": 0.9,
-          "repo_signal": 1.0
+          "repo_signal": 1.0,
+          "education_deliverable": 0.65
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -320,6 +408,11 @@
       "slug": "pptx",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -362,7 +455,9 @@
       "license": [
         "Apache-2.0"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE.txt",
         "licenses/upstream/skills/pptx/LICENSE.txt",
@@ -383,26 +478,44 @@
       "skill_installs": null,
       "crawl_rank": 0.9089,
       "package_manifest_sha256": "45cd1d5082c54ec9bdf651776fe0eefd153412c474f6d2cbd3e23d5291b921e3",
-      "path": "skills/open-source/courseware/pptx",
+      "path": "skills/open-source/education/courseware/pptx",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 0.9,
+        "source_authority": 1.0,
+        "freshness": 0.9945,
+        "repo_signal": 1.0,
+        "education_deliverable": 0.78
+      },
+      "published_signal_score": 0.9434,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.913,
+        "signal_score": 0.9434,
         "signal_components": {
-          "education_fit": 0.85,
+          "gate_strength": 0.9,
           "source_authority": 1.0,
           "freshness": 0.9945,
-          "gate_strength": 0.9,
-          "repo_signal": 1.0
+          "repo_signal": 1.0,
+          "education_deliverable": 0.78
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -411,8 +524,13 @@
       "slug": "xlsx",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "data_visual",
+      "subcategory_label": "成绩 / 学情数据与图表",
       "primary_category": "data_visual",
-      "primary_category_label": "数据 / 表格 / 图表",
+      "primary_category_label": "成绩 / 学情数据与图表",
       "audience": [
         "both"
       ],
@@ -432,7 +550,7 @@
         "spreadsheet",
         "also_general"
       ],
-      "scene": "数据 / 表格 / 图表：Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, ",
+      "scene": "成绩 / 学情数据与图表：Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, ",
       "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
       "source_platform": "github",
       "platform_id": "anthropics/skills/skills/xlsx",
@@ -452,7 +570,9 @@
       "license": [
         "Apache-2.0"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE.txt",
         "licenses/upstream/skills/xlsx/LICENSE.txt",
@@ -473,26 +593,44 @@
       "skill_installs": null,
       "crawl_rank": 0.9089,
       "package_manifest_sha256": "68d23929d10960de9f08b61ba93813ea8f6999f61d0cf1dba0149a998d53a7bc",
-      "path": "skills/open-source/data_visual/xlsx",
+      "path": "skills/open-source/education/data_visual/xlsx",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 0.9,
+        "source_authority": 1.0,
+        "freshness": 0.9945,
+        "repo_signal": 1.0,
+        "education_deliverable": 0.65
+      },
+      "published_signal_score": 0.9281,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.813,
+        "signal_score": 0.9281,
         "signal_components": {
-          "education_fit": 0.65,
+          "gate_strength": 0.9,
           "source_authority": 1.0,
           "freshness": 0.9945,
-          "gate_strength": 0.9,
-          "repo_signal": 1.0
+          "repo_signal": 1.0,
+          "education_deliverable": 0.65
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -501,6 +639,11 @@
       "slug": "math-tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -537,7 +680,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -557,26 +702,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6439,
       "package_manifest_sha256": "9eb7686c7eb7b37f94fd4f798b7df55f0ee27a1ae0ab884af7d345c2aaec6c33",
-      "path": "skills/open-source/tutoring/math-tutor",
+      "path": "skills/open-source/education/tutoring/math-tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5781,
+        "repo_signal": 0.4466,
+        "education_deliverable": 0.8
+      },
+      "published_signal_score": 0.6944,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8156,
+        "signal_score": 0.6944,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5781,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4466
+          "repo_signal": 0.4466,
+          "education_deliverable": 0.8
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -585,6 +748,11 @@
       "slug": "programming-tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -623,7 +791,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -643,26 +813,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6439,
       "package_manifest_sha256": "7c09685ee1edf96d78f1c7b56e6324a584975ca5f1eec7b96a5be02ad84e9347",
-      "path": "skills/open-source/tutoring/programming-tutor",
+      "path": "skills/open-source/education/tutoring/programming-tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5781,
+        "repo_signal": 0.4466,
+        "education_deliverable": 0.8
+      },
+      "published_signal_score": 0.6944,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8156,
+        "signal_score": 0.6944,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5781,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4466
+          "repo_signal": 0.4466,
+          "education_deliverable": 0.8
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -671,6 +859,11 @@
       "slug": "tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -707,7 +900,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -727,26 +922,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6439,
       "package_manifest_sha256": "41f517015817a3f0c61ff93206586460ea6c5cd34c20ee418e5091a2329146b1",
-      "path": "skills/open-source/tutoring/tutor",
+      "path": "skills/open-source/education/tutoring/tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5781,
+        "repo_signal": 0.4466,
+        "education_deliverable": 0.8
+      },
+      "published_signal_score": 0.6944,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8156,
+        "signal_score": 0.6944,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5781,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4466
+          "repo_signal": 0.4466,
+          "education_deliverable": 0.8
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -755,6 +968,11 @@
       "slug": "deck-template-retouch",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -795,7 +1013,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -815,26 +1035,44 @@
       "skill_installs": null,
       "crawl_rank": 0.613,
       "package_manifest_sha256": "9ea7ceec895463ceab3f49abf3d3497cd6688f9dffe1fa6066fbc5d710f61bbf",
-      "path": "skills/open-source/courseware/deck-template-retouch",
+      "path": "skills/open-source/education/courseware/deck-template-retouch",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9068,
+        "repo_signal": 0.0,
+        "education_deliverable": 0.9
+      },
+      "published_signal_score": 0.731,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8456,
+        "signal_score": 0.731,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.9068,
-          "gate_strength": 1.0,
-          "repo_signal": 0.0
+          "repo_signal": 0.0,
+          "education_deliverable": 0.9
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -843,6 +1081,11 @@
       "slug": "textbook-to-courseware",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -882,7 +1125,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -902,26 +1147,44 @@
       "skill_installs": null,
       "crawl_rank": 0.613,
       "package_manifest_sha256": "037a38d04fb6061893ffcb75e946a552321db9d98ae734230be8b1b4620c820d",
-      "path": "skills/open-source/courseware/textbook-to-courseware",
+      "path": "skills/open-source/education/courseware/textbook-to-courseware",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9068,
+        "repo_signal": 0.0,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.7251,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8456,
+        "signal_score": 0.7251,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.9068,
-          "gate_strength": 1.0,
-          "repo_signal": 0.0
+          "repo_signal": 0.0,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -930,6 +1193,11 @@
       "slug": "academic-correspondence",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "communication_admin",
+      "subcategory_label": "家校沟通与教务",
       "primary_category": "communication_admin",
       "primary_category_label": "家校沟通与教务",
       "audience": [
@@ -970,7 +1238,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -990,26 +1260,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6127,
       "package_manifest_sha256": "bacf11682acec0d21c559a73c9485a64460e27062d8942175f6407e010ca6eea",
-      "path": "skills/open-source/communication_admin/academic-correspondence",
+      "path": "skills/open-source/education/communication_admin/academic-correspondence",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8384,
+        "repo_signal": 0.2863,
+        "education_deliverable": 0.77
+      },
+      "published_signal_score": 0.7333,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8251,
+        "signal_score": 0.7333,
         "signal_components": {
-          "education_fit": 0.95,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8384,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2863
+          "repo_signal": 0.2863,
+          "education_deliverable": 0.77
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1018,6 +1306,11 @@
       "slug": "edu-ai-tools",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tools_integration",
+      "subcategory_label": "教学工具与平台集成",
       "primary_category": "tools_integration",
       "primary_category_label": "教学工具与平台集成",
       "audience": [
@@ -1054,7 +1347,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE",
         "licenses/upstream/skills/education-skills/edu-ai-tools/LICENSE",
@@ -1075,26 +1370,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6127,
       "package_manifest_sha256": "56fb95dc2aca8bd350600839826aeb8f6549a9eba0e3ab7adedb0c09504eb995",
-      "path": "skills/open-source/tools_integration/edu-ai-tools",
+      "path": "skills/open-source/education/tools_integration/edu-ai-tools",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8384,
+        "repo_signal": 0.2863,
+        "education_deliverable": 0.77
+      },
+      "published_signal_score": 0.7333,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8251,
+        "signal_score": 0.7333,
         "signal_components": {
-          "education_fit": 0.95,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8384,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2863
+          "repo_signal": 0.2863,
+          "education_deliverable": 0.77
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1103,8 +1416,13 @@
       "slug": "peer-review",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "research_teaching",
+      "subcategory_label": "教研与教育科研",
       "primary_category": "research_teaching",
-      "primary_category_label": "教研与科研",
+      "primary_category_label": "教研与教育科研",
       "audience": [
         "teacher"
       ],
@@ -1122,7 +1440,7 @@
         "literature",
         "peer_review"
       ],
-      "scene": "教研与科研：高校教师担任期刊/会议审稿人时的审稿意见撰写辅助：把稿件拆成「作者声称的贡献」与「实际实现的贡献」，按创新性/方法/数据/论证/写作/文献六维评审并给可执行的修改建议，输出总体评价 + Major/Minor 编号意见 + 给编辑的保密意见 + 审稿结论建议（接受/小修/大修/拒稿），学术不端疑点单独上报编辑而不写入给作者的意见。当教师说「帮我写这篇论文的审稿意见」「这篇论文评审一下」「审稿意见怎么写」「这篇稿子能不能收」时使用。Tri",
+      "scene": "教研与教育科研：高校教师担任期刊/会议审稿人时的审稿意见撰写辅助：把稿件拆成「作者声称的贡献」与「实际实现的贡献」，按创新性/方法/数据/论证/写作/文献六维评审并给可执行的修改建议，输出总体评价 + Major/Minor 编号意见 + 给编辑的保密意见 + 审稿结论建议（接受/小修/大修/拒稿），学术不端疑点单独上报编辑而不写入给作者的意见。当教师说「帮我写这篇论文的审稿意见」「这篇论文评审一下」「审稿意见怎么写」「这篇稿子能不能收」时使用。Tri",
       "description": "高校教师担任期刊/会议审稿人时的审稿意见撰写辅助：把稿件拆成「作者声称的贡献」与「实际实现的贡献」，按创新性/方法/数据/论证/写作/文献六维评审并给可执行的修改建议，输出总体评价 + Major/Minor 编号意见 + 给编辑的保密意见 + 审稿结论建议（接受/小修/大修/拒稿），学术不端疑点单独上报编辑而不写入给作者的意见。当教师说「帮我写这篇论文的审稿意见」「这篇论文评审一下」「审稿意见怎么写」「这篇稿子能不能收」时使用。Triggers: 帮我写这篇论文的审稿意见、这篇论文评审一下、审稿意见怎么写、这篇稿子能不能收、编辑部让我审一篇稿、外审意见、审稿模板、major revision 怎么判、给编辑的保密意见、这篇论文创新性够不够、审稿结论怎么写、reviewer comments 帮我起草。",
       "source_platform": "github",
       "platform_id": "EtherealMingo/university-teacher-skills/skills/peer-review",
@@ -1142,7 +1460,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1162,26 +1482,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6127,
       "package_manifest_sha256": "e08ecace42832c88fa563511439455ba54d7b01e3a461998523d9a884835e860",
-      "path": "skills/open-source/research_teaching/peer-review",
+      "path": "skills/open-source/education/research_teaching/peer-review",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8384,
+        "repo_signal": 0.2863,
+        "education_deliverable": 0.77
+      },
+      "published_signal_score": 0.7333,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8251,
+        "signal_score": 0.7333,
         "signal_components": {
-          "education_fit": 0.95,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8384,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2863
+          "repo_signal": 0.2863,
+          "education_deliverable": 0.77
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1190,6 +1528,11 @@
       "slug": "gaokao-chinese-tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -1226,7 +1569,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1246,26 +1591,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5341,
       "package_manifest_sha256": "707f75f2c141153876eb44395a4ec3476e31f8e6f28d04167dce3a4463b2d00e",
-      "path": "skills/open-source/tutoring/gaokao-chinese-tutor",
+      "path": "skills/open-source/education/tutoring/gaokao-chinese-tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.1123,
+        "repo_signal": 0.428,
+        "education_deliverable": 0.8
+      },
+      "published_signal_score": 0.5827,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.7369,
+        "signal_score": 0.5827,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.1123,
-          "gate_strength": 1.0,
-          "repo_signal": 0.428
+          "repo_signal": 0.428,
+          "education_deliverable": 0.8
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1274,6 +1637,11 @@
       "slug": "gaokao-liberal-arts-tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -1310,7 +1678,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1330,26 +1700,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5341,
       "package_manifest_sha256": "fa1056152280d7c4341151591a1e6adec9f066429188a2b1d5f51f24e4623a31",
-      "path": "skills/open-source/tutoring/gaokao-liberal-arts-tutor",
+      "path": "skills/open-source/education/tutoring/gaokao-liberal-arts-tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.1123,
+        "repo_signal": 0.428,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.5885,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.7369,
+        "signal_score": 0.5885,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.1123,
-          "gate_strength": 1.0,
-          "repo_signal": 0.428
+          "repo_signal": 0.428,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1358,6 +1746,11 @@
       "slug": "gaokao-science-tutor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
       "primary_category": "tutoring",
       "primary_category_label": "辅导与答疑",
       "audience": [
@@ -1396,7 +1789,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1416,26 +1811,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5341,
       "package_manifest_sha256": "5fbad185e9255ae9c8ff7c7eaa20b19a01bdaef5c982a6a21f3e774432ba731b",
-      "path": "skills/open-source/tutoring/gaokao-science-tutor",
+      "path": "skills/open-source/education/tutoring/gaokao-science-tutor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.1123,
+        "repo_signal": 0.428,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.5885,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.7369,
+        "signal_score": 0.5885,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.1123,
-          "gate_strength": 1.0,
-          "repo_signal": 0.428
+          "repo_signal": 0.428,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1444,6 +1857,11 @@
       "slug": "generate-ai-presentations",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -1486,7 +1904,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1506,26 +1926,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5537,
       "package_manifest_sha256": "8d4263ff75aed0e581232ee77de92ec4b532e0e8815cd379baec02d73173e67d",
-      "path": "skills/open-source/courseware/generate-ai-presentations",
+      "path": "skills/open-source/education/courseware/generate-ai-presentations",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.6767,
+        "repo_signal": 0.3795,
+        "education_deliverable": 0.78
+      },
+      "published_signal_score": 0.7074,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.7533,
+        "signal_score": 0.7074,
         "signal_components": {
-          "education_fit": 0.85,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.6767,
-          "gate_strength": 1.0,
-          "repo_signal": 0.3795
+          "repo_signal": 0.3795,
+          "education_deliverable": 0.78
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1534,6 +1972,11 @@
       "slug": "html-ppt",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -1575,7 +2018,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/package/LICENSE",
         "licenses/README.md"
@@ -1595,26 +2040,44 @@
       "skill_installs": null,
       "crawl_rank": 0.7016,
       "package_manifest_sha256": "5631a461063bdb3a7e784849dab01bcb6560a9e1b288132e8e0ea1c4a65a0c5e",
-      "path": "skills/open-source/courseware/html-ppt",
+      "path": "skills/open-source/education/courseware/html-ppt",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 0.9,
+        "source_authority": 0.75,
+        "freshness": 0.737,
+        "repo_signal": 0.7953,
+        "education_deliverable": 0.63
+      },
+      "published_signal_score": 0.7823,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.742,
+        "signal_score": 0.7823,
         "signal_components": {
-          "education_fit": 0.7,
+          "gate_strength": 0.9,
           "source_authority": 0.75,
           "freshness": 0.737,
-          "gate_strength": 0.9,
-          "repo_signal": 0.7953
+          "repo_signal": 0.7953,
+          "education_deliverable": 0.63
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1623,6 +2086,11 @@
       "slug": "pptx-generator",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -1663,7 +2131,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1697,28 +2167,48 @@
       "skill_installs": null,
       "crawl_rank": 0.7495,
       "package_manifest_sha256": "176e2d58485a50d8b2726fd46ddd9f06ec526e06507bb043f978ff8d6d24a3e5",
-      "path": "skills/open-source/courseware/pptx-generator",
+      "path": "skills/open-source/education/courseware/pptx-generator",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.75,
+        "freshness": 0.8932,
+        "skill_popularity": 0.5523,
+        "repo_signal": 0.8294,
+        "education_deliverable": 0.78
+      },
+      "published_signal_score": 0.8224,
+      "published_weights_used": {
+        "gate_strength": 0.25,
+        "source_authority": 0.2,
+        "freshness": 0.2,
+        "skill_popularity": 0.15,
+        "repo_signal": 0.1,
+        "education_deliverable": 0.1
+      },
       "ranking": {
-        "signal_score": 0.8257,
+        "signal_score": 0.8224,
         "signal_components": {
-          "education_fit": 0.85,
+          "gate_strength": 1.0,
           "source_authority": 0.75,
           "freshness": 0.8932,
-          "gate_strength": 1.0,
+          "skill_popularity": 0.5523,
           "repo_signal": 0.8294,
-          "skill_popularity": 0.5523
+          "education_deliverable": 0.78
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05,
-          "skill_popularity": 0.1
-        }
+          "gate_strength": 0.25,
+          "source_authority": 0.2,
+          "freshness": 0.2,
+          "skill_popularity": 0.15,
+          "repo_signal": 0.1,
+          "education_deliverable": 0.1
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1727,6 +2217,11 @@
       "slug": "convert-slides-to-images",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -1766,7 +2261,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1786,26 +2283,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6114,
       "package_manifest_sha256": "029d8589a25b9b64febfa488765fb9f9a5b2a44de0d6e8ad70004e610bcb00af",
-      "path": "skills/open-source/courseware/convert-slides-to-images",
+      "path": "skills/open-source/education/courseware/convert-slides-to-images",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8822,
+        "repo_signal": 0.4248,
+        "education_deliverable": 0.58
+      },
+      "published_signal_score": 0.7376,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.6901,
+        "signal_score": 0.7376,
         "signal_components": {
-          "education_fit": 0.65,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8822,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4248
+          "repo_signal": 0.4248,
+          "education_deliverable": 0.58
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1814,8 +2329,13 @@
       "slug": "extract-slide-text",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "document",
+      "subcategory_label": "文档与讲义",
       "primary_category": "document",
-      "primary_category_label": "文档处理",
+      "primary_category_label": "文档与讲义",
       "audience": [
         "both"
       ],
@@ -1833,7 +2353,7 @@
         "pdf",
         "also_general"
       ],
-      "scene": "文档处理：Extract text from each page of a PDF into a markdown file using pdftotext. Produces slide_ascii.md with a heading, image reference, and extracted text per slide. USE FOR: extract text from PDF slides, get slide text cont",
+      "scene": "文档与讲义：Extract text from each page of a PDF into a markdown file using pdftotext. Produces slide_ascii.md with a heading, image reference, and extracted text per slide. USE FOR: extract text from PDF slides, get slide text cont",
       "description": "Extract text from each page of a PDF into a markdown file using pdftotext. Produces slide_ascii.md with a heading, image reference, and extracted text per slide. USE FOR: extract text from PDF slides, get slide text content, PDF to markdown text, slide_ascii.md.",
       "source_platform": "github",
       "platform_id": "pamelafox/presentation-skills/skills/extract-slide-text",
@@ -1853,7 +2373,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1873,26 +2395,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6114,
       "package_manifest_sha256": "a88c148e2420da238818aa002d8bfa6ea0ed7c23d831da41047c2964a0615afb",
-      "path": "skills/open-source/document/extract-slide-text",
+      "path": "skills/open-source/education/document/extract-slide-text",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8822,
+        "repo_signal": 0.4248,
+        "education_deliverable": 0.65
+      },
+      "published_signal_score": 0.7458,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.6901,
+        "signal_score": 0.7458,
         "signal_components": {
-          "education_fit": 0.65,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8822,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4248
+          "repo_signal": 0.4248,
+          "education_deliverable": 0.65
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1901,6 +2441,11 @@
       "slug": "fetch-slides",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "courseware",
+      "subcategory_label": "课件 / PPT",
       "primary_category": "courseware",
       "primary_category_label": "课件 / PPT",
       "audience": [
@@ -1941,7 +2486,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -1961,26 +2508,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6114,
       "package_manifest_sha256": "0017d4db4402019fa5a627208f469c748c8951f1407152cd847e8a7a38731516",
-      "path": "skills/open-source/courseware/fetch-slides",
+      "path": "skills/open-source/education/courseware/fetch-slides",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.8822,
+        "repo_signal": 0.4248,
+        "education_deliverable": 0.73
+      },
+      "published_signal_score": 0.7552,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.7651,
+        "signal_score": 0.7552,
         "signal_components": {
-          "education_fit": 0.8,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.8822,
-          "gate_strength": 1.0,
-          "repo_signal": 0.4248
+          "repo_signal": 0.4248,
+          "education_deliverable": 0.73
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -1989,6 +2554,11 @@
       "slug": "ai-resilient-assignment-redesign",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
       "primary_category": "assessment",
       "primary_category_label": "出题 / 作业 / 测评",
       "audience": [
@@ -2025,7 +2595,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2045,26 +2617,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5629,
       "package_manifest_sha256": "8dc0ac1df2d1b738167d6636835b5e2ecb86710d9783c08df756be76e1069599",
-      "path": "skills/open-source/assessment/ai-resilient-assignment-redesign",
+      "path": "skills/open-source/education/assessment/ai-resilient-assignment-redesign",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5726,
+        "repo_signal": 0.2723,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.6785,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.805,
+        "signal_score": 0.6785,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5726,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2723
+          "repo_signal": 0.2723,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2073,6 +2663,11 @@
       "slug": "assessment-first-design",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
       "primary_category": "assessment",
       "primary_category_label": "出题 / 作业 / 测评",
       "audience": [
@@ -2109,7 +2704,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2129,26 +2726,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5629,
       "package_manifest_sha256": "c54a3188b01e6094830c8eee540ada890e30fbae116815a04e82ad6d5e1625b5",
-      "path": "skills/open-source/assessment/assessment-first-design",
+      "path": "skills/open-source/education/assessment/assessment-first-design",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5726,
+        "repo_signal": 0.2723,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.6785,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.805,
+        "signal_score": 0.6785,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5726,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2723
+          "repo_signal": 0.2723,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2157,6 +2772,11 @@
       "slug": "hinge-question-designer",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
       "primary_category": "assessment",
       "primary_category_label": "出题 / 作业 / 测评",
       "audience": [
@@ -2193,7 +2813,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2213,26 +2835,44 @@
       "skill_installs": null,
       "crawl_rank": 0.5629,
       "package_manifest_sha256": "51cc009e591679742365859f17f7077b3408234357ef1c2381b773c575f6cf12",
-      "path": "skills/open-source/assessment/hinge-question-designer",
+      "path": "skills/open-source/education/assessment/hinge-question-designer",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5726,
+        "repo_signal": 0.2723,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.6785,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.805,
+        "signal_score": 0.6785,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.5726,
-          "gate_strength": 1.0,
-          "repo_signal": 0.2723
+          "repo_signal": 0.2723,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2241,6 +2881,11 @@
       "slug": "assessment-architect",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
       "primary_category": "assessment",
       "primary_category_label": "出题 / 作业 / 测评",
       "audience": [
@@ -2283,7 +2928,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2303,26 +2950,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6718,
       "package_manifest_sha256": "9ca0767d0b11bfd1fc168495ff0a44c25ecd902a40877bcb38c20f32262b6ccb",
-      "path": "skills/open-source/assessment/assessment-architect",
+      "path": "skills/open-source/education/assessment/assessment-architect",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9507,
+        "repo_signal": 0.3465,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.7762,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8721,
+        "signal_score": 0.7762,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.9507,
-          "gate_strength": 1.0,
-          "repo_signal": 0.3465
+          "repo_signal": 0.3465,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2331,6 +2996,11 @@
       "slug": "lab-forge",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
       "primary_category": "assessment",
       "primary_category_label": "出题 / 作业 / 测评",
       "audience": [
@@ -2367,7 +3037,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2387,26 +3059,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6718,
       "package_manifest_sha256": "8eb4108c98f88f37436ae875d84d81865803240a4c450a8c193c6dfabb93b084",
-      "path": "skills/open-source/assessment/lab-forge",
+      "path": "skills/open-source/education/assessment/lab-forge",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9507,
+        "repo_signal": 0.3465,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.7762,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8721,
+        "signal_score": 0.7762,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.9507,
-          "gate_strength": 1.0,
-          "repo_signal": 0.3465
+          "repo_signal": 0.3465,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2415,6 +3105,11 @@
       "slug": "student-mentor",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "grading",
+      "subcategory_label": "批改与反馈",
       "primary_category": "grading",
       "primary_category_label": "批改与反馈",
       "audience": [
@@ -2453,7 +3148,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "verified_file",
+      "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+      "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
       "license_files": [
         "licenses/upstream/LICENSE",
         "licenses/README.md"
@@ -2473,26 +3170,44 @@
       "skill_installs": null,
       "crawl_rank": 0.6518,
       "package_manifest_sha256": "12c8d5ff89d0cb6a491feb10b4799f753be6ff4664270671c0ca9a559389f832",
-      "path": "skills/open-source/grading/student-mentor",
+      "path": "skills/open-source/education/grading/student-mentor",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9507,
+        "repo_signal": 0.3465,
+        "education_deliverable": 0.85
+      },
+      "published_signal_score": 0.7762,
+      "published_weights_used": {
+        "gate_strength": 0.2941,
+        "source_authority": 0.2353,
+        "freshness": 0.2353,
+        "repo_signal": 0.1176,
+        "education_deliverable": 0.1176
+      },
       "ranking": {
-        "signal_score": 0.8721,
+        "signal_score": 0.7762,
         "signal_components": {
-          "education_fit": 1.0,
+          "gate_strength": 1.0,
           "source_authority": 0.5,
           "freshness": 0.9507,
-          "gate_strength": 1.0,
-          "repo_signal": 0.3465
+          "repo_signal": 0.3465,
+          "education_deliverable": 0.85
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "freshness": 0.15,
-          "gate_strength": 0.1,
-          "repo_signal": 0.05
-        }
+          "gate_strength": 0.2941,
+          "source_authority": 0.2353,
+          "freshness": 0.2353,
+          "repo_signal": 0.1176,
+          "education_deliverable": 0.1176
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     },
     {
@@ -2501,6 +3216,11 @@
       "slug": "course-scheduling-plan",
       "class": "open-source",
       "class_label": "第三类：开源溯源",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "communication_admin",
+      "subcategory_label": "家校沟通与教务",
       "primary_category": "communication_admin",
       "primary_category_label": "家校沟通与教务",
       "audience": [
@@ -2540,7 +3260,9 @@
       "license": [
         "MIT"
       ],
-      "license_status": "clear",
+      "license_status": "frontmatter_declared",
+      "license_basis": "Declared in SKILL.md frontmatter (MIT); no standalone LICENSE file was provided upstream.",
+      "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
       "license_files": [
         "licenses/README.md"
       ],
@@ -2573,24 +3295,44 @@
       "skill_installs": null,
       "crawl_rank": 0.595,
       "package_manifest_sha256": "b13b54037bdbad1c75fced55fede818221edfe69c65186d3eb0f39a9b675fb77",
-      "path": "skills/open-source/communication_admin/course-scheduling-plan",
+      "path": "skills/open-source/education/communication_admin/course-scheduling-plan",
       "has_source": true,
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
+      "taxonomy_version": "portfolio-v1",
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 1.0,
+        "skill_popularity": 0.4447,
+        "education_deliverable": 0.77
+      },
+      "published_signal_score": 0.7708,
+      "published_weights_used": {
+        "gate_strength": 0.2778,
+        "source_authority": 0.2222,
+        "freshness": 0.2222,
+        "skill_popularity": 0.1667,
+        "education_deliverable": 0.1111
+      },
       "ranking": {
-        "signal_score": 0.8087,
+        "signal_score": 0.7708,
         "signal_components": {
-          "education_fit": 0.95,
-          "source_authority": 0.5,
           "gate_strength": 1.0,
-          "skill_popularity": 0.4447
+          "source_authority": 0.5,
+          "freshness": 1.0,
+          "skill_popularity": 0.4447,
+          "education_deliverable": 0.77
         },
         "weights_used": {
-          "education_fit": 0.45,
-          "source_authority": 0.15,
-          "gate_strength": 0.1,
-          "skill_popularity": 0.1
-        }
+          "gate_strength": 0.2778,
+          "source_authority": 0.2222,
+          "freshness": 0.2222,
+          "skill_popularity": 0.1667,
+          "education_deliverable": 0.1111
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
       }
     }
   ]

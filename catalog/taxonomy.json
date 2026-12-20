@@ -1,0 +1,432 @@
+{
+  "schema_version": 2,
+  "taxonomy_version": "portfolio-v1",
+  "domain_order": [
+    "education",
+    "research",
+    "office",
+    "software",
+    "data_ai",
+    "creative",
+    "business",
+    "security",
+    "agent_tools"
+  ],
+  "domains": {
+    "education": {
+      "label": "教育",
+      "description": "教师教学、课程、测评、辅导和学校场景；下设 10 个教育主类，不设 general 子类。",
+      "subcategories": [
+        {
+          "id": "courseware",
+          "label": "课件 / PPT"
+        },
+        {
+          "id": "lesson_design",
+          "label": "教案与教学设计"
+        },
+        {
+          "id": "assessment",
+          "label": "出题 / 作业 / 测评"
+        },
+        {
+          "id": "grading",
+          "label": "批改与反馈"
+        },
+        {
+          "id": "tutoring",
+          "label": "辅导与答疑"
+        },
+        {
+          "id": "document",
+          "label": "文档与讲义"
+        },
+        {
+          "id": "data_visual",
+          "label": "成绩 / 学情数据与图表"
+        },
+        {
+          "id": "communication_admin",
+          "label": "家校沟通与教务"
+        },
+        {
+          "id": "research_teaching",
+          "label": "教研与教育科研"
+        },
+        {
+          "id": "tools_integration",
+          "label": "教学工具与平台集成"
+        }
+      ],
+      "observed_count": 58,
+      "global_leaderboard_count": 1,
+      "subcategory_observed_counts": {
+        "courseware": 3,
+        "lesson_design": 10,
+        "assessment": 7,
+        "grading": 8,
+        "tutoring": 12,
+        "document": 3,
+        "data_visual": 0,
+        "communication_admin": 9,
+        "research_teaching": 1,
+        "tools_integration": 5
+      }
+    },
+    "research": {
+      "label": "科研",
+      "description": "面向科研人员的文献、阅读、实验、写作、引用、审稿、数据和项目管理。",
+      "subcategories": [
+        {
+          "id": "literature_review",
+          "label": "文献检索与综述"
+        },
+        {
+          "id": "paper_reading",
+          "label": "论文阅读与解析"
+        },
+        {
+          "id": "experiment_design",
+          "label": "实验设计与方法"
+        },
+        {
+          "id": "scientific_writing",
+          "label": "科研写作与投稿"
+        },
+        {
+          "id": "citation_management",
+          "label": "引用与文献管理"
+        },
+        {
+          "id": "peer_review",
+          "label": "同行评审与审稿"
+        },
+        {
+          "id": "research_data",
+          "label": "科研数据、复现与计算"
+        },
+        {
+          "id": "research_projects",
+          "label": "科研项目、专利与成果管理"
+        },
+        {
+          "id": "other",
+          "label": "其他科研"
+        }
+      ],
+      "observed_count": 20,
+      "global_leaderboard_count": 11,
+      "subcategory_observed_counts": {
+        "literature_review": 6,
+        "paper_reading": 0,
+        "experiment_design": 0,
+        "scientific_writing": 2,
+        "citation_management": 6,
+        "peer_review": 0,
+        "research_data": 1,
+        "research_projects": 4,
+        "other": 1
+      }
+    },
+    "office": {
+      "label": "办公",
+      "description": "通用文档、表格、演示、PDF、邮件日历、项目协作和办公自动化。",
+      "subcategories": [
+        {
+          "id": "documents",
+          "label": "文档 / Word"
+        },
+        {
+          "id": "spreadsheets",
+          "label": "表格 / Excel"
+        },
+        {
+          "id": "presentations",
+          "label": "演示 / PPT"
+        },
+        {
+          "id": "pdf_ocr",
+          "label": "PDF / OCR"
+        },
+        {
+          "id": "email_calendar_meetings",
+          "label": "邮件 / 日历 / 会议"
+        },
+        {
+          "id": "project_admin",
+          "label": "项目 / 知识库 / 文件管理"
+        },
+        {
+          "id": "office_automation",
+          "label": "办公自动化与套件集成"
+        },
+        {
+          "id": "other",
+          "label": "其他办公"
+        }
+      ],
+      "observed_count": 103,
+      "global_leaderboard_count": 86,
+      "subcategory_observed_counts": {
+        "documents": 25,
+        "spreadsheets": 9,
+        "presentations": 20,
+        "pdf_ocr": 6,
+        "email_calendar_meetings": 17,
+        "project_admin": 18,
+        "office_automation": 8,
+        "other": 0
+      }
+    },
+    "software": {
+      "label": "研发 / 软件",
+      "description": "代码、调试测试、代码审查、DevOps/云和架构设计。",
+      "subcategories": [
+        {
+          "id": "coding",
+          "label": "代码生成与编辑"
+        },
+        {
+          "id": "debugging_testing",
+          "label": "调试与测试"
+        },
+        {
+          "id": "code_review",
+          "label": "代码审查与重构"
+        },
+        {
+          "id": "devops_cloud",
+          "label": "DevOps / 云 / 部署"
+        },
+        {
+          "id": "architecture_design",
+          "label": "架构 / 系统 / 数据库设计"
+        },
+        {
+          "id": "other",
+          "label": "其他软件"
+        }
+      ],
+      "observed_count": 48,
+      "global_leaderboard_count": 48,
+      "subcategory_observed_counts": {
+        "coding": 9,
+        "debugging_testing": 3,
+        "code_review": 1,
+        "devops_cloud": 27,
+        "architecture_design": 6,
+        "other": 2
+      }
+    },
+    "data_ai": {
+      "label": "数据与 AI",
+      "description": "数据分析、可视化、机器学习、LLM/智能体、评测与数据库。",
+      "subcategories": [
+        {
+          "id": "data_analysis",
+          "label": "数据分析与指标"
+        },
+        {
+          "id": "data_visualization",
+          "label": "数据可视化与看板"
+        },
+        {
+          "id": "machine_learning",
+          "label": "机器学习与模型训练"
+        },
+        {
+          "id": "llm_agents",
+          "label": "LLM / 提示词 / 智能体框架"
+        },
+        {
+          "id": "evaluation",
+          "label": "评测 / Benchmark"
+        },
+        {
+          "id": "databases",
+          "label": "数据库与 SQL"
+        },
+        {
+          "id": "other",
+          "label": "其他数据与 AI"
+        }
+      ],
+      "observed_count": 17,
+      "global_leaderboard_count": 12,
+      "subcategory_observed_counts": {
+        "data_analysis": 5,
+        "data_visualization": 8,
+        "machine_learning": 0,
+        "llm_agents": 2,
+        "evaluation": 2,
+        "databases": 0,
+        "other": 0
+      }
+    },
+    "creative": {
+      "label": "创意与媒体",
+      "description": "图像、视频、音频、视觉/UI 设计、写作润色和媒体处理。",
+      "subcategories": [
+        {
+          "id": "image_generation",
+          "label": "图像生成与编辑"
+        },
+        {
+          "id": "video_audio",
+          "label": "视频 / 音频 / 动画"
+        },
+        {
+          "id": "design_visual",
+          "label": "视觉 / UI 设计"
+        },
+        {
+          "id": "writing_copy",
+          "label": "文案 / 写作 / 润色"
+        },
+        {
+          "id": "media_processing",
+          "label": "媒体处理与转写"
+        },
+        {
+          "id": "other",
+          "label": "其他创意"
+        }
+      ],
+      "observed_count": 69,
+      "global_leaderboard_count": 69,
+      "subcategory_observed_counts": {
+        "image_generation": 8,
+        "video_audio": 35,
+        "design_visual": 13,
+        "writing_copy": 10,
+        "media_processing": 0,
+        "other": 3
+      }
+    },
+    "business": {
+      "label": "商业与运营",
+      "description": "营销增长、销售 CRM、客服、财务法务、招投标和运营人事。",
+      "subcategories": [
+        {
+          "id": "marketing_growth",
+          "label": "营销 / 增长 / 社媒"
+        },
+        {
+          "id": "sales_crm",
+          "label": "销售 / CRM / 招投标"
+        },
+        {
+          "id": "customer_support",
+          "label": "客服与支持"
+        },
+        {
+          "id": "finance_legal",
+          "label": "财务 / 法务 / 合同"
+        },
+        {
+          "id": "operations_hr",
+          "label": "运营 / 人事 / 行政"
+        },
+        {
+          "id": "other",
+          "label": "其他商业"
+        }
+      ],
+      "observed_count": 55,
+      "global_leaderboard_count": 52,
+      "subcategory_observed_counts": {
+        "marketing_growth": 13,
+        "sales_crm": 12,
+        "customer_support": 7,
+        "finance_legal": 19,
+        "operations_hr": 3,
+        "other": 1
+      }
+    },
+    "security": {
+      "label": "安全与合规",
+      "description": "应用安全、漏洞扫描、监控应急、合规隐私与凭证管理。",
+      "subcategories": [
+        {
+          "id": "appsec_audit",
+          "label": "应用安全 / 代码审计"
+        },
+        {
+          "id": "vulnerability_scan",
+          "label": "漏洞 / 安全扫描"
+        },
+        {
+          "id": "monitoring_incident",
+          "label": "监控 / 应急响应"
+        },
+        {
+          "id": "compliance_privacy",
+          "label": "合规 / 隐私 / 凭证"
+        },
+        {
+          "id": "other",
+          "label": "其他安全"
+        }
+      ],
+      "observed_count": 7,
+      "global_leaderboard_count": 7,
+      "subcategory_observed_counts": {
+        "appsec_audit": 1,
+        "vulnerability_scan": 2,
+        "monitoring_incident": 0,
+        "compliance_privacy": 4,
+        "other": 0
+      }
+    },
+    "agent_tools": {
+      "label": "智能体与通用工具",
+      "description": "Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯和个人助手。",
+      "subcategories": [
+        {
+          "id": "skill_meta",
+          "label": "Skill 发现 / 创建 / 记忆"
+        },
+        {
+          "id": "browser_search",
+          "label": "浏览器 / 搜索"
+        },
+        {
+          "id": "automation_integration",
+          "label": "自动化 / 连接器 / 工作流"
+        },
+        {
+          "id": "communication",
+          "label": "通讯 / 消息 / 电话"
+        },
+        {
+          "id": "other",
+          "label": "其他智能体与个人助手"
+        }
+      ],
+      "observed_count": 72,
+      "global_leaderboard_count": 71,
+      "subcategory_observed_counts": {
+        "skill_meta": 21,
+        "browser_search": 29,
+        "automation_integration": 11,
+        "communication": 6,
+        "other": 5
+      }
+    }
+  },
+  "unsorted": {
+    "id": null,
+    "label": "待分类",
+    "policy": "证据不足时保持 unsorted，不硬塞到任何领域；可在搜索页单独筛选。"
+  },
+  "education": {
+    "subcategory_count": 10,
+    "has_general_subcategory": false,
+    "research_subcategory": "research_teaching",
+    "note": "教育保留 10 个主类；通用型只打 also_general 标签，不设 general 主类。"
+  },
+  "general": {
+    "is_domain": false,
+    "policy": "不设 general 领域/通用 lane；跨领域能力只写 tags: [also_general]。"
+  }
+}

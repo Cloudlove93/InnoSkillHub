@@ -1,0 +1,52 @@
+{
+  "display_name": "pptx",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "courseware",
+  "primary_category": "courseware",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "anthropics/skills",
+  "repo_path": "skills/pptx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx",
+  "author": "anthropics",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE.txt",
+      "source": "package",
+      "upstream_path": "LICENSE.txt"
+    },
+    {
+      "path": "licenses/upstream/skills/pptx/LICENSE.txt",
+      "source": "upstream",
+      "upstream_path": "skills/pptx/LICENSE.txt"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "45cd1d5082c54ec9bdf651776fe0eefd153412c474f6d2cbd3e23d5291b921e3",
+  "source_files": 58,
+  "source_bytes": 1199661,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx"
+}

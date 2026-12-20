@@ -1,55 +1,164 @@
 #!/usr/bin/env python3
-"""Fail-closed validation for the public InnoSkillHub catalog."""
+"""Fail-closed validation for the public InnoSkillHub catalog.
+
+Validates:
+* the 9-domain / granular research taxonomy (no ``general`` domain),
+* published ``high_quality_candidate`` entries and their source/license files,
+* metadata-only observed pool and 4-platform global leaderboard,
+* ranking weights (global board has no education/teacher bias),
+* required generated pages/templates and security hygiene (no tokens, no
+  internal absolute paths, no symlinks).
+"""
 from __future__ import annotations
 
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
-CATEGORIES = {
+CATALOG = ROOT / "catalog"
+DOMAIN_ORDER = (
+    "education", "research", "office", "software", "data_ai",
+    "creative", "business", "security", "agent_tools",
+)
+EDUCATION_SUBCATEGORIES = {
     "courseware", "lesson_design", "assessment", "grading", "tutoring",
     "document", "data_visual", "communication_admin", "research_teaching", "tools_integration",
 }
-CLASSES = {"inno-spark-only", "commercial-apply", "open-source"}
-REQUIRED = {
-    "id", "display_name", "slug", "class", "primary_category", "scene", "source_url",
-    "license", "license_status", "spec_status", "security_status", "static_quality_status",
-    "gates", "path", "has_source",
+RESEARCH_SUBCATEGORIES = {
+    "literature_review", "paper_reading", "experiment_design", "scientific_writing",
+    "citation_management", "peer_review", "research_data", "research_projects", "other",
 }
-ABS_PATH_RE = re.compile(r"(?:^|\s)/" + "(?:inspire|home|root|tmp)/")
-TOKEN_RE = re.compile(r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}")
+PLATFORMS = {"clawhub", "skillhub", "modelscope", "skills_sh"}
+CLASSES = {"inno-spark-only", "commercial-apply", "open-source"}
+LICENSE_STATUSES = {"verified_file", "frontmatter_declared"}
+CANDIDATE_STATUS = "high_quality_candidate"
+MATCH_BASES = {
+    "single_entry", "same_platform_id", "repo_path", "repo_skill_slug",
+    "raw_identity", "registry_mirror_owner", "publisher_platform_slug",
+}
+REQUIRED_PUBLISHED = {
+    "id", "display_name", "slug", "class", "candidate_status", "domain", "subcategory",
+    "primary_category", "scene", "source_url", "license", "license_status", "spec_status",
+    "security_status", "static_quality_status", "gates", "path", "has_source",
+    "published_signal_components",
+}
+REQUIRED_OBSERVED = {
+    "id", "status", "display_name", "domain", "subcategory", "classification_status",
+    "source_platforms", "cross_platform_count", "platform_entries", "gate_status", "has_source",
+}
+ABS_PATH_RE = re.compile(r"(?:^|\s)/(?:inspire|home|root|tmp)/")
+TOKEN_RE = re.compile(
+    r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
+    r"sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}"
+)
+MD_LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 
 
-def main() -> int:
-    errors = []
-    catalog = json.loads((ROOT / "catalog/index.json").read_text(encoding="utf-8"))
+def load_json(path: Path, errors: list[str], label: str):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        errors.append(f"{label}: cannot read JSON ({exc})")
+        return None
+
+
+def close_enough(left: float, right: float, tol: float = 1e-6) -> bool:
+    return abs(float(left) - float(right)) <= tol
+
+
+def check_weights(weights: dict, label: str, errors: list[str]) -> None:
+    if not isinstance(weights, dict) or not weights:
+        errors.append(f"{label}: missing weights")
+        return
+    try:
+        total = sum(float(v) for v in weights.values())
+    except (TypeError, ValueError):
+        errors.append(f"{label}: non-numeric weight")
+        return
+    if not close_enough(total, 1.0, 1e-4):
+        errors.append(f"{label}: weights sum to {total:.6f}, expected 1.0")
+
+
+def check_taxonomy(taxonomy: dict, errors: list[str]) -> None:
+    if taxonomy.get("domain_order") != list(DOMAIN_ORDER):
+        errors.append(f"taxonomy: expected domain_order {list(DOMAIN_ORDER)}, got {taxonomy.get('domain_order')}")
+    domains = taxonomy.get("domains") or {}
+    if set(domains) != set(DOMAIN_ORDER):
+        errors.append(f"taxonomy: domains mismatch: {sorted(domains)}")
+    if "general" in domains:
+        errors.append("taxonomy: forbidden general domain present")
+    if (taxonomy.get("general") or {}).get("is_domain") is not False:
+        errors.append("taxonomy: general.is_domain must be false")
+    edu = domains.get("education") or {}
+    edu_sub = {x.get("id") for x in (edu.get("subcategories") or []) if isinstance(x, dict)}
+    if edu_sub != EDUCATION_SUBCATEGORIES:
+        errors.append(f"taxonomy: education subcategories mismatch: {sorted(edu_sub)}")
+    if "general" in edu_sub:
+        errors.append("taxonomy: education must not have a general subcategory")
+    research = domains.get("research") or {}
+    research_sub = {x.get("id") for x in (research.get("subcategories") or []) if isinstance(x, dict)}
+    if not RESEARCH_SUBCATEGORIES.issubset(research_sub):
+        errors.append(f"taxonomy: research missing subcategories: {sorted(RESEARCH_SUBCATEGORIES - research_sub)}")
+    if (taxonomy.get("education") or {}).get("has_general_subcategory") is not False:
+        errors.append("taxonomy: education.has_general_subcategory must be false")
+    if (taxonomy.get("education") or {}).get("research_subcategory") != "research_teaching":
+        errors.append("taxonomy: education research_subcategory must be research_teaching")
+    for domain in DOMAIN_ORDER:
+        meta = domains.get(domain) or {}
+        if not meta.get("label") or not meta.get("description"):
+            errors.append(f"taxonomy: {domain} missing label/description")
+        subs = meta.get("subcategories") or []
+        if not subs or any(not isinstance(s, dict) or not s.get("id") or not s.get("label") for s in subs):
+            errors.append(f"taxonomy: {domain} has malformed subcategories")
+
+
+def check_published(catalog: dict, taxonomy: dict, errors: list[str]) -> tuple[Counter, int]:
     items = catalog.get("items") or []
     if not items:
-        errors.append("catalog/index.json has no items")
+        errors.append("catalog/index.json has no published items")
+    domains = taxonomy.get("domains") or {}
     ids, paths, slugs = set(), set(), set()
+    class_counts = Counter()
     for item in items:
         iid = item.get("id")
-        missing = sorted(k for k in REQUIRED if k not in item)
+        missing = sorted(k for k in REQUIRED_PUBLISHED if k not in item)
         if missing:
-            errors.append(f"{iid or '?'}: missing {missing}")
+            errors.append(f"{iid or '?'}: missing published fields {missing}")
         if iid in ids:
-            errors.append(f"duplicate id: {iid}")
+            errors.append(f"duplicate published id: {iid}")
         ids.add(iid)
+        candidate_status = item.get("candidate_status")
+        if candidate_status != CANDIDATE_STATUS:
+            errors.append(f"{iid}: candidate_status is {candidate_status!r}, expected {CANDIDATE_STATUS!r}")
+        klass = item.get("class")
+        class_counts[klass] += 1
+        if klass not in CLASSES:
+            errors.append(f"{iid}: invalid class {klass!r}")
+        domain = item.get("domain")
+        sub = item.get("subcategory")
+        if domain not in domains:
+            errors.append(f"{iid}: invalid domain {domain!r}")
+        else:
+            valid_subs = {s.get("id") for s in (domains.get(domain) or {}).get("subcategories") or []}
+            if sub not in valid_subs:
+                errors.append(f"{iid}: subcategory {sub!r} not in {domain}")
+        if item.get("primary_category") not in EDUCATION_SUBCATEGORIES and domain == "education":
+            errors.append(f"{iid}: invalid education primary_category {item.get('primary_category')!r}")
         path = str(item.get("path") or "")
         if path in paths:
-            errors.append(f"duplicate path: {path}")
+            errors.append(f"duplicate published path: {path}")
         paths.add(path)
-        if item.get("primary_category") not in CATEGORIES:
-            errors.append(f"{iid}: invalid category {item.get('primary_category')}")
-        if item.get("class") not in CLASSES:
-            errors.append(f"{iid}: invalid class {item.get('class')}")
-        if (item.get("class"), item.get("primary_category"), item.get("slug")) in slugs:
-            errors.append(f"{iid}: duplicate class/category/slug")
-        slugs.add((item.get("class"), item.get("primary_category"), item.get("slug")))
-        if not path.startswith(f"skills/{item.get('class')}/{item.get('primary_category')}/") or ".." in Path(path).parts:
-            errors.append(f"{iid}: unsafe or misplaced path {path}")
+        expected_prefix = f"skills/{klass}/{domain}/{sub}/"
+        if not path.startswith(expected_prefix) or ".." in Path(path).parts:
+            errors.append(f"{iid}: unsafe or misplaced path {path!r}; expected prefix {expected_prefix!r}")
+        slug_key = (klass, domain, sub, str(item.get("slug") or ""))
+        if slug_key in slugs:
+            errors.append(f"{iid}: duplicate class/domain/subcategory/slug")
+        slugs.add(slug_key)
         skill_dir = ROOT / path
         if not (skill_dir / "README.md").is_file():
             errors.append(f"{iid}: missing skill README")
@@ -59,37 +168,297 @@ def main() -> int:
         if item.get("has_source"):
             if not source_dir.is_dir() or not any(p.is_file() for p in source_dir.rglob("*")):
                 errors.append(f"{iid}: has_source but source/ is empty")
-            if not item.get("license"):
-                errors.append(f"{iid}: open-source item has no license")
             if not (skill_dir / "licenses").is_dir():
                 errors.append(f"{iid}: missing licenses/ directory")
-        elif source_dir.exists():
-            errors.append(f"{iid}: has_source=false but source/ exists")
-    for path in (ROOT / "skills").rglob("*"):
-        if path.is_symlink():
-            errors.append(f"symlink not allowed: {path}")
-        elif path.is_file() and path.stat().st_size > 50_000_000:
-            errors.append(f"oversized file: {path}")
-    for name in ("README.md", "NOTICE.md", "catalog/leaderboard.json", "catalog/ranking-config.json", "docs/data/index.json", "docs/compatibility.md", "docs/ranking.md", "categories/README.md"):
+            if not item.get("license"):
+                errors.append(f"{iid}: published source has no license")
+            if item.get("license_status") not in LICENSE_STATUSES:
+                errors.append(f"{iid}: published source license_status {item.get('license_status')!r} not in {sorted(LICENSE_STATUSES)}")
+            if item.get("license_status") == "frontmatter_declared":
+                basis = str(item.get("license_basis") or "").casefold()
+                if "frontmatter" not in basis or "standalone" not in basis:
+                    errors.append(f"{iid}: frontmatter_declared lacks explicit no-standalone-file basis")
+                lic_readme = skill_dir / "licenses" / "README.md"
+                if not lic_readme.is_file():
+                    errors.append(f"{iid}: frontmatter_declared missing licenses/README.md")
+                elif "frontmatter" not in lic_readme.read_text(encoding="utf-8", errors="ignore").casefold():
+                    errors.append(f"{iid}: licenses/README.md does not document frontmatter evidence")
+        else:
+            if source_dir.exists() and any(source_dir.rglob("*")):
+                errors.append(f"{iid}: has_source=false but source/ contains files")
+        if klass in ("inno-spark-only", "commercial-apply") and item.get("has_source"):
+            errors.append(f"{iid}: {klass} must not have source in this first release without explicit authorization")
+    if catalog.get("candidate_status") != CANDIDATE_STATUS:
+        errors.append("catalog/index.json candidate_status must be high_quality_candidate")
+    return class_counts, len(ids)
+
+
+def check_observed(observed: dict, taxonomy: dict, errors: list[str]) -> None:
+    items = observed.get("items") or []
+    if not items:
+        errors.append("catalog/observed.json has no items")
+    domains = taxonomy.get("domains") or {}
+    ids = set()
+    top_entry_count = 0
+    for item in items:
+        iid = item.get("id")
+        missing = sorted(k for k in REQUIRED_OBSERVED if k not in item)
+        if missing:
+            errors.append(f"{iid or '?'}: missing observed fields {missing}")
+        if iid in ids:
+            errors.append(f"duplicate observed id: {iid}")
+        ids.add(iid)
+        if item.get("status") != "observed":
+            errors.append(f"{iid}: observed status must be 'observed'")
+        if item.get("gate_status") != "not_evaluated":
+            errors.append(f"{iid}: observed gate_status must be 'not_evaluated'")
+        if item.get("has_source") is not False:
+            errors.append(f"{iid}: observed item must have has_source=false")
+        if "path" in item and item.get("path"):
+            errors.append(f"{iid}: observed item must not have a published source path")
+        classification_status = item.get("classification_status")
+        domain = item.get("domain")
+        sub = item.get("subcategory")
+        if classification_status == "unsorted":
+            if domain is not None or sub is not None:
+                errors.append(f"{iid}: unsorted observed item must have null domain/subcategory")
+        elif classification_status == "classified":
+            if domain not in domains:
+                errors.append(f"{iid}: invalid observed domain {domain!r}")
+            else:
+                valid_subs = {s.get("id") for s in (domains.get(domain) or {}).get("subcategories") or []}
+                if sub not in valid_subs:
+                    errors.append(f"{iid}: invalid observed subcategory {sub!r} for {domain}")
+        else:
+            errors.append(f"{iid}: invalid classification_status {classification_status!r}")
+        entries = item.get("platform_entries") or []
+        if not entries:
+            errors.append(f"{iid}: missing platform_entries")
+        platforms = set()
+        for entry in entries:
+            platform = entry.get("platform")
+            if platform not in PLATFORMS:
+                errors.append(f"{iid}: invalid platform {platform!r}")
+            platforms.add(platform)
+            url = str(entry.get("source_url") or "")
+            if url and not url.startswith(("https://", "http://")):
+                errors.append(f"{iid}: non-http source_url {url!r}")
+            if entry.get("raw_rank") is not None and "platform_top100" in (entry.get("sample_scopes") or []):
+                top_entry_count += 1
+        if sorted(platforms) != sorted(item.get("source_platforms") or []):
+            errors.append(f"{iid}: source_platforms mismatch")
+        if len(platforms) != item.get("cross_platform_count"):
+            errors.append(f"{iid}: cross_platform_count mismatch")
+        if item.get("match_basis") not in MATCH_BASES:
+            errors.append(f"{iid}: unexpected match_basis {item.get('match_basis')!r}")
+    counts = observed.get("counts") or {}
+    if counts.get("platform_top_rows") != 400 or top_entry_count != 400:
+        # Allow future 4x500 runs, but require raw row count consistency.
+        if counts.get("platform_top_rows") not in (400, 2000) or top_entry_count != counts.get("platform_top_rows"):
+            errors.append(f"observed: expected 400 (or 2000 future) platform_top_rows entries, got counts={counts.get('platform_top_rows')} entries={top_entry_count}")
+    if counts.get("targeted_rows") != 100:
+        errors.append(f"observed: targeted_rows must be 100 for this pilot, got {counts.get('targeted_rows')}")
+    if counts.get("raw_rows") != (counts.get("platform_top_rows") or 0) + (counts.get("targeted_rows") or 0):
+        errors.append("observed: raw_rows does not equal top + targeted rows")
+    if counts.get("identities") != len(items):
+        errors.append("observed: identities count mismatch")
+    if counts.get("unsorted") != sum(1 for x in items if x.get("classification_status") == "unsorted"):
+        errors.append("observed: unsorted count mismatch")
+
+
+def check_global_board(board: dict, observed: dict, config: dict, errors: list[str]) -> None:
+    items = board.get("items") or []
+    if not items:
+        errors.append("global leaderboard has no items")
+        return
+    obs_counts = observed.get("counts") or {}
+    if len(items) != obs_counts.get("global_leaderboard_identities"):
+        errors.append("global leaderboard identity count does not match observed counts")
+    ranks = [x.get("global_rank") for x in items]
+    if ranks != list(range(1, len(items) + 1)):
+        errors.append("global leaderboard ranks are not sequential")
+    scores = [float(x.get("global_signal_score") or 0.0) for x in items]
+    if any(scores[i] < scores[i + 1] - 1e-9 for i in range(len(scores) - 1)):
+        errors.append("global leaderboard is not sorted descending")
+    for item in items:
+        if item.get("match_basis") not in MATCH_BASES:
+            errors.append(f"global {item.get('id')}: invalid match_basis {item.get('match_basis')!r}")
+        if "name_only" in str(item.get("match_basis") or ""):
+            errors.append(f"global {item.get('id')}: name-only merge forbidden")
+        if not 1 <= int(item.get("global_cross_platform_count") or 0) <= 4:
+            errors.append(f"global {item.get('id')}: invalid cross-platform count")
+        comps = item.get("global_signal_components") or {}
+        if not comps:
+            errors.append(f"global {item.get('id')}: missing signal components")
+        if "education_fit" in comps or "education_fit" in (item.get("weights_used") or {}):
+            errors.append(f"global {item.get('id')}: education_fit must not affect the global leaderboard")
+    gw = (config.get("global_leaderboard") or {}).get("weights") or {}
+    if "education_fit" in gw or "teacher_fit" in gw:
+        errors.append("ranking config: global leaderboard weights must not include education_fit/teacher_fit")
+    check_weights(gw, "ranking-config global_leaderboard", errors)
+    pw = (config.get("published_candidate_board") or {}).get("weights") or {}
+    check_weights(pw, "ranking-config published_candidate_board", errors)
+    if config.get("is_quality_score") is not False:
+        errors.append("ranking config: is_quality_score must be false")
+
+
+def check_domain_boards(boards: dict, observed: dict, errors: list[str]) -> None:
+    domains = boards.get("domains") or {}
+    expected = set(DOMAIN_ORDER) | {"unsorted"}
+    if set(domains) != expected:
+        errors.append(f"domain-leaderboards mismatch: {sorted(domains)}")
+    counts = (observed.get("counts") or {}).get("domain_counts") or {}
+    for key in expected:
+        got = (domains.get(key) or {}).get("count")
+        want = counts.get(key, 0)
+        if got != want:
+            errors.append(f"domain-leaderboards {key}: count {got} != observed {want}")
+
+
+def check_metrics(metrics: dict, published: dict, observed: dict, global_board: dict, errors: list[str]) -> None:
+    for key in ("external_model_tokens", "candidate_code_executions", "llm_rubric_calls", "judge_calls", "bench_runs"):
+        if metrics.get(key) != 0:
+            errors.append(f"metrics: {key} must be 0, got {metrics.get(key)!r}")
+    pub = metrics.get("published") or {}
+    if pub.get("candidate_status") != CANDIDATE_STATUS:
+        errors.append("metrics: published candidate_status mismatch")
+    if pub.get("identities") != len(published.get("items") or []):
+        errors.append("metrics: published identities mismatch")
+    obs = metrics.get("observed_pool") or {}
+    if obs.get("identities") != len(observed.get("items") or []):
+        errors.append("metrics: observed identities mismatch")
+    if obs.get("has_source") is not False or obs.get("gate_status") != "not_evaluated":
+        errors.append("metrics: observed pool must be metadata-only and not_evaluated")
+    glob = metrics.get("global_leaderboard") or {}
+    if glob.get("identities") != len(global_board.get("items") or []):
+        errors.append("metrics: global leaderboard identities mismatch")
+
+
+def check_required_files(taxonomy: dict, errors: list[str]) -> None:
+    required = [
+        "README.md", "NOTICE.md", "LICENSE",
+        "catalog/index.json", "catalog/observed.json", "catalog/global-leaderboard.json",
+        "catalog/domain-leaderboards.json", "catalog/taxonomy.json",
+        "catalog/ranking-config.json", "catalog/compatibility.json", "catalog/metrics.json",
+        "catalog/leaderboard.json",
+        "docs/data/index.json", "docs/ranking.md", "docs/discovery.md", "docs/compatibility.md",
+        "docs/license-policy.md", "docs/usage.md",
+        "docs/templates/inno-spark-only.md", "docs/templates/commercial-apply.md",
+        "docs/templates/open-source.md",
+        "domains/README.md", "categories/README.md",
+        "skills/inno-spark-only/README.md", "skills/commercial-apply/README.md",
+        "skills/open-source/README.md",
+    ]
+    for name in required:
         if not (ROOT / name).is_file():
-            errors.append(f"missing generated file: {name}")
-    for base in (ROOT / "catalog", ROOT / "docs", ROOT / "scripts", ROOT / ".github"):
-        if not base.exists():
+            errors.append(f"missing generated/doc file: {name}")
+    for domain in taxonomy.get("domain_order") or []:
+        if not (ROOT / "domains" / f"{domain}.md").is_file():
+            errors.append(f"missing domain page: domains/{domain}.md")
+    edu = (taxonomy.get("domains") or {}).get("education") or {}
+    for sub in edu.get("subcategories") or []:
+        if isinstance(sub, dict) and not (ROOT / "categories" / f"{sub.get('id')}.md").is_file():
+            errors.append(f"missing education category page: categories/{sub.get('id')}.md")
+
+
+def check_security_and_links(errors: list[str]) -> None:
+    for path in ROOT.rglob("*"):
+        if ".git" in path.parts:
             continue
-        for path in base.rglob("*"):
-            if not path.is_file() or path.suffix not in (".json", ".md", ".py", ".yml", ".yaml", ".html", ".js", ".css"):
+        if path.is_symlink():
+            errors.append(f"symlink not allowed: {path.relative_to(ROOT)}")
+        elif path.is_file() and path.stat().st_size > 50_000_000:
+            errors.append(f"oversized file: {path.relative_to(ROOT)}")
+
+    scan_dirs = [ROOT / "catalog", ROOT / "docs", ROOT / "scripts", ROOT / ".github"]
+    scan_files = [ROOT / "README.md", ROOT / "NOTICE.md", ROOT / "LICENSE"]
+    scan_dirs.append(ROOT / "domains")
+    scan_dirs.append(ROOT / "categories")
+    candidates = [p for d in scan_dirs if d.exists() for p in d.rglob("*") if p.is_file()]
+    candidates.extend(p for p in scan_files if p.is_file())
+    for path in candidates:
+        if path.suffix not in (".json", ".md", ".py", ".yml", ".yaml", ".html", ".js", ".css", ".txt", ""):
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        if ABS_PATH_RE.search(text):
+            errors.append(f"absolute runtime path in {path.relative_to(ROOT)}")
+        if TOKEN_RE.search(text):
+            errors.append(f"token-like string in {path.relative_to(ROOT)}")
+        stale_paths = ("skills/open-source/" + "courseware/", "skills/open-source/" + "lesson_design/")
+        if any(stale in text for stale in stale_paths):
+            errors.append(f"stale pre-v2 education path in {path.relative_to(ROOT)}")
+
+    # Check relative Markdown links in generated human pages. External links,
+    # anchors and links inside code are ignored.
+    md_files = [ROOT / "README.md", ROOT / "NOTICE.md"]
+    md_files += [p for p in (ROOT / "domains").glob("*.md")] if (ROOT / "domains").exists() else []
+    md_files += [p for p in (ROOT / "categories").glob("*.md")] if (ROOT / "categories").exists() else []
+    md_files += [p for p in (ROOT / "docs").glob("*.md")] if (ROOT / "docs").exists() else []
+    for path in md_files:
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        text = re.sub(r"```.*?```", "", text, flags=re.S)
+        for match in MD_LINK_RE.finditer(text):
+            target = match.group(1).strip().strip("<>")
+            if not target or target.startswith(("#", "http://", "https://", "mailto:", "/")):
                 continue
-            text = path.read_text(encoding="utf-8", errors="ignore")
-            if ABS_PATH_RE.search(text):
-                errors.append(f"absolute runtime path in {path}")
-            if TOKEN_RE.search(text):
-                errors.append(f"token-like string in {path}")
-    if errors:
+            target = unquote(target.split("#", 1)[0])
+            if not target:
+                continue
+            resolved = (path.parent / target).resolve()
+            try:
+                resolved.relative_to(ROOT.resolve())
+            except ValueError:
+                errors.append(f"link escapes repo: {path.relative_to(ROOT)} -> {target}")
+                continue
+            if not resolved.exists():
+                errors.append(f"broken relative link: {path.relative_to(ROOT)} -> {target}")
+
+
+def main() -> int:
+    errors: list[str] = []
+    taxonomy = load_json(CATALOG / "taxonomy.json", errors, "catalog/taxonomy.json")
+    published = load_json(CATALOG / "index.json", errors, "catalog/index.json")
+    observed = load_json(CATALOG / "observed.json", errors, "catalog/observed.json")
+    global_board = load_json(CATALOG / "global-leaderboard.json", errors, "catalog/global-leaderboard.json")
+    domain_boards = load_json(CATALOG / "domain-leaderboards.json", errors, "catalog/domain-leaderboards.json")
+    config = load_json(CATALOG / "ranking-config.json", errors, "catalog/ranking-config.json")
+    metrics = load_json(CATALOG / "metrics.json", errors, "catalog/metrics.json")
+    if errors or not all([taxonomy, published, observed, global_board, domain_boards, config, metrics]):
         print("VALIDATION FAILED", file=sys.stderr)
         for error in errors[:100]:
             print("-", error, file=sys.stderr)
         return 1
-    print(f"VALIDATION OK: {len(items)} items, {len(paths)} skill paths")
+
+    check_taxonomy(taxonomy, errors)
+    class_counts, pub_count = check_published(published, taxonomy, errors)
+    check_observed(observed, taxonomy, errors)
+    check_global_board(global_board, observed, config, errors)
+    check_domain_boards(domain_boards, observed, errors)
+    check_metrics(metrics, published, observed, global_board, errors)
+    check_required_files(taxonomy, errors)
+    check_security_and_links(errors)
+
+    if errors:
+        print("VALIDATION FAILED", file=sys.stderr)
+        for error in errors[:200]:
+            print("-", error, file=sys.stderr)
+        return 1
+
+    obs_counts = observed.get("counts") or {}
+    glob_counts = global_board.get("counts") or {}
+    ccounts = global_board.get("counts") or {}
+    print(
+        "VALIDATION OK: "
+        f"{pub_count} published {CANDIDATE_STATUS}, "
+        f"{obs_counts.get('identities')} observed identities "
+        f"({obs_counts.get('platform_top_rows')} top + {obs_counts.get('targeted_rows')} targeted), "
+        f"{glob_counts.get('identities')} global leaderboard identities, "
+        f"cross-platform {glob_counts.get('cross_platform_counts')}, "
+        f"classes {dict(class_counts)}"
+    )
+    print(f"OK: education 10 subcategories, research {len(RESEARCH_SUBCATEGORIES)} subcategories, no general domain")
     return 0
 
 

@@ -1,69 +1,111 @@
-# 使用与维护说明
+# InnoSkillHub 使用与维护说明
 
-InnoSkillHub 是 InnoSpark 的教育 Skill 公开目录。它只做抓取、整理、分类、来源和许可能力展示，不做最终质量评分、Bench、LLM rubric 或候选代码执行。
+InnoSkillHub 是面向 **9 个领域** 的 Skill 公开发现目录：既有 4 平台 Top-100 的全领域总榜和观察池，也有通过门禁的 `high_quality_candidate` 公开源码。本阶段只做抓取/整理/筛选/展示，**不做最终质量评分、Bench、LLM rubric 或候选代码执行**。
 
 ## 目录结构
 
 ```text
-catalog/index.json          # 所有条目的机器可读索引（source of truth）
-catalog/leaderboard.json    # 抓取信号榜（不是质量分）
-catalog/ranking-config.json # 信号权重配置
-catalog/compatibility.json  # 兼容/待核验来源，不发布源码
-skills/inno-spark-only/     # 第一类：只展示场景，注册 InnoSpark 使用
-skills/commercial-apply/    # 第二类：场景 + 源码，商用需申请
-skills/open-source/         # 第三类：场景 + 源码 + 来源/许可
-categories/                 # 10 个教育主类的自动网页
-docs/search/index.html      # GitHub Pages 静态搜索/筛选页
-scripts/build_display.py    # 从 catalog/index.json 重建展示文件
-scripts/validate_catalog.py # 发布前校验
+catalog/index.json               # 已过四门禁的 high_quality_candidate（29 条）
+catalog/observed.json            # 观察池：4×Top-100 + 教育定向，共 476 身份（无源码）
+catalog/global-leaderboard.json  # 全平台总榜：400 条原始行 → 380 严格身份
+catalog/domain-leaderboards.json # 9 个领域 + unsorted 的观察榜
+catalog/leaderboard.json         # 已发布教育候选榜（不是全平台总榜）
+catalog/taxonomy.json            # 9 个领域与子类（教育 10、科研 9）
+catalog/ranking-config.json      # 全局权重 + 教育候选权重
+catalog/compatibility.json       # 兼容/待核验（不发布源码）
+catalog/metrics.json             # 平台/任务/门禁统计
+domains/<domain>.md              # 9 个领域页
+categories/<education_subcat>.md # 教育 10 个主类页（兼容旧入口）
+docs/search/index.html           # GitHub Pages 搜索/总榜/筛选页
+docs/templates/                  # 三类内容模板
+skills/inno-spark-only/          # 第一类：不公开源码，注册 InnoSpark 使用
+skills/commercial-apply/         # 第二类：场景 + 源码，商用需申请
+skills/open-source/              # 第三类：场景 + 源码 + 来源/许可
+scripts/build_display.py         # 从 catalog JSON 重建展示文件
+scripts/validate_catalog.py      # 发布前 fail-closed 校验
 ```
 
-## 10 个主类
+## 分类：9 个领域，不设 general
 
-`courseware`、`lesson_design`、`assessment`、`grading`、`tutoring`、`document`、`data_visual`、`communication_admin`、`research_teaching`、`tools_integration`。不设 `general` 主类；通用能力只打 `also_general` 标签。
+1. `education` 教育：保留原 10 个主类（`courseware`、`lesson_design`、`assessment`、`grading`、`tutoring`、`document`、`data_visual`、`communication_admin`、`research_teaching`、`tools_integration`）。教育里的科研教学归 `research_teaching`。
+2. `research` 科研：文献综述、论文阅读、实验设计、科研写作、引用管理、同行评审、科研数据、科研项目、其他。
+3. `office` 办公：文档、表格、演示、PDF/OCR、邮件日历会议、项目知识库、办公自动化、其他。
+4. `software` 研发/软件：代码、调试测试、代码审查、DevOps/云、架构设计、其他。
+5. `data_ai` 数据与 AI：数据分析、可视化、机器学习、LLM/智能体、评测、数据库、其他。
+6. `creative` 创意与媒体：图像、视频音频、视觉/UI、文案写作、媒体处理、其他。
+7. `business` 商业与运营：营销、销售/CRM/招投标、客服、财务法务、运营人事、其他。
+8. `security` 安全与合规：应用安全、漏洞扫描、监控应急、合规隐私、其他。
+9. `agent_tools` 智能体与通用工具：Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯、其他。
 
-每个条目同时记录 `audience`（teacher/student/both）、`subject`、`grade`、`output_format`、`editability`；不明确的字段写 `unknown`，不猜。
+- **没有 `general` 领域/主类，也没有通用 lane**：跨领域能力只写 `tags: ["also_general"]`。
+- 规则分类不调 LLM；每条观察记录保留 `classification_method`、`confidence`、`evidence`。
+- 证据不足保持 `classification_status: "unsorted"`、`domain: null`；不硬塞。
+- 教育主类看主导交付物：幻灯片/课件→`courseware`，教案/教学设计→`lesson_design`，试卷/作业/测评→`assessment`，批改/反馈→`grading`，等等。
 
-## 三类收录规则
+## 两套排序（都不是质量分）
 
-1. **第一类：InnoSpark 专属（`skills/inno-spark-only/`）**：只展示使用场景、适用对象、输出格式和入口，**不放源码**，标注“注册 InnoSpark 使用”。只接收我们自有或合作方明确授权的内容；不能把随机爬来的开源包放到这里。
-2. **第二类：授权商用（`skills/commercial-apply/`）**：展示场景 + 源码，标注“商用需申请”。只接收我方或合作方拥有再分发权的内容；原项目是 MIT/Apache 等开源许可时，不能单方面改成商用限制。
-3. **第三类：开源溯源（`skills/open-source/`）**：爬取来的 Skill 主要放这里。展示场景 + 源码 + 来源仓库/路径/commit/作者/LICENSE/NOTICE。只有许可证允许再分发时才放源码；许可不清、限制再分发或未过门禁的只放元数据/链接。
+### 全平台总榜 `global_leaderboard`
 
-## 自动化
+只取 4 平台 Top-100（400 条原始行），按严格身份聚合为 380 个身份。权重：
 
-- 私有爬虫 `InnoAgent-SkillHarvest` 跑完 4 平台 + GitHub 发现、回源、静态门禁、去重和分类后，导出 `catalog/index.json`、`catalog/compatibility.json` 和合规的 `skills/open-source/` 目录。
-- 导出结果提交到本仓库后，GitHub Actions 运行 `scripts/build_display.py`，自动重建 README、分类页、榜单和搜索数据；`scripts/validate_catalog.py` 在每次 push 时校验。
-- 仓库不需要保存爬虫 token、扫描器或大依赖；爬虫凭据只在服务器环境中。
-- `docs/search/index.html` 用 GitHub Pages 部署；在仓库 Settings → Pages → Source 选择 GitHub Actions 一次即可。
-- 文件没有变化时 Action 不提交；目录更新时会自动生成新的 commit。
+| 分量 | 权重 | 说明 |
+|---|---:|---|
+| `platform_coverage` | 30% | 进入 Top-100 的平台数 / 4 |
+| `platform_rank` | 25% | 平台名次归一化：0.6×best + 0.4×mean |
+| `platform_popularity` | 20% | 平台内下载/安装量 log 归一化，再取平均；不跨平台相加 |
+| `freshness` | 15% | 按快照 `as_of` 计算，窗口 180 天 |
+| `authority` | 10% | 官方标记 1.0 / 平台认证 0.85 / 其他 0.5 |
 
-## 如何新增条目
+没有教育/教师偏置。全平台总榜不使用仓库 star（避免 monorepo 整仓 star 误导；仓库 star 单独展示，并在已发布教育候选榜占 10%）。跨平台身份按 `repo+path/slug`、同发布者+平台 slug、平台原生 ID 匹配；**绝不按同名合并**。9 个领域页只做同权重过滤，不按领域临时编造权重。
 
-### 第一类
+### 已发布教育候选榜 `leaderboard.json`
 
-在 `catalog/index.json` 增加条目，`class` 设为 `inno-spark-only`，`has_source` 设为 `false`；不要创建 `source/` 目录。页面必须显示“注册 InnoSpark 使用”。
+只用于教育候选页，权重：`gate_strength 25%`、`source_authority 20%`、`freshness 20%`、`skill_popularity 15%`、`repo_signal 10%`、`education_deliverable 10%`。它不参与全平台总榜，避免“教师优先”污染全领域排序。
 
-### 第二类
+## 三类内容如何新增
 
-在 `catalog/index.json` 增加条目，`class` 设为 `commercial-apply`；只有确认拥有再分发权时才放入 `source/`，并保留原 `licenses/` 和 `provenance.json`。页面显示“商用需申请”。
+### 第一类：InnoSpark 专属（当前 0 条）
 
-### 第三类
+- 使用 [`docs/templates/inno-spark-only.md`](templates/inno-spark-only.md)；
+- 放在 `skills/inno-spark-only/<domain>/<subcategory>/<slug>/README.md`；
+- **不创建 `source/`**，必须标注“注册 InnoSpark 使用”；
+- 只有自有或合作方明确授权的内容才能加入。
 
-从固定 commit 导出原 Skill 到 `skills/open-source/<category>/<slug>/source/`，同时保存：
-- `provenance.json`：原仓库、路径、commit、作者、来源 URL、许可证、门禁状态；
-- `licenses/`：从包内或原仓库复制的 LICENSE/NOTICE；
-- `catalog/index.json` 条目：`has_source: true`，`license` 和 `license_status` 必须明确。
+### 第二类：授权商用（当前 0 条）
 
-不确定许可证、GPL/AGPL/CC BY-SA、NOASSERTION、缺少 frontmatter/安全扫描的条目，放到 `catalog/compatibility.json` 或暂存区，不公开源码。
+- 使用 [`docs/templates/commercial-apply.md`](templates/commercial-apply.md)；
+- 放在 `skills/commercial-apply/<domain>/<subcategory>/<slug>/`；
+- 标注“商用需申请”，仅当拥有再分发权时放源码/下载包；
+- 第三方 MIT/Apache/BSD 不能单方面加商用限制。
 
-## 榜单说明
+### 第三类：开源溯源
 
-`signal_score` 是抓取信号排序（教育匹配、来源权威、更新、门禁、仓库信号、平台热度），**不是质量分**。权重在 `catalog/ranking-config.json`；修改后执行 `python3 scripts/build_display.py` 重建。不同平台下载/安装量、仓库 star 和模型质量不混为一谈。
+- 使用 [`docs/templates/open-source.md`](templates/open-source.md)；
+- 放在 `skills/open-source/<domain>/<subcategory>/<slug>/`；
+- 必须保留 `provenance.json`、`licenses/`、原仓库/路径/commit、作者、来源 URL 和门禁结果；
+- 只在 spec/license/security/static 四门禁通过且许可允许再分发时公开源码；
+- `frontmatter_declared` 必须在页面和 `licenses/README.md` 明确标注“仅 frontmatter 声明，无独立 LICENSE 文件”。
 
-## 数据口径
+## 自动化流程
 
-- **ModelScope**：没有官方下载量榜；本目录的 ModelScope 指标来自公开目录分区扫描（当前覆盖 `89,612/89,626`，约 99.98%），由本地按 `DownloadCount` 计算，并在数据中标注非官方榜；14 条无分类项尚未覆盖。
-- **Skills.sh**：使用公开 `/api/skills/all-time/{page}` 接口，不使用需要认证的 `/api/v1/skills`，不绕过 401。
-- **ClawHub / SkillHub**：各自公开下载榜；榜单来源保留在 `platform_metrics`。
-- 高星/官方/权威不能免检；许可、安全、规范和静态门禁都保留。
+1. 私有爬虫 `InnoAgent-SkillHarvest` 完成 4 平台 Top-100 + 教育定向、GitHub 自动发现与回源、四门禁、去重、教育 10 类分类和配额排序。
+2. 导出器写入本仓库的 `catalog/index.json`、`observed.json`、`global-leaderboard.json`、`domain-leaderboards.json`、`taxonomy.json`、`ranking-config.json`、`compatibility.json`、`metrics.json`，并只复制许可允许的第三类源码。
+3. 提交后 GitHub Actions：
+   - `validate.yml` 运行 `python3 scripts/validate_catalog.py`；
+   - `rebuild.yml` 每天或手动运行 `python3 scripts/build_display.py`，重建 README、领域页、分类页、榜单和搜索数据；
+   - `pages.yml` 把 `docs/` 部署到 GitHub Pages。
+4. 仓库不放爬虫 token 或扫描依赖；凭据只在服务器环境中。
+
+## 搜索页
+
+在线入口：<https://cloudlove93.github.io/InnoSkillHub/search/>
+
+页面支持：全平台总榜、全部观察池、已发布候选、9 个领域、教育 10 子类、科研细分、平台共现（1/2/3/4）、平台、许可状态、关键词与排序。`docs/data/index.json` 是页面数据源。
+
+## 口径提醒
+
+- **ModelScope** 不是官方榜：公开目录扫描 `89,612/89,626`（99.98%）本地按下载量排序，14 条无分类项未覆盖。
+- **Skills.sh** 本轮已用公开 `/api/skills/all-time/` 接口取得 Top-100；早期 401 不再作为本轮阻塞。
+- **观察池 ≠ 候选**：400 条 Top-100 和 100 条定向不会冒充 `high_quality_candidate`。
+- **排序 ≠ 质量分**：本阶段 0 次 LLM rubric/adapter/B/S/judge、0 次候选代码执行、0 外部模型 token。
+- 当前是 **4×100 + 定向 100** 小跑；确认后再决定是否跑 4×500。

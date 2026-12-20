@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Build InnoSkillHub README, leaderboard, category pages and Pages data.
+"""Rebuild the public InnoSkillHub site from catalog JSON files.
 
-The catalog JSON is the source of truth.  This script uses only the Python
-standard library so the same file can run in GitHub Actions without extra
-dependencies.
+Sources of truth (written by the private crawler/exporter):
+  catalog/index.json              published high_quality_candidate entries only
+  catalog/observed.json           metadata-only discovery pool (no source)
+  catalog/global-leaderboard.json 4-platform Top-100 total board
+  catalog/domain-leaderboards.json per-domain discovery boards
+  catalog/taxonomy.json           9 domains + granular subcategories
+  catalog/ranking-config.json     global and published-board weights
+
+This script uses only the Python standard library so GitHub Actions can run it
+without installing crawler dependencies. It never runs candidate code and never
+computes a quality score or Bench result.
 """
 from __future__ import annotations
 
 import html
 import json
 import math
-import os
 import re
 import sys
 from collections import Counter, defaultdict
@@ -18,39 +25,36 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog"
+DOMAIN_DIR = ROOT / "domains"
 CATEGORY_DIR = ROOT / "categories"
 SKILLS = ROOT / "skills"
 
-CATEGORY_LABELS = {
-    "courseware": "课件 / PPT",
-    "lesson_design": "教案与教学设计",
-    "assessment": "出题 / 作业 / 测评",
-    "grading": "批改与反馈",
-    "tutoring": "辅导与答疑",
-    "document": "文档处理",
-    "data_visual": "数据 / 表格 / 图表",
-    "communication_admin": "家校沟通与教务",
-    "research_teaching": "教研与科研",
-    "tools_integration": "教学工具与平台集成",
+PLATFORM_LABELS = {
+    "clawhub": "ClawHub",
+    "skillhub": "SkillHub",
+    "modelscope": "ModelScope",
+    "skills_sh": "Skills.sh",
+    "github": "GitHub",
 }
+CANDIDATE_STATUS = "high_quality_candidate"
 CLASS_META = {
     "inno-spark-only": {
         "label": "第一类：InnoSpark 专属",
         "badge": "注册 InnoSpark 使用",
         "source": "不公开源码",
-        "description": "只展示使用场景、适用对象和使用入口。只接收我们自有或合作方明确授权、只在 InnoSpark 内提供的内容。",
+        "description": "只展示使用场景、适用对象、输出格式和使用入口；只接收自有或合作方明确授权、仅在 InnoSpark 内提供的内容。",
     },
     "commercial-apply": {
         "label": "第二类：授权商用",
         "badge": "商用需申请",
         "source": "场景 + 源码（仅权利允许再分发的内容）",
-        "description": "展示场景和源码；只接收我方或合作方拥有再分发权的内容。原项目的 LICENSE/NOTICE 仍保留，不能把第三方 MIT/Apache 代码单方面改成商用限制。",
+        "description": "展示场景和源码；只接收我方或合作方拥有再分发权的内容。第三方 MIT/Apache/BSD 代码不能单方面改成商用限制。",
     },
     "open-source": {
         "label": "第三类：开源溯源",
         "badge": "按原许可证使用",
         "source": "场景 + 源码 + 来源/许可证",
-        "description": "主要放爬取到的开源 Skill。只在许可证允许再分发时公开源码，并保留原仓库、路径、commit、作者、LICENSE/NOTICE。",
+        "description": "主要放抓取到的开源 Skill。仅在许可证允许再分发时公开源码，并保留原仓库、路径、commit、作者、LICENSE/NOTICE。",
     },
 }
 AUTHORITY_SCORES = {
@@ -58,21 +62,13 @@ AUTHORITY_SCORES = {
     "benchmark_author": 0.95,
     "verified_publisher": 0.85,
     "registry_verified_publisher": 0.85,
-    "curated_registry": 0.8,
+    "curated_registry": 0.80,
     "known_maintainer": 0.75,
     "github_author": 0.65,
     "registry_author": 0.55,
-    "community": 0.5,
+    "community": 0.50,
 }
 CORE_EDUCATION = {"courseware", "lesson_design", "assessment", "grading", "tutoring"}
-DEFAULT_WEIGHTS = {
-    "education_fit": 0.45,
-    "source_authority": 0.15,
-    "freshness": 0.15,
-    "gate_strength": 0.10,
-    "repo_signal": 0.05,
-    "skill_popularity": 0.10,
-}
 
 
 def load_json(path: Path, default=None):
@@ -111,195 +107,400 @@ def clip(value) -> float:
     return round(max(0.0, min(1.0, number)), 4)
 
 
-def signal_ranking(item: dict, config: dict) -> dict:
-    weights = {k: float(v) for k, v in (config.get("weights") or DEFAULT_WEIGHTS).items()}
-    components = {}
-
-    category = str(item.get("primary_category") or "")
-    score = 1.0 if category in CORE_EDUCATION else 0.85
-    audience = set(item.get("audience") or [])
-    if "teacher" in audience or "both" in audience:
-        score += 0.05
-    elif audience == {"student"}:
-        score -= 0.05
-    tags = set(item.get("tags") or [])
-    score += -0.25 if "also_general" in tags else 0.05
-    if category == "courseware":
-        formats = set(item.get("output_format") or [])
-        editability = str(item.get("editability") or "")
-        if editability == "editable":
-            score += 0.10
-        elif editability == "image_only":
-            score -= 0.15
-        elif "html" in formats and "pptx" not in formats:
-            score -= 0.10
-        if "pptx" in formats and editability != "image_only":
-            score += 0.05
-    components["education_fit"] = clip(score)
-
-    authority = str(item.get("authority") or "").casefold()
-    if authority in AUTHORITY_SCORES:
-        components["source_authority"] = clip(AUTHORITY_SCORES[authority])
-    else:
-        tier = str(item.get("source_tier") or "")
-        components["source_authority"] = clip(0.95 if tier.startswith("T1") else 0.8 if tier.startswith("T2") else 0.65 if tier.startswith("T3") else 0.55)
-
-    age, limit = item.get("freshness_days"), item.get("freshness_limit_days")
-    if isinstance(age, (int, float)) and isinstance(limit, (int, float)) and limit > 0:
-        components["freshness"] = clip(1.0 - age / limit)
-
-    gates = item.get("gates") or {}
-    values = [gates.get(k) for k in ("spec_valid", "license_clear", "security_pass", "static_quality_pass")]
-    if any(v == "fail" for v in values):
-        components["gate_strength"] = 0.0
-    elif all(v == "pass" for v in values):
-        components["gate_strength"] = 0.9 if item.get("security_completeness") == "partial_skillspector" else 1.0
-    else:
-        components["gate_strength"] = 0.5
-
-    stars = item.get("repo_stars")
-    if isinstance(stars, (int, float)) and stars >= 0:
-        components["repo_signal"] = clip(math.log10(1 + stars) / 5.0)
-
-    popularity = []
-    for metric in item.get("platform_metrics") or []:
-        value = metric.get("installs") if isinstance(metric.get("installs"), (int, float)) and metric["installs"] > 0 else metric.get("downloads")
-        if isinstance(value, (int, float)) and value > 0:
-            popularity.append(clip(math.log10(1 + value) / 7.0))
-    if popularity:
-        components["skill_popularity"] = clip(sum(popularity) / len(popularity))
-
-    used = {k: weights.get(k, 0.0) for k in components if weights.get(k, 0.0) > 0}
-    total_weight = sum(used.values())
-    signal_score = sum(components[k] * used[k] for k in used) / total_weight if total_weight else 0.0
-    return {"signal_score": round(signal_score, 4), "signal_components": components, "weights_used": used}
+def weighted_components(components: dict, weights: dict) -> tuple[float, dict]:
+    used = {k: float(weights.get(k, 0.0)) for k in (components or {}) if weights.get(k, 0.0) > 0}
+    total = sum(used.values())
+    if total <= 0:
+        return 0.0, {}
+    score = sum(clip(components.get(k)) * w for k, w in used.items()) / total
+    return round(clip(score), 4), {k: round(w / total, 4) for k, w in used.items()}
 
 
-def load_catalog() -> dict:
-    data = load_json(CATALOG / "index.json", {})
-    if not isinstance(data, dict):
-        data = {}
-    return data
+def platform_score_text(item: dict, limit: int = 4) -> str:
+    parts = []
+    entries = sorted(
+        [e for e in item.get("platform_entries") or [] if e.get("platform")],
+        key=lambda e: (
+            0 if e.get("raw_rank") is not None else 1,
+            e.get("raw_rank") if e.get("raw_rank") is not None else 9999,
+            PLATFORM_LABELS.get(str(e.get("platform")), str(e.get("platform"))),
+        ),
+    )
+    for entry in entries[:limit]:
+        label = PLATFORM_LABELS.get(str(entry.get("platform")), str(entry.get("platform")))
+        rank = entry.get("raw_rank")
+        if rank is not None:
+            parts.append(f"{label} #{rank}")
+        elif entry.get("search_rank") is not None:
+            parts.append(f"{label} 搜索#{entry.get('search_rank')}")
+        else:
+            parts.append(label)
+    if len(entries) > limit:
+        parts.append(f"+{len(entries) - limit}")
+    return "、".join(parts) or "—"
 
 
-def sorted_items(items: list[dict]) -> list[dict]:
-    return sorted(items, key=lambda x: (-(x.get("ranking") or {}).get("signal_score", 0.0),
-                                         x.get("freshness_days") if isinstance(x.get("freshness_days"), (int, float)) else 9999,
-                                         str(x.get("display_name") or "")))
-
-
-def category_counts(items: list[dict]) -> dict:
-    counts = Counter(str(i.get("primary_category") or "unknown") for i in items)
-    return {key: counts.get(key, 0) for key in CATEGORY_LABELS}
-
-
-def class_counts(items: list[dict]) -> dict:
-    counts = Counter(str(i.get("class") or "unknown") for i in items)
-    return {key: counts.get(key, 0) for key in CLASS_META}
-
-
-def source_short(item: dict) -> str:
+def primary_source_url(item: dict) -> str:
+    if item.get("source_url"):
+        return str(item["source_url"])
+    entries = sorted([e for e in item.get("platform_entries") or [] if e.get("source_url")],
+                     key=lambda e: e.get("raw_rank") if e.get("raw_rank") is not None else 9999)
+    if entries:
+        return str(entries[0]["source_url"])
     if item.get("repo"):
-        return f"{item['repo']}{'/' + item['repo_path'] if item.get('repo_path') and item['repo_path'] != '.' else ''}"
-    return str(item.get("source_platform") or item.get("source_url") or "unknown")
+        return f"https://github.com/{item['repo']}"
+    return ""
 
 
 def skill_link(item: dict) -> str:
     return f"{item['path']}/README.md"
 
 
-def category_link(category: str) -> str:
-    return f"categories/{category}.md"
+def source_short(item: dict) -> str:
+    if item.get("repo"):
+        return f"{item['repo']}{'/' + item['repo_path'] if item.get('repo_path') and item['repo_path'] != '.' else ''}"
+    if item.get("source_platform"):
+        return str(item.get("source_platform"))
+    entries = sorted(
+        [e for e in item.get("platform_entries") or [] if e.get("platform")],
+        key=lambda e: (
+            0 if e.get("raw_rank") is not None else 1,
+            e.get("raw_rank") if e.get("raw_rank") is not None else 9999,
+        ),
+    )
+    if entries:
+        e = entries[0]
+        label = PLATFORM_LABELS.get(str(e.get("platform")), str(e.get("platform")))
+        owner = e.get("source_developer") or e.get("owner") or "unknown"
+        pid = e.get("platform_id") or ""
+        return f"{label}:{owner}/{pid}" if pid else f"{label}:{owner}"
+    return str(item.get("source_url") or "platform metadata")
 
 
-def render_readme(catalog: dict, metrics: dict, compatibility: dict, config: dict) -> str:
-    items = sorted_items(catalog.get("items") or [])
-    counts = category_counts(items)
-    classes = class_counts(items)
-    generated = catalog.get("generated_at") or ""
-    run_id = catalog.get("run_id") or metrics.get("run_id") or ""
-    pages = catalog.get("pages_url") or "https://cloudlove93.github.io/InnoSkillHub/"
+def license_status_label(item: dict) -> str:
+    status = str(item.get("license_status") or "unknown")
+    labels = {
+        "verified_file": "已保留独立 LICENSE/COPYING 文件",
+        "frontmatter_declared": "仅 SKILL.md frontmatter 声明，无独立 LICENSE 文件",
+        "declared_only": "仅声明，未复制独立文件",
+        "notice_only": "仅 NOTICE 文件",
+        "pending": "待核验",
+    }
+    return labels.get(status, status)
+
+
+def license_status_pill(item: dict) -> str:
+    if item.get("license_status") == "frontmatter_declared":
+        return f"{', '.join(item.get('license') or ['待确认'])}（frontmatter-only，无独立 LICENSE 文件）"
+    return f"{', '.join(item.get('license') or ['待确认'])}（{license_status_label(item)}）"
+
+
+def class_counts(published: list[dict]) -> dict:
+    counts = Counter(str(i.get("class") or "unknown") for i in published)
+    return {key: counts.get(key, 0) for key in CLASS_META}
+
+
+def domain_count_map(items: list[dict]) -> dict:
+    counts = Counter(str(i.get("domain") or "unsorted") for i in items)
+    return counts
+
+
+def ensure_structure(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict) -> tuple[dict, dict, dict]:
+    global_weights = (config.get("global_leaderboard") or {}).get("weights") or {}
+    published_weights = (config.get("published_candidate_board") or {}).get("weights") or {}
+
+    for item in global_board.get("items") or []:
+        components = item.get("global_signal_components") or {}
+        if global_weights:
+            score, used = weighted_components(components, global_weights)
+            item["global_signal_score"] = score
+            item["weights_used"] = used
+    global_items = sorted(global_board.get("items") or [], key=lambda x: (
+        -(x.get("global_signal_score") or 0.0),
+        -int(x.get("global_cross_platform_count") or 0),
+        x.get("best_rank") if x.get("best_rank") is not None else 9999,
+        x.get("freshness_age_days") if x.get("freshness_age_days") is not None else 9999,
+        str(x.get("display_name") or "").casefold(),
+    ))
+    for rank, item in enumerate(global_items, 1):
+        item["global_rank"] = rank
+    global_board["items"] = global_items
+    global_by_id = {item.get("id"): item for item in global_items}
+
+    obs_items = observed.get("items") or []
+    for item in obs_items:
+        g = global_by_id.get(item.get("id"))
+        if g:
+            item["global_rank"] = g.get("global_rank")
+            item["global_signal_score"] = g.get("global_signal_score")
+            item["global_signal_components"] = g.get("global_signal_components")
+            item["weights_used"] = g.get("weights_used")
+    observed["items"] = obs_items
+
+    pub_items = published.get("items") or []
+    for item in pub_items:
+        components = item.get("published_signal_components") or {}
+        if published_weights and components:
+            score, used = weighted_components(components, published_weights)
+            item["published_signal_score"] = score
+            item["published_weights_used"] = used
+            item["ranking"] = {
+                "signal_score": score,
+                "signal_components": components,
+                "weights_used": used,
+                "scope": "published_education_candidate_board",
+                "is_quality_score": False,
+            }
+    return published, observed, global_board
+
+
+def sorted_published(items: list[dict]) -> list[dict]:
+    return sorted(items, key=lambda x: (
+        -(x.get("published_signal_score") or (x.get("ranking") or {}).get("signal_score") or 0.0),
+        x.get("freshness_days") if isinstance(x.get("freshness_days"), (int, float)) else 9999,
+        str(x.get("display_name") or ""),
+    ))
+
+
+def render_readme(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict) -> str:
+    pub_items = sorted_published(published.get("items") or [])
+    obs_items = observed.get("items") or []
+    global_items = global_board.get("items") or []
+    obs_counts = observed.get("counts") or {}
+    classes = class_counts(pub_items)
+    domains = taxonomy.get("domains") or {}
+    domain_order = taxonomy.get("domain_order") or list(domains)
+    pages = published.get("pages_url") or "https://cloudlove93.github.io/InnoSkillHub/"
+    generated = published.get("generated_at") or observed.get("generated_at") or ""
+    run_id = published.get("run_id") or observed.get("run_id") or metrics.get("run_id") or ""
+
     lines = [
-        "# InnoSpark 教育 Skill 库 · InnoSkillHub",
+        "# InnoSkillHub · 全领域 Skill 总榜与开源目录",
         "",
-        "面向教师的 10 类教育 Skill 公开目录，按权益和许可分成三类，保留来源、许可证和抓取信号。",
+        "面向 **9 个领域** 的公开 Skill 发现目录：既有 4 平台 Top-100 的全领域总榜和观察池，也有通过规范/许可/安全/静态门禁的公开源码候选。**不是质量评分/Bench**，本阶段未运行 LLM rubric、judge，未执行候选代码。",
         "",
         f"- **最近更新**：`{generated}`",
         f"- **数据批次**：`{run_id}`",
-        f"- **已收录**：**{len(items)}** 条；第三类开源溯源 {classes.get('open-source', 0)} 条，第一类/第二类目前 {classes.get('inno-spark-only', 0)}/{classes.get('commercial-apply', 0)} 条（等待授权内容）。",
-        f"- **在线查询**：<{pages.rstrip('/')}/search/>（首次需在仓库 Settings → Pages 选择 GitHub Actions；未开启时可直接看 `docs/search/index.html` 或 `catalog/index.json`）。",
-        "- **边界**：本仓库是抓取/整理/展示目录，**不是质量评分或 Bench**；`signal_score` 只是抓取信号排序，不是质量分。",
+        f"- **全平台总榜输入**：4 平台 × Top-100 = **{obs_counts.get('platform_top_rows', 0)}** 条原始行，严格身份聚合后 **{obs_counts.get('global_leaderboard_identities', 0)}** 个 Skill 身份；跨平台出现 2 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('2', 0)}** 个、3 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('3', 0)}** 个、4 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('4', 0)}** 个（不按同名合并）。",
+        f"- **观察池**：**{obs_counts.get('identities', 0)}** 个身份（含教育定向检索 100 条）；只展示元数据/来源链接，`gate_status=not_evaluated`，不发布源码。",
+        f"- **已发布源码候选**：**{len(pub_items)}** 条 `high_quality_candidate`；第三类开源溯源 {classes.get('open-source', 0)} 条，第一类/第二类当前 {classes.get('inno-spark-only', 0)}/{classes.get('commercial-apply', 0)} 条（等待明确授权内容）。",
+        f"- **在线查询**：<{pages.rstrip('/')}/search/>（全平台总榜 / 9 领域 / 教育 10 子类 / 科研细分 / 观察池筛选）。",
+        "",
+        "## 全平台总榜 Top 15（跨平台与榜单信号，不是质量分）",
+        "",
+        "| # | Skill | 领域 / 子类 | 出现平台 | 最佳名次 | 总榜信号 |",
+        "|---:|---|---|---|---:|---:|",
+    ]
+    for item in global_items[:15]:
+        name = md(item.get("display_name") or "skill")
+        url = primary_source_url(item)
+        name_cell = f"[{name}]({html.escape(url)})" if url else name
+        dom = item.get("domain")
+        dom_text = f"{md(item.get('domain_label') or '待分类')} / {md(item.get('subcategory_label') or '—')}"
+        cov = f"{item.get('global_cross_platform_count', 0)}/4 · {platform_score_text(item, 3)}"
+        best = item.get("best_rank")
+        best_text = f"{best}（{PLATFORM_LABELS.get(str(item.get('best_rank_platform')), str(item.get('best_rank_platform')))}）" if best is not None else "—"
+        lines.append(f"| {item.get('global_rank')} | {name_cell} | {dom_text} | {md(cov)} | {md(best_text)} | {item.get('global_signal_score', 0):.3f} |")
+    lines.extend([
+        "",
+        "完整总榜：[`catalog/global-leaderboard.json`](catalog/global-leaderboard.json)；观察池：[`catalog/observed.json`](catalog/observed.json)；权重与身份匹配规则：[`docs/ranking.md`](docs/ranking.md)。",
+        "",
+        "## 9 个领域（不是只有教育；不设 general 域）",
+        "",
+        "| 领域 | 观察池 | 全平台总榜 | 已发布候选 | 子类 | 入口 |",
+        "|---|---:|---:|---:|---:|---|",
+    ])
+    pub_domain_counts = domain_count_map(pub_items)
+    for domain in domain_order:
+        meta = domains.get(domain) or {}
+        subcats = meta.get("subcategories") or []
+        lines.append(
+            f"| {md(meta.get('label') or domain)} | {(obs_counts.get('domain_counts') or {}).get(domain, 0)} | "
+            f"{(obs_counts.get('global_domain_counts') or {}).get(domain, 0)} | {pub_domain_counts.get(domain, 0)} | {len(subcats)} | "
+            f"[`domains/{domain}.md`](domains/{domain}.md) |"
+        )
+    lines.extend([
+        "",
+        f"证据不足的观察条目保持 `unsorted`：**{obs_counts.get('unsorted', 0)}** 条（{float(obs_counts.get('unsorted_rate') or 0):.2%}），不硬塞到任何领域。跨领域能力只打 `also_general` 标签，不设 `general` 主类或通用 lane。",
+        "",
+        "## 教育专区：10 个主类",
+        "",
+        "教育里的科研教学归 `research_teaching`；通用科研单独归 `research` 领域并细分为文献、阅读、实验、写作、引用、审稿、科研数据和项目等。",
+        "",
+        "| 主类 | 已发布候选 | 观察池 | Top 候选 |",
+        "|---|---:|---:|---|",
+    ])
+    for sub in (domains.get("education", {}).get("subcategories") or []):
+        sub_id = sub["id"]
+        sub_label = sub["label"]
+        pub_sub = [i for i in pub_items if i.get("subcategory") == sub_id]
+        obs_sub = [i for i in obs_items if i.get("domain") == "education" and i.get("subcategory") == sub_id]
+        top_text = "、".join(f"[{md(i.get('display_name') or i.get('slug'))}]({skill_link(i)})" for i in pub_sub[:3]) or "—"
+        lines.append(f"| [{md(sub_label)}](categories/{sub_id}.md) | {len(pub_sub)} | {len(obs_sub)} | {top_text} |")
+    lines.extend([
+        "",
+        "分类页：[`categories/`](categories/README.md)。科研细分域：[`domains/research.md`](domains/research.md)。",
         "",
         "## 三类内容与版权规则",
         "",
         "| 类别 | 当前数量 | 展示 | 源码 | 标注 | 说明 |",
         "|---|---:|---|---|---|---|",
-    ]
+    ])
     for key, meta in CLASS_META.items():
         lines.append(f"| {meta['label']} | {classes.get(key, 0)} | 使用场景 | {meta['source']} | **{meta['badge']}** | {meta['description']} |")
     lines.extend([
         "",
-        "> 爬取来的开源 Skill 主要放第三类。只有许可证允许再分发、来源和 LICENSE/NOTICE 完整的包才公开源码；许可不清、限制再分发、缺规范/缺安全扫描的条目只放元数据或单独列为待核验，不偷放源码，也不把第三方 MIT/Apache 代码改成“商用需申请”。",
+        "> 第一类、第二类目前没有已授权内容，保持 0 条；没有把第三方开源 Skill 改标签塞进去。第三类里的 `course-scheduling-plan` 为 `frontmatter_declared`（只在 SKILL.md frontmatter 写 MIT，无独立 LICENSE 文件），页面已明确标注，未伪造 LICENSE 文件。",
         "",
-        "## 抓取信号榜 Top 10（不是质量分）",
+        "## 数据文件与自动化",
         "",
-        "| # | Skill | 主类 | 来源层级 | 信号分 | 来源 |",
-        "|---:|---|---|---|---:|---|",
-    ])
-    for rank, item in enumerate(items[:10], 1):
-        name = md(item.get("display_name") or item.get("slug") or "skill")
-        lines.append(f"| {rank} | [{name}]({skill_link(item)}) | {CATEGORY_LABELS.get(item.get('primary_category'), item.get('primary_category'))} | {md(item.get('source_tier') or '')} | {(item.get('ranking') or {}).get('signal_score', 0):.3f} | {md(source_short(item))} |")
-    lines.extend([
+        "- `catalog/index.json`：已过门禁的 `high_quality_candidate`（29 条，含公开源码与来源）。",
+        "- `catalog/observed.json`：所有平台 Top-100 + 教育定向元数据观察池（无源码，未门禁）。",
+        "- `catalog/global-leaderboard.json`：全平台总榜（4×Top-100，无领域偏置）。",
+        "- `catalog/domain-leaderboards.json`、`catalog/taxonomy.json`、`catalog/ranking-config.json`、`catalog/metrics.json`。",
+        "- `scripts/build_display.py` 重建 README、领域页、教育分类页、榜单和搜索页数据；`scripts/validate_catalog.py` 做发布前校验。",
+        "- 定时任务：`.github/workflows/rebuild.yml` 每日重建；`validate.yml` 每次 push 校验；`pages.yml` 部署搜索页。",
+        "- 说明：[`docs/usage.md`](docs/usage.md)、[`docs/license-policy.md`](docs/license-policy.md)、[`docs/ranking.md`](docs/ranking.md)、[`docs/discovery.md`](docs/discovery.md)。",
         "",
-        "完整榜单：[`catalog/leaderboard.json`](catalog/leaderboard.json)；权重和计算方式：[`docs/ranking.md`](docs/ranking.md)。",
+        "## 口径与边界",
         "",
-        "## 10 个教育主类",
-        "",
-        "| 主类 | 数量 | 信号分 Top 3 |",
-        "|---|---:|---|",
-    ])
-    for category, label in CATEGORY_LABELS.items():
-        top = [i for i in items if i.get("primary_category") == category][:3]
-        top_text = "、".join(f"[{md(i.get('display_name') or i.get('slug'))}]({skill_link(i)})" for i in top) or "—"
-        lines.append(f"| [{label}]({category_link(category)}) | {counts.get(category, 0)} | {top_text} |")
-    lines.extend([
-        "",
-        "分类页面：[`categories/`](categories/README.md)。",
-        "",
-        "## 兼容/待核验",
-        "",
-        f"- 当前有 **{len(compatibility.get('items') or [])}** 条需要补 frontmatter、补许可或通过门禁的来源；只展示场景/来源链接，不发布源码。",
-        "- 详情：[`docs/compatibility.md`](docs/compatibility.md)。",
-        "- 我们**不要求上游改规范**；能兼容展示的在目录里标注 `兼容/待补`，但不伪装成“标准通过”或候选。",
-        "",
-        "## 自动化与数据",
-        "",
-        "- 数据源：`catalog/index.json`；生成的榜单：`catalog/leaderboard.json`；搜索页数据：`docs/data/index.json`。",
-        "- 服务器侧爬虫跑完后更新目录和合规源码；仓库内 `scripts/build_display.py` 重建 README、分类页、榜单和搜索数据。",
-        "- 定时任务：`.github/workflows/rebuild.yml`（每天重建并提交变化）；`pages.yml` 部署搜索页；`validate.yml` 校验目录。",
-        "- 说明：[`docs/usage.md`](docs/usage.md)、[`docs/license-policy.md`](docs/license-policy.md)、[`docs/ranking.md`](docs/ranking.md)。",
-        "",
-        "## 抓取口径提醒",
-        "",
-        "- **ModelScope** 没有官方下载量榜；本目录里的 ModelScope 信号来自公开目录扫描（当前覆盖 `89,612/89,626`，99.98%），由本地按下载量计算，明确标注“非官方榜”，14 条无分类项暂未覆盖。",
-        "- `repo_stars` 是**仓库级**信号，不是单个 Skill 的下载/安装量；平台下载/安装量单独记录。",
-        "- 第三方源码按各自 `skills/<class>/<category>/<slug>/licenses/` 下的原许可证使用；本仓库不更改原许可。如版权方要求下架，请提 Issue，我们核验后处理。",
+        "- **ModelScope**：没有官方下载量榜；本目录按公开目录扫描（当前 `89,612/89,626`，99.98%）本地按下载量排序，明确标注“非官方榜”，14 条无分类项未覆盖。",
+        "- **平台指标与仓库 star 分开**：平台下载/安装量 ≠ 单 Skill 热度 ≠ GitHub 仓库 star；跨平台指标不做简单相加。",
+        "- **观察池不等于候选**：400 条 Top-100 和 100 条定向结果不会冒充 `high_quality_candidate`；未运行源码门禁就不发布源码。",
+        "- **不是质量评分**：全平台总榜和候选榜都只是抓取/发现信号；本阶段未做 LLM rubric、Bench、judge 或候选代码执行。",
+        "- 第三方源码按各自 `skills/open-source/.../licenses/` 下的原许可证使用；顶层 LICENSE 仅覆盖本仓库自有脚本/文档，不重授权第三方内容。",
         "",
     ])
     return "\n".join(lines)
 
 
-def render_category(category: str, items: list[dict]) -> str:
-    label = CATEGORY_LABELS.get(category, category)
-    rows = sorted_items([i for i in items if i.get("primary_category") == category])
-    lines = [f"# {label}", "", "> 返回总览：[README](../README.md) · 全部类别：[categories/README.md](README.md)", "", f"共 {len(rows)} 条；按抓取信号分排序，不是质量分。", "", "| Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |", "|---|---|---|---|---:|---|"]
-    for item in rows:
-        name = md(item.get("display_name") or item.get("slug"))
-        fmt = ", ".join(item.get("output_format") or ["other"])
-        edit = item.get("editability") or "unknown"
-        lines.append(f"| [{name}](../{skill_link(item)}) | {md(item.get('source_tier') or '')} | {md(fmt)} / {md(edit)} | {md(', '.join(item.get('license') or []))} | {(item.get('ranking') or {}).get('signal_score', 0):.3f} | {md(source_short(item))} |")
-    if not rows:
-        lines.append("| — | — | — | — | — | 当前无条目 |")
+def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict) -> str:
+    meta = (taxonomy.get("domains") or {}).get(domain) or {}
+    label = meta.get("label") or domain
+    obs_items = [i for i in observed.get("items") or [] if i.get("domain") == domain]
+    pub_items = sorted_published([i for i in published.get("items") or [] if i.get("domain") == domain])
+    # Keep global-top items first, then targeted-only discoveries.
+    obs_items = sorted(obs_items, key=lambda x: (
+        0 if x.get("in_global_leaderboard") else 1,
+        -(x.get("global_signal_score") or 0.0),
+        x.get("best_rank") if x.get("best_rank") is not None else 9999,
+        str(x.get("display_name") or "").casefold(),
+    ))
+    subcats = meta.get("subcategories") or []
+    lines = [
+        f"# {label}",
+        "",
+        f"> 返回总览：[README](../README.md) · 全部领域：[domains/README.md](README.md)",
+        "",
+        meta.get("description") or "",
+        "",
+        f"- 观察池：**{len(obs_items)}** 条（全平台总榜命中 {sum(1 for x in obs_items if x.get('in_global_leaderboard'))} 条）",
+        f"- 已发布源码候选：**{len(pub_items)}** 条",
+        f"- 子类：{len(subcats)} 个",
+        "",
+        "## 子类",
+        "",
+        "| 子类 | 观察池 | 全平台总榜 | 已发布候选 |",
+        "|---|---:|---:|---:|",
+    ]
+    for sub in subcats:
+        sid, slabel = sub["id"], sub["label"]
+        o = sum(1 for i in obs_items if i.get("subcategory") == sid)
+        g = sum(1 for i in obs_items if i.get("subcategory") == sid and i.get("in_global_leaderboard"))
+        p = sum(1 for i in pub_items if i.get("subcategory") == sid)
+        if domain == "education":
+            cell = f"[{md(slabel)}](../categories/{sid}.md)"
+        else:
+            cell = md(slabel)
+        lines.append(f"| {cell} | {o} | {g} | {p} |")
+    if pub_items:
+        lines.extend([
+            "",
+            "## 已发布源码候选",
+            "",
+            "| Skill | 子类 | 许可 | 候选信号 |",
+            "|---|---|---|---:|",
+        ])
+        for item in pub_items:
+            lines.append(f"| [{md(item.get('display_name') or item.get('slug'))}](../{skill_link(item)}) | {md(item.get('subcategory_label') or '')} | {md(license_status_pill(item))} | {item.get('published_signal_score', 0):.3f} |")
+    lines.extend([
+        "",
+        "## 观察池（元数据，不是候选）",
+        "",
+        "| # | Skill | 子类 | 平台 / 名次 | 跨平台 | 总榜信号 | 来源 |",
+        "|---:|---|---|---|---:|---:|---|",
+    ])
+    for idx, item in enumerate(obs_items[:80], 1):
+        name = md(item.get("display_name") or "skill")
+        url = primary_source_url(item)
+        name_cell = f"[{name}]({html.escape(url)})" if url else name
+        score = f"{item.get('global_signal_score'):.3f}" if item.get("global_signal_score") is not None else "—"
+        rank = f"#{item.get('global_rank')}" if item.get("global_rank") else "定向/未入总榜"
+        lines.append(
+            f"| {rank} | {name_cell} | {md(item.get('subcategory_label') or '待分类')} | {md(platform_score_text(item, 3))} | "
+            f"{item.get('cross_platform_count', 0)}/4 | {score} | {md(source_short(item))} |"
+        )
+    if not obs_items:
+        lines.append("| — | 暂无观察条目 | — | — | — | — | — |")
+    if len(obs_items) > 80:
+        lines.extend(["", f"> 仅展示前 80 条；完整数据见 [`catalog/observed.json`](../catalog/observed.json)。"])
+    lines.extend(["", "> 观察池只保留平台元数据与来源链接，未跑源码门禁、未复制源码；不是 `high_quality_candidate`。"])
+    return "\n".join(lines) + "\n"
+
+
+def render_category(category: str, taxonomy: dict, observed: dict, published: dict) -> str:
+    edu = (taxonomy.get("domains") or {}).get("education") or {}
+    label = category
+    # taxonomy exported as list of {id,label}
+    for sub in edu.get("subcategories") or []:
+        if isinstance(sub, dict) and sub.get("id") == category:
+            label = sub.get("label") or label
+    pub_items = sorted_published([i for i in published.get("items") or [] if i.get("domain") == "education" and i.get("subcategory") == category])
+    obs_items = [i for i in observed.get("items") or [] if i.get("domain") == "education" and i.get("subcategory") == category]
+    obs_items = sorted(obs_items, key=lambda x: (
+        0 if x.get("in_global_leaderboard") else 1,
+        -(x.get("global_signal_score") or 0.0),
+        str(x.get("display_name") or "").casefold(),
+    ))
+    lines = [
+        f"# 教育 · {label}",
+        "",
+        "> 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)",
+        "",
+        f"- 已发布 `high_quality_candidate`：**{len(pub_items)}** 条",
+        f"- 教育观察池：**{len(obs_items)}** 条（未门禁，只有元数据）",
+        "",
+        "## 已发布源码候选（按教育候选信号排序，不是质量分）",
+        "",
+        "| Skill | 许可 | 门禁 | 候选信号 |",
+        "|---|---|---|---:|",
+    ]
+    for item in pub_items:
+        gates = item.get("gates") or {}
+        gate_text = " / ".join(f"{k}:{v}" for k, v in gates.items())
+        lines.append(
+            f"| [{md(item.get('display_name') or item.get('slug'))}](../{skill_link(item)}) | {md(license_status_pill(item))} | {md(gate_text)} | {item.get('published_signal_score', 0):.3f} |"
+        )
+    if not pub_items:
+        lines.append("| — | — | — | — |")
+    lines.extend([
+        "",
+        "## 观察池中的同子类条目（未门禁，不发布源码）",
+        "",
+        "| Skill | 平台 / 名次 | 跨平台 | 来源 |",
+        "|---|---|---:|---|",
+    ])
+    for item in obs_items[:60]:
+        name = md(item.get("display_name") or "skill")
+        url = primary_source_url(item)
+        name_cell = f"[{name}]({html.escape(url)})" if url else name
+        lines.append(f"| {name_cell} | {md(platform_score_text(item, 3))} | {item.get('cross_platform_count', 0)}/4 | {md(source_short(item))} |")
+    if not obs_items:
+        lines.append("| — | — | — | — |")
+    lines.extend([
+        "",
+        "> 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。",
+    ])
     return "\n".join(lines) + "\n"
 
 
@@ -310,12 +511,14 @@ def render_skill(item: dict) -> str:
     lines = [
         f"# {name}",
         "",
-        f"**类别**：{CATEGORY_LABELS.get(item.get('primary_category'), item.get('primary_category'))}  ",
+        "**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  ",
+        f"**领域**：{md(item.get('domain_label') or '教育')} / {md(item.get('subcategory_label') or item.get('primary_category_label') or '')}  ",
         f"**收录类别**：{meta.get('label', item.get('class'))} · **{meta.get('badge', '')}**  ",
         f"**受众**：{md('/'.join(item.get('audience') or ['unknown']))}  ",
         f"**输出格式**：{md(', '.join(item.get('output_format') or ['other']))} · **可编辑性**：{md(item.get('editability') or 'unknown')}  ",
-        f"**许可**：{md(', '.join(item.get('license') or ['待确认']))} · **规范**：{md(item.get('spec_status') or 'unknown')}  ",
-        f"**抓取信号分**：`{ranking.get('signal_score', 0):.3f}`（不是质量分）",
+        f"**许可**：{md(license_status_pill(item))}  ",
+        f"**规范**：{md(item.get('spec_status') or 'unknown')} · **安全**：{md(item.get('security_status') or 'unknown')} · **静态质量**：{md(item.get('static_quality_status') or 'unknown')}  ",
+        f"**候选排序信号**：`{ranking.get('signal_score', item.get('published_signal_score', 0)):.3f}`（不是质量分）",
         "",
         "## 使用场景",
         "",
@@ -332,12 +535,17 @@ def render_skill(item: dict) -> str:
             lines.append(f"- 仓库内路径：`{md(item['repo_path'])}`")
         if item.get("commit"):
             lines.append(f"- 固定 commit：`{md(item['commit'])}`")
-    lines.append(f"- 来源链接：<{html.escape(str(item.get('source_url') or ''))}>")
+    if item.get("source_url"):
+        lines.append(f"- 来源链接：<{html.escape(str(item.get('source_url')))}>")
     if item.get("author"):
         lines.append(f"- 作者/组织：{md(item['author'])}")
-    lines.append(f"- 许可：{md(', '.join(item.get('license') or ['待确认']))}")
+    lines.append(f"- 许可：{md(', '.join(item.get('license') or ['待确认']))}（`{md(item.get('license_status') or 'unknown')}`）")
+    if item.get("license_basis"):
+        lines.append(f"- 许可依据：{md(item.get('license_basis'))}")
+    if item.get("license_note"):
+        lines.append(f"- 许可说明：{md(item.get('license_note'))}")
     if item.get("license_files"):
-        lines.append("- 许可证文件：" + "、".join(f"`{md(x)}`" for x in item['license_files']))
+        lines.append("- 许可证文件：" + "、".join(f"`{md(x)}`" for x in item["license_files"]))
     if item.get("class") == "open-source" and item.get("has_source"):
         lines.append("- 源码目录：[`source/`](source/)")
     elif item.get("class") == "inno-spark-only":
@@ -359,14 +567,14 @@ def render_skill(item: dict) -> str:
         f"| 平台下载/安装 | {md(json.dumps(item.get('platform_metrics') or [], ensure_ascii=False))} |",
         f"| spec / license / security / static | {md(json.dumps(item.get('gates') or {}, ensure_ascii=False))} |",
         "",
-        "| 信号分量 | 归一化值 | 权重 |",
+        "| 候选信号分量 | 归一化值 | 权重 |",
         "|---|---:|---:|",
     ])
-    for key, value in (ranking.get("signal_components") or {}).items():
-        lines.append(f"| {md(key)} | {value:.3f} | {(ranking.get('weights_used') or {}).get(key, 0):.2f} |")
+    for key, value in (ranking.get("signal_components") or item.get("published_signal_components") or {}).items():
+        lines.append(f"| {md(key)} | {float(value):.3f} | {(ranking.get('weights_used') or item.get('published_weights_used') or {}).get(key, 0):.2f} |")
     lines.extend([
         "",
-        "> 信号分只用于目录排序（来源权威、教育匹配、更新、门禁、仓库信号、平台热度可见）。本阶段未做 LLM rubric、Bench 或最终质量评分；它不是“质量认证”。",
+        "> 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。",
         "",
         "## 其它文件",
         "",
@@ -379,55 +587,155 @@ def render_skill(item: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_ranking(config: dict, items: list[dict]) -> str:
-    weights = config.get("weights") or DEFAULT_WEIGHTS
-    pct = lambda key: f"{float(weights.get(key, 0)):.0%}"
-    meanings = {
-        "education_fit": "教育/教师匹配：主类、教师受众、是否 also_general、课件输出格式与可编辑性",
-        "source_authority": "来源权威：official_org / benchmark_author / known_maintainer / community",
-        "freshness": "更新新鲜度：1 - 更新天数 / 当前层级更新窗口；窄领域教师/PPT 专项可放宽到 365 天",
-        "gate_strength": "门禁完整度：spec、license、security、static 全通过；部分 SkillSpector caveat 略降权",
-        "repo_signal": "仓库级信号：log10(1+repo_stars)/5，只代表仓库，不代表单 Skill 热度",
-        "skill_popularity": "平台 Skill 热度：ClawHub/SkillHub/ModelScope/Skills.sh 的下载或安装量按 log 归一化；没有平台指标时不参与该分量",
-    }
+def render_ranking(config: dict, global_board: dict, published: dict, observed: dict) -> str:
+    gw = (config.get("global_leaderboard") or {}).get("weights") or {}
+    pw = (config.get("published_candidate_board") or {}).get("weights") or {}
+    gdefs = (config.get("global_leaderboard") or {}).get("definitions") or {}
+    pdefs = (config.get("published_candidate_board") or {}).get("definitions") or {}
+    global_items = global_board.get("items") or []
+    pub_items = sorted_published(published.get("items") or [])
+    obs_counts = observed.get("counts") or {}
     lines = [
-        "# 抓取信号榜与权重口径",
+        "# 榜单、权重与跨平台身份口径",
         "",
-        "**这是抓取/发现排序，不是质量分。** 本阶段没有运行 LLM rubric、Bench、judge 或最终质量评分。权重配置在 [`catalog/ranking-config.json`](../catalog/ranking-config.json)，修改后运行 `python3 scripts/build_display.py` 即可重建。",
+        "**两套榜单都不是质量分/Bench。** 本阶段未运行 LLM rubric、adapter、B/S、judge，未执行候选代码，没有外部模型 token。权重在 [`catalog/ranking-config.json`](../catalog/ranking-config.json)，修改后运行 `python3 scripts/build_display.py` 重建。",
         "",
-        "## 当前权重",
+        "## 1. 全平台总榜（全领域，无教育/教师偏置）",
+        "",
+        f"范围：4 平台 Top-100（400 条原始行）→ **{obs_counts.get('global_leaderboard_identities', 0)}** 个严格身份。不会因为 Skill 属于教育、科研或办公而加减分。",
         "",
         "| 分量 | 权重 | 含义 |",
         "|---|---:|---|",
     ]
-    for key, weight in weights.items():
-        lines.append(f"| {md(key)} | {float(weight):.2f} | {meanings.get(key, '')} |")
+    for key, weight in gw.items():
+        lines.append(f"| {md(key)} | {float(weight):.0%} | {md(gdefs.get(key, ''))} |")
     lines.extend([
         "",
-        "计算规则：缺失的分量不参与，按剩余权重重新归一化；最后四舍五入到 4 位。这样不会因为某个平台没有下载量就把 Skill 直接判低。",
+        f"当前样本跨平台分布：2 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('2', 0)}**、3 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('3', 0)}**、4 平台 **{(obs_counts.get('global_cross_platform_counts') or {}).get('4', 0)}**。不同作者的同名 Skill 不合并；同名数量仍保留在数据里供人工查看。",
         "",
-        "## 为什么这样设计",
+        "**为什么没有仓库 star 分量：** 平台 Top 条目大多没有可比的单 Skill star，monorepo 整仓 star 会把整个仓库的热度误算到单个 Skill；因此仓库 star 只单独展示，并在已发布教育候选榜中占 10%，不进入全平台总榜。",
+        "**为什么只有一个总榜权重：** 不按领域强行调权重；9 个领域页共用同一套跨平台信号做过滤，只有已发布教育候选榜单独使用教育交付物分量，且不参与全平台总榜。",
         "",
-        f"- **教育/教师匹配 {pct('education_fit')}**：这是教育库，优先教师真正要用的课件、教案、测评和辅导；通用编程/高星通用 PPT 不应压过教师专项。课件里原生可编辑 PPTX 优先于 HTML 或图片式输出。",
-        f"- **来源权威 {pct('source_authority')}**：官方/基准作者、已知维护者、社区分开；高权威也不能跳过许可、安全和规范门禁。",
-        f"- **新鲜度 {pct('freshness')}**：默认 120 天，稳定/精选 180 天，T1 可到 365 天；教师/PPT 窄领域 T3/T4 专项按 365 天窗口保留，只影响抓取信号，不代替许可/安全检查。",
-        f"- **门禁完整度 {pct('gate_strength')}**：spec、license、security、static 全过才进入公开候选；SkillSpector partial caveat 的候选稍微降权。",
-        f"- **仓库信号 {pct('repo_signal')}**：只使用仓库 star 的对数，不把它当单 Skill 的下载量。",
-        f"- **平台热度 {pct('skill_popularity')}**：只使用 ClawHub/SkillHub/ModelScope/Skills.sh 的平台下载/安装量，缺失时跳过该分量。",
+        "### 跨平台身份匹配规则（保守）",
+        "",
+        "1. 同 GitHub `repo` + 同 `repo_path`/skill slug；",
+        "2. 同发布者 + 同平台 skill slug（包括 SkillHub `clawhub_*` 镜像账号）；",
+        "3. 同平台原生 ID（仅用于合并同一平台 Top-100 与定向搜索的同一条目；同 slug 不同作者不合并）；",
+        "4. ModelScope 的 `source_developer` / `raw_identity` 和 Skills.sh 的 repo 信息用于回源匹配；",
+        "5. **绝不按名称单独合并**。比如 `agent-browser`、`skill-creator` 在多个平台有不同作者，本榜不会虚构 4/4 平台命中。",
+        "",
+        "## 2. 已发布教育候选榜（只用于教育候选页）",
+        "",
+        "范围：只包含已过 spec / license / security / static 四门禁且允许再分发源码的 `high_quality_candidate`（当前 29 条教育候选）。该榜**不参与全平台总榜**，教师/教育匹配只在这里作为交付物排序信号。",
+        "",
+        "| 分量 | 权重 | 含义 |",
+        "|---|---:|---|",
+    ])
+    for key, weight in pw.items():
+        lines.append(f"| {md(key)} | {float(weight):.0%} | {md(pdefs.get(key, ''))} |")
+    lines.extend([
+        "",
+        "计算规则：缺失分量不参与，按剩余权重归一化；四舍五入到 4 位。`repo_stars` 是仓库级 star，和平台 `skill_installs/downloads` 分开；不把 monorepo 整仓 star 当单个 Skill 热度。",
+        "",
+        "## 当前全平台总榜 Top 15",
+        "",
+        "| # | Skill | 领域 | 跨平台 | 信号 |",
+        "|---:|---|---|---:|---:|",
+    ])
+    for item in global_items[:15]:
+        name = md(item.get("display_name") or "skill")
+        url = primary_source_url(item)
+        name_cell = f"[{name}]({html.escape(url)})" if url else name
+        lines.append(f"| {item.get('global_rank')} | {name_cell} | {md(item.get('domain_label') or '待分类')} / {md(item.get('subcategory_label') or '—')} | {item.get('global_cross_platform_count', 0)}/4 | {item.get('global_signal_score', 0):.3f} |")
+    lines.extend([
+        "",
+        "## 当前教育候选榜 Top 10",
+        "",
+        "| # | Skill | 主类 | 许可状态 | 候选信号 |",
+        "|---:|---|---|---|---:|",
+    ])
+    for idx, item in enumerate(pub_items[:10], 1):
+        lines.append(f"| {idx} | [{md(item.get('display_name') or item.get('slug'))}](../{skill_link(item)}) | {md(item.get('subcategory_label') or '')} | {md(license_status_pill(item))} | {item.get('published_signal_score', 0):.3f} |")
+    lines.extend([
         "",
         "## 口径与限制",
         "",
-        "- **ModelScope**：没有官方下载量榜；本目录使用公开目录扫描（当前 `89,612/89,626`，99.98%）后本地按下载量计算，不是官方热门榜，14 条无分类项未覆盖。",
-        "- **同一 Skill 跨平台**：保留各自的平台指标；不把镜像热度、monorepo 整仓 star 和单 Skill 下载量混成一个数字。",
-        "- **三类内容**：第一类只展示场景，第二类仅展示有权再分发的源码，第三类展示开源来源和原许可；`signal_score` 不改变版权/许可归属。",
-        "- **质量评估**：以后如果要做 Bench/人工质量评估，会新增独立字段和单独报告，不复用本榜的 `signal_score` 冒充质量分。",
-        "",
-        "当前 Top 10：",
+        "- **ModelScope**：没有官方下载量榜；按公开目录扫描（`89,612/89,626`，99.98%）本地按下载量排序，不是官方榜，14 条无分类项未覆盖。",
+        "- **操作口径**：观察池 400 条 Top-100 + 100 条教育定向只作元数据发现；只有四门禁通过且许可允许再分发的条目才发布源码。",
+        "- **不混用**：全平台总榜不按领域加权；教育候选榜不伪装成全平台质量榜；没有最终质量总分。",
+        "- **后续**：4×500 扩量前先汇报 4×100 + 定向 100 小跑结果；Bench/LLM rubric/行为扫描属于后续阶段。",
         "",
     ])
-    for i, item in enumerate(sorted_items(items)[:10], 1):
-        lines.append(f"{i}. [{md(item.get('display_name') or item.get('slug'))}](../{item['path']}/README.md) — `{(item.get('ranking') or {}).get('signal_score', 0):.3f}`")
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines)
+
+
+def render_discovery(observed: dict, global_board: dict, taxonomy: dict) -> str:
+    counts = observed.get("counts") or {}
+    global_items = global_board.get("items") or []
+    domains = taxonomy.get("domains") or {}
+    lines = [
+        "# 发现池与全平台总榜",
+        "",
+        "本页解释 `catalog/observed.json` 与 `catalog/global-leaderboard.json`。它们都是**发现阶段数据**，不是 `high_quality_candidate`，默认不发布源码。",
+        "",
+        "## 本次小跑范围",
+        "",
+        f"- 4 平台 Top-100：{counts.get('platform_top_rows', 0)} 条原始行（ClawHub / SkillHub / ModelScope / Skills.sh 各 100）",
+        f"- 教育定向检索：{counts.get('targeted_rows', 0)} 条",
+        f"- 合并后观察池：{counts.get('identities', 0)} 个身份（其中仅定向发现、未入 Top-100 的 {counts.get('targeted_only_identities', 0)} 个）",
+        f"- 全平台总榜身份：{counts.get('global_leaderboard_identities', 0)} 个（来自 400 条 Top-100）",
+        f"- 证据不足保持 `unsorted`：{counts.get('unsorted', 0)} 个（{float(counts.get('unsorted_rate') or 0):.2%}）",
+        "",
+        "## 观察池 vs 已发布候选",
+        "",
+        "| 层级 | 文件 | 状态 | 是否发布源码 | 是否已跑门禁 |",
+        "|---|---|---|---|---|",
+        "| 平台观察池 | `catalog/observed.json` | `observed` | 否 | 否（`not_evaluated`） |",
+        "| 全平台总榜 | `catalog/global-leaderboard.json` | 观察排序 | 否 | 否 |",
+        "| 已发布候选 | `catalog/index.json` | `high_quality_candidate` | 仅许可允许的开源源 | 是（spec/license/security/static） |",
+        "",
+        "## 全平台总榜（全部领域）",
+        "",
+        "| # | Skill | 领域 / 子类 | 出现平台 | 最佳名次 | 信号 |",
+        "|---:|---|---|---|---:|---:|",
+    ]
+    for item in global_items[:80]:
+        name = md(item.get("display_name") or "skill")
+        url = primary_source_url(item)
+        name_cell = f"[{name}]({html.escape(url)})" if url else name
+        best = item.get("best_rank")
+        best_text = f"{best}" if best is not None else "—"
+        lines.append(
+            f"| {item.get('global_rank')} | {name_cell} | {md(item.get('domain_label') or '待分类')} / {md(item.get('subcategory_label') or '—')} | "
+            f"{item.get('global_cross_platform_count', 0)}/4 · {md(platform_score_text(item, 3))} | {best_text} | {item.get('global_signal_score', 0):.3f} |"
+        )
+    if len(global_items) > 80:
+        lines.append(f"\n> 这里列出总榜前 80 条；完整 {len(global_items)} 条见 [`catalog/global-leaderboard.json`](../catalog/global-leaderboard.json) 或在线搜索页。")
+    lines.extend([
+        "",
+        "## 9 个领域覆盖（观察池）",
+        "",
+        "| 领域 | 观察身份 | 全平台总榜 | 子类数 | 页面 |",
+        "|---|---:|---:|---:|---|",
+    ])
+    for domain in taxonomy.get("domain_order") or []:
+        meta = domains.get(domain) or {}
+        lines.append(
+            f"| {md(meta.get('label') or domain)} | {(counts.get('domain_counts') or {}).get(domain, 0)} | "
+            f"{(counts.get('global_domain_counts') or {}).get(domain, 0)} | {len(meta.get('subcategories') or [])} | "
+            f"[`domains/{domain}.md`](../domains/{domain}.md) |"
+        )
+    lines.extend([
+        "",
+        "## 已知边界",
+        "",
+        "- ModelScope 的“榜”是从公开目录本地计算的下载排序，不是官方榜。",
+        "- 跨平台身份严格匹配，宁可少算也不把不同作者的同名 Skill 合并。当前小跑没有 4/4 平台身份。",
+        "- Skills.sh 本轮已能通过公开 `/api/skills/all-time/` 接口取得 Top-100；早期 `/api/v1/skills` 的 401 不再作为本轮阻塞。",
+        "- 发现池只是一轮小跑；后续 4×500 扩量需要先汇报后再跑。",
+        "",
+    ])
+    return "\n".join(lines)
 
 
 def render_compatibility(compat: dict) -> str:
@@ -435,7 +743,7 @@ def render_compatibility(compat: dict) -> str:
     lines = [
         "# 兼容 / 待核验（暂不发布源码）",
         "",
-        "这里列出**主题相关但暂时没有进入公开源码目录**的来源。我们不要求上游改规范，也不绕过许可、规范和岗位门禁；只展示元数据和上游链接，等补全后再入正式目录。",
+        "这里列出主题相关但暂时没有进入公开源码目录的来源。不要求上游改规范，也不绕过硬门禁；只展示元数据和上游链接。",
         "",
         "| 名称/仓库 | 状态 | 原因 | 上游 |",
         "|---|---|---|---|",
@@ -450,82 +758,223 @@ def render_compatibility(compat: dict) -> str:
         lines.append("| — | — | 当前无 | — |")
     notes = compat.get("notes") or []
     if notes:
-        lines.extend(["", "## 口径说明", ""] + [f"- {md(n, 500)}" for n in notes])
+        lines.extend(["", "## 口径说明", ""] + [f"- {md(n, 600)}" for n in notes])
     lines.extend([
         "",
-        "当前说明：",
-        "",
-        "- `jiangding9/courseware-skill`：缺少 YAML frontmatter，保留为 `needs_spec`；不发布源码。",
-        "- `op7418/NanoBanana-PPT-Skills`：缺少 YAML frontmatter，且属于图片/视频 PPT 路线；保留为 `needs_spec`，不冒充可编辑 PPTX。",
-        "- `gooqijun/primary-math-lesson-plans-skill`：中文名 `小学数学备课` 不符合 skill-validator 小写 kebab-case，且 PPTX/DOCX 附件许可范围不清楚；没有为了保留它绕过硬门禁。",
-        "- `GarethManning/education-agent-skills`：CC BY-SA 4.0，仅参考，不发布源码。",
-        "",
-        "> 待核验不是质量结论，也不是“不能用”；只是本仓库在公开源码/版权边界上采取的保守做法。",
+        "> 待核验不是质量结论；只是公开源码/版权边界的保守处理。全平台观察池在 `catalog/observed.json`，不等于这里的待核验清单，也不等于候选。",
     ])
     return "\n".join(lines) + "\n"
 
 
-def render_notice(items: list[dict]) -> str:
+def render_notice(published_items: list[dict], observed: dict) -> str:
     lines = [
-        "# NOTICE / 第三方来源",
+        "# NOTICE / 第三方来源与顶层许可边界",
         "",
-        "本仓库的 `skills/open-source/` 下包含第三方 Skill 源码，均按各自许可证保留来源和许可证文件。**顶层文档/脚本不对第三方代码重新授权**；请以各 Skill 目录下 `licenses/` 和上游仓库的 LICENSE/NOTICE 为准。",
+        "本仓库顶层 [`LICENSE`](LICENSE) 仅覆盖 InnoSkillHub 自有的脚本、文档和站点生成材料，**不重新授权或改变** `skills/open-source/` 下第三方 Skill 的许可证。第三方源码以各自 `licenses/` 和上游 LICENSE/NOTICE 为准；如版权方认为来源/许可/署名不准确，请提交 Issue，我们核验后更正或移除。",
         "",
-        "| Skill | 来源 | 固定 commit | 许可证 | 公开位置 |",
-        "|---|---|---|---|---|",
+        "## 已发布源码的第三方来源",
+        "",
+        "| Skill | 来源 | 固定 commit | 许可证 | 许可证据 | 公开位置 |",
+        "|---|---|---|---|---|---|",
     ]
-    for item in sorted_items([i for i in items if i.get("has_source")]):
-        lines.append(f"| {md(item.get('display_name') or item.get('slug'))} | {md(source_short(item))} | `{md(item.get('commit') or '')}` | {md(', '.join(item.get('license') or []))} | [`{md(item.get('path'))}/`]({item.get('path')}/) |")
+    for item in sorted_published(published_items):
+        if not item.get("has_source"):
+            continue
+        lines.append(
+            f"| {md(item.get('display_name') or item.get('slug'))} | {md(source_short(item))} | `{md(item.get('commit') or '')}` | "
+            f"{md(', '.join(item.get('license') or []))} | {md(item.get('license_status') or 'unknown')} | [`{md(item.get('path'))}/`]({item.get('path')}/) |"
+        )
+    counts = observed.get("counts") or {}
     lines.extend([
         "",
-        "如你是版权方并认为某个条目来源、许可或署名不准确：请在本仓库提交 Issue，我们会核对并移除/更正源码或元数据。",
+        "## 观察池元数据",
+        "",
+        f"`catalog/observed.json` 包含 {counts.get('identities', 0)} 个平台观察身份（400 条 Top-100 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。",
+        "",
     ])
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines)
 
 
-def search_projection(catalog: dict) -> dict:
-    keys = ("id", "display_name", "slug", "class", "primary_category", "primary_category_label",
-            "audience", "subject", "grade", "output_format", "editability", "tags", "scene",
-            "description", "source_platform", "repo", "repo_path", "commit", "source_url", "author",
-            "source_tier", "authority", "repo_stars", "repo_stars_scope", "freshness_days",
-            "freshness_limit_days", "license", "license_status", "spec_status", "security_status",
-            "static_quality_status", "gates", "platform_metrics", "skill_downloads", "skill_installs",
-            "crawl_rank", "path", "has_source", "collected_at", "ranking")
-    return {"generated_at": catalog.get("generated_at"), "repo_url": catalog.get("repo_url") or "https://github.com/Cloudlove93/InnoSkillHub", "items": [{k: item.get(k) for k in keys if k in item} for item in (catalog.get("items") or [])]}
+def search_published_projection(item: dict) -> dict:
+    keys = (
+        "id", "display_name", "slug", "class", "class_label", "candidate_status",
+        "domain", "domain_label", "subcategory", "subcategory_label", "primary_category", "primary_category_label",
+        "audience", "subject", "grade", "output_format", "editability", "tags", "scene", "description",
+        "source_platform", "platform_id", "repo", "repo_path", "commit", "source_url", "author",
+        "source_tier", "authority", "repo_stars", "repo_stars_scope", "freshness_days", "freshness_limit_days",
+        "license", "license_status", "license_basis", "license_note", "spec_status", "security_status",
+        "static_quality_status", "gates", "platform_metrics", "skill_downloads", "skill_installs",
+        "crawl_rank", "path", "has_source", "collected_at", "published_signal_score",
+        "published_signal_components", "published_weights_used", "ranking",
+    )
+    return {k: item.get(k) for k in keys if k in item}
+
+
+def search_observed_projection(item: dict) -> dict:
+    keys = (
+        "id", "status", "display_name", "normalized_name", "description", "domain", "subcategory",
+        "domain_label", "subcategory_label", "classification_status", "classification_confidence",
+        "classification_method", "classification_evidence", "source_platforms", "global_platforms",
+        "cross_platform_count", "global_cross_platform_count", "in_global_leaderboard", "sample_scopes",
+        "best_rank", "best_rank_platform", "best_rank_metric", "global_rank", "global_signal_score",
+        "global_signal_components", "weights_used", "freshness_age_days", "match_basis", "match_confidence",
+        "repo", "repo_path", "license_hints", "license_status", "gate_status", "has_source",
+        "published_candidate_id", "published_path", "platform_entries", "same_name_identity_count",
+    )
+    return {k: item.get(k) for k in keys if k in item}
+
+
+def search_projection(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict) -> dict:
+    return {
+        "schema_version": 2,
+        "site": "InnoSkillHub",
+        "generated_at": published.get("generated_at") or observed.get("generated_at"),
+        "repo_url": published.get("repo_url") or "https://github.com/Cloudlove93/InnoSkillHub",
+        "pages_url": published.get("pages_url") or "https://cloudlove93.github.io/InnoSkillHub/",
+        "note": "全平台总榜/观察池不是 high_quality_candidate；本阶段没有质量评分或 Bench。",
+        "platform_labels": PLATFORM_LABELS,
+        "taxonomy": taxonomy,
+        "ranking_config": config,
+        "metrics": {
+            "published": metrics.get("published"),
+            "observed_pool": metrics.get("observed_pool"),
+            "global_leaderboard": metrics.get("global_leaderboard"),
+            "platforms": metrics.get("platforms"),
+            "external_model_tokens": 0,
+            "candidate_code_executions": 0,
+            "llm_rubric_calls": 0,
+            "judge_calls": 0,
+            "bench_runs": 0,
+        },
+        "published": [search_published_projection(x) for x in sorted_published(published.get("items") or [])],
+        "observed": [search_observed_projection(x) for x in (observed.get("items") or [])],
+        "global_leaderboard": {
+            "scope": global_board.get("scope"),
+            "counts": global_board.get("counts"),
+            "top_ids": [x.get("id") for x in (global_board.get("items") or [])],
+        },
+        "compatibility": compatibility.get("items") or [],
+    }
 
 
 def main() -> int:
-    catalog = load_catalog()
-    if not catalog.get("items"):
-        print("catalog/index.json missing items; run the exporter first", file=sys.stderr)
-        return 1
-    config = load_json(CATALOG / "ranking-config.json", {"weights": DEFAULT_WEIGHTS})
+    published = load_json(CATALOG / "index.json", {})
+    observed = load_json(CATALOG / "observed.json", {})
+    global_board = load_json(CATALOG / "global-leaderboard.json", {})
+    taxonomy = load_json(CATALOG / "taxonomy.json", {})
+    config = load_json(CATALOG / "ranking-config.json", {})
     compatibility = load_json(CATALOG / "compatibility.json", {"items": []})
     metrics = load_json(CATALOG / "metrics.json", {})
-    for item in catalog["items"]:
-        item["ranking"] = signal_ranking(item, config)
-    items = sorted_items(catalog["items"])
-    catalog["items"] = sorted(items, key=lambda x: str(x.get("id") or ""))
-    # Keep the canonical catalog in id order; leaderboard is explicitly sorted.
-    write_json(CATALOG / "index.json", catalog)
+    domain_boards = load_json(CATALOG / "domain-leaderboards.json", {})
+
+    if not published.get("items"):
+        print("catalog/index.json missing published items; run the exporter first", file=sys.stderr)
+        return 1
+    if not observed.get("items") or not global_board.get("items") or not taxonomy.get("domains"):
+        print("observed/global/taxonomy artifacts missing; run the exporter first", file=sys.stderr)
+        return 1
+
+    published, observed, global_board = ensure_structure(published, observed, global_board, taxonomy, config)
+    pub_items = published.get("items") or []
+    obs_items = observed.get("items") or []
+
+    # Domain boards are rebuilt from the observed pool and published candidates
+    # so they remain consistent when weights are edited.
+    domains = {}
+    for domain in taxonomy.get("domain_order") or []:
+        obs_domain = [x for x in obs_items if x.get("domain") == domain]
+        obs_domain.sort(key=lambda x: (
+            0 if x.get("in_global_leaderboard") else 1,
+            -(x.get("global_signal_score") or 0.0),
+            x.get("best_rank") if x.get("best_rank") is not None else 9999,
+            str(x.get("display_name") or "").casefold(),
+        ))
+        pub_domain = sorted_published([x for x in pub_items if x.get("domain") == domain])
+        domains[domain] = {
+            "domain": domain,
+            "label": (taxonomy.get("domains") or {}).get(domain, {}).get("label", domain),
+            "count": len(obs_domain),
+            "global_leaderboard_count": sum(1 for x in obs_domain if x.get("in_global_leaderboard")),
+            "published_count": len(pub_domain),
+            "items": obs_domain[:100],
+            "published_items": pub_domain[:100],
+        }
+    domains["unsorted"] = {
+        "domain": None,
+        "label": "待分类",
+        "count": sum(1 for x in obs_items if not x.get("domain")),
+        "items": [x for x in obs_items if not x.get("domain")][:100],
+    }
+    domain_boards = {
+        "schema_version": 2,
+        "generated_at": published.get("generated_at") or observed.get("generated_at"),
+        "as_of": observed.get("as_of"),
+        "note": "按领域过滤的观察榜；全平台总榜在前，定向/搜索发现仅在无 Top-100 排名时列后。",
+        "domains": domains,
+    }
+
+    # Keep metrics in sync with editable weights (without changing the run
+    # timestamp or any run counts).
+    if isinstance(metrics, dict):
+        if not isinstance(metrics.get("global_leaderboard"), dict):
+            metrics["global_leaderboard"] = {}
+        metrics["global_leaderboard"]["weights"] = (config.get("global_leaderboard") or {}).get("weights") or {}
+        metrics.setdefault("published", {})["candidate_status"] = CANDIDATE_STATUS
+        write_json(CATALOG / "metrics.json", metrics)
+
+    # Write canonical normalized JSON files.
+    published["items"] = sorted(pub_items, key=lambda x: str(x.get("id") or ""))
+    write_json(CATALOG / "index.json", published)
+    write_json(CATALOG / "observed.json", observed)
+    write_json(CATALOG / "global-leaderboard.json", global_board)
+    write_json(CATALOG / "domain-leaderboards.json", domain_boards)
     write_json(CATALOG / "leaderboard.json", {
-        "generated_at": catalog.get("generated_at"),
-        "config": config,
-        "note": "抓取信号榜，不是质量分/Bench；排序按 signal_score 降序。",
-        "items": [{k: item.get(k) for k in ("id", "display_name", "slug", "class", "primary_category", "source_tier", "authority", "repo", "repo_path", "commit", "source_url", "license", "repo_stars", "freshness_days", "platform_metrics", "signal_score", "ranking", "path") if k in item} for item in items],
+        "schema_version": 2,
+        "generated_at": published.get("generated_at"),
+        "scope": "published_education_candidate_board",
+        "is_quality_score": False,
+        "note": "已发布教育候选榜：抓取/门禁/热度信号排序，不是质量分/Bench；不影响全平台总榜。",
+        "weights": (config.get("published_candidate_board") or {}).get("weights") or {},
+        "items": [
+            {k: item.get(k) for k in (
+                "id", "display_name", "slug", "class", "candidate_status", "domain", "domain_label",
+                "subcategory", "subcategory_label", "primary_category",
+                "source_tier", "authority", "repo", "repo_path", "commit", "source_url",
+                "license", "license_status", "repo_stars", "freshness_days", "platform_metrics",
+                "published_signal_score", "published_signal_components", "published_weights_used",
+                "ranking", "path", "has_source",
+            ) if k in item}
+            for item in sorted_published(pub_items)
+        ],
     })
-    write_json(ROOT / "docs/data/index.json", search_projection(catalog))
-    write_text(ROOT / "README.md", render_readme(catalog, metrics, compatibility, config))
-    write_text(ROOT / "categories/README.md", "# 教育主类\n\n" + "\n".join(f"- [{label}]({key}.md)" for key, label in CATEGORY_LABELS.items()) + "\n")
-    for category in CATEGORY_LABELS:
-        write_text(CATEGORY_DIR / f"{category}.md", render_category(category, catalog["items"]))
-    for item in catalog["items"]:
+
+    # Render human-readable pages.
+    write_text(ROOT / "README.md", render_readme(published, observed, global_board, taxonomy, config, metrics, compatibility))
+    write_text(DOMAIN_DIR / "README.md", "# 9 个领域\n\n" + "\n".join(
+        f"- [{(taxonomy.get('domains') or {}).get(d, {}).get('label', d)}]({d}.md) — 子类 {len(((taxonomy.get('domains') or {}).get(d, {}) or {}).get('subcategories') or [])} 个"
+        for d in (taxonomy.get("domain_order") or [])
+    ) + "\n\n> 不设 `general` 领域；证据不足保持 `unsorted`，跨领域能力只写 `also_general` 标签。\n")
+    for domain in taxonomy.get("domain_order") or []:
+        write_text(DOMAIN_DIR / f"{domain}.md", render_domain(domain, taxonomy, observed, published))
+
+    edu_subcats = ((taxonomy.get("domains") or {}).get("education") or {}).get("subcategories") or []
+    write_text(CATEGORY_DIR / "README.md", "# 教育 10 个主类\n\n" + "\n".join(
+        f"- [{s['label']}]({s['id']}.md)" for s in edu_subcats if isinstance(s, dict)
+    ) + "\n\n返回 [9 个领域](../domains/README.md)；通用科研见 [research](../domains/research.md)，教研见 [research_teaching](research_teaching.md)。\n")
+    for sub in edu_subcats:
+        if isinstance(sub, dict):
+            write_text(CATEGORY_DIR / f"{sub['id']}.md", render_category(sub["id"], taxonomy, observed, published))
+
+    for item in pub_items:
         path = ROOT / item["path"]
         write_text(path / "README.md", render_skill(item))
-    write_text(ROOT / "docs/ranking.md", render_ranking(config, catalog["items"]))
+
+    write_text(ROOT / "docs/ranking.md", render_ranking(config, global_board, published, observed))
+    write_text(ROOT / "docs/discovery.md", render_discovery(observed, global_board, taxonomy))
     write_text(ROOT / "docs/compatibility.md", render_compatibility(compatibility))
-    write_text(ROOT / "NOTICE.md", render_notice(catalog["items"]))
-    print(f"built {len(catalog['items'])} catalog items")
+    write_text(ROOT / "NOTICE.md", render_notice(pub_items, observed))
+    write_json(ROOT / "docs/data/index.json", search_projection(published, observed, global_board, taxonomy, config, metrics, compatibility))
+    print(f"built {len(pub_items)} published candidates, {len(obs_items)} observed identities, {len(global_board.get('items') or [])} global leaderboard identities")
     return 0
 
 

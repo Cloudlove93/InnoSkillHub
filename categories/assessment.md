@@ -1,13 +1,30 @@
-# 出题 / 作业 / 测评
+# 教育 · 出题 / 作业 / 测评
 
-> 返回总览：[README](../README.md) · 全部类别：[categories/README.md](README.md)
+> 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-共 5 条；按抓取信号分排序，不是质量分。
+- 已发布 `high_quality_candidate`：**5** 条
+- 教育观察池：**7** 条（未门禁，只有元数据）
 
-| Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |
-|---|---|---|---|---:|---|
-| [assessment-architect](../skills/open-source/assessment/assessment-architect/README.md) | T4_long_tail | md / unknown | MIT | 0.872 | YujxZJCN/teaching-skills/assessment-architect |
-| [lab-forge](../skills/open-source/assessment/lab-forge/README.md) | T4_long_tail | other / unknown | MIT | 0.872 | YujxZJCN/teaching-skills/lab-forge |
-| [ai-resilient-assignment-redesign](../skills/open-source/assessment/ai-resilient-assignment-redesign/README.md) | T4_long_tail | other / unknown | MIT | 0.805 | pblsketch/k-teacher-skills/skills/ai-era/ai-resilient-assignment-redesign |
-| [assessment-first-design](../skills/open-source/assessment/assessment-first-design/README.md) | T4_long_tail | other / unknown | MIT | 0.805 | pblsketch/k-teacher-skills/skills/assessment/assessment-first-design |
-| [hinge-question-designer](../skills/open-source/assessment/hinge-question-designer/README.md) | T4_long_tail | other / unknown | MIT | 0.805 | pblsketch/k-teacher-skills/skills/assessment/hinge-question-designer |
+## 已发布源码候选（按教育候选信号排序，不是质量分）
+
+| Skill | 许可 | 门禁 | 候选信号 |
+|---|---|---|---:|
+| [assessment-architect](../skills/open-source/education/assessment/assessment-architect/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.776 |
+| [lab-forge](../skills/open-source/education/assessment/lab-forge/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.776 |
+| [ai-resilient-assignment-redesign](../skills/open-source/education/assessment/ai-resilient-assignment-redesign/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
+| [assessment-first-design](../skills/open-source/education/assessment/assessment-first-design/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
+| [hinge-question-designer](../skills/open-source/education/assessment/hinge-question-designer/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
+
+## 观察池中的同子类条目（未门禁，不发布源码）
+
+| Skill | 平台 / 名次 | 跨平台 | 来源 |
+|---|---|---:|---|
+| [Jutiku_Quiz_Expert](https://modelscope.cn/skills/@majiayu000/jutiku-quiz-expert) | ModelScope 搜索#7 | 1/4 | majiayu000/claude-skill-registry/skills/data/jutiku-quiz-expert |
+| [Math Worksheets](https://clawhub.ai/trondw/skills/math-worksheets) | ClawHub 搜索#5 | 1/4 | ClawHub:trondw/math-worksheets |
+| [Sigma Prep Math Worksheets](https://clawhub.ai/enerdurovic/skills/sigma-prep-worksheets) | ClawHub 搜索#4 | 1/4 | ClawHub:enerdurovic/sigma-prep-worksheets |
+| [Zhizhi Math Worksheets](https://clawhub.ai/linzi007/skills/zhizhi-math-worksheet) | ClawHub 搜索#1 | 1/4 | ClawHub:linzi007/zhizhi-math-worksheet |
+| [学情诊断报告](https://skillhub.cn/skills/learning-diagnostic-report) | SkillHub 搜索#1 | 1/4 | SkillHub:user_447e59de/learning-diagnostic-report |
+| [概念测验 · 知识校验与萃取工作流](https://modelscope.cn/skills/greyAwA/concept-quiz-skill) | ModelScope 搜索#2 | 1/4 | ModelScope:greyAwA/greyAwA/concept-quiz-skill |
+| [题库制作流水线](https://skillhub.cn/skills/quiz-bank-builder) | SkillHub 搜索#1 | 1/4 | SkillHub:user_b5a543a8/quiz-bank-builder |
+
+> 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

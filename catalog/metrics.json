@@ -1,6 +1,6 @@
 {
   "run_id": "edu-20261220-v02-token-pilot-full",
-  "generated_at": "2026-12-20T06:30:18.018382+00:00",
+  "generated_at": "2026-12-20T06:57:43.158882+00:00",
   "finished_at": "2026-12-20T05:48:57.066225+00:00",
   "platforms": {
     "clawhub": {
@@ -166,5 +166,106 @@
     }
   },
   "external_model_tokens": 0,
-  "candidate_code_executions": 0
+  "candidate_code_executions": 0,
+  "llm_rubric_calls": 0,
+  "judge_calls": 0,
+  "bench_runs": 0,
+  "published": {
+    "identities": 29,
+    "candidate_status": "high_quality_candidate",
+    "class_counts": {
+      "inno-spark-only": 0,
+      "commercial-apply": 0,
+      "open-source": 29
+    },
+    "domain_counts": {
+      "education": 29,
+      "research": 0,
+      "office": 0,
+      "software": 0,
+      "data_ai": 0,
+      "creative": 0,
+      "business": 0,
+      "security": 0,
+      "agent_tools": 0
+    },
+    "education_subcategory_counts": {
+      "courseware": 8,
+      "lesson_design": 2,
+      "assessment": 5,
+      "grading": 1,
+      "tutoring": 6,
+      "document": 2,
+      "data_visual": 1,
+      "communication_admin": 2,
+      "research_teaching": 1,
+      "tools_integration": 1
+    },
+    "license_status_counts": {
+      "verified_file": 28,
+      "frontmatter_declared": 1
+    },
+    "frontmatter_only": [
+      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan"
+    ]
+  },
+  "observed_pool": {
+    "identities": 476,
+    "raw_rows": 500,
+    "platform_top_rows": 400,
+    "targeted_rows": 100,
+    "cross_platform_counts": {
+      "1": 459,
+      "2": 13,
+      "3": 4,
+      "4": 0
+    },
+    "domain_counts": {
+      "education": 58,
+      "research": 20,
+      "office": 103,
+      "software": 48,
+      "data_ai": 17,
+      "creative": 69,
+      "business": 55,
+      "security": 7,
+      "agent_tools": 72,
+      "unsorted": 27
+    },
+    "unsorted": 27,
+    "unsorted_rate": 0.0567,
+    "has_source": false,
+    "gate_status": "not_evaluated"
+  },
+  "global_leaderboard": {
+    "raw_rows": 400,
+    "identities": 380,
+    "cross_platform_counts": {
+      "1": 364,
+      "2": 12,
+      "3": 4,
+      "4": 0
+    },
+    "domain_counts": {
+      "education": 1,
+      "research": 11,
+      "office": 86,
+      "software": 48,
+      "data_ai": 12,
+      "creative": 69,
+      "business": 52,
+      "security": 7,
+      "agent_tools": 71,
+      "unsorted": 23
+    },
+    "weights": {
+      "platform_coverage": 0.3,
+      "platform_rank": 0.25,
+      "platform_popularity": 0.2,
+      "freshness": 0.15,
+      "authority": 0.1
+    },
+    "is_quality_score": false
+  },
+  "taxonomy_version": "portfolio-v1"
 }
