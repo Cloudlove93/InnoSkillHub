@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "generated_at": "2026-12-20T15:02:02.090361+00:00",
   "as_of": "2026-12-20T05:48:57.066225+00:00",
   "note": "按领域过滤的观察榜；全平台总榜在前，定向/搜索发现仅在无 Top-100 排名时列后。",
   "domains": {
@@ -35894,7 +35894,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 349,
-              "domain_rank": 48,
+              "domain_rank": 47,
               "score": 0.314,
               "coverage": 1
             },
@@ -36067,7 +36067,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 355,
-              "domain_rank": 49,
+              "domain_rank": 48,
               "score": 0.3056,
               "coverage": 1
             },
@@ -36236,7 +36236,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 357,
-              "domain_rank": 50,
+              "domain_rank": 49,
               "score": 0.2996,
               "coverage": 1
             },
@@ -36580,7 +36580,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 345,
-              "domain_rank": 46,
+              "domain_rank": 45,
               "score": 0.3213,
               "coverage": 1
             },
@@ -36623,8 +36623,8 @@
     "data_ai": {
       "domain": "data_ai",
       "label": "数据与 AI",
-      "count": 14,
-      "global_leaderboard_count": 9,
+      "count": 12,
+      "global_leaderboard_count": 7,
       "published_count": 0,
       "items": [
         {
@@ -36795,349 +36795,6 @@
           "domain_rank": 1
         },
         {
-          "id": "observed:20d5ac5193a7f45c",
-          "status": "observed",
-          "display_name": "MysteelAI - 智能问数",
-          "normalized_name": "mysteelai - 智能问数",
-          "description": "我的钢铁网（Mysteel）/隆众数据平台大宗商品价格行情数据查询技能，基于钢联官方数据接口提供专业、全面的价格与市场数据服务。覆盖八大行业品类数百个品种：黑色金属（螺纹钢、线材、热轧卷板、冷轧卷板、中厚板、不锈钢、镀锌板、彩涂板、硅钢、无缝管、焊管、钢坯、生铁、铁矿石、焦炭、焦煤、废钢、硅铁、锰硅）、有色金属（铜、铝、锌、铅、镍、锡、氧化铝、铝土矿、铜精矿、黄金、白银、稀土、镁、钛、钴）、能源化工（原油、汽油、柴油、燃料油、沥青、天然气、LNG、甲醇、尿素、乙醇、塑料PE/PP/PVC/ABS/PS、天然橡胶、丁二烯橡胶、纯碱、玻璃、烧碱、硫酸、PTA、MEG、涤纶短纤、氨纶、粘胶、苯乙烯、纯苯、钛白粉、炭黑）、建筑材料（水泥、混凝土、砂石、防水材料）、农产品（大豆、豆粕、豆油、玉米、玉米淀粉、棕榈油、菜籽油、小麦、稻米、棉花、白糖、鸡蛋、生猪、牛肉、水产、苹果、红枣、花生）、新能源（碳酸锂、氢氧化锂、多晶硅、硅片、电池片、组件、硫酸镍、磷酸铁锂、六氟磷酸锂、负极材料、石墨、稀土永磁）、新材料（钨、钼、锑、钛、镁、碳纤维）、再生资源（废铜、废铝、废纸、废塑料、废轮胎）。支持期货/现货最新价、今日报价、基准价、结算价、涨跌幅、历史走势与周期对比，跨地区/城市/钢厂/企业比价，GDP/CPI/PMI等宏观经济指标，产业链上下游供需、库存、进出口数据，以及股票、债券、外汇、期权等多市场金融数据查询和结算确认单生成，查询结果可导出CSV供分析存档。适用于\"螺纹钢现在多少钱一吨\"\"上海和广州的废钢哪个便宜\"\"最近铜价是涨了还是跌了\"\"帮我查下今天铁矿石期货主力合约收盘价\"\"碳酸锂价格走势怎么样\"\"全国主要城市水泥价格对比\"等各类价格数据问答。",
-          "domain": "data_ai",
-          "subcategory": "data_analysis",
-          "domain_label": "数据与 AI",
-          "subcategory_label": "数据分析与指标",
-          "classification_status": "classified",
-          "classification_confidence": 0.95,
-          "classification_method": "domain_rules",
-          "classification_evidence": [
-            "智能问数",
-            "数据查询",
-            "行情数据",
-            "数据",
-            "指标",
-            "价格"
-          ],
-          "taxonomy_version": "portfolio-v2",
-          "source_platforms": [
-            "skillhub"
-          ],
-          "global_platforms": [
-            "skillhub"
-          ],
-          "cross_platform_count": 1,
-          "global_cross_platform_count": 1,
-          "in_global_leaderboard": true,
-          "sample_scopes": [
-            "platform_top100"
-          ],
-          "best_rank": 56,
-          "best_rank_platform": "skillhub",
-          "best_rank_metric": "downloads",
-          "global_signal_score": 0.6031,
-          "global_signal_components": {
-            "platform_coverage": 0.25,
-            "platform_rank": 0.4444,
-            "platform_popularity": 0.9103,
-            "freshness": 0.9999,
-            "authority": 0.85
-          },
-          "weights_used": {
-            "platform_coverage": 0.3,
-            "platform_rank": 0.25,
-            "platform_popularity": 0.2,
-            "freshness": 0.15,
-            "authority": 0.1
-          },
-          "freshness_age_days": 0.01,
-          "freshness_window_days": 180.0,
-          "freshness_source_platform": "skillhub",
-          "authority": "verified_publisher",
-          "authority_label": "认证发布者",
-          "authority_score": 0.85,
-          "authority_basis": [
-            "platform_verified"
-          ],
-          "is_official": false,
-          "is_verified": true,
-          "repo_stars": null,
-          "repo_stars_repo": null,
-          "repo_stars_scope": "repository",
-          "star_band": "unknown",
-          "match_basis": "single_entry",
-          "match_confidence": 1.0,
-          "match_evidence": [],
-          "repo": null,
-          "repo_path": null,
-          "repos": [],
-          "repo_paths": [],
-          "license_hints": [],
-          "license_status": "unknown",
-          "gate_status": "not_evaluated",
-          "has_source": false,
-          "published_candidate_id": null,
-          "published_path": null,
-          "platform_entries": [
-            {
-              "platform": "skillhub",
-              "platform_id": "mysteel-datasearch",
-              "owner": "mysteel",
-              "source_developer": null,
-              "name": "MysteelAI - 智能问数",
-              "repo": null,
-              "repo_path": null,
-              "source_url": "https://skillhub.cn/skills/mysteel-datasearch",
-              "version": "1.0.7",
-              "license_hint": null,
-              "raw_identity": null,
-              "raw_rank": 56,
-              "raw_rank_metric": "downloads",
-              "search_rank": null,
-              "search_query": null,
-              "search_category": null,
-              "downloads": 834467.0,
-              "installs": 0.0,
-              "platform_stars": 11.0,
-              "repo_stars": null,
-              "likes": null,
-              "last_update": "2026-12-20T05:27:44.777000+00:00",
-              "official_hint": false,
-              "verified_hint": true,
-              "sample_scopes": [
-                "platform_top100"
-              ],
-              "listing_at": "2026-12-20T05:29:45.123315+00:00",
-              "categories": [],
-              "in_global_leaderboard": true
-            }
-          ],
-          "same_name_identity_count": 1,
-          "global_rank": 89,
-          "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-          "previous_rank": 88,
-          "rank_change": -1,
-          "is_new": false,
-          "trend": "down",
-          "previous_coverage": 1,
-          "coverage_change": 0,
-          "domain_previous_rank": 2,
-          "domain_rank_change": 0,
-          "domain_is_new": false,
-          "domain_trend": "flat",
-          "history": [
-            {
-              "snapshot_id": "edu-20261218-v02-pilot",
-              "day": "2026-12-18",
-              "as_of": "2026-12-18T17:01:13.766261+00:00",
-              "present": false,
-              "rank": null,
-              "domain_rank": null,
-              "score": null,
-              "coverage": 0
-            },
-            {
-              "snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-              "day": "2026-12-19",
-              "as_of": "2026-12-19T15:49:29.201174+00:00",
-              "present": true,
-              "rank": 88,
-              "domain_rank": 2,
-              "score": 0.6057,
-              "coverage": 1
-            },
-            {
-              "snapshot_id": "edu-20261220-v02-portfolio-v2",
-              "day": "2026-12-20",
-              "as_of": "2026-12-20T05:29:45.425600+00:00",
-              "present": true,
-              "rank": 89,
-              "domain_rank": 2,
-              "score": 0.6031,
-              "coverage": 1
-            }
-          ],
-          "history_snapshot_id": "edu-20261220-v02-portfolio-v2",
-          "appeared_in_snapshots": 2,
-          "first_seen_day": "2026-12-19",
-          "platform_rank_changes": {
-            "skillhub": {
-              "current": 56,
-              "previous": 55,
-              "change": -1
-            }
-          },
-          "domain_rank": 2
-        },
-        {
-          "id": "observed:dac3770123e0be10",
-          "status": "observed",
-          "display_name": "Mysteel_PriceSearch",
-          "normalized_name": "mysteel_pricesearch",
-          "description": "大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如\"螺纹钢价格\"、\"铜期货收盘价\"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能。",
-          "domain": "data_ai",
-          "subcategory": "data_analysis",
-          "domain_label": "数据与 AI",
-          "subcategory_label": "数据分析与指标",
-          "classification_status": "classified",
-          "classification_confidence": 0.86,
-          "classification_method": "domain_rules",
-          "classification_evidence": [
-            "数据查询",
-            "数据",
-            "指标",
-            "价格",
-            "行情",
-            "数据查询"
-          ],
-          "taxonomy_version": "portfolio-v2",
-          "source_platforms": [
-            "modelscope"
-          ],
-          "global_platforms": [
-            "modelscope"
-          ],
-          "cross_platform_count": 1,
-          "global_cross_platform_count": 1,
-          "in_global_leaderboard": true,
-          "sample_scopes": [
-            "platform_top100"
-          ],
-          "best_rank": 5,
-          "best_rank_platform": "modelscope",
-          "best_rank_metric": "computed downloads descending from ModelScope public catalog",
-          "global_signal_score": 0.5137,
-          "global_signal_components": {
-            "platform_coverage": 0.25,
-            "platform_rank": 0.9596,
-            "platform_popularity": 0.742,
-            "freshness": 0.0028,
-            "authority": 0.5
-          },
-          "weights_used": {
-            "platform_coverage": 0.3,
-            "platform_rank": 0.25,
-            "platform_popularity": 0.2,
-            "freshness": 0.15,
-            "authority": 0.1
-          },
-          "freshness_age_days": 179.49,
-          "freshness_window_days": 180.0,
-          "freshness_source_platform": "modelscope",
-          "authority": "community",
-          "authority_label": "社区 / 个人",
-          "authority_score": 0.5,
-          "authority_basis": [],
-          "is_official": false,
-          "is_verified": false,
-          "repo_stars": 0.0,
-          "repo_stars_repo": null,
-          "repo_stars_scope": "repository",
-          "star_band": "<20",
-          "match_basis": "single_entry",
-          "match_confidence": 1.0,
-          "match_evidence": [],
-          "repo": null,
-          "repo_path": null,
-          "repos": [],
-          "repo_paths": [],
-          "license_hints": [],
-          "license_status": "unknown",
-          "gate_status": "not_evaluated",
-          "has_source": false,
-          "published_candidate_id": null,
-          "published_path": null,
-          "platform_entries": [
-            {
-              "platform": "modelscope",
-              "platform_id": "@wyb92/mysteel-pricesearch",
-              "owner": "jakexiao",
-              "source_developer": null,
-              "name": "Mysteel_PriceSearch",
-              "repo": null,
-              "repo_path": null,
-              "source_url": "https://modelscope.cn/skills/@wyb92/mysteel-pricesearch",
-              "version": null,
-              "license_hint": null,
-              "raw_identity": "@wyb92/mysteel-pricesearch",
-              "raw_rank": 5,
-              "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
-              "search_rank": null,
-              "search_query": null,
-              "search_category": null,
-              "downloads": 31541.0,
-              "installs": null,
-              "platform_stars": null,
-              "repo_stars": 0.0,
-              "likes": 0.0,
-              "last_update": "2026-06-23T17:59:54+00:00",
-              "official_hint": false,
-              "verified_hint": false,
-              "sample_scopes": [
-                "platform_top100"
-              ],
-              "listing_at": "2026-12-19T15:39:27.485874+00:00",
-              "categories": [
-                "doc-processing",
-                "general-tools"
-              ],
-              "in_global_leaderboard": true
-            }
-          ],
-          "same_name_identity_count": 1,
-          "global_rank": 171,
-          "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-          "previous_rank": 171,
-          "rank_change": 0,
-          "is_new": false,
-          "trend": "flat",
-          "previous_coverage": 1,
-          "coverage_change": 0,
-          "domain_previous_rank": 3,
-          "domain_rank_change": 0,
-          "domain_is_new": false,
-          "domain_trend": "flat",
-          "history": [
-            {
-              "snapshot_id": "edu-20261218-v02-pilot",
-              "day": "2026-12-18",
-              "as_of": "2026-12-18T17:01:13.766261+00:00",
-              "present": false,
-              "rank": null,
-              "domain_rank": null,
-              "score": null,
-              "coverage": 0
-            },
-            {
-              "snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-              "day": "2026-12-19",
-              "as_of": "2026-12-19T15:49:29.201174+00:00",
-              "present": true,
-              "rank": 171,
-              "domain_rank": 3,
-              "score": 0.5142,
-              "coverage": 1
-            },
-            {
-              "snapshot_id": "edu-20261220-v02-portfolio-v2",
-              "day": "2026-12-20",
-              "as_of": "2026-12-20T05:29:45.425600+00:00",
-              "present": true,
-              "rank": 171,
-              "domain_rank": 3,
-              "score": 0.5137,
-              "coverage": 1
-            }
-          ],
-          "history_snapshot_id": "edu-20261220-v02-portfolio-v2",
-          "appeared_in_snapshots": 2,
-          "first_seen_day": "2026-12-19",
-          "platform_rank_changes": {
-            "modelscope": {
-              "current": 5,
-              "previous": 5,
-              "change": 0
-            }
-          },
-          "domain_rank": 3
-        },
-        {
           "id": "observed:9be0931c2495d7da",
           "status": "observed",
           "display_name": "smart-charts",
@@ -37258,7 +36915,7 @@
           "trend": "up",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 4,
+          "domain_previous_rank": 2,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -37269,7 +36926,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 189,
-              "domain_rank": 3,
+              "domain_rank": 2,
               "score": 0.4879,
               "coverage": 1
             },
@@ -37279,7 +36936,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 198,
-              "domain_rank": 4,
+              "domain_rank": 2,
               "score": 0.493,
               "coverage": 1
             },
@@ -37289,7 +36946,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 188,
-              "domain_rank": 4,
+              "domain_rank": 2,
               "score": 0.4981,
               "coverage": 1
             }
@@ -37304,7 +36961,7 @@
               "change": 2
             }
           },
-          "domain_rank": 4
+          "domain_rank": 2
         },
         {
           "id": "observed:31d81eae5151d4fc",
@@ -37424,7 +37081,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 5,
+          "domain_previous_rank": 3,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -37445,7 +37102,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 239,
-              "domain_rank": 5,
+              "domain_rank": 3,
               "score": 0.4611,
               "coverage": 1
             },
@@ -37455,7 +37112,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 239,
-              "domain_rank": 5,
+              "domain_rank": 3,
               "score": 0.4606,
               "coverage": 1
             }
@@ -37470,7 +37127,7 @@
               "change": 0
             }
           },
-          "domain_rank": 5
+          "domain_rank": 3
         },
         {
           "id": "observed:df4f93a170f56ec7",
@@ -37597,7 +37254,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 6,
+          "domain_previous_rank": 4,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -37618,7 +37275,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 274,
-              "domain_rank": 6,
+              "domain_rank": 4,
               "score": 0.4271,
               "coverage": 1
             },
@@ -37628,7 +37285,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 274,
-              "domain_rank": 6,
+              "domain_rank": 4,
               "score": 0.4266,
               "coverage": 1
             }
@@ -37643,7 +37300,7 @@
               "change": 0
             }
           },
-          "domain_rank": 6
+          "domain_rank": 4
         },
         {
           "id": "observed:5974fed40613215b",
@@ -37763,7 +37420,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 7,
+          "domain_previous_rank": 5,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -37784,7 +37441,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 279,
-              "domain_rank": 7,
+              "domain_rank": 5,
               "score": 0.4197,
               "coverage": 1
             },
@@ -37794,7 +37451,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 280,
-              "domain_rank": 7,
+              "domain_rank": 5,
               "score": 0.4192,
               "coverage": 1
             }
@@ -37809,7 +37466,7 @@
               "change": 0
             }
           },
-          "domain_rank": 7
+          "domain_rank": 5
         },
         {
           "id": "observed:03f8d1387c624da1",
@@ -37934,7 +37591,7 @@
           "trend": "up",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 8,
+          "domain_previous_rank": 6,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -37945,7 +37602,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 296,
-              "domain_rank": 6,
+              "domain_rank": 5,
               "score": 0.3817,
               "coverage": 1
             },
@@ -37955,7 +37612,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 307,
-              "domain_rank": 8,
+              "domain_rank": 6,
               "score": 0.3817,
               "coverage": 1
             },
@@ -37965,7 +37622,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 306,
-              "domain_rank": 8,
+              "domain_rank": 6,
               "score": 0.3817,
               "coverage": 1
             }
@@ -37980,7 +37637,7 @@
               "change": 0
             }
           },
-          "domain_rank": 8
+          "domain_rank": 6
         },
         {
           "id": "observed:cb60e3e30b4ef927",
@@ -38112,7 +37769,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 9,
+          "domain_previous_rank": 7,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -38133,7 +37790,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 353,
-              "domain_rank": 9,
+              "domain_rank": 7,
               "score": 0.3255,
               "coverage": 1
             },
@@ -38143,7 +37800,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 353,
-              "domain_rank": 9,
+              "domain_rank": 7,
               "score": 0.325,
               "coverage": 1
             }
@@ -38158,7 +37815,7 @@
               "change": 0
             }
           },
-          "domain_rank": 9
+          "domain_rank": 7
         },
         {
           "id": "observed:ddd7b81b331f844b",
@@ -38269,7 +37926,7 @@
           ],
           "same_name_identity_count": 1,
           "global_rank": null,
-          "domain_rank": 10
+          "domain_rank": 8
         },
         {
           "id": "observed:35e2767e2ec7774c",
@@ -38379,7 +38036,7 @@
           ],
           "same_name_identity_count": 3,
           "global_rank": null,
-          "domain_rank": 11
+          "domain_rank": 9
         },
         {
           "id": "observed:100a07a01d0c2102",
@@ -38487,7 +38144,7 @@
           ],
           "same_name_identity_count": 3,
           "global_rank": null,
-          "domain_rank": 12
+          "domain_rank": 10
         },
         {
           "id": "observed:5940db288e45c123",
@@ -38598,7 +38255,7 @@
           ],
           "same_name_identity_count": 3,
           "global_rank": null,
-          "domain_rank": 13
+          "domain_rank": 11
         },
         {
           "id": "observed:9a5c7176ea8d2b0e",
@@ -38708,7 +38365,7 @@
           ],
           "same_name_identity_count": 1,
           "global_rank": null,
-          "domain_rank": 14
+          "domain_rank": 12
         }
       ],
       "published_items": []
@@ -50574,8 +50231,8 @@
     "business": {
       "domain": "business",
       "label": "商业与运营",
-      "count": 35,
-      "global_leaderboard_count": 32,
+      "count": 37,
+      "global_leaderboard_count": 34,
       "published_count": 0,
       "items": [
         {
@@ -52643,6 +52300,172 @@
           "domain_rank": 12
         },
         {
+          "id": "observed:20d5ac5193a7f45c",
+          "status": "observed",
+          "display_name": "MysteelAI - 智能问数",
+          "normalized_name": "mysteelai - 智能问数",
+          "description": "我的钢铁网（Mysteel）/隆众数据平台大宗商品价格行情数据查询技能，基于钢联官方数据接口提供专业、全面的价格与市场数据服务。覆盖八大行业品类数百个品种：黑色金属（螺纹钢、线材、热轧卷板、冷轧卷板、中厚板、不锈钢、镀锌板、彩涂板、硅钢、无缝管、焊管、钢坯、生铁、铁矿石、焦炭、焦煤、废钢、硅铁、锰硅）、有色金属（铜、铝、锌、铅、镍、锡、氧化铝、铝土矿、铜精矿、黄金、白银、稀土、镁、钛、钴）、能源化工（原油、汽油、柴油、燃料油、沥青、天然气、LNG、甲醇、尿素、乙醇、塑料PE/PP/PVC/ABS/PS、天然橡胶、丁二烯橡胶、纯碱、玻璃、烧碱、硫酸、PTA、MEG、涤纶短纤、氨纶、粘胶、苯乙烯、纯苯、钛白粉、炭黑）、建筑材料（水泥、混凝土、砂石、防水材料）、农产品（大豆、豆粕、豆油、玉米、玉米淀粉、棕榈油、菜籽油、小麦、稻米、棉花、白糖、鸡蛋、生猪、牛肉、水产、苹果、红枣、花生）、新能源（碳酸锂、氢氧化锂、多晶硅、硅片、电池片、组件、硫酸镍、磷酸铁锂、六氟磷酸锂、负极材料、石墨、稀土永磁）、新材料（钨、钼、锑、钛、镁、碳纤维）、再生资源（废铜、废铝、废纸、废塑料、废轮胎）。支持期货/现货最新价、今日报价、基准价、结算价、涨跌幅、历史走势与周期对比，跨地区/城市/钢厂/企业比价，GDP/CPI/PMI等宏观经济指标，产业链上下游供需、库存、进出口数据，以及股票、债券、外汇、期权等多市场金融数据查询和结算确认单生成，查询结果可导出CSV供分析存档。适用于\"螺纹钢现在多少钱一吨\"\"上海和广州的废钢哪个便宜\"\"最近铜价是涨了还是跌了\"\"帮我查下今天铁矿石期货主力合约收盘价\"\"碳酸锂价格走势怎么样\"\"全国主要城市水泥价格对比\"等各类价格数据问答。",
+          "domain": "business",
+          "subcategory": "operations_hr",
+          "domain_label": "商业与运营",
+          "subcategory_label": "运营 / 人事 / 行政",
+          "classification_status": "classified",
+          "classification_confidence": 0.86,
+          "classification_method": "inventory_operations_rule",
+          "classification_evidence": [
+            "库存/运营"
+          ],
+          "taxonomy_version": "portfolio-v2",
+          "source_platforms": [
+            "skillhub"
+          ],
+          "global_platforms": [
+            "skillhub"
+          ],
+          "cross_platform_count": 1,
+          "global_cross_platform_count": 1,
+          "in_global_leaderboard": true,
+          "sample_scopes": [
+            "platform_top100"
+          ],
+          "best_rank": 56,
+          "best_rank_platform": "skillhub",
+          "best_rank_metric": "downloads",
+          "global_signal_score": 0.6031,
+          "global_signal_components": {
+            "platform_coverage": 0.25,
+            "platform_rank": 0.4444,
+            "platform_popularity": 0.9103,
+            "freshness": 0.9999,
+            "authority": 0.85
+          },
+          "weights_used": {
+            "platform_coverage": 0.3,
+            "platform_rank": 0.25,
+            "platform_popularity": 0.2,
+            "freshness": 0.15,
+            "authority": 0.1
+          },
+          "freshness_age_days": 0.01,
+          "freshness_window_days": 180.0,
+          "freshness_source_platform": "skillhub",
+          "authority": "verified_publisher",
+          "authority_label": "认证发布者",
+          "authority_score": 0.85,
+          "authority_basis": [
+            "platform_verified"
+          ],
+          "is_official": false,
+          "is_verified": true,
+          "repo_stars": null,
+          "repo_stars_repo": null,
+          "repo_stars_scope": "repository",
+          "star_band": "unknown",
+          "match_basis": "single_entry",
+          "match_confidence": 1.0,
+          "match_evidence": [],
+          "repo": null,
+          "repo_path": null,
+          "repos": [],
+          "repo_paths": [],
+          "license_hints": [],
+          "license_status": "unknown",
+          "gate_status": "not_evaluated",
+          "has_source": false,
+          "published_candidate_id": null,
+          "published_path": null,
+          "platform_entries": [
+            {
+              "platform": "skillhub",
+              "platform_id": "mysteel-datasearch",
+              "owner": "mysteel",
+              "source_developer": null,
+              "name": "MysteelAI - 智能问数",
+              "repo": null,
+              "repo_path": null,
+              "source_url": "https://skillhub.cn/skills/mysteel-datasearch",
+              "version": "1.0.7",
+              "license_hint": null,
+              "raw_identity": null,
+              "raw_rank": 56,
+              "raw_rank_metric": "downloads",
+              "search_rank": null,
+              "search_query": null,
+              "search_category": null,
+              "downloads": 834467.0,
+              "installs": 0.0,
+              "platform_stars": 11.0,
+              "repo_stars": null,
+              "likes": null,
+              "last_update": "2026-12-20T05:27:44.777000+00:00",
+              "official_hint": false,
+              "verified_hint": true,
+              "sample_scopes": [
+                "platform_top100"
+              ],
+              "listing_at": "2026-12-20T05:29:45.123315+00:00",
+              "categories": [],
+              "in_global_leaderboard": true
+            }
+          ],
+          "same_name_identity_count": 1,
+          "global_rank": 89,
+          "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+          "previous_rank": 88,
+          "rank_change": -1,
+          "is_new": false,
+          "trend": "down",
+          "previous_coverage": 1,
+          "coverage_change": 0,
+          "domain_previous_rank": 13,
+          "domain_rank_change": 0,
+          "domain_is_new": false,
+          "domain_trend": "flat",
+          "history": [
+            {
+              "snapshot_id": "edu-20261218-v02-pilot",
+              "day": "2026-12-18",
+              "as_of": "2026-12-18T17:01:13.766261+00:00",
+              "present": false,
+              "rank": null,
+              "domain_rank": null,
+              "score": null,
+              "coverage": 0
+            },
+            {
+              "snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+              "day": "2026-12-19",
+              "as_of": "2026-12-19T15:49:29.201174+00:00",
+              "present": true,
+              "rank": 88,
+              "domain_rank": 13,
+              "score": 0.6057,
+              "coverage": 1
+            },
+            {
+              "snapshot_id": "edu-20261220-v02-portfolio-v2",
+              "day": "2026-12-20",
+              "as_of": "2026-12-20T05:29:45.425600+00:00",
+              "present": true,
+              "rank": 89,
+              "domain_rank": 13,
+              "score": 0.6031,
+              "coverage": 1
+            }
+          ],
+          "history_snapshot_id": "edu-20261220-v02-portfolio-v2",
+          "appeared_in_snapshots": 2,
+          "first_seen_day": "2026-12-19",
+          "platform_rank_changes": {
+            "skillhub": {
+              "current": 56,
+              "previous": 55,
+              "change": -1
+            }
+          },
+          "domain_rank": 13
+        },
+        {
           "id": "observed:75a43fffd6c8b410",
           "status": "observed",
           "display_name": "法务辅助·客服问答Agent搭建",
@@ -52760,7 +52583,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 13,
+          "domain_previous_rank": 14,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -52781,7 +52604,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 95,
-              "domain_rank": 13,
+              "domain_rank": 14,
               "score": 0.5949,
               "coverage": 1
             },
@@ -52791,7 +52614,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 95,
-              "domain_rank": 13,
+              "domain_rank": 14,
               "score": 0.5948,
               "coverage": 1
             }
@@ -52806,7 +52629,7 @@
               "change": 0
             }
           },
-          "domain_rank": 13
+          "domain_rank": 14
         },
         {
           "id": "observed:e99ea2885431bd90",
@@ -52924,7 +52747,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 14,
+          "domain_previous_rank": 15,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -52935,7 +52758,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 92,
-              "domain_rank": 14,
+              "domain_rank": 15,
               "score": 0.5923,
               "coverage": 1
             },
@@ -52945,7 +52768,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 96,
-              "domain_rank": 14,
+              "domain_rank": 15,
               "score": 0.5923,
               "coverage": 1
             },
@@ -52955,7 +52778,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 96,
-              "domain_rank": 14,
+              "domain_rank": 15,
               "score": 0.5923,
               "coverage": 1
             }
@@ -52970,7 +52793,7 @@
               "change": 0
             }
           },
-          "domain_rank": 14
+          "domain_rank": 15
         },
         {
           "id": "observed:3c7a9fca57f17c0a",
@@ -53090,7 +52913,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 15,
+          "domain_previous_rank": 16,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53111,7 +52934,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 104,
-              "domain_rank": 15,
+              "domain_rank": 16,
               "score": 0.5839,
               "coverage": 1
             },
@@ -53121,7 +52944,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 104,
-              "domain_rank": 15,
+              "domain_rank": 16,
               "score": 0.5838,
               "coverage": 1
             }
@@ -53136,7 +52959,7 @@
               "change": 0
             }
           },
-          "domain_rank": 15
+          "domain_rank": 16
         },
         {
           "id": "observed:82ca030a844f467a",
@@ -53256,7 +53079,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 16,
+          "domain_previous_rank": 17,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53277,7 +53100,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 130,
-              "domain_rank": 16,
+              "domain_rank": 17,
               "score": 0.557,
               "coverage": 1
             },
@@ -53287,7 +53110,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 132,
-              "domain_rank": 16,
+              "domain_rank": 17,
               "score": 0.552,
               "coverage": 1
             }
@@ -53302,7 +53125,174 @@
               "change": -2
             }
           },
-          "domain_rank": 16
+          "domain_rank": 17
+        },
+        {
+          "id": "observed:dac3770123e0be10",
+          "status": "observed",
+          "display_name": "Mysteel_PriceSearch",
+          "normalized_name": "mysteel_pricesearch",
+          "description": "大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如\"螺纹钢价格\"、\"铜期货收盘价\"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能。",
+          "domain": "business",
+          "subcategory": "operations_hr",
+          "domain_label": "商业与运营",
+          "subcategory_label": "运营 / 人事 / 行政",
+          "classification_status": "classified",
+          "classification_confidence": 0.86,
+          "classification_method": "inventory_operations_rule",
+          "classification_evidence": [
+            "库存/运营"
+          ],
+          "taxonomy_version": "portfolio-v2",
+          "source_platforms": [
+            "modelscope"
+          ],
+          "global_platforms": [
+            "modelscope"
+          ],
+          "cross_platform_count": 1,
+          "global_cross_platform_count": 1,
+          "in_global_leaderboard": true,
+          "sample_scopes": [
+            "platform_top100"
+          ],
+          "best_rank": 5,
+          "best_rank_platform": "modelscope",
+          "best_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "global_signal_score": 0.5137,
+          "global_signal_components": {
+            "platform_coverage": 0.25,
+            "platform_rank": 0.9596,
+            "platform_popularity": 0.742,
+            "freshness": 0.0028,
+            "authority": 0.5
+          },
+          "weights_used": {
+            "platform_coverage": 0.3,
+            "platform_rank": 0.25,
+            "platform_popularity": 0.2,
+            "freshness": 0.15,
+            "authority": 0.1
+          },
+          "freshness_age_days": 179.49,
+          "freshness_window_days": 180.0,
+          "freshness_source_platform": "modelscope",
+          "authority": "community",
+          "authority_label": "社区 / 个人",
+          "authority_score": 0.5,
+          "authority_basis": [],
+          "is_official": false,
+          "is_verified": false,
+          "repo_stars": 0.0,
+          "repo_stars_repo": null,
+          "repo_stars_scope": "repository",
+          "star_band": "<20",
+          "match_basis": "single_entry",
+          "match_confidence": 1.0,
+          "match_evidence": [],
+          "repo": null,
+          "repo_path": null,
+          "repos": [],
+          "repo_paths": [],
+          "license_hints": [],
+          "license_status": "unknown",
+          "gate_status": "not_evaluated",
+          "has_source": false,
+          "published_candidate_id": null,
+          "published_path": null,
+          "platform_entries": [
+            {
+              "platform": "modelscope",
+              "platform_id": "@wyb92/mysteel-pricesearch",
+              "owner": "jakexiao",
+              "source_developer": null,
+              "name": "Mysteel_PriceSearch",
+              "repo": null,
+              "repo_path": null,
+              "source_url": "https://modelscope.cn/skills/@wyb92/mysteel-pricesearch",
+              "version": null,
+              "license_hint": null,
+              "raw_identity": "@wyb92/mysteel-pricesearch",
+              "raw_rank": 5,
+              "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+              "search_rank": null,
+              "search_query": null,
+              "search_category": null,
+              "downloads": 31541.0,
+              "installs": null,
+              "platform_stars": null,
+              "repo_stars": 0.0,
+              "likes": 0.0,
+              "last_update": "2026-06-23T17:59:54+00:00",
+              "official_hint": false,
+              "verified_hint": false,
+              "sample_scopes": [
+                "platform_top100"
+              ],
+              "listing_at": "2026-12-19T15:39:27.485874+00:00",
+              "categories": [
+                "doc-processing",
+                "general-tools"
+              ],
+              "in_global_leaderboard": true
+            }
+          ],
+          "same_name_identity_count": 1,
+          "global_rank": 171,
+          "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+          "previous_rank": 171,
+          "rank_change": 0,
+          "is_new": false,
+          "trend": "flat",
+          "previous_coverage": 1,
+          "coverage_change": 0,
+          "domain_previous_rank": 18,
+          "domain_rank_change": 0,
+          "domain_is_new": false,
+          "domain_trend": "flat",
+          "history": [
+            {
+              "snapshot_id": "edu-20261218-v02-pilot",
+              "day": "2026-12-18",
+              "as_of": "2026-12-18T17:01:13.766261+00:00",
+              "present": false,
+              "rank": null,
+              "domain_rank": null,
+              "score": null,
+              "coverage": 0
+            },
+            {
+              "snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
+              "day": "2026-12-19",
+              "as_of": "2026-12-19T15:49:29.201174+00:00",
+              "present": true,
+              "rank": 171,
+              "domain_rank": 18,
+              "score": 0.5142,
+              "coverage": 1
+            },
+            {
+              "snapshot_id": "edu-20261220-v02-portfolio-v2",
+              "day": "2026-12-20",
+              "as_of": "2026-12-20T05:29:45.425600+00:00",
+              "present": true,
+              "rank": 171,
+              "domain_rank": 18,
+              "score": 0.5137,
+              "coverage": 1
+            }
+          ],
+          "history_snapshot_id": "edu-20261220-v02-portfolio-v2",
+          "appeared_in_snapshots": 2,
+          "first_seen_day": "2026-12-19",
+          "platform_rank_changes": {
+            "modelscope": {
+              "current": 5,
+              "previous": 5,
+              "change": 0
+            }
+          },
+          "domain_rank": 18
         },
         {
           "id": "observed:cca18d31b4f1b986",
@@ -53426,7 +53416,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 17,
+          "domain_previous_rank": 19,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53447,7 +53437,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 172,
-              "domain_rank": 17,
+              "domain_rank": 19,
               "score": 0.5137,
               "coverage": 1
             },
@@ -53457,7 +53447,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 172,
-              "domain_rank": 17,
+              "domain_rank": 19,
               "score": 0.5132,
               "coverage": 1
             }
@@ -53472,7 +53462,7 @@
               "change": 0
             }
           },
-          "domain_rank": 17
+          "domain_rank": 19
         },
         {
           "id": "observed:16b199897d5b80a0",
@@ -53601,7 +53591,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 18,
+          "domain_previous_rank": 20,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53622,7 +53612,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 181,
-              "domain_rank": 18,
+              "domain_rank": 20,
               "score": 0.5033,
               "coverage": 1
             },
@@ -53632,7 +53622,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 182,
-              "domain_rank": 18,
+              "domain_rank": 20,
               "score": 0.5028,
               "coverage": 1
             }
@@ -53647,7 +53637,7 @@
               "change": 0
             }
           },
-          "domain_rank": 18
+          "domain_rank": 20
         },
         {
           "id": "observed:c14c0f6b2a47faef",
@@ -53776,7 +53766,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 19,
+          "domain_previous_rank": 21,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53797,7 +53787,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 183,
-              "domain_rank": 19,
+              "domain_rank": 21,
               "score": 0.5007,
               "coverage": 1
             },
@@ -53807,7 +53797,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 184,
-              "domain_rank": 19,
+              "domain_rank": 21,
               "score": 0.5002,
               "coverage": 1
             }
@@ -53822,7 +53812,7 @@
               "change": 0
             }
           },
-          "domain_rank": 19
+          "domain_rank": 21
         },
         {
           "id": "observed:bc3032571ff9e003",
@@ -53944,7 +53934,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 20,
+          "domain_previous_rank": 22,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -53965,7 +53955,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 186,
-              "domain_rank": 20,
+              "domain_rank": 22,
               "score": 0.4987,
               "coverage": 1
             },
@@ -53975,7 +53965,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 187,
-              "domain_rank": 20,
+              "domain_rank": 22,
               "score": 0.4982,
               "coverage": 1
             }
@@ -53990,7 +53980,7 @@
               "change": 0
             }
           },
-          "domain_rank": 20
+          "domain_rank": 22
         },
         {
           "id": "observed:0c1f6cfa09e7491c",
@@ -54112,7 +54102,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 21,
+          "domain_previous_rank": 23,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54133,7 +54123,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 192,
-              "domain_rank": 21,
+              "domain_rank": 23,
               "score": 0.4956,
               "coverage": 1
             },
@@ -54143,7 +54133,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 193,
-              "domain_rank": 21,
+              "domain_rank": 23,
               "score": 0.4951,
               "coverage": 1
             }
@@ -54158,7 +54148,7 @@
               "change": 0
             }
           },
-          "domain_rank": 21
+          "domain_rank": 23
         },
         {
           "id": "observed:6b6fd446490ac0fd",
@@ -54288,7 +54278,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 22,
+          "domain_previous_rank": 24,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54309,7 +54299,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 197,
-              "domain_rank": 22,
+              "domain_rank": 24,
               "score": 0.4941,
               "coverage": 1
             },
@@ -54319,7 +54309,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 197,
-              "domain_rank": 22,
+              "domain_rank": 24,
               "score": 0.4936,
               "coverage": 1
             }
@@ -54334,7 +54324,7 @@
               "change": 0
             }
           },
-          "domain_rank": 22
+          "domain_rank": 24
         },
         {
           "id": "observed:2555ab469d4fcdc4",
@@ -54452,7 +54442,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 23,
+          "domain_previous_rank": 25,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54463,7 +54453,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 193,
-              "domain_rank": 17,
+              "domain_rank": 18,
               "score": 0.4857,
               "coverage": 1
             },
@@ -54473,7 +54463,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 208,
-              "domain_rank": 23,
+              "domain_rank": 25,
               "score": 0.4827,
               "coverage": 1
             },
@@ -54483,7 +54473,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 208,
-              "domain_rank": 23,
+              "domain_rank": 25,
               "score": 0.4826,
               "coverage": 1
             }
@@ -54498,7 +54488,7 @@
               "change": 0
             }
           },
-          "domain_rank": 23
+          "domain_rank": 25
         },
         {
           "id": "observed:6d2e5454408ed63e",
@@ -54620,7 +54610,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 24,
+          "domain_previous_rank": 26,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54641,7 +54631,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 209,
-              "domain_rank": 24,
+              "domain_rank": 26,
               "score": 0.4814,
               "coverage": 1
             },
@@ -54651,7 +54641,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 210,
-              "domain_rank": 24,
+              "domain_rank": 26,
               "score": 0.4809,
               "coverage": 1
             }
@@ -54666,7 +54656,7 @@
               "change": 0
             }
           },
-          "domain_rank": 24
+          "domain_rank": 26
         },
         {
           "id": "observed:17bc0ba1ffbd5a1a",
@@ -54784,7 +54774,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 25,
+          "domain_previous_rank": 27,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54795,7 +54785,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 214,
-              "domain_rank": 18,
+              "domain_rank": 19,
               "score": 0.4676,
               "coverage": 1
             },
@@ -54805,7 +54795,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 230,
-              "domain_rank": 25,
+              "domain_rank": 27,
               "score": 0.4675,
               "coverage": 1
             },
@@ -54815,7 +54805,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 230,
-              "domain_rank": 25,
+              "domain_rank": 27,
               "score": 0.4675,
               "coverage": 1
             }
@@ -54830,7 +54820,7 @@
               "change": 0
             }
           },
-          "domain_rank": 25
+          "domain_rank": 27
         },
         {
           "id": "observed:5c75d65068c433e9",
@@ -54952,7 +54942,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 26,
+          "domain_previous_rank": 28,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -54973,7 +54963,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 248,
-              "domain_rank": 26,
+              "domain_rank": 28,
               "score": 0.4543,
               "coverage": 1
             },
@@ -54983,7 +54973,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 249,
-              "domain_rank": 26,
+              "domain_rank": 28,
               "score": 0.4538,
               "coverage": 1
             }
@@ -54998,7 +54988,7 @@
               "change": 0
             }
           },
-          "domain_rank": 26
+          "domain_rank": 28
         },
         {
           "id": "observed:28e65e65d66d0072",
@@ -55116,7 +55106,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 27,
+          "domain_previous_rank": 29,
           "domain_rank_change": 0,
           "domain_is_new": false,
           "domain_trend": "flat",
@@ -55127,7 +55117,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 236,
-              "domain_rank": 19,
+              "domain_rank": 20,
               "score": 0.4494,
               "coverage": 1
             },
@@ -55137,7 +55127,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 254,
-              "domain_rank": 27,
+              "domain_rank": 29,
               "score": 0.4494,
               "coverage": 1
             },
@@ -55147,7 +55137,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 254,
-              "domain_rank": 27,
+              "domain_rank": 29,
               "score": 0.4494,
               "coverage": 1
             }
@@ -55162,7 +55152,7 @@
               "change": 0
             }
           },
-          "domain_rank": 27
+          "domain_rank": 29
         },
         {
           "id": "observed:e491b64fbb6fa8f4",
@@ -55311,7 +55301,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 316,
-              "domain_rank": 28,
+              "domain_rank": 30,
               "score": 0.3687,
               "coverage": 1
             }
@@ -55326,7 +55316,7 @@
               "change": null
             }
           },
-          "domain_rank": 28
+          "domain_rank": 30
         },
         {
           "id": "observed:9f164c4d50bebc98",
@@ -55457,7 +55447,7 @@
           "trend": "down",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 28,
+          "domain_previous_rank": 30,
           "domain_rank_change": -1,
           "domain_is_new": false,
           "domain_trend": "down",
@@ -55468,7 +55458,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 333,
-              "domain_rank": 24,
+              "domain_rank": 25,
               "score": 0.3341,
               "coverage": 1
             },
@@ -55478,7 +55468,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 346,
-              "domain_rank": 28,
+              "domain_rank": 30,
               "score": 0.3342,
               "coverage": 1
             },
@@ -55488,7 +55478,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 347,
-              "domain_rank": 29,
+              "domain_rank": 31,
               "score": 0.3337,
               "coverage": 1
             }
@@ -55503,7 +55493,7 @@
               "change": 0
             }
           },
-          "domain_rank": 29
+          "domain_rank": 31
         },
         {
           "id": "observed:c1154760ac3fa699",
@@ -55629,7 +55619,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 29,
+          "domain_previous_rank": 31,
           "domain_rank_change": -1,
           "domain_is_new": false,
           "domain_trend": "down",
@@ -55650,7 +55640,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 351,
-              "domain_rank": 29,
+              "domain_rank": 31,
               "score": 0.3287,
               "coverage": 1
             },
@@ -55660,7 +55650,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 351,
-              "domain_rank": 30,
+              "domain_rank": 32,
               "score": 0.3282,
               "coverage": 1
             }
@@ -55675,7 +55665,7 @@
               "change": 0
             }
           },
-          "domain_rank": 30
+          "domain_rank": 32
         },
         {
           "id": "observed:84f26c9e397659d0",
@@ -55796,7 +55786,7 @@
           "trend": "up",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 30,
+          "domain_previous_rank": 32,
           "domain_rank_change": -1,
           "domain_is_new": false,
           "domain_trend": "down",
@@ -55807,7 +55797,7 @@
               "as_of": "2026-12-18T17:01:13.766261+00:00",
               "present": true,
               "rank": 350,
-              "domain_rank": 25,
+              "domain_rank": 27,
               "score": 0.3125,
               "coverage": 1
             },
@@ -55817,7 +55807,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 361,
-              "domain_rank": 30,
+              "domain_rank": 32,
               "score": 0.3125,
               "coverage": 1
             },
@@ -55827,7 +55817,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 360,
-              "domain_rank": 31,
+              "domain_rank": 33,
               "score": 0.3125,
               "coverage": 1
             }
@@ -55842,7 +55832,7 @@
               "change": 0
             }
           },
-          "domain_rank": 31
+          "domain_rank": 33
         },
         {
           "id": "observed:9c1912a595406f52",
@@ -55971,7 +55961,7 @@
           "trend": "flat",
           "previous_coverage": 1,
           "coverage_change": 0,
-          "domain_previous_rank": 31,
+          "domain_previous_rank": 33,
           "domain_rank_change": -1,
           "domain_is_new": false,
           "domain_trend": "down",
@@ -55992,7 +55982,7 @@
               "as_of": "2026-12-19T15:49:29.201174+00:00",
               "present": true,
               "rank": 374,
-              "domain_rank": 31,
+              "domain_rank": 33,
               "score": 0.2885,
               "coverage": 1
             },
@@ -56002,7 +55992,7 @@
               "as_of": "2026-12-20T05:29:45.425600+00:00",
               "present": true,
               "rank": 374,
-              "domain_rank": 32,
+              "domain_rank": 34,
               "score": 0.288,
               "coverage": 1
             }
@@ -56017,7 +56007,7 @@
               "change": 0
             }
           },
-          "domain_rank": 32
+          "domain_rank": 34
         },
         {
           "id": "observed:7aa2c9bfe1f9d5f7",
@@ -56129,7 +56119,7 @@
           ],
           "same_name_identity_count": 1,
           "global_rank": null,
-          "domain_rank": 33
+          "domain_rank": 35
         },
         {
           "id": "observed:4a5a382b7b2b4dc4",
@@ -56234,7 +56224,7 @@
           ],
           "same_name_identity_count": 1,
           "global_rank": null,
-          "domain_rank": 34
+          "domain_rank": 36
         },
         {
           "id": "observed:980477c06beba08a",
@@ -56331,7 +56321,7 @@
           ],
           "same_name_identity_count": 1,
           "global_rank": null,
-          "domain_rank": 35
+          "domain_rank": 37
         }
       ],
       "published_items": []

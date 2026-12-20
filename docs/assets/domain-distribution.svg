@@ -41,11 +41,11 @@
 <rect x="30" y="302" width="10" height="22" rx="5" fill="#22d3ee"/>
 <text x="50" y="318" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start" opacity="1.0">数据与 AI</text>
 <rect x="218" y="299" width="680" height="11" rx="5.5" fill="#17283c"/>
-<rect x="218" y="299" width="92.4" height="11" rx="5.5" fill="#2dd4bf"/>
+<rect x="218" y="299" width="79.2" height="11" rx="5.5" fill="#2dd4bf"/>
 <rect x="218" y="315" width="680" height="11" rx="5.5" fill="#17283c"/>
-<rect x="218" y="315" width="59.4" height="11" rx="5.5" fill="#fbbf24"/>
-<text x="918" y="309" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#99f6e4" text-anchor="start" opacity="1.0">观察 14</text>
-<text x="918" y="326" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="start" opacity="1.0">总榜 9</text>
+<rect x="218" y="315" width="46.2" height="11" rx="5.5" fill="#fbbf24"/>
+<text x="918" y="309" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#99f6e4" text-anchor="start" opacity="1.0">观察 12</text>
+<text x="918" y="326" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="start" opacity="1.0">总榜 7</text>
 <rect x="30" y="350" width="10" height="22" rx="5" fill="#f472b6"/>
 <text x="50" y="366" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start" opacity="1.0">创意与媒体</text>
 <rect x="218" y="347" width="680" height="11" rx="5.5" fill="#17283c"/>
@@ -57,11 +57,11 @@
 <rect x="30" y="398" width="10" height="22" rx="5" fill="#fbbf24"/>
 <text x="50" y="414" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start" opacity="1.0">商业与运营</text>
 <rect x="218" y="395" width="680" height="11" rx="5.5" fill="#17283c"/>
-<rect x="218" y="395" width="231.1" height="11" rx="5.5" fill="#2dd4bf"/>
+<rect x="218" y="395" width="244.3" height="11" rx="5.5" fill="#2dd4bf"/>
 <rect x="218" y="411" width="680" height="11" rx="5.5" fill="#17283c"/>
-<rect x="218" y="411" width="211.3" height="11" rx="5.5" fill="#fbbf24"/>
-<text x="918" y="405" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#99f6e4" text-anchor="start" opacity="1.0">观察 35</text>
-<text x="918" y="422" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="start" opacity="1.0">总榜 32</text>
+<rect x="218" y="411" width="224.5" height="11" rx="5.5" fill="#fbbf24"/>
+<text x="918" y="405" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#99f6e4" text-anchor="start" opacity="1.0">观察 37</text>
+<text x="918" y="422" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="start" opacity="1.0">总榜 34</text>
 <rect x="30" y="446" width="10" height="22" rx="5" fill="#f59e0b"/>
 <text x="50" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#e2e8f0" text-anchor="start" opacity="1.0">金融与法务</text>
 <rect x="218" y="443" width="680" height="11" rx="5.5" fill="#17283c"/>

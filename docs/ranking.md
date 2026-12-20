@@ -37,7 +37,7 @@
 | **SkillHub** | 100 | 平台原生下载量 Top-100 |
 | **ModelScope** | 100 | 公开目录扫描后按下载量计算（非官方下载榜） |
 | **Skills.sh** | 100 | 公开 all-time 安装量 |
-| **GitHub** | 61 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
+| **GitHub** | 113 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
 
 数据：[`catalog/platform-leaderboards.json`](../catalog/platform-leaderboards.json) · 交互视图：[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform)。
 
@@ -102,16 +102,16 @@
 
 | # | 仓库 | 主领域 | 仓库 star | 权威 | 信号 |
 |---:|---|---|---:|---|---:|
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210k | 官方组织 | 0.979 |
-| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 165.9k | 机构维护者 | 0.921 |
-| 3 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.2k | 机构维护者 | 0.908 |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 科研 | 325.5k | 社区 / 个人 | 0.900 |
-| 5 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 智能体与工具 | 44.3k | 官方组织 | 0.893 |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 安全与合规 | 89.1k | 官方组织 | 0.891 |
-| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 研发 / 软件 | 131.5k | 社区 / 个人 | 0.861 |
-| 8 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 研发 / 软件 | 125.9k | 社区 / 个人 | 0.859 |
-| 9 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 数据与 AI | 127.8k | 社区 / 个人 | 0.851 |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 研发 / 软件 | 163.1k | 机构维护者 | 0.850 |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210k | 官方组织 | 0.962 |
+| 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.1k | 官方组织 | 0.931 |
+| 3 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.6k | 官方组织 | 0.926 |
+| 4 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.6k | 官方组织 | 0.913 |
+| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 165.9k | 机构维护者 | 0.903 |
+| 6 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 505.3k | 社区 / 个人 | 0.900 |
+| 7 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.2k | 机构维护者 | 0.891 |
+| 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 112.9k | 机构维护者 | 0.887 |
+| 9 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 110.8k | 机构维护者 | 0.886 |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 科研 | 325.5k | 社区 / 个人 | 0.882 |
 
 ## 当前教育候选榜 Top 10
 

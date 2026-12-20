@@ -18,10 +18,10 @@
 | 学习与科研 | **科研** (`research`) | 20 | 11 | 9 |
 | 工作与研发 | **办公** (`office`) | 103 | 86 | 8 |
 | 工作与研发 | **研发 / 软件** (`software`) | 48 | 48 | 6 |
-| 工作与研发 | **数据与 AI** (`data_ai`) | 14 | 9 | 7 |
+| 工作与研发 | **数据与 AI** (`data_ai`) | 12 | 7 | 7 |
 | 工作与研发 | **智能体与工具** (`agent_tools`) | 70 | 69 | 5 |
 | 内容与商业 | **创意与媒体** (`creative`) | 70 | 70 | 6 |
-| 内容与商业 | **商业与运营** (`business`) | 35 | 32 | 6 |
+| 内容与商业 | **商业与运营** (`business`) | 37 | 34 | 6 |
 | 内容与商业 | **金融与法务** (`finance_legal`) | 23 | 23 | 5 |
 | 专业与生活 | **安全与合规** (`security`) | 4 | 4 | 5 |
 | 专业与生活 | **工程与制造** (`engineering`) | 3 | 1 | 5 |
@@ -96,7 +96,7 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `data_analysis` | 数据分析与指标 | 3 |
+| `data_analysis` | 数据分析与指标 | 1 |
 | `data_visualization` | 数据可视化与看板 | 7 |
 | `machine_learning` | 机器学习与模型训练 | 0 |
 | `llm_agents` | LLM / 提示词 / 智能体框架 | 2 |
@@ -127,7 +127,7 @@
 | `sales_crm` | 销售 / CRM | 5 |
 | `bidding_procurement` | 招投标 / 采购 / 商机 | 5 |
 | `customer_support` | 客服与支持 | 7 |
-| `operations_hr` | 运营 / 人事 / 行政 | 4 |
+| `operations_hr` | 运营 / 人事 / 行政 | 6 |
 | `other` | 其他商业 | 1 |
 
 ### 金融与法务 (`finance_legal`)

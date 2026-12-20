@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site": "InnoSkillHub",
   "run_id": "edu-20261220-v02-portfolio-v2",
-  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "generated_at": "2026-12-20T15:02:02.090361+00:00",
   "as_of": "2026-12-20T05:48:57.066225+00:00",
   "note": "全平台总榜：4 平台 Top-100（400 条原始行）按严格身份聚合；跨平台出现是信号，不是质量分/Bench；不同作者的同名 Skill 不合并。",
   "scope": {
@@ -55,9 +55,9 @@
       "research": 11,
       "office": 86,
       "software": 48,
-      "data_ai": 9,
+      "data_ai": 7,
       "creative": 70,
-      "business": 32,
+      "business": 34,
       "finance_legal": 23,
       "security": 4,
       "agent_tools": 69,
@@ -108,7 +108,7 @@
         "other": 1
       },
       "data_ai": {
-        "data_analysis": 3,
+        "data_analysis": 1,
         "data_visualization": 2,
         "machine_learning": 0,
         "llm_agents": 2,
@@ -129,7 +129,7 @@
         "sales_crm": 5,
         "bidding_procurement": 5,
         "customer_support": 7,
-        "operations_hr": 3,
+        "operations_hr": 5,
         "other": 0
       },
       "finance_legal": {
@@ -15849,20 +15849,15 @@
       "display_name": "MysteelAI - 智能问数",
       "normalized_name": "mysteelai - 智能问数",
       "description": "我的钢铁网（Mysteel）/隆众数据平台大宗商品价格行情数据查询技能，基于钢联官方数据接口提供专业、全面的价格与市场数据服务。覆盖八大行业品类数百个品种：黑色金属（螺纹钢、线材、热轧卷板、冷轧卷板、中厚板、不锈钢、镀锌板、彩涂板、硅钢、无缝管、焊管、钢坯、生铁、铁矿石、焦炭、焦煤、废钢、硅铁、锰硅）、有色金属（铜、铝、锌、铅、镍、锡、氧化铝、铝土矿、铜精矿、黄金、白银、稀土、镁、钛、钴）、能源化工（原油、汽油、柴油、燃料油、沥青、天然气、LNG、甲醇、尿素、乙醇、塑料PE/PP/PVC/ABS/PS、天然橡胶、丁二烯橡胶、纯碱、玻璃、烧碱、硫酸、PTA、MEG、涤纶短纤、氨纶、粘胶、苯乙烯、纯苯、钛白粉、炭黑）、建筑材料（水泥、混凝土、砂石、防水材料）、农产品（大豆、豆粕、豆油、玉米、玉米淀粉、棕榈油、菜籽油、小麦、稻米、棉花、白糖、鸡蛋、生猪、牛肉、水产、苹果、红枣、花生）、新能源（碳酸锂、氢氧化锂、多晶硅、硅片、电池片、组件、硫酸镍、磷酸铁锂、六氟磷酸锂、负极材料、石墨、稀土永磁）、新材料（钨、钼、锑、钛、镁、碳纤维）、再生资源（废铜、废铝、废纸、废塑料、废轮胎）。支持期货/现货最新价、今日报价、基准价、结算价、涨跌幅、历史走势与周期对比，跨地区/城市/钢厂/企业比价，GDP/CPI/PMI等宏观经济指标，产业链上下游供需、库存、进出口数据，以及股票、债券、外汇、期权等多市场金融数据查询和结算确认单生成，查询结果可导出CSV供分析存档。适用于\"螺纹钢现在多少钱一吨\"\"上海和广州的废钢哪个便宜\"\"最近铜价是涨了还是跌了\"\"帮我查下今天铁矿石期货主力合约收盘价\"\"碳酸锂价格走势怎么样\"\"全国主要城市水泥价格对比\"等各类价格数据问答。",
-      "domain": "data_ai",
-      "subcategory": "data_analysis",
-      "domain_label": "数据与 AI",
-      "subcategory_label": "数据分析与指标",
+      "domain": "business",
+      "subcategory": "operations_hr",
+      "domain_label": "商业与运营",
+      "subcategory_label": "运营 / 人事 / 行政",
       "classification_status": "classified",
-      "classification_confidence": 0.95,
-      "classification_method": "domain_rules",
+      "classification_confidence": 0.86,
+      "classification_method": "inventory_operations_rule",
       "classification_evidence": [
-        "智能问数",
-        "数据查询",
-        "行情数据",
-        "数据",
-        "指标",
-        "价格"
+        "库存/运营"
       ],
       "taxonomy_version": "portfolio-v2",
       "source_platforms": [
@@ -15966,7 +15961,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 2,
+      "domain_previous_rank": 13,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -15987,7 +15982,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 88,
-          "domain_rank": 2,
+          "domain_rank": 13,
           "score": 0.6057,
           "coverage": 1
         },
@@ -15997,7 +15992,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 89,
-          "domain_rank": 2,
+          "domain_rank": 13,
           "score": 0.6031,
           "coverage": 1
         }
@@ -16012,7 +16007,7 @@
           "change": -1
         }
       },
-      "domain_rank": 2
+      "domain_rank": 13
     },
     {
       "id": "observed:e200cc0b3c8c0a48",
@@ -16965,7 +16960,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 13,
+      "domain_previous_rank": 14,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -16986,7 +16981,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 95,
-          "domain_rank": 13,
+          "domain_rank": 14,
           "score": 0.5949,
           "coverage": 1
         },
@@ -16996,7 +16991,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 95,
-          "domain_rank": 13,
+          "domain_rank": 14,
           "score": 0.5948,
           "coverage": 1
         }
@@ -17011,7 +17006,7 @@
           "change": 0
         }
       },
-      "domain_rank": 13
+      "domain_rank": 14
     },
     {
       "id": "observed:e99ea2885431bd90",
@@ -17129,7 +17124,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 14,
+      "domain_previous_rank": 15,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -17140,7 +17135,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 92,
-          "domain_rank": 14,
+          "domain_rank": 15,
           "score": 0.5923,
           "coverage": 1
         },
@@ -17150,7 +17145,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 96,
-          "domain_rank": 14,
+          "domain_rank": 15,
           "score": 0.5923,
           "coverage": 1
         },
@@ -17160,7 +17155,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 96,
-          "domain_rank": 14,
+          "domain_rank": 15,
           "score": 0.5923,
           "coverage": 1
         }
@@ -17175,7 +17170,7 @@
           "change": 0
         }
       },
-      "domain_rank": 14
+      "domain_rank": 15
     },
     {
       "id": "observed:ec3afcae75ae37b9",
@@ -18475,7 +18470,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 15,
+      "domain_previous_rank": 16,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -18496,7 +18491,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 104,
-          "domain_rank": 15,
+          "domain_rank": 16,
           "score": 0.5839,
           "coverage": 1
         },
@@ -18506,7 +18501,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 104,
-          "domain_rank": 15,
+          "domain_rank": 16,
           "score": 0.5838,
           "coverage": 1
         }
@@ -18521,7 +18516,7 @@
           "change": 0
         }
       },
-      "domain_rank": 15
+      "domain_rank": 16
     },
     {
       "id": "observed:e91aecf96f47824f",
@@ -23239,7 +23234,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 16,
+      "domain_previous_rank": 17,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -23260,7 +23255,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 130,
-          "domain_rank": 16,
+          "domain_rank": 17,
           "score": 0.557,
           "coverage": 1
         },
@@ -23270,7 +23265,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 132,
-          "domain_rank": 16,
+          "domain_rank": 17,
           "score": 0.552,
           "coverage": 1
         }
@@ -23285,7 +23280,7 @@
           "change": -2
         }
       },
-      "domain_rank": 16
+      "domain_rank": 17
     },
     {
       "id": "observed:bcac86ade05666b0",
@@ -29669,20 +29664,15 @@
       "display_name": "Mysteel_PriceSearch",
       "normalized_name": "mysteel_pricesearch",
       "description": "大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如\"螺纹钢价格\"、\"铜期货收盘价\"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能。",
-      "domain": "data_ai",
-      "subcategory": "data_analysis",
-      "domain_label": "数据与 AI",
-      "subcategory_label": "数据分析与指标",
+      "domain": "business",
+      "subcategory": "operations_hr",
+      "domain_label": "商业与运营",
+      "subcategory_label": "运营 / 人事 / 行政",
       "classification_status": "classified",
       "classification_confidence": 0.86,
-      "classification_method": "domain_rules",
+      "classification_method": "inventory_operations_rule",
       "classification_evidence": [
-        "数据查询",
-        "数据",
-        "指标",
-        "价格",
-        "行情",
-        "数据查询"
+        "库存/运营"
       ],
       "taxonomy_version": "portfolio-v2",
       "source_platforms": [
@@ -29787,7 +29777,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 3,
+      "domain_previous_rank": 18,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -29808,7 +29798,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 171,
-          "domain_rank": 3,
+          "domain_rank": 18,
           "score": 0.5142,
           "coverage": 1
         },
@@ -29818,7 +29808,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 171,
-          "domain_rank": 3,
+          "domain_rank": 18,
           "score": 0.5137,
           "coverage": 1
         }
@@ -29833,7 +29823,7 @@
           "change": 0
         }
       },
-      "domain_rank": 3
+      "domain_rank": 18
     },
     {
       "id": "observed:cca18d31b4f1b986",
@@ -29957,7 +29947,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 17,
+      "domain_previous_rank": 19,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -29978,7 +29968,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 172,
-          "domain_rank": 17,
+          "domain_rank": 19,
           "score": 0.5137,
           "coverage": 1
         },
@@ -29988,7 +29978,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 172,
-          "domain_rank": 17,
+          "domain_rank": 19,
           "score": 0.5132,
           "coverage": 1
         }
@@ -30003,7 +29993,7 @@
           "change": 0
         }
       },
-      "domain_rank": 17
+      "domain_rank": 19
     },
     {
       "id": "observed:dce7991eed6047c6",
@@ -31621,7 +31611,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 18,
+      "domain_previous_rank": 20,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -31642,7 +31632,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 181,
-          "domain_rank": 18,
+          "domain_rank": 20,
           "score": 0.5033,
           "coverage": 1
         },
@@ -31652,7 +31642,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 182,
-          "domain_rank": 18,
+          "domain_rank": 20,
           "score": 0.5028,
           "coverage": 1
         }
@@ -31667,7 +31657,7 @@
           "change": 0
         }
       },
-      "domain_rank": 18
+      "domain_rank": 20
     },
     {
       "id": "observed:981ffe69b2cacfd1",
@@ -31963,7 +31953,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 19,
+      "domain_previous_rank": 21,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -31984,7 +31974,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 183,
-          "domain_rank": 19,
+          "domain_rank": 21,
           "score": 0.5007,
           "coverage": 1
         },
@@ -31994,7 +31984,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 184,
-          "domain_rank": 19,
+          "domain_rank": 21,
           "score": 0.5002,
           "coverage": 1
         }
@@ -32009,7 +31999,7 @@
           "change": 0
         }
       },
-      "domain_rank": 19
+      "domain_rank": 21
     },
     {
       "id": "observed:1bf144c90e09b534",
@@ -32465,7 +32455,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 20,
+      "domain_previous_rank": 22,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -32486,7 +32476,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 186,
-          "domain_rank": 20,
+          "domain_rank": 22,
           "score": 0.4987,
           "coverage": 1
         },
@@ -32496,7 +32486,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 187,
-          "domain_rank": 20,
+          "domain_rank": 22,
           "score": 0.4982,
           "coverage": 1
         }
@@ -32511,7 +32501,7 @@
           "change": 0
         }
       },
-      "domain_rank": 20
+      "domain_rank": 22
     },
     {
       "id": "observed:9be0931c2495d7da",
@@ -32634,7 +32624,7 @@
       "trend": "up",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 4,
+      "domain_previous_rank": 2,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -32645,7 +32635,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 189,
-          "domain_rank": 3,
+          "domain_rank": 2,
           "score": 0.4879,
           "coverage": 1
         },
@@ -32655,7 +32645,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 198,
-          "domain_rank": 4,
+          "domain_rank": 2,
           "score": 0.493,
           "coverage": 1
         },
@@ -32665,7 +32655,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 188,
-          "domain_rank": 4,
+          "domain_rank": 2,
           "score": 0.4981,
           "coverage": 1
         }
@@ -32680,7 +32670,7 @@
           "change": 2
         }
       },
-      "domain_rank": 4
+      "domain_rank": 2
     },
     {
       "id": "observed:14cf97bc01ce7ada",
@@ -33478,7 +33468,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 21,
+      "domain_previous_rank": 23,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -33499,7 +33489,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 192,
-          "domain_rank": 21,
+          "domain_rank": 23,
           "score": 0.4956,
           "coverage": 1
         },
@@ -33509,7 +33499,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 193,
-          "domain_rank": 21,
+          "domain_rank": 23,
           "score": 0.4951,
           "coverage": 1
         }
@@ -33524,7 +33514,7 @@
           "change": 0
         }
       },
-      "domain_rank": 21
+      "domain_rank": 23
     },
     {
       "id": "observed:761dbf4cb28ea6ec",
@@ -34157,7 +34147,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 22,
+      "domain_previous_rank": 24,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -34178,7 +34168,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 197,
-          "domain_rank": 22,
+          "domain_rank": 24,
           "score": 0.4941,
           "coverage": 1
         },
@@ -34188,7 +34178,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 197,
-          "domain_rank": 22,
+          "domain_rank": 24,
           "score": 0.4936,
           "coverage": 1
         }
@@ -34203,7 +34193,7 @@
           "change": 0
         }
       },
-      "domain_rank": 22
+      "domain_rank": 24
     },
     {
       "id": "observed:050a977e60bd9574",
@@ -35996,7 +35986,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 23,
+      "domain_previous_rank": 25,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -36007,7 +35997,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 193,
-          "domain_rank": 17,
+          "domain_rank": 18,
           "score": 0.4857,
           "coverage": 1
         },
@@ -36017,7 +36007,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 208,
-          "domain_rank": 23,
+          "domain_rank": 25,
           "score": 0.4827,
           "coverage": 1
         },
@@ -36027,7 +36017,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 208,
-          "domain_rank": 23,
+          "domain_rank": 25,
           "score": 0.4826,
           "coverage": 1
         }
@@ -36042,7 +36032,7 @@
           "change": 0
         }
       },
-      "domain_rank": 23
+      "domain_rank": 25
     },
     {
       "id": "observed:762291e5f57a6dc3",
@@ -36331,7 +36321,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 24,
+      "domain_previous_rank": 26,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -36352,7 +36342,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 209,
-          "domain_rank": 24,
+          "domain_rank": 26,
           "score": 0.4814,
           "coverage": 1
         },
@@ -36362,7 +36352,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 210,
-          "domain_rank": 24,
+          "domain_rank": 26,
           "score": 0.4809,
           "coverage": 1
         }
@@ -36377,7 +36367,7 @@
           "change": 0
         }
       },
-      "domain_rank": 24
+      "domain_rank": 26
     },
     {
       "id": "observed:9d2d728f356ef76f",
@@ -39671,7 +39661,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 25,
+      "domain_previous_rank": 27,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -39682,7 +39672,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 214,
-          "domain_rank": 18,
+          "domain_rank": 19,
           "score": 0.4676,
           "coverage": 1
         },
@@ -39692,7 +39682,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 230,
-          "domain_rank": 25,
+          "domain_rank": 27,
           "score": 0.4675,
           "coverage": 1
         },
@@ -39702,7 +39692,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 230,
-          "domain_rank": 25,
+          "domain_rank": 27,
           "score": 0.4675,
           "coverage": 1
         }
@@ -39717,7 +39707,7 @@
           "change": 0
         }
       },
-      "domain_rank": 25
+      "domain_rank": 27
     },
     {
       "id": "observed:c4879d764995487b",
@@ -41185,7 +41175,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 5,
+      "domain_previous_rank": 3,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -41206,7 +41196,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 239,
-          "domain_rank": 5,
+          "domain_rank": 3,
           "score": 0.4611,
           "coverage": 1
         },
@@ -41216,7 +41206,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 239,
-          "domain_rank": 5,
+          "domain_rank": 3,
           "score": 0.4606,
           "coverage": 1
         }
@@ -41231,7 +41221,7 @@
           "change": 0
         }
       },
-      "domain_rank": 5
+      "domain_rank": 3
     },
     {
       "id": "observed:357b8ba42d5c4959",
@@ -42854,7 +42844,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 26,
+      "domain_previous_rank": 28,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -42875,7 +42865,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 248,
-          "domain_rank": 26,
+          "domain_rank": 28,
           "score": 0.4543,
           "coverage": 1
         },
@@ -42885,7 +42875,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 249,
-          "domain_rank": 26,
+          "domain_rank": 28,
           "score": 0.4538,
           "coverage": 1
         }
@@ -42900,7 +42890,7 @@
           "change": 0
         }
       },
-      "domain_rank": 26
+      "domain_rank": 28
     },
     {
       "id": "observed:60fc82b4eb89eab8",
@@ -43687,7 +43677,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 27,
+      "domain_previous_rank": 29,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -43698,7 +43688,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 236,
-          "domain_rank": 19,
+          "domain_rank": 20,
           "score": 0.4494,
           "coverage": 1
         },
@@ -43708,7 +43698,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 254,
-          "domain_rank": 27,
+          "domain_rank": 29,
           "score": 0.4494,
           "coverage": 1
         },
@@ -43718,7 +43708,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 254,
-          "domain_rank": 27,
+          "domain_rank": 29,
           "score": 0.4494,
           "coverage": 1
         }
@@ -43733,7 +43723,7 @@
           "change": 0
         }
       },
-      "domain_rank": 27
+      "domain_rank": 29
     },
     {
       "id": "observed:a90cee527764a6b5",
@@ -47039,7 +47029,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 6,
+      "domain_previous_rank": 4,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -47060,7 +47050,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 274,
-          "domain_rank": 6,
+          "domain_rank": 4,
           "score": 0.4271,
           "coverage": 1
         },
@@ -47070,7 +47060,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 274,
-          "domain_rank": 6,
+          "domain_rank": 4,
           "score": 0.4266,
           "coverage": 1
         }
@@ -47085,7 +47075,7 @@
           "change": 0
         }
       },
-      "domain_rank": 6
+      "domain_rank": 4
     },
     {
       "id": "observed:b20231de66267dc0",
@@ -48063,7 +48053,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 7,
+      "domain_previous_rank": 5,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -48084,7 +48074,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 279,
-          "domain_rank": 7,
+          "domain_rank": 5,
           "score": 0.4197,
           "coverage": 1
         },
@@ -48094,7 +48084,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 280,
-          "domain_rank": 7,
+          "domain_rank": 5,
           "score": 0.4192,
           "coverage": 1
         }
@@ -48109,7 +48099,7 @@
           "change": 0
         }
       },
-      "domain_rank": 7
+      "domain_rank": 5
     },
     {
       "id": "observed:a352952e63381f8a",
@@ -52482,7 +52472,7 @@
       "trend": "up",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 8,
+      "domain_previous_rank": 6,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -52493,7 +52483,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 296,
-          "domain_rank": 6,
+          "domain_rank": 5,
           "score": 0.3817,
           "coverage": 1
         },
@@ -52503,7 +52493,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 307,
-          "domain_rank": 8,
+          "domain_rank": 6,
           "score": 0.3817,
           "coverage": 1
         },
@@ -52513,7 +52503,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 306,
-          "domain_rank": 8,
+          "domain_rank": 6,
           "score": 0.3817,
           "coverage": 1
         }
@@ -52528,7 +52518,7 @@
           "change": 0
         }
       },
-      "domain_rank": 8
+      "domain_rank": 6
     },
     {
       "id": "observed:270f3b71f9040451",
@@ -54173,7 +54163,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 316,
-          "domain_rank": 28,
+          "domain_rank": 30,
           "score": 0.3687,
           "coverage": 1
         }
@@ -54188,7 +54178,7 @@
           "change": null
         }
       },
-      "domain_rank": 28
+      "domain_rank": 30
     },
     {
       "id": "observed:a3b51ce67d6ef6cf",
@@ -59389,7 +59379,7 @@
       "trend": "down",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 28,
+      "domain_previous_rank": 30,
       "domain_rank_change": -1,
       "domain_is_new": false,
       "domain_trend": "down",
@@ -59400,7 +59390,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 333,
-          "domain_rank": 24,
+          "domain_rank": 25,
           "score": 0.3341,
           "coverage": 1
         },
@@ -59410,7 +59400,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 346,
-          "domain_rank": 28,
+          "domain_rank": 30,
           "score": 0.3342,
           "coverage": 1
         },
@@ -59420,7 +59410,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 347,
-          "domain_rank": 29,
+          "domain_rank": 31,
           "score": 0.3337,
           "coverage": 1
         }
@@ -59435,7 +59425,7 @@
           "change": 0
         }
       },
-      "domain_rank": 29
+      "domain_rank": 31
     },
     {
       "id": "observed:e8f538c588d0a269",
@@ -60069,7 +60059,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 29,
+      "domain_previous_rank": 31,
       "domain_rank_change": -1,
       "domain_is_new": false,
       "domain_trend": "down",
@@ -60090,7 +60080,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 351,
-          "domain_rank": 29,
+          "domain_rank": 31,
           "score": 0.3287,
           "coverage": 1
         },
@@ -60100,7 +60090,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 351,
-          "domain_rank": 30,
+          "domain_rank": 32,
           "score": 0.3282,
           "coverage": 1
         }
@@ -60115,7 +60105,7 @@
           "change": 0
         }
       },
-      "domain_rank": 30
+      "domain_rank": 32
     },
     {
       "id": "observed:8ecb73cbd3874b3b",
@@ -60432,7 +60422,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 9,
+      "domain_previous_rank": 7,
       "domain_rank_change": 0,
       "domain_is_new": false,
       "domain_trend": "flat",
@@ -60453,7 +60443,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 353,
-          "domain_rank": 9,
+          "domain_rank": 7,
           "score": 0.3255,
           "coverage": 1
         },
@@ -60463,7 +60453,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 353,
-          "domain_rank": 9,
+          "domain_rank": 7,
           "score": 0.325,
           "coverage": 1
         }
@@ -60478,7 +60468,7 @@
           "change": 0
         }
       },
-      "domain_rank": 9
+      "domain_rank": 7
     },
     {
       "id": "observed:422422c72523bcbe",
@@ -60612,7 +60602,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 349,
-          "domain_rank": 48,
+          "domain_rank": 47,
           "score": 0.314,
           "coverage": 1
         },
@@ -61468,7 +61458,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 355,
-          "domain_rank": 49,
+          "domain_rank": 48,
           "score": 0.3056,
           "coverage": 1
         },
@@ -61624,7 +61614,7 @@
       "trend": "up",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 30,
+      "domain_previous_rank": 32,
       "domain_rank_change": -1,
       "domain_is_new": false,
       "domain_trend": "down",
@@ -61635,7 +61625,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 350,
-          "domain_rank": 25,
+          "domain_rank": 27,
           "score": 0.3125,
           "coverage": 1
         },
@@ -61645,7 +61635,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 361,
-          "domain_rank": 30,
+          "domain_rank": 32,
           "score": 0.3125,
           "coverage": 1
         },
@@ -61655,7 +61645,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 360,
-          "domain_rank": 31,
+          "domain_rank": 33,
           "score": 0.3125,
           "coverage": 1
         }
@@ -61670,7 +61660,7 @@
           "change": 0
         }
       },
-      "domain_rank": 31
+      "domain_rank": 33
     },
     {
       "id": "observed:adf637bb9dad1f85",
@@ -62825,7 +62815,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 357,
-          "domain_rank": 50,
+          "domain_rank": 49,
           "score": 0.2996,
           "coverage": 1
         },
@@ -64017,7 +64007,7 @@
       "trend": "flat",
       "previous_coverage": 1,
       "coverage_change": 0,
-      "domain_previous_rank": 31,
+      "domain_previous_rank": 33,
       "domain_rank_change": -1,
       "domain_is_new": false,
       "domain_trend": "down",
@@ -64038,7 +64028,7 @@
           "as_of": "2026-12-19T15:49:29.201174+00:00",
           "present": true,
           "rank": 374,
-          "domain_rank": 31,
+          "domain_rank": 33,
           "score": 0.2885,
           "coverage": 1
         },
@@ -64048,7 +64038,7 @@
           "as_of": "2026-12-20T05:29:45.425600+00:00",
           "present": true,
           "rank": 374,
-          "domain_rank": 32,
+          "domain_rank": 34,
           "score": 0.288,
           "coverage": 1
         }
@@ -64063,7 +64053,7 @@
           "change": 0
         }
       },
-      "domain_rank": 32
+      "domain_rank": 34
     },
     {
       "id": "observed:272e7033f6713a43",
@@ -64879,7 +64869,7 @@
           "as_of": "2026-12-18T17:01:13.766261+00:00",
           "present": true,
           "rank": 345,
-          "domain_rank": 46,
+          "domain_rank": 45,
           "score": 0.3213,
           "coverage": 1
         },

@@ -8,7 +8,7 @@
 - 教育定向检索：100 条
 - 合并观察池：475 个身份（仅定向发现 96 个）
 - 全平台总榜：379 个身份
-- GitHub 热榜：61 个仓库、225 个已分类 Skill
+- GitHub 热榜：113 个仓库、535 个已分类 Skill
 - 证据不足保持 `unsorted`：11 个（2.32%）
 
 ## 数据层级
@@ -37,7 +37,7 @@
 | **SkillHub** | 100 | 平台原生 Top-100 |
 | **ModelScope** | 100 | 公开目录扫描后本地计算下载量 |
 | **Skills.sh** | 100 | 公开 all-time 安装量 |
-| **GitHub** | 61 | 仓库 star / 权威 / 更新 / 技能覆盖 |
+| **GitHub** | 113 | 仓库 star / 权威 / 更新 / 技能覆盖 |
 
 ## 12 个领域覆盖（观察池）
 
@@ -47,9 +47,9 @@
 | 科研 | 20 | 11 | 9 | [`domains/research.md`](../domains/research.md) |
 | 办公 | 103 | 86 | 8 | [`domains/office.md`](../domains/office.md) |
 | 研发 / 软件 | 48 | 48 | 6 | [`domains/software.md`](../domains/software.md) |
-| 数据与 AI | 14 | 9 | 7 | [`domains/data_ai.md`](../domains/data_ai.md) |
+| 数据与 AI | 12 | 7 | 7 | [`domains/data_ai.md`](../domains/data_ai.md) |
 | 创意与媒体 | 70 | 70 | 6 | [`domains/creative.md`](../domains/creative.md) |
-| 商业与运营 | 35 | 32 | 6 | [`domains/business.md`](../domains/business.md) |
+| 商业与运营 | 37 | 34 | 6 | [`domains/business.md`](../domains/business.md) |
 | 金融与法务 | 23 | 23 | 5 | [`domains/finance_legal.md`](../domains/finance_legal.md) |
 | 安全与合规 | 4 | 4 | 5 | [`domains/security.md`](../domains/security.md) |
 | 智能体与工具 | 70 | 69 | 5 | [`domains/agent_tools.md`](../domains/agent_tools.md) |

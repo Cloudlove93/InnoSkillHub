@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "generated_at": "2026-12-20T15:02:02.090361+00:00",
   "current_snapshot_id": "edu-20261220-v02-portfolio-v2",
   "current_as_of": "2026-12-20T05:29:45.425600+00:00",
   "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
@@ -122,11 +122,11 @@
       "no_history": 0
     },
     "business": {
-      "total": 32,
+      "total": 34,
       "new": 1,
       "up": 2,
-      "down": 9,
-      "flat": 20,
+      "down": 10,
+      "flat": 21,
       "no_history": 0
     },
     "lifestyle": {
@@ -154,11 +154,11 @@
       "no_history": 0
     },
     "data_ai": {
-      "total": 9,
+      "total": 7,
       "new": 0,
       "up": 3,
-      "down": 2,
-      "flat": 4,
+      "down": 1,
+      "flat": 3,
       "no_history": 0
     },
     "education": {

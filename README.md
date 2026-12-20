@@ -6,12 +6,12 @@
   <a href="https://cloudlove93.github.io/InnoSkillHub/search/"><b>在线排行榜</b></a> · <a href="docs/taxonomy.md">分类体系</a> · <a href="docs/ranking.md">权重口径</a> · <a href="docs/discovery.md">发现与自动更新</a> · <a href="docs/license-policy.md">许可政策</a> · <a href="catalog/global-leaderboard.json">总榜 JSON</a>
 </p>
 
-> 数据批次 `edu-20261220-v02-portfolio-v2` · 最近更新 `2026-12-20T14:43:58.807787+00:00` · 已发布状态只到 `high_quality_candidate`。
+> 数据批次 `edu-20261220-v02-portfolio-v2` · 最近更新 `2026-12-20T15:02:02.090361+00:00` · 已发布状态只到 `high_quality_candidate`。
 
 <p align="center">
   <img src="docs/assets/stat-global.svg" width="190" alt="379 个全平台总榜身份">
   <img src="docs/assets/stat-observed.svg" width="190" alt="475 个观察池身份">
-  <img src="docs/assets/stat-github.svg" width="190" alt="61 个 GitHub 技能仓库">
+  <img src="docs/assets/stat-github.svg" width="190" alt="113 个 GitHub 技能仓库">
   <img src="docs/assets/stat-published.svg" width="190" alt="29 个已发布源码候选">
   <img src="docs/assets/stat-domains.svg" width="190" alt="12 个领域，教育 10 主类，科研 9 子类">
 </p>
@@ -29,7 +29,7 @@
 |---|---:|---|---|
 | **全平台总榜** | **379** 个身份 | 4 平台 Top-100（400 条原始行）跨平台聚合 | [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) |
 | **分平台榜** | **400** 条 | 4 个平台各自 Top-100，保留原平台名次 | [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) |
-| **GitHub 热榜** | **61** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |
+| **GitHub 热榜** | **113** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |
 | **领域分榜** | **12** 个领域 | 同领域内按跨平台信号排序（`domain_rank`） | [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) |
 | **观察池** | **475** 个身份 | Top-100 + 教育定向 100 条；只展示元数据 | [`catalog/observed.json`](catalog/observed.json) |
 | **已发布候选** | **29** 条 | 四门禁通过；状态固定 `high_quality_candidate` | [`catalog/index.json`](catalog/index.json) |
@@ -66,16 +66,16 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 
 | # | 仓库 | 主领域 | 仓库 star | 权威 | 技能数 | 信号 |
 |---:|---|---|---:|---|---:|---:|
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210k | 官方组织 | 8 | 0.979 |
-| 2 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 165.9k | 机构维护者 | 8 | 0.921 |
-| 3 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.2k | 机构维护者 | 8 | 0.908 |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 科研 | 325.5k | 社区 / 个人 | 8 | 0.900 |
-| 5 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 智能体与工具 | 44.3k | 官方组织 | 5 | 0.893 |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 安全与合规 | 89.1k | 官方组织 | 2 | 0.891 |
-| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 研发 / 软件 | 131.5k | 社区 / 个人 | 8 | 0.861 |
-| 8 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 研发 / 软件 | 125.9k | 社区 / 个人 | 8 | 0.859 |
-| 9 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 数据与 AI | 127.8k | 社区 / 个人 | 7 | 0.851 |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 研发 / 软件 | 163.1k | 机构维护者 | 1 | 0.850 |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210k | 官方组织 | 8 | 0.962 |
+| 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.1k | 官方组织 | 7 | 0.931 |
+| 3 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.6k | 官方组织 | 8 | 0.926 |
+| 4 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.6k | 官方组织 | 6 | 0.913 |
+| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 165.9k | 机构维护者 | 8 | 0.903 |
+| 6 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 505.3k | 社区 / 个人 | 8 | 0.900 |
+| 7 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.2k | 机构维护者 | 8 | 0.891 |
+| 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 112.9k | 机构维护者 | 8 | 0.887 |
+| 9 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 110.8k | 机构维护者 | 8 | 0.886 |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 科研 | 325.5k | 社区 / 个人 | 8 | 0.882 |
 
 完整数据：[`catalog/github-leaderboard.json`](catalog/github-leaderboard.json)。
 
@@ -87,7 +87,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | **SkillHub** | 100 | 平台原生 Top-100 |
 | **ModelScope** | 100 | ModelScope 公开目录下载量（计算榜） |
 | **Skills.sh** | 100 | Skills.sh 安装量 |
-| **GitHub** | 61 | 仓库 star + 权威 + 更新 + 技能覆盖 |
+| **GitHub** | 113 | 仓库 star + 权威 + 更新 + 技能覆盖 |
 
 分平台榜保留每个平台自己的 Top-100 名次；在[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform) 顶部切换到“分平台榜”查看各平台明细。
 
@@ -101,9 +101,9 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | 学习与科研 | **科研** | 20 | 11 | — | 9 | [`research.md`](domains/research.md) |
 | 工作与研发 | **办公** | 103 | 86 | — | 8 | [`office.md`](domains/office.md) |
 | 工作与研发 | **研发 / 软件** | 48 | 48 | — | 6 | [`software.md`](domains/software.md) |
-| 工作与研发 | **数据与 AI** | 14 | 9 | — | 7 | [`data_ai.md`](domains/data_ai.md) |
+| 工作与研发 | **数据与 AI** | 12 | 7 | — | 7 | [`data_ai.md`](domains/data_ai.md) |
 | 内容与商业 | **创意与媒体** | 70 | 70 | — | 6 | [`creative.md`](domains/creative.md) |
-| 内容与商业 | **商业与运营** | 35 | 32 | — | 6 | [`business.md`](domains/business.md) |
+| 内容与商业 | **商业与运营** | 37 | 34 | — | 6 | [`business.md`](domains/business.md) |
 | 内容与商业 | **金融与法务** | 23 | 23 | — | 5 | [`finance_legal.md`](domains/finance_legal.md) |
 | 专业与生活 | **安全与合规** | 4 | 4 | — | 5 | [`security.md`](domains/security.md) |
 | 工作与研发 | **智能体与工具** | 70 | 69 | — | 5 | [`agent_tools.md`](domains/agent_tools.md) |

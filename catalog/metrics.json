@@ -1,6 +1,6 @@
 {
   "run_id": "edu-20261220-v02-portfolio-v2",
-  "generated_at": "2026-12-20T14:43:58.807787+00:00",
+  "generated_at": "2026-12-20T15:02:02.090361+00:00",
   "finished_at": "2026-12-20T05:48:57.066225+00:00",
   "platforms": {
     "clawhub": {
@@ -156,12 +156,11 @@
     "warnings": 0
   },
   "source_health": {
-    "total": 279,
-    "enabled": 240,
+    "total": 327,
+    "enabled": 286,
     "health": {
-      "pending": 18,
-      "active": 222,
-      "disabled": 24,
+      "active": 286,
+      "disabled": 26,
       "stale": 15
     }
   },
@@ -228,9 +227,9 @@
       "research": 20,
       "office": 103,
       "software": 48,
-      "data_ai": 14,
+      "data_ai": 12,
       "creative": 70,
-      "business": 35,
+      "business": 37,
       "finance_legal": 23,
       "security": 4,
       "agent_tools": 70,
@@ -257,35 +256,36 @@
     "gate_status": "not_evaluated"
   },
   "github": {
-    "repositories": 61,
-    "sampled_skills": 225,
+    "repositories": 113,
+    "sampled_skills": 535,
     "domain_counts": {
-      "office": 19,
-      "creative": 1,
-      "software": 8,
-      "research": 1,
-      "agent_tools": 4,
-      "security": 1,
-      "data_ai": 1,
-      "business": 2,
+      "office": 23,
+      "software": 32,
+      "research": 5,
+      "creative": 7,
+      "agent_tools": 9,
+      "security": 2,
+      "lifestyle": 1,
+      "data_ai": 6,
+      "business": 4,
       "education": 24
     },
     "authority_counts": {
-      "official_org": 7,
-      "known_maintainer": 5,
-      "community": 49
+      "official_org": 18,
+      "known_maintainer": 18,
+      "community": 77
     },
     "star_band_counts": {
-      "1000+": 25,
+      "1000+": 77,
       "100-999": 16,
       "20-99": 10,
       "<20": 10
     },
-    "query_count": 28,
-    "discovered_repos": 183,
-    "new_sources": 27,
-    "api_blocked": true,
-    "token_present": false
+    "query_count": 74,
+    "discovered_repos": 332,
+    "new_sources": 75,
+    "api_blocked": false,
+    "token_present": true
   },
   "global_leaderboard": {
     "raw_rows": 400,
@@ -301,9 +301,9 @@
       "research": 11,
       "office": 86,
       "software": 48,
-      "data_ai": 9,
+      "data_ai": 7,
       "creative": 70,
-      "business": 32,
+      "business": 34,
       "finance_legal": 23,
       "security": 4,
       "agent_tools": 69,
