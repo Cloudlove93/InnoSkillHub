@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "display_name": "PPT Generator Pro - Claude Code Skill",
+      "repo": "op7418/NanoBanana-PPT-Skills",
+      "status": "needs_spec",
+      "spec_issue": "missing_frontmatter",
+      "reason": "SKILL.md 缺少 YAML frontmatter；只保留场景/来源链接，不发布源码。",
+      "source_url": "https://github.com/op7418/NanoBanana-PPT-Skills"
+    },
+    {
+      "display_name": "Courseware Slide Design（课件 PPT 设计系统）",
+      "repo": "jiangding9/courseware-skill",
+      "status": "needs_spec",
+      "spec_issue": "missing_frontmatter",
+      "reason": "SKILL.md 缺少 YAML frontmatter；只保留场景/来源链接，不发布源码。",
+      "source_url": "https://github.com/jiangding9/courseware-skill"
+    },
+    {
+      "display_name": "DeepTutor - AI-Powered Personalized Tutoring System",
+      "repo": "ndpvt-web/deeptutor-claude-skill",
+      "status": "needs_spec",
+      "spec_issue": "missing_frontmatter",
+      "reason": "SKILL.md 缺少 YAML frontmatter；只保留场景/来源链接，不发布源码。",
+      "source_url": "https://github.com/ndpvt-web/deeptutor-claude-skill"
+    },
+    {
+      "display_name": "小学数学备课",
+      "repo": "gooqijun/primary-math-lesson-plans-skill",
+      "status": "license_and_spec_failed",
+      "reason": "许可门禁失败：无明确兼容许可，PPTX/DOCX 附件许可范围未知；规范门禁失败：中文名不符合 skill-validator 小写 kebab-case",
+      "source_url": "https://github.com/gooqijun/primary-math-lesson-plans-skill/tree/b5eab1ea624b9400a18f291593043fd96afc18c2",
+      "license_reasons": [
+        "no compatible explicit package or ancestor license text",
+        "ppt/三年级下册-一位数除两位数-v2.pptx: asset license scope unknown",
+        "ppt/三年级下册-一位数除两位数.pptx: asset license scope unknown",
+        "ppt/五年级下册-分数的产生和分数的意义.pptx: asset license scope unknown",
+        "ppt/五年级下册-真分数与假分数.pptx: asset license scope unknown",
+        "templates/lesson_plan_template.docx: asset license scope unknown"
+      ],
+      "spec_issues": [
+        "name",
+        "name-format"
+      ]
+    },
+    {
+      "display_name": "presentation-skill",
+      "repo": "siril9/presentation-skill",
+      "status": "gate_failed",
+      "reason": "源/安全/静态门禁未通过，未进入公开源码目录。",
+      "source_url": "https://github.com/siril9/presentation-skill/tree/efd899c5ddf866af2ce0001c4c9340af775d4d55"
+    },
+    {
+      "display_name": "education-agent-skills",
+      "repo": "GarethManning/education-agent-skills",
+      "status": "license_restricted",
+      "reason": "CC BY-SA 4.0，仅作参考来源，未放行、不发布源码。",
+      "source_url": "https://github.com/GarethManning/education-agent-skills"
+    }
+  ],
+  "notes": [
+    "ModelScope：无官方下载量榜；本目录按公开目录扫描（89612/89626，0.999844）本地计算下载排序，未覆盖 14 条无分类项，不是官方榜。",
+    "GarethManning/education-agent-skills：CC BY-SA 4.0，仅参考，不发布源码。"
+  ]
+}

@@ -1,0 +1,1120 @@
+{
+  "generated_at": "2026-12-20T06:30:30.039995+00:00",
+  "config": {
+    "name": "crawl_signal_score_v1",
+    "note": "抓取信号排序，不是质量分/Bench；缺失分量按剩余权重归一化。",
+    "is_quality_score": false,
+    "weights": {
+      "education_fit": 0.35,
+      "source_authority": 0.2,
+      "freshness": 0.15,
+      "gate_strength": 0.15,
+      "repo_signal": 0.05,
+      "skill_popularity": 0.1
+    }
+  },
+  "note": "抓取信号榜，不是质量分/Bench；排序按 signal_score 降序。",
+  "items": [
+    {
+      "id": "open-source:github:anthropics/k12-teacher-skills:plugin/skills/k12-lesson-prep",
+      "display_name": "k12-lesson-prep",
+      "slug": "k12-lesson-prep",
+      "class": "open-source",
+      "primary_category": "lesson_design",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/k12-teacher-skills",
+      "repo_path": "plugin/skills/k12-lesson-prep",
+      "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+      "source_url": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-lesson-prep",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 703,
+      "freshness_days": 12,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.9706,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 1.0,
+          "freshness": 0.9671,
+          "gate_strength": 1.0,
+          "repo_signal": 0.5695
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/lesson_design/k12-lesson-prep"
+    },
+    {
+      "id": "open-source:github:anthropics/k12-teacher-skills:plugin/skills/k12-check-for-understanding",
+      "display_name": "k12-check-for-understanding",
+      "slug": "k12-check-for-understanding",
+      "class": "open-source",
+      "primary_category": "lesson_design",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/k12-teacher-skills",
+      "repo_path": "plugin/skills/k12-check-for-understanding",
+      "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+      "source_url": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 703,
+      "freshness_days": 12,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.9539,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 1.0,
+          "freshness": 0.9671,
+          "gate_strength": 0.9,
+          "repo_signal": 0.5695
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/lesson_design/k12-check-for-understanding"
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/pptx",
+      "display_name": "pptx",
+      "slug": "pptx",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/pptx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 209958,
+      "freshness_days": 2,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.9241,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/pptx"
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/docx",
+      "display_name": "docx",
+      "slug": "docx",
+      "class": "open-source",
+      "primary_category": "document",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/docx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 209958,
+      "freshness_days": 2,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8463,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/document/docx"
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/xlsx",
+      "display_name": "xlsx",
+      "slug": "xlsx",
+      "class": "open-source",
+      "primary_category": "data_visual",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 209958,
+      "freshness_days": 2,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8463,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/data_visual/xlsx"
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:assessment-architect",
+      "display_name": "assessment-architect",
+      "slug": "assessment-architect",
+      "class": "open-source",
+      "primary_category": "assessment",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "assessment-architect",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/assessment-architect",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 53,
+      "freshness_days": 18,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/assessment/assessment-architect"
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:lab-forge",
+      "display_name": "lab-forge",
+      "slug": "lab-forge",
+      "class": "open-source",
+      "primary_category": "assessment",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "lab-forge",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/lab-forge",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 53,
+      "freshness_days": 18,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/assessment/lab-forge"
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:student-mentor",
+      "display_name": "student-mentor",
+      "slug": "student-mentor",
+      "class": "open-source",
+      "primary_category": "grading",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "student-mentor",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/student-mentor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 53,
+      "freshness_days": 18,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/grading/student-mentor"
+    },
+    {
+      "id": "open-source:github:minimax-ai/skills:skills/pptx-generator",
+      "display_name": "pptx-generator",
+      "slug": "pptx-generator",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T3_high_star_repo",
+      "authority": "known_maintainer",
+      "repo": "MiniMax-AI/skills",
+      "repo_path": "skills/pptx-generator",
+      "commit": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "source_url": "https://github.com/MiniMax-AI/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/pptx-generator",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 14025,
+      "freshness_days": 39,
+      "platform_metrics": [
+        {
+          "platform": "modelscope",
+          "platform_id": "@MiniMax-AI/pptx-generator",
+          "downloads": 7341,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 31,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-19T15:39:27.485874+00:00"
+        }
+      ],
+      "ranking": {
+        "signal_score": 0.8282,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 0.75,
+          "freshness": 0.8932,
+          "gate_strength": 1.0,
+          "repo_signal": 0.8294,
+          "skill_popularity": 0.5523
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05,
+          "skill_popularity": 0.1
+        }
+      },
+      "path": "skills/open-source/courseware/pptx-generator"
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/deck-template-retouch",
+      "display_name": "deck-template-retouch",
+      "slug": "deck-template-retouch",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/deck-template-retouch",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/deck-template-retouch",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 0,
+      "freshness_days": 34,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8178,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/deck-template-retouch"
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/textbook-to-courseware",
+      "display_name": "textbook-to-courseware",
+      "slug": "textbook-to-courseware",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/textbook-to-courseware",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/textbook-to-courseware",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 0,
+      "freshness_days": 34,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8178,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/textbook-to-courseware"
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/academic-correspondence",
+      "display_name": "academic-correspondence",
+      "slug": "academic-correspondence",
+      "class": "open-source",
+      "primary_category": "communication_admin",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/academic-correspondence",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/academic-correspondence",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 26,
+      "freshness_days": 59,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/communication_admin/academic-correspondence"
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/education-skills/edu-ai-tools",
+      "display_name": "edu-ai-tools",
+      "slug": "edu-ai-tools",
+      "class": "open-source",
+      "primary_category": "tools_integration",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/education-skills/edu-ai-tools",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/education-skills/edu-ai-tools",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 26,
+      "freshness_days": 59,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tools_integration/edu-ai-tools"
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/peer-review",
+      "display_name": "peer-review",
+      "slug": "peer-review",
+      "class": "open-source",
+      "primary_category": "research_teaching",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/peer-review",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/peer-review",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 26,
+      "freshness_days": 59,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/research_teaching/peer-review"
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:math-tutor",
+      "display_name": "math-tutor",
+      "slug": "math-tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "math-tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/math-tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 170,
+      "freshness_days": 154,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/math-tutor"
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:programming-tutor",
+      "display_name": "programming-tutor",
+      "slug": "programming-tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "programming-tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/programming-tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 170,
+      "freshness_days": 154,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/programming-tutor"
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:tutor",
+      "display_name": "tutor",
+      "slug": "tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 170,
+      "freshness_days": 154,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/tutor"
+    },
+    {
+      "id": "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
+      "display_name": "course-scheduling-plan",
+      "slug": "course-scheduling-plan",
+      "class": "open-source",
+      "primary_category": "communication_admin",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": null,
+      "repo_path": null,
+      "commit": "1.0.4",
+      "source_url": "https://skillhub.cn/skills/course-scheduling-plan",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": null,
+      "freshness_days": 0,
+      "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "course-scheduling-plan",
+          "downloads": 1296,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-20T05:30:02.109150+00:00"
+        }
+      ],
+      "ranking": {
+        "signal_score": 0.7837,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "gate_strength": 1.0,
+          "skill_popularity": 0.4447
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "gate_strength": 0.15,
+          "skill_popularity": 0.1
+        }
+      },
+      "path": "skills/open-source/communication_admin/course-scheduling-plan"
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/ai-era/ai-resilient-assignment-redesign",
+      "display_name": "ai-resilient-assignment-redesign",
+      "slug": "ai-resilient-assignment-redesign",
+      "class": "open-source",
+      "primary_category": "assessment",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/ai-era/ai-resilient-assignment-redesign",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/ai-era/ai-resilient-assignment-redesign",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 22,
+      "freshness_days": 156,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/assessment/ai-resilient-assignment-redesign"
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/assessment/assessment-first-design",
+      "display_name": "assessment-first-design",
+      "slug": "assessment-first-design",
+      "class": "open-source",
+      "primary_category": "assessment",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/assessment/assessment-first-design",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/assessment-first-design",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 22,
+      "freshness_days": 156,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/assessment/assessment-first-design"
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/assessment/hinge-question-designer",
+      "display_name": "hinge-question-designer",
+      "slug": "hinge-question-designer",
+      "class": "open-source",
+      "primary_category": "assessment",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/assessment/hinge-question-designer",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/hinge-question-designer",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 22,
+      "freshness_days": 156,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/assessment/hinge-question-designer"
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/fetch-slides",
+      "display_name": "fetch-slides",
+      "slug": "fetch-slides",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/fetch-slides",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/fetch-slides",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 132,
+      "freshness_days": 43,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7595,
+        "signal_components": {
+          "education_fit": 0.8,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/fetch-slides"
+    },
+    {
+      "id": "open-source:github:lewislulu/html-ppt-skill:.",
+      "display_name": "html-ppt",
+      "slug": "html-ppt",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T3_high_star_repo",
+      "authority": "known_maintainer",
+      "repo": "lewislulu/html-ppt-skill",
+      "repo_path": ".",
+      "commit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+      "source_url": "https://github.com/lewislulu/html-ppt-skill/tree/fd1629067909ff55b36b905476de4e5f26062a1f",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 9476,
+      "freshness_days": 96,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7559,
+        "signal_components": {
+          "education_fit": 0.7,
+          "source_authority": 0.75,
+          "freshness": 0.737,
+          "gate_strength": 0.9,
+          "repo_signal": 0.7953
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/html-ppt"
+    },
+    {
+      "id": "open-source:github:hsuliang/generate-ai-presentations-skill:skills/generate-ai-presentations",
+      "display_name": "generate-ai-presentations",
+      "slug": "generate-ai-presentations",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "hsuliang/generate-ai-presentations-skill",
+      "repo_path": "skills/generate-ai-presentations",
+      "commit": "b8ef2590072f2805742100ecaac323c3173b4339",
+      "source_url": "https://github.com/hsuliang/generate-ai-presentations-skill/tree/b8ef2590072f2805742100ecaac323c3173b4339/skills/generate-ai-presentations",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 78,
+      "freshness_days": 118,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7422,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 0.5,
+          "freshness": 0.6767,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3795
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/generate-ai-presentations"
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-chinese-tutor",
+      "display_name": "gaokao-chinese-tutor",
+      "slug": "gaokao-chinese-tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-chinese-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-chinese-tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 137,
+      "freshness_days": 324,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/gaokao-chinese-tutor"
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-liberal-arts-tutor",
+      "display_name": "gaokao-liberal-arts-tutor",
+      "slug": "gaokao-liberal-arts-tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-liberal-arts-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-liberal-arts-tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 137,
+      "freshness_days": 324,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/gaokao-liberal-arts-tutor"
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-science-tutor",
+      "display_name": "gaokao-science-tutor",
+      "slug": "gaokao-science-tutor",
+      "class": "open-source",
+      "primary_category": "tutoring",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-science-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-science-tutor",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 137,
+      "freshness_days": 324,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/tutoring/gaokao-science-tutor"
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/convert-slides-to-images",
+      "display_name": "convert-slides-to-images",
+      "slug": "convert-slides-to-images",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/convert-slides-to-images",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/convert-slides-to-images",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 132,
+      "freshness_days": 43,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7012,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/convert-slides-to-images"
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/extract-slide-text",
+      "display_name": "extract-slide-text",
+      "slug": "extract-slide-text",
+      "class": "open-source",
+      "primary_category": "document",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/extract-slide-text",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/extract-slide-text",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 132,
+      "freshness_days": 43,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.7012,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/document/extract-slide-text"
+    }
+  ]
+}

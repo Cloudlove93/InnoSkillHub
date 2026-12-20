@@ -1,0 +1,46 @@
+{
+  "display_name": "xlsx",
+  "class": "open-source",
+  "primary_category": "data_visual",
+  "source_platform": "github",
+  "repo": "anthropics/skills",
+  "repo_path": "skills/xlsx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx",
+  "author": "anthropics",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE.txt",
+      "source": "package",
+      "upstream_path": "LICENSE.txt"
+    },
+    {
+      "path": "licenses/upstream/skills/xlsx/LICENSE.txt",
+      "source": "upstream",
+      "upstream_path": "skills/xlsx/LICENSE.txt"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "68d23929d10960de9f08b61ba93813ea8f6999f61d0cf1dba0149a998d53a7bc",
+  "source_files": 53,
+  "source_bytes": 1164621,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx"
+}

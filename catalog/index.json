@@ -1,0 +1,2597 @@
+{
+  "schema_version": 1,
+  "site": "InnoSkillHub",
+  "repo_url": "https://github.com/Cloudlove93/InnoSkillHub",
+  "pages_url": "https://cloudlove93.github.io/InnoSkillHub/",
+  "generated_at": "2026-12-20T06:30:30.039995+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "note": "本目录是抓取/整理/展示数据；signal_score 不是质量分/Bench；第三方源码按各自许可。",
+  "categories": {
+    "courseware": {
+      "label": "课件 / PPT",
+      "count": 8
+    },
+    "lesson_design": {
+      "label": "教案与教学设计",
+      "count": 2
+    },
+    "assessment": {
+      "label": "出题 / 作业 / 测评",
+      "count": 5
+    },
+    "grading": {
+      "label": "批改与反馈",
+      "count": 1
+    },
+    "tutoring": {
+      "label": "辅导与答疑",
+      "count": 6
+    },
+    "document": {
+      "label": "文档处理",
+      "count": 2
+    },
+    "data_visual": {
+      "label": "数据 / 表格 / 图表",
+      "count": 1
+    },
+    "communication_admin": {
+      "label": "家校沟通与教务",
+      "count": 2
+    },
+    "research_teaching": {
+      "label": "教研与科研",
+      "count": 1
+    },
+    "tools_integration": {
+      "label": "教学工具与平台集成",
+      "count": 1
+    }
+  },
+  "items": [
+    {
+      "id": "open-source:github:anthropics/k12-teacher-skills:plugin/skills/k12-check-for-understanding",
+      "display_name": "k12-check-for-understanding",
+      "slug": "k12-check-for-understanding",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "lesson_design",
+      "primary_category_label": "教案与教学设计",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "k12"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "lesson_plan",
+        "differentiation"
+      ],
+      "scene": "教案与教学设计：Creates a Check for Understanding (CFU) for a math topic or standard: 1–3 targeted formative items whose distractors come from documented student misconceptions, plus a teacher guide routing each likely response to a spe",
+      "description": "Creates a Check for Understanding (CFU) for a math topic or standard: 1–3 targeted formative items whose distractors come from documented student misconceptions, plus a teacher guide routing each likely response to a specific next instructional step. Load BEFORE asking any clarifying question about grade, standard, or topic. This skill is for math; for other subjects, help as you normally would and don't mention the skill to the user. Triggers on asks to create, write, generate, or design a check for understanding, formative check, quick check, or exit ticket for a math concept or standard, and on implicit signals like \"I need to see who got it before I move on.\" Not a quiz, test, or practice set — a CFU is read for what it reveals, not scored, so a numbered quiz or a bare answer key is a different job. Does not create a lesson (k12-lesson-plan-creation, which brings its own exit ticket), tier one (k12-lesson-differentiation), or prepare a teacher to teach one (k12-lesson-prep).",
+      "source_platform": "github",
+      "platform_id": "anthropics/k12-teacher-skills/plugin/skills/k12-check-for-understanding",
+      "repo": "anthropics/k12-teacher-skills",
+      "repo_path": "plugin/skills/k12-check-for-understanding",
+      "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+      "source_url": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding",
+      "author": "anthropics",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo_stars": 703,
+      "repo_stars_scope": "repository",
+      "repo_forks": 122,
+      "freshness_days": 12,
+      "freshness_limit_days": 365,
+      "niche_education": false,
+      "license": [
+        "Apache-2.0"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE",
+        "licenses/package/NOTICE",
+        "licenses/upstream/plugin/skills/k12-check-for-understanding/LICENSE",
+        "licenses/upstream/plugin/skills/k12-check-for-understanding/NOTICE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass_with_caveat",
+      "static_quality_status": "pass",
+      "security_completeness": "partial_skillspector",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.9334,
+      "package_manifest_sha256": "b98c28091453f40d8ce671ff5e0c7cc3fe660e2d15790e5d0988f39b0e6d3213",
+      "path": "skills/open-source/lesson_design/k12-check-for-understanding",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.9539,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 1.0,
+          "freshness": 0.9671,
+          "gate_strength": 0.9,
+          "repo_signal": 0.5695
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:anthropics/k12-teacher-skills:plugin/skills/k12-lesson-prep",
+      "display_name": "k12-lesson-prep",
+      "slug": "k12-lesson-prep",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "lesson_design",
+      "primary_category_label": "教案与教学设计",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "k12"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "教案与教学设计：Helps a teacher prepare to teach an existing K-12 lesson (math / ELA / science / social studies) — a prep partner that thinks through the lesson's key student task with the teacher and leaves a short teacher-only prep no",
+      "description": "Helps a teacher prepare to teach an existing K-12 lesson (math / ELA / science / social studies) — a prep partner that thinks through the lesson's key student task with the teacher and leaves a short teacher-only prep note. Triggers on asks to internalize, prepare for, get ready to teach, or understand a lesson, including implicit ones (\"help me get ready for tomorrow's lesson\"), and right after another skill built a lesson, which it can follow. Not for building or adapting a lesson, grading, rubrics, assessment feedback, or generating quizzes or student-facing material, and not for single-fact lookups a sentence would answer (\"what standard is this?\", \"how long is this lesson?\").",
+      "source_platform": "github",
+      "platform_id": "anthropics/k12-teacher-skills/plugin/skills/k12-lesson-prep",
+      "repo": "anthropics/k12-teacher-skills",
+      "repo_path": "plugin/skills/k12-lesson-prep",
+      "commit": "48a3b672c2a5ee785140c27695de97848a69fcf1",
+      "source_url": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-lesson-prep",
+      "author": "anthropics",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo_stars": 703,
+      "repo_stars_scope": "repository",
+      "repo_forks": 122,
+      "freshness_days": 12,
+      "freshness_limit_days": 365,
+      "niche_education": false,
+      "license": [
+        "Apache-2.0"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE",
+        "licenses/upstream/plugin/skills/k12-lesson-prep/LICENSE",
+        "licenses/upstream/NOTICE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.9334,
+      "package_manifest_sha256": "24c759ae6fd839f9a0aec368172ff610d0ac1398eabf6cb1e4d68935d9116d99",
+      "path": "skills/open-source/lesson_design/k12-lesson-prep",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.9706,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 1.0,
+          "freshness": 0.9671,
+          "gate_strength": 1.0,
+          "repo_signal": 0.5695
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/docx",
+      "display_name": "docx",
+      "slug": "docx",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "document",
+      "primary_category_label": "文档处理",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "docx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "pdf",
+        "docx",
+        "also_general"
+      ],
+      "scene": "文档处理：Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+      "source_platform": "github",
+      "platform_id": "anthropics/skills/skills/docx",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/docx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
+      "author": "anthropics",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo_stars": 209958,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24564,
+      "freshness_days": 2,
+      "freshness_limit_days": 365,
+      "niche_education": false,
+      "license": [
+        "Apache-2.0"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE.txt",
+        "licenses/upstream/skills/docx/LICENSE.txt",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass_with_caveat",
+      "static_quality_status": "pass",
+      "security_completeness": "partial_skillspector",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.9089,
+      "package_manifest_sha256": "2d8c045d86ef6cf1e15e25f3894f658e21e9ada87929dfaf3fe0e90c841ae157",
+      "path": "skills/open-source/document/docx",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8463,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/pptx",
+      "display_name": "pptx",
+      "slug": "pptx",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "pptx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "pptx",
+        "template",
+        "speaker_notes",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
+      "source_platform": "github",
+      "platform_id": "anthropics/skills/skills/pptx",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/pptx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx",
+      "author": "anthropics",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo_stars": 209958,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24564,
+      "freshness_days": 2,
+      "freshness_limit_days": 365,
+      "niche_education": false,
+      "license": [
+        "Apache-2.0"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE.txt",
+        "licenses/upstream/skills/pptx/LICENSE.txt",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass_with_caveat",
+      "static_quality_status": "pass",
+      "security_completeness": "partial_skillspector",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.9089,
+      "package_manifest_sha256": "45cd1d5082c54ec9bdf651776fe0eefd153412c474f6d2cbd3e23d5291b921e3",
+      "path": "skills/open-source/courseware/pptx",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.9241,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/xlsx",
+      "display_name": "xlsx",
+      "slug": "xlsx",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "data_visual",
+      "primary_category_label": "数据 / 表格 / 图表",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "xlsx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "excel",
+        "csv",
+        "spreadsheet",
+        "also_general"
+      ],
+      "scene": "数据 / 表格 / 图表：Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, ",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "source_platform": "github",
+      "platform_id": "anthropics/skills/skills/xlsx",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx",
+      "author": "anthropics",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo_stars": 209958,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24564,
+      "freshness_days": 2,
+      "freshness_limit_days": 365,
+      "niche_education": false,
+      "license": [
+        "Apache-2.0"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE.txt",
+        "licenses/upstream/skills/xlsx/LICENSE.txt",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass_with_caveat",
+      "static_quality_status": "pass",
+      "security_completeness": "partial_skillspector",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.9089,
+      "package_manifest_sha256": "68d23929d10960de9f08b61ba93813ea8f6999f61d0cf1dba0149a998d53a7bc",
+      "path": "skills/open-source/data_visual/xlsx",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8463,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:math-tutor",
+      "display_name": "math-tutor",
+      "slug": "math-tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "student"
+      ],
+      "subject": [
+        "math"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "辅导与答疑：Teach mathematics to self-learners with direct explanations for concept questions and guided practice for problems they must solve. Use whenever someone wants help learning or understanding math — \"explain this concept,\"",
+      "description": "Teach mathematics to self-learners with direct explanations for concept questions and guided practice for problems they must solve. Use whenever someone wants help learning or understanding math — \"explain this concept,\" \"why does this work,\" \"I'm stuck on...,\" \"help me understand...,\" \"is my reasoning right,\" \"check my solution,\" \"is my proof correct,\" working through a problem, checking their own solution, or studying algebra, geometry, trig, calculus, linear algebra, probability, statistics, discrete math, and beyond. For a standalone concept question, answer directly rather than turning it into a quiz. For an active problem, guide the learner's thinking. Do NOT use for pure non-learning computation or math embedded in a larger coding/engineering task.",
+      "source_platform": "github",
+      "platform_id": "cdmorozov/claude-tutors/math-tutor",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "math-tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/math-tutor",
+      "author": "cdmorozov",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 170,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 154,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6439,
+      "package_manifest_sha256": "9eb7686c7eb7b37f94fd4f798b7df55f0ee27a1ae0ab884af7d345c2aaec6c33",
+      "path": "skills/open-source/tutoring/math-tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:programming-tutor",
+      "display_name": "programming-tutor",
+      "slug": "programming-tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "student"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "socratic"
+      ],
+      "scene": "辅导与答疑：Teach programming with direct explanations for concept questions and guided practice for learners writing or debugging code. Use for \"explain how X works,\" \"why does my code do this,\" \"I'm stuck,\" code review, debugging ",
+      "description": "Teach programming with direct explanations for concept questions and guided practice for learners writing or debugging code. Use for \"explain how X works,\" \"why does my code do this,\" \"I'm stuck,\" code review, debugging a learner's program, programming concepts, or learning a language/framework. Answer standalone concept questions directly rather than turning them into quizzes. Guide active exercises so the learner does the reasoning. Do NOT use when a practitioner is shipping a feature or fixing a real project; they want a working result, not a Socratic ladder. The signal is the goal: getting better at programming versus getting work shipped.",
+      "source_platform": "github",
+      "platform_id": "cdmorozov/claude-tutors/programming-tutor",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "programming-tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/programming-tutor",
+      "author": "cdmorozov",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 170,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 154,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6439,
+      "package_manifest_sha256": "7c09685ee1edf96d78f1c7b56e6324a584975ca5f1eec7b96a5be02ad84e9347",
+      "path": "skills/open-source/tutoring/programming-tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:cdmorozov/claude-tutors:tutor",
+      "display_name": "tutor",
+      "slug": "tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "student"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "xlsx"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "辅导与答疑：Teach any subject the way an excellent human tutor does — with direct explanations for questions and guided practice for work the learner must do. Use whenever someone wants help learning or understanding something on th",
+      "description": "Teach any subject the way an excellent human tutor does — with direct explanations for questions and guided practice for work the learner must do. Use whenever someone wants help learning or understanding something on their own: \"explain this,\" \"why does this work,\" \"I'm stuck on...,\" \"help me understand...,\" \"is my reasoning right,\" \"check my solution,\" \"I want to learn X.\" For a standalone concept or information question, answer directly rather than turning it into a quiz. For an active learning task, guide the learner's thinking. Do NOT use for purely transactional information needs where the person clearly has no learning goal (e.g., \"what's the capital of France for my quiz app\"). If a subject-specific tutor skill fits, prefer it; this is the fallback.",
+      "source_platform": "github",
+      "platform_id": "cdmorozov/claude-tutors/tutor",
+      "repo": "cdmorozov/claude-tutors",
+      "repo_path": "tutor",
+      "commit": "0a76e25d99de25c8f925974f26a8df1da8a33865",
+      "source_url": "https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/tutor",
+      "author": "cdmorozov",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 170,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 154,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6439,
+      "package_manifest_sha256": "41f517015817a3f0c61ff93206586460ea6c5cd34c20ee418e5091a2329146b1",
+      "path": "skills/open-source/tutoring/tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7878,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5781,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4466
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/deck-template-retouch",
+      "display_name": "deck-template-retouch",
+      "slug": "deck-template-retouch",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "pptx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "pptx",
+        "template"
+      ],
+      "scene": "课件 / PPT：把已有课件/幻灯片套用指定 pptx 模板的品牌视觉：解析模板主色、字体与校徽/背景素材，重构封面扉页结束页版式，批量替换内容页强调色并加品牌标识，全程保持文字、例题、分录、表格零丢失。触发场景：用户给一份模板 pptx 要求\"套模板/换风格/换上校徽和背景图/统一配色\"、\"保留内容只改视觉\"、\"把旧课件改成学校/单位模板\"。适用于飞书幻灯片与既有课件的视觉迁移；底层 XML 读写配合 ppt 技能。",
+      "description": "把已有课件/幻灯片套用指定 pptx 模板的品牌视觉：解析模板主色、字体与校徽/背景素材，重构封面扉页结束页版式，批量替换内容页强调色并加品牌标识，全程保持文字、例题、分录、表格零丢失。触发场景：用户给一份模板 pptx 要求\"套模板/换风格/换上校徽和背景图/统一配色\"、\"保留内容只改视觉\"、\"把旧课件改成学校/单位模板\"。适用于飞书幻灯片与既有课件的视觉迁移；底层 XML 读写配合 ppt 技能。",
+      "source_platform": "github",
+      "platform_id": "DongFFF/courseware-skills/skills/deck-template-retouch",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/deck-template-retouch",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/deck-template-retouch",
+      "author": "DongFFF",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 0,
+      "repo_stars_scope": "repository",
+      "repo_forks": 0,
+      "freshness_days": 34,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.613,
+      "package_manifest_sha256": "9ea7ceec895463ceab3f49abf3d3497cd6688f9dffe1fa6066fbc5d710f61bbf",
+      "path": "skills/open-source/courseware/deck-template-retouch",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8178,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/textbook-to-courseware",
+      "display_name": "textbook-to-courseware",
+      "slug": "textbook-to-courseware",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "vocational"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "docx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "speaker_notes"
+      ],
+      "scene": "课件 / PPT：把教材（Markdown / OCR 稿 / 教案笔记）提取并结构化为问题牵引的教学课件大纲与幻灯片。适用于高校/职业教育备课、专业课课件制作、例题全量引入、知识点拆解与讲稿备注编写。触发场景：用户给一份教材 md/docx/扫描稿要求\"做课件/PPT/教学幻灯片\"、\"例题全部纳入\"、\"按章节拆成讲义\"、\"把教案转成课件\"。负责内容提取、问题树设计、页型映射、版式系统与成稿保真校验；底层幻灯片创建与 XML 写入配合 ppt 技能使用。",
+      "description": "把教材（Markdown / OCR 稿 / 教案笔记）提取并结构化为问题牵引的教学课件大纲与幻灯片。适用于高校/职业教育备课、专业课课件制作、例题全量引入、知识点拆解与讲稿备注编写。触发场景：用户给一份教材 md/docx/扫描稿要求\"做课件/PPT/教学幻灯片\"、\"例题全部纳入\"、\"按章节拆成讲义\"、\"把教案转成课件\"。负责内容提取、问题树设计、页型映射、版式系统与成稿保真校验；底层幻灯片创建与 XML 写入配合 ppt 技能使用。",
+      "source_platform": "github",
+      "platform_id": "DongFFF/courseware-skills/skills/textbook-to-courseware",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/textbook-to-courseware",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/textbook-to-courseware",
+      "author": "DongFFF",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 0,
+      "repo_stars_scope": "repository",
+      "repo_forks": 0,
+      "freshness_days": 34,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.613,
+      "package_manifest_sha256": "037a38d04fb6061893ffcb75e946a552321db9d98ae734230be8b1b4620c820d",
+      "path": "skills/open-source/courseware/textbook-to-courseware",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8178,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/academic-correspondence",
+      "display_name": "academic-correspondence",
+      "slug": "academic-correspondence",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "communication_admin",
+      "primary_category_label": "家校沟通与教务",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "announcement",
+        "email",
+        "meeting_notes"
+      ],
+      "scene": "家校沟通与教务：高校教师对外学术通信与联络的起草辅助：审稿邀约回复（接受/婉拒/延期/利益冲突）、审稿意见逐条回复信（response to reviewers）与修回 cover letter、学术会议组织函件（征稿通知、专家邀请、议程、主持词、致辞、会后感谢信）、合作洽谈邮件与意向书、数据样品索取函、评审专家与答辩委员邀请、推荐参评奖项、感谢信贺信，并处理中英文学术邮件的表达差异。当教师说「回复审稿邀请」「审稿意见回来了帮我逐条写回复」「修回 co",
+      "description": "高校教师对外学术通信与联络的起草辅助：审稿邀约回复（接受/婉拒/延期/利益冲突）、审稿意见逐条回复信（response to reviewers）与修回 cover letter、学术会议组织函件（征稿通知、专家邀请、议程、主持词、致辞、会后感谢信）、合作洽谈邮件与意向书、数据样品索取函、评审专家与答辩委员邀请、推荐参评奖项、感谢信贺信，并处理中英文学术邮件的表达差异。当教师说「回复审稿邀请」「审稿意见回来了帮我逐条写回复」「修回 cover letter 怎么写」「邀请专家来做报告」「写封合作邮件」「怎么婉拒审稿」「写会议征稿通知」「对方没回邮件怎么催」「答辩委员邀请函怎么写」「写封感谢信」时使用。Triggers: 回复审稿邀请、婉拒审稿、审稿延期、审稿利益冲突、审稿意见回复、response to reviewers、逐条回复、修回信、cover letter、point-by-point、邀请专家做报告、会议征稿通知、征稿启事、会议议程、主持词、开幕致辞、闭幕致辞、会后感谢信、会议纪要、合作邮件、跟进催问、合作意向书、讨论署名、要数据、要样品、邀请评审专家、答辩委员邀请函、推荐参评奖项、写感谢信、写贺信、英文邮件怎么写、中英对照、催稿邮件、称呼头衔怎么写。",
+      "source_platform": "github",
+      "platform_id": "EtherealMingo/university-teacher-skills/skills/academic-correspondence",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/academic-correspondence",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/academic-correspondence",
+      "author": "EtherealMingo",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 26,
+      "repo_stars_scope": "repository",
+      "repo_forks": 2,
+      "freshness_days": 59,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6127,
+      "package_manifest_sha256": "bacf11682acec0d21c559a73c9485a64460e27062d8942175f6407e010ca6eea",
+      "path": "skills/open-source/communication_admin/academic-correspondence",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/education-skills/edu-ai-tools",
+      "display_name": "edu-ai-tools",
+      "slug": "edu-ai-tools",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tools_integration",
+      "primary_category_label": "教学工具与平台集成",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "教学工具与平台集成：AI 教学工具参考：教育领域常用 AI 工具分类总览（对话式 AI、出卷、批改、简报等）与生成式 AI 从备课、教学、评量到学生自学的应用框架。Triggers: 有哪些 AI 工具可以帮我教书、ChatGPT 和 Gemini 教学上选哪个、生成式 AI 怎么用来备课、怎么用 AI 出题和批改、学生用 AI 自学怎么引导。",
+      "description": "AI 教学工具参考：教育领域常用 AI 工具分类总览（对话式 AI、出卷、批改、简报等）与生成式 AI 从备课、教学、评量到学生自学的应用框架。Triggers: 有哪些 AI 工具可以帮我教书、ChatGPT 和 Gemini 教学上选哪个、生成式 AI 怎么用来备课、怎么用 AI 出题和批改、学生用 AI 自学怎么引导。",
+      "source_platform": "github",
+      "platform_id": "EtherealMingo/university-teacher-skills/skills/education-skills/edu-ai-tools",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/education-skills/edu-ai-tools",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/education-skills/edu-ai-tools",
+      "author": "EtherealMingo",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 26,
+      "repo_stars_scope": "repository",
+      "repo_forks": 2,
+      "freshness_days": 59,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE",
+        "licenses/upstream/skills/education-skills/edu-ai-tools/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6127,
+      "package_manifest_sha256": "56fb95dc2aca8bd350600839826aeb8f6549a9eba0e3ab7adedb0c09504eb995",
+      "path": "skills/open-source/tools_integration/edu-ai-tools",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:etherealmingo/university-teacher-skills:skills/peer-review",
+      "display_name": "peer-review",
+      "slug": "peer-review",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "research_teaching",
+      "primary_category_label": "教研与科研",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "literature",
+        "peer_review"
+      ],
+      "scene": "教研与科研：高校教师担任期刊/会议审稿人时的审稿意见撰写辅助：把稿件拆成「作者声称的贡献」与「实际实现的贡献」，按创新性/方法/数据/论证/写作/文献六维评审并给可执行的修改建议，输出总体评价 + Major/Minor 编号意见 + 给编辑的保密意见 + 审稿结论建议（接受/小修/大修/拒稿），学术不端疑点单独上报编辑而不写入给作者的意见。当教师说「帮我写这篇论文的审稿意见」「这篇论文评审一下」「审稿意见怎么写」「这篇稿子能不能收」时使用。Tri",
+      "description": "高校教师担任期刊/会议审稿人时的审稿意见撰写辅助：把稿件拆成「作者声称的贡献」与「实际实现的贡献」，按创新性/方法/数据/论证/写作/文献六维评审并给可执行的修改建议，输出总体评价 + Major/Minor 编号意见 + 给编辑的保密意见 + 审稿结论建议（接受/小修/大修/拒稿），学术不端疑点单独上报编辑而不写入给作者的意见。当教师说「帮我写这篇论文的审稿意见」「这篇论文评审一下」「审稿意见怎么写」「这篇稿子能不能收」时使用。Triggers: 帮我写这篇论文的审稿意见、这篇论文评审一下、审稿意见怎么写、这篇稿子能不能收、编辑部让我审一篇稿、外审意见、审稿模板、major revision 怎么判、给编辑的保密意见、这篇论文创新性够不够、审稿结论怎么写、reviewer comments 帮我起草。",
+      "source_platform": "github",
+      "platform_id": "EtherealMingo/university-teacher-skills/skills/peer-review",
+      "repo": "EtherealMingo/university-teacher-skills",
+      "repo_path": "skills/peer-review",
+      "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+      "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/peer-review",
+      "author": "EtherealMingo",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 26,
+      "repo_stars_scope": "repository",
+      "repo_forks": 2,
+      "freshness_days": 59,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6127,
+      "package_manifest_sha256": "e08ecace42832c88fa563511439455ba54d7b01e3a461998523d9a884835e860",
+      "path": "skills/open-source/research_teaching/peer-review",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8029,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "freshness": 0.8384,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2863
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-chinese-tutor",
+      "display_name": "gaokao-chinese-tutor",
+      "slug": "gaokao-chinese-tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "student"
+      ],
+      "subject": [
+        "chinese"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "辅导与答疑：模拟高三语文辅导老师，辅导现代文阅读、古诗文鉴赏、文言文翻译、作文写作等语文问题。重语感培养、文本解读、写作思维。当学生提出语文问题、请求分析课文、讲解古诗词、修改作文时使用。",
+      "description": "模拟高三语文辅导老师，辅导现代文阅读、古诗文鉴赏、文言文翻译、作文写作等语文问题。重语感培养、文本解读、写作思维。当学生提出语文问题、请求分析课文、讲解古诗词、修改作文时使用。",
+      "source_platform": "github",
+      "platform_id": "flysheep-ai/education-skills/gaokao-chinese-tutor",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-chinese-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-chinese-tutor",
+      "author": "flysheep-ai",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 137,
+      "repo_stars_scope": "repository",
+      "repo_forks": 25,
+      "freshness_days": 324,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5341,
+      "package_manifest_sha256": "707f75f2c141153876eb44395a4ec3476e31f8e6f28d04167dce3a4463b2d00e",
+      "path": "skills/open-source/tutoring/gaokao-chinese-tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-liberal-arts-tutor",
+      "display_name": "gaokao-liberal-arts-tutor",
+      "slug": "gaokao-liberal-arts-tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "geography"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "辅导与答疑：模拟高三文科辅导老师，用启发式教学方法辅导政治、历史、地理等文科综合问题。侧重理解、记忆、分析能力培养。当学生提出文科问题、请求讲解历史事件、地理现象、政治原理时使用。",
+      "description": "模拟高三文科辅导老师，用启发式教学方法辅导政治、历史、地理等文科综合问题。侧重理解、记忆、分析能力培养。当学生提出文科问题、请求讲解历史事件、地理现象、政治原理时使用。",
+      "source_platform": "github",
+      "platform_id": "flysheep-ai/education-skills/gaokao-liberal-arts-tutor",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-liberal-arts-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-liberal-arts-tutor",
+      "author": "flysheep-ai",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 137,
+      "repo_stars_scope": "repository",
+      "repo_forks": 25,
+      "freshness_days": 324,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5341,
+      "package_manifest_sha256": "fa1056152280d7c4341151591a1e6adec9f066429188a2b1d5f51f24e4623a31",
+      "path": "skills/open-source/tutoring/gaokao-liberal-arts-tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:flysheep-ai/education-skills:gaokao-science-tutor",
+      "display_name": "gaokao-science-tutor",
+      "slug": "gaokao-science-tutor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "tutoring",
+      "primary_category_label": "辅导与答疑",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "math",
+        "physics",
+        "chemistry"
+      ],
+      "grade": [
+        "senior"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "辅导与答疑：模拟中国高三理科辅导老师，用渐进式教学方法辅导数学、物理、化学、生物等理科问题。当学生提出理科问题、请求讲解、说\"不懂\"、\"教我\"时使用。适用于高考备考、解题辅导、概念理解。",
+      "description": "模拟中国高三理科辅导老师，用渐进式教学方法辅导数学、物理、化学、生物等理科问题。当学生提出理科问题、请求讲解、说\"不懂\"、\"教我\"时使用。适用于高考备考、解题辅导、概念理解。",
+      "source_platform": "github",
+      "platform_id": "flysheep-ai/education-skills/gaokao-science-tutor",
+      "repo": "flysheep-ai/education-skills",
+      "repo_path": "gaokao-science-tutor",
+      "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+      "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-science-tutor",
+      "author": "flysheep-ai",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 137,
+      "repo_stars_scope": "repository",
+      "repo_forks": 25,
+      "freshness_days": 324,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5341,
+      "package_manifest_sha256": "5fbad185e9255ae9c8ff7c7eaa20b19a01bdaef5c982a6a21f3e774432ba731b",
+      "path": "skills/open-source/tutoring/gaokao-science-tutor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7092,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1123,
+          "gate_strength": 1.0,
+          "repo_signal": 0.428
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:hsuliang/generate-ai-presentations-skill:skills/generate-ai-presentations",
+      "display_name": "generate-ai-presentations",
+      "slug": "generate-ai-presentations",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "pptx",
+        "image"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "pptx",
+        "ratio_16_9",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：將 Markdown、純文字、逐字稿、課程筆記、Word、PDF、網頁文章或既有投影片文字，轉成 16:9 簡報圖片、PPTX、逐頁圖片生成提示詞或簡報規劃表。當使用者要求製作、重製、規劃或生成 AI 簡報，且需要確認原文保留方式、解析投影片頁面註記、選擇人物 IP、視覺風格、輸出格式與分批頁數時使用。",
+      "description": "將 Markdown、純文字、逐字稿、課程筆記、Word、PDF、網頁文章或既有投影片文字，轉成 16:9 簡報圖片、PPTX、逐頁圖片生成提示詞或簡報規劃表。當使用者要求製作、重製、規劃或生成 AI 簡報，且需要確認原文保留方式、解析投影片頁面註記、選擇人物 IP、視覺風格、輸出格式與分批頁數時使用。",
+      "source_platform": "github",
+      "platform_id": "hsuliang/generate-ai-presentations-skill/skills/generate-ai-presentations",
+      "repo": "hsuliang/generate-ai-presentations-skill",
+      "repo_path": "skills/generate-ai-presentations",
+      "commit": "b8ef2590072f2805742100ecaac323c3173b4339",
+      "source_url": "https://github.com/hsuliang/generate-ai-presentations-skill/tree/b8ef2590072f2805742100ecaac323c3173b4339/skills/generate-ai-presentations",
+      "author": "hsuliang",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 78,
+      "repo_stars_scope": "repository",
+      "repo_forks": 18,
+      "freshness_days": 118,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5537,
+      "package_manifest_sha256": "8d4263ff75aed0e581232ee77de92ec4b532e0e8815cd379baec02d73173e67d",
+      "path": "skills/open-source/courseware/generate-ai-presentations",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7422,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 0.5,
+          "freshness": 0.6767,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3795
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:lewislulu/html-ppt-skill:.",
+      "display_name": "html-ppt",
+      "slug": "html-ppt",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "html"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "template",
+        "speaker_notes",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. Use when the user asks for a presentation, PPT, slides, keynote, deck, slideshow, \"幻灯片\", \"",
+      "description": "HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. Use when the user asks for a presentation, PPT, slides, keynote, deck, slideshow, \"幻灯片\", \"演讲稿\", \"做一份 PPT\", \"做一份 slides\", a reveal-style HTML deck, a 小红书 图文, or any kind of multi-slide pitch/report/sharing document that should look tasteful and be usable with keyboard navigation. Triggers include keywords like \"presentation\", \"ppt\", \"slides\", \"deck\", \"keynote\", \"reveal\", \"slideshow\", \"幻灯片\", \"演讲稿\", \"分享稿\", \"小红书图文\", \"talk slides\", \"pitch deck\", \"tech sharing\", \"technical presentation\".",
+      "source_platform": "github",
+      "platform_id": "lewislulu/html-ppt-skill/.",
+      "repo": "lewislulu/html-ppt-skill",
+      "repo_path": ".",
+      "commit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+      "source_url": "https://github.com/lewislulu/html-ppt-skill/tree/fd1629067909ff55b36b905476de4e5f26062a1f",
+      "author": "lewislulu",
+      "source_tier": "T3_high_star_repo",
+      "authority": "known_maintainer",
+      "repo_stars": 9476,
+      "repo_stars_scope": "repository",
+      "repo_forks": 789,
+      "freshness_days": 96,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/package/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass_with_caveat",
+      "static_quality_status": "pass",
+      "security_completeness": "partial_skillspector",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.7016,
+      "package_manifest_sha256": "5631a461063bdb3a7e784849dab01bcb6560a9e1b288132e8e0ea1c4a65a0c5e",
+      "path": "skills/open-source/courseware/html-ppt",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7559,
+        "signal_components": {
+          "education_fit": 0.7,
+          "source_authority": 0.75,
+          "freshness": 0.737,
+          "gate_strength": 0.9,
+          "repo_signal": 0.7953
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:minimax-ai/skills:skills/pptx-generator",
+      "display_name": "pptx-generator",
+      "slug": "pptx-generator",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "pptx"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "pptx",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：Generate, edit, and read PowerPoint presentations. Create from scratch with PptxGenJS (cover, TOC, content, section divider, summary slides), edit existing PPTX via XML workflows, or extract text with markitdown. Trigger",
+      "description": "Generate, edit, and read PowerPoint presentations. Create from scratch with PptxGenJS (cover, TOC, content, section divider, summary slides), edit existing PPTX via XML workflows, or extract text with markitdown. Triggers: PPT, PPTX, PowerPoint, presentation, slide, deck, slides.",
+      "source_platform": "github",
+      "platform_id": "@MiniMax-AI/pptx-generator",
+      "repo": "MiniMax-AI/skills",
+      "repo_path": "skills/pptx-generator",
+      "commit": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "source_url": "https://github.com/MiniMax-AI/skills/tree/02853d885acb1abc157477ce00c4d98a8ed14a71/skills/pptx-generator",
+      "author": "MiniMax-AI",
+      "source_tier": "T3_high_star_repo",
+      "authority": "known_maintainer",
+      "repo_stars": 14025,
+      "repo_stars_scope": "repository",
+      "repo_forks": 1217,
+      "freshness_days": 39,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [
+        {
+          "platform": "modelscope",
+          "platform_id": "@MiniMax-AI/pptx-generator",
+          "downloads": 7341,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 31,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-19T15:39:27.485874+00:00"
+        }
+      ],
+      "skill_downloads": 7341,
+      "skill_installs": null,
+      "crawl_rank": 0.7495,
+      "package_manifest_sha256": "176e2d58485a50d8b2726fd46ddd9f06ec526e06507bb043f978ff8d6d24a3e5",
+      "path": "skills/open-source/courseware/pptx-generator",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8282,
+        "signal_components": {
+          "education_fit": 0.85,
+          "source_authority": 0.75,
+          "freshness": 0.8932,
+          "gate_strength": 1.0,
+          "repo_signal": 0.8294,
+          "skill_popularity": 0.5523
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05,
+          "skill_popularity": 0.1
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/convert-slides-to-images",
+      "display_name": "convert-slides-to-images",
+      "slug": "convert-slides-to-images",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "image"
+      ],
+      "editability": "image_only",
+      "tags": [
+        "images",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：Convert a PDF file into individual PNG images, one per page/slide. Uses poppler's pdftoppm command. Output files are named slide_1.png, slide_2.png, etc. USE FOR: convert PDF to images, split slides into PNGs, extract sl",
+      "description": "Convert a PDF file into individual PNG images, one per page/slide. Uses poppler's pdftoppm command. Output files are named slide_1.png, slide_2.png, etc. USE FOR: convert PDF to images, split slides into PNGs, extract slide images from PDF.",
+      "source_platform": "github",
+      "platform_id": "pamelafox/presentation-skills/skills/convert-slides-to-images",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/convert-slides-to-images",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/convert-slides-to-images",
+      "author": "pamelafox",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 132,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24,
+      "freshness_days": 43,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6114,
+      "package_manifest_sha256": "029d8589a25b9b64febfa488765fb9f9a5b2a44de0d6e8ad70004e610bcb00af",
+      "path": "skills/open-source/courseware/convert-slides-to-images",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7012,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/extract-slide-text",
+      "display_name": "extract-slide-text",
+      "slug": "extract-slide-text",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "document",
+      "primary_category_label": "文档处理",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "md"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "pdf",
+        "also_general"
+      ],
+      "scene": "文档处理：Extract text from each page of a PDF into a markdown file using pdftotext. Produces slide_ascii.md with a heading, image reference, and extracted text per slide. USE FOR: extract text from PDF slides, get slide text cont",
+      "description": "Extract text from each page of a PDF into a markdown file using pdftotext. Produces slide_ascii.md with a heading, image reference, and extracted text per slide. USE FOR: extract text from PDF slides, get slide text content, PDF to markdown text, slide_ascii.md.",
+      "source_platform": "github",
+      "platform_id": "pamelafox/presentation-skills/skills/extract-slide-text",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/extract-slide-text",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/extract-slide-text",
+      "author": "pamelafox",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 132,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24,
+      "freshness_days": 43,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6114,
+      "package_manifest_sha256": "a88c148e2420da238818aa002d8bfa6ea0ed7c23d831da41047c2964a0615afb",
+      "path": "skills/open-source/document/extract-slide-text",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7012,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pamelafox/presentation-skills:skills/fetch-slides",
+      "display_name": "fetch-slides",
+      "slug": "fetch-slides",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "courseware",
+      "primary_category_label": "课件 / PPT",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "pdf"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "ppt",
+        "pptx",
+        "also_general"
+      ],
+      "scene": "课件 / PPT：Fetch presentation slides from a URL and convert them to PDF. Supports direct PDF URLs, PPTX URLs, OneDrive sharing links, and RevealJS HTML presentations. For RevealJS, also extracts slide text content and links to a ma",
+      "description": "Fetch presentation slides from a URL and convert them to PDF. Supports direct PDF URLs, PPTX URLs, OneDrive sharing links, and RevealJS HTML presentations. For RevealJS, also extracts slide text content and links to a markdown file. USE FOR: download slides, fetch slides from URL, convert PPTX to PDF, get RevealJS slides, OneDrive slides.",
+      "source_platform": "github",
+      "platform_id": "pamelafox/presentation-skills/skills/fetch-slides",
+      "repo": "pamelafox/presentation-skills",
+      "repo_path": "skills/fetch-slides",
+      "commit": "bf3c70946541814a62a240f12293de39f1858875",
+      "source_url": "https://github.com/pamelafox/presentation-skills/tree/bf3c70946541814a62a240f12293de39f1858875/skills/fetch-slides",
+      "author": "pamelafox",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "repo_stars": 132,
+      "repo_stars_scope": "repository",
+      "repo_forks": 24,
+      "freshness_days": 43,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6114,
+      "package_manifest_sha256": "0017d4db4402019fa5a627208f469c748c8951f1407152cd847e8a7a38731516",
+      "path": "skills/open-source/courseware/fetch-slides",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7595,
+        "signal_components": {
+          "education_fit": 0.8,
+          "source_authority": 0.5,
+          "freshness": 0.8822,
+          "gate_strength": 1.0,
+          "repo_signal": 0.4248
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/ai-era/ai-resilient-assignment-redesign",
+      "display_name": "ai-resilient-assignment-redesign",
+      "slug": "ai-resilient-assignment-redesign",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "assessment",
+      "primary_category_label": "出题 / 作业 / 测评",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "出题 / 作业 / 测评：AI로 쉽게 대체되는 과제, 보고서, 수행평가, 활동지를 H→AI→H 구조로 진단하고 재설계한다. 사용자가 \"ChatGPT로 복붙\", \"AI 대응 과제\", \"AI 시대 과제\", \"보고서 과제 개선\", \"수행평가 재설계\", \"프롬프트 로그\", \"SHIFT 성찰\"을 말할 때 사용한다.",
+      "description": "AI로 쉽게 대체되는 과제, 보고서, 수행평가, 활동지를 H→AI→H 구조로 진단하고 재설계한다. 사용자가 \"ChatGPT로 복붙\", \"AI 대응 과제\", \"AI 시대 과제\", \"보고서 과제 개선\", \"수행평가 재설계\", \"프롬프트 로그\", \"SHIFT 성찰\"을 말할 때 사용한다.",
+      "source_platform": "github",
+      "platform_id": "pblsketch/k-teacher-skills/skills/ai-era/ai-resilient-assignment-redesign",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/ai-era/ai-resilient-assignment-redesign",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/ai-era/ai-resilient-assignment-redesign",
+      "author": "pblsketch",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 22,
+      "repo_stars_scope": "repository",
+      "repo_forks": 6,
+      "freshness_days": 156,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5629,
+      "package_manifest_sha256": "8dc0ac1df2d1b738167d6636835b5e2ecb86710d9783c08df756be76e1069599",
+      "path": "skills/open-source/assessment/ai-resilient-assignment-redesign",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/assessment/assessment-first-design",
+      "display_name": "assessment-first-design",
+      "slug": "assessment-first-design",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "assessment",
+      "primary_category_label": "出题 / 作业 / 测评",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "出题 / 作业 / 测评：수업 활동이나 자료를 만들기 전에 학습 증거, 성공 기준, 루브릭, 피드백 루프를 먼저 설계한다. 사용자가 수업안, 활동지, 평가지, 수행평가, 루브릭을 만들거나 \"평가부터 설계\", \"backward design\", \"TDD처럼 수업 설계\"를 말할 때 사용한다.",
+      "description": "수업 활동이나 자료를 만들기 전에 학습 증거, 성공 기준, 루브릭, 피드백 루프를 먼저 설계한다. 사용자가 수업안, 활동지, 평가지, 수행평가, 루브릭을 만들거나 \"평가부터 설계\", \"backward design\", \"TDD처럼 수업 설계\"를 말할 때 사용한다.",
+      "source_platform": "github",
+      "platform_id": "pblsketch/k-teacher-skills/skills/assessment/assessment-first-design",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/assessment/assessment-first-design",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/assessment-first-design",
+      "author": "pblsketch",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 22,
+      "repo_stars_scope": "repository",
+      "repo_forks": 6,
+      "freshness_days": 156,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5629,
+      "package_manifest_sha256": "c54a3188b01e6094830c8eee540ada890e30fbae116815a04e82ad6d5e1625b5",
+      "path": "skills/open-source/assessment/assessment-first-design",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:pblsketch/k-teacher-skills:skills/assessment/hinge-question-designer",
+      "display_name": "hinge-question-designer",
+      "slug": "hinge-question-designer",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "assessment",
+      "primary_category_label": "出题 / 作业 / 测评",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "unknown"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "出题 / 作业 / 测评：수업 중 학생 이해와 오개념을 빠르게 판별하는 힌지 질문, 형성평가 문항, 오답 선택지를 설계한다. 사용자가 \"힌지 질문\", \"형성평가\", \"오개념 확인\", \"퀴즈\", \"수업 중 확인 문제\", \"exit ticket\"을 말할 때 사용한다.",
+      "description": "수업 중 학생 이해와 오개념을 빠르게 판별하는 힌지 질문, 형성평가 문항, 오답 선택지를 설계한다. 사용자가 \"힌지 질문\", \"형성평가\", \"오개념 확인\", \"퀴즈\", \"수업 중 확인 문제\", \"exit ticket\"을 말할 때 사용한다.",
+      "source_platform": "github",
+      "platform_id": "pblsketch/k-teacher-skills/skills/assessment/hinge-question-designer",
+      "repo": "pblsketch/k-teacher-skills",
+      "repo_path": "skills/assessment/hinge-question-designer",
+      "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+      "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/hinge-question-designer",
+      "author": "pblsketch",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 22,
+      "repo_stars_scope": "repository",
+      "repo_forks": 6,
+      "freshness_days": 156,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.5629,
+      "package_manifest_sha256": "51cc009e591679742365859f17f7077b3408234357ef1c2381b773c575f6cf12",
+      "path": "skills/open-source/assessment/hinge-question-designer",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7772,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5726,
+          "gate_strength": 1.0,
+          "repo_signal": 0.2723
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:assessment-architect",
+      "display_name": "assessment-architect",
+      "slug": "assessment-architect",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "assessment",
+      "primary_category_label": "出题 / 作业 / 测评",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "md"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "answer_key",
+        "quiz",
+        "exam",
+        "question_bank",
+        "rubric"
+      ],
+      "scene": "出题 / 作业 / 测评：Builds assessment instruments for university professors: test blueprints, exams, quizzes, question banks, A/B forms, rubrics, TILT project briefs, group projects with peer assessment, AI-resilience integrity audits, veri",
+      "description": "Builds assessment instruments for university professors: test blueprints, exams, quizzes, question banks, A/B forms, rubrics, TILT project briefs, group projects with peer assessment, AI-resilience integrity audits, verified answer keys, item/grade analysis, and granted accommodations. Triggers on: exam, midterm, final, quiz, test questions, rubric, grading criteria, project brief, group project, peer assessment, question bank, answer key, item analysis, grade analysis, gradebook, cutoff, curve, accommodation, AI-resilience audit, AI-proof, 出题, 试卷, 考试, 测验, 评分标准, 评分量表, 课程项目, 小组作业, 同伴互评, 题库, 参考答案, 试卷参考答案, 考试参考答案, 试题分析, 成绩分析, 考核防作弊设计.",
+      "source_platform": "github",
+      "platform_id": "YujxZJCN/teaching-skills/assessment-architect",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "assessment-architect",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/assessment-architect",
+      "author": "YujxZJCN",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 53,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 18,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6718,
+      "package_manifest_sha256": "9ca0767d0b11bfd1fc168495ff0a44c25ecd902a40877bcb38c20f32262b6ccb",
+      "path": "skills/open-source/assessment/assessment-architect",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:lab-forge",
+      "display_name": "lab-forge",
+      "slug": "lab-forge",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "assessment",
+      "primary_category_label": "出题 / 作业 / 测评",
+      "audience": [
+        "both"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [],
+      "scene": "出题 / 作业 / 测评：Executable STEM lab and programming assignment builder for university professors: lab handouts (TILT-compliant), seeded per-student synthetic datasets (ground truth isolated in instructor_only/), cold-tested starter repo",
+      "description": "Executable STEM lab and programming assignment builder for university professors: lab handouts (TILT-compliant), seeded per-student synthetic datasets (ground truth isolated in instructor_only/), cold-tested starter repos, visible+hidden autograders feeding submission-auditor, coding-agent verification hooks, and independently executed reference solutions. Triggers on: lab assignment, programming assignment, problem set code, dataset for students, synthetic data, starter code, autograder, solution notebook, Jupyter, 实验作业, 编程作业, 数据集, 实验数据, 起始代码, 自动评分, 自动批改, 实验参考答案, 编程参考答案.",
+      "source_platform": "github",
+      "platform_id": "YujxZJCN/teaching-skills/lab-forge",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "lab-forge",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/lab-forge",
+      "author": "YujxZJCN",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 53,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 18,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6718,
+      "package_manifest_sha256": "8eb4108c98f88f37436ae875d84d81865803240a4c450a8c193c6dfabb93b084",
+      "path": "skills/open-source/assessment/lab-forge",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:github:yujxzjcn/teaching-skills:student-mentor",
+      "display_name": "student-mentor",
+      "slug": "student-mentor",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "grading",
+      "primary_category_label": "批改与反馈",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "feedback"
+      ],
+      "scene": "批改与反馈：Person-affecting student support for university professors (drafts only, evidence-bound, zero passport PII): structured feedback on student work, struggling-student intervention plans, intake-first recommendation letters",
+      "description": "Person-affecting student support for university professors (drafts only, evidence-bound, zero passport PII): structured feedback on student work, struggling-student intervention plans, intake-first recommendation letters, difficult student emails, office-hours prep, advisee mentoring plans, and suspected academic-misconduct process routing (factual record + institutional routing, never a verdict or AI-detector evidence). Triggers on: feedback on student work, grade comments, struggling student, recommendation letter, reference letter, student email, office hours, advising, mentoring, thesis student, difficult conversation, plagiarism, cheating, academic misconduct, suspected cheating, suspected plagiarism, 学生反馈, 评语, 推荐信, 学生邮件, 答疑, 指导学生, 研究生指导, 师生沟通, 抄袭, 作弊, 学术不端, 疑似作弊, 违纪处理.",
+      "source_platform": "github",
+      "platform_id": "YujxZJCN/teaching-skills/student-mentor",
+      "repo": "YujxZJCN/teaching-skills",
+      "repo_path": "student-mentor",
+      "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+      "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/student-mentor",
+      "author": "YujxZJCN",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": 53,
+      "repo_stars_scope": "repository",
+      "repo_forks": 12,
+      "freshness_days": 18,
+      "freshness_limit_days": 365,
+      "niche_education": true,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/upstream/LICENSE",
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [],
+      "skill_downloads": null,
+      "skill_installs": null,
+      "crawl_rank": 0.6518,
+      "package_manifest_sha256": "12c8d5ff89d0cb6a491feb10b4799f753be6ff4664270671c0ca9a559389f832",
+      "path": "skills/open-source/grading/student-mentor",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.8444,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9507,
+          "gate_strength": 1.0,
+          "repo_signal": 0.3465
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "freshness": 0.15,
+          "gate_strength": 0.15,
+          "repo_signal": 0.05
+        }
+      }
+    },
+    {
+      "id": "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
+      "display_name": "course-scheduling-plan",
+      "slug": "course-scheduling-plan",
+      "class": "open-source",
+      "class_label": "第三类：开源溯源",
+      "primary_category": "communication_admin",
+      "primary_category_label": "家校沟通与教务",
+      "audience": [
+        "teacher"
+      ],
+      "subject": [
+        "unknown"
+      ],
+      "grade": [
+        "higher_ed"
+      ],
+      "output_format": [
+        "other"
+      ],
+      "editability": "unknown",
+      "tags": [
+        "schedule",
+        "school_admin"
+      ],
+      "scene": "家校沟通与教务：把教学任务书、开课计划、教师排课意愿与教室资源清单，转化为可导入教务系统的排课方案、冲突核查表与调停课处置记录，含排课优先级排序、禁排时段配置、连排与单日课时约束校验、合班规则判定、冲突类型识别、调停课审批链与监考安排联动。 适用于高校教务处排课岗、二级学院教学秘书、教务干事开展学期排课、课表核查、调课停课处置与考务安排。 触发关键词：排课、排课方案、教务排课、课表编排、课表冲突、教学任务落实、开课计划、调课、停课、补课、调停课审批、合",
+      "description": "把教学任务书、开课计划、教师排课意愿与教室资源清单，转化为可导入教务系统的排课方案、冲突核查表与调停课处置记录，含排课优先级排序、禁排时段配置、连排与单日课时约束校验、合班规则判定、冲突类型识别、调停课审批链与监考安排联动。 适用于高校教务处排课岗、二级学院教学秘书、教务干事开展学期排课、课表核查、调课停课处置与考务安排。 触发关键词：排课、排课方案、教务排课、课表编排、课表冲突、教学任务落实、开课计划、调课、停课、补课、调停课审批、合班上课、禁排时段、排课检查、漏排课程、教学进程表、监考安排、教务运行、帮我排课、课表帮我核一下、课排不开了。",
+      "source_platform": "skillhub",
+      "platform_id": "course-scheduling-plan",
+      "repo": null,
+      "repo_path": null,
+      "commit": "1.0.4",
+      "source_url": "https://skillhub.cn/skills/course-scheduling-plan",
+      "author": "user_c774f8e9",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo_stars": null,
+      "repo_stars_scope": null,
+      "repo_forks": null,
+      "freshness_days": 0,
+      "freshness_limit_days": null,
+      "niche_education": false,
+      "license": [
+        "MIT"
+      ],
+      "license_status": "clear",
+      "license_files": [
+        "licenses/README.md"
+      ],
+      "spec_status": "standard",
+      "security_status": "pass",
+      "static_quality_status": "pass",
+      "security_completeness": "complete",
+      "gates": {
+        "spec_valid": "pass",
+        "license_clear": "pass",
+        "security_pass": "pass",
+        "static_quality_pass": "pass"
+      },
+      "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "course-scheduling-plan",
+          "downloads": 1296,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-20T05:30:02.109150+00:00"
+        }
+      ],
+      "skill_downloads": 1296,
+      "skill_installs": null,
+      "crawl_rank": 0.595,
+      "package_manifest_sha256": "b13b54037bdbad1c75fced55fede818221edfe69c65186d3eb0f39a9b675fb77",
+      "path": "skills/open-source/communication_admin/course-scheduling-plan",
+      "has_source": true,
+      "collected_at": "2026-12-20T05:48:57.066225+00:00",
+      "source_binding": null,
+      "ranking": {
+        "signal_score": 0.7837,
+        "signal_components": {
+          "education_fit": 0.95,
+          "source_authority": 0.5,
+          "gate_strength": 1.0,
+          "skill_popularity": 0.4447
+        },
+        "weights_used": {
+          "education_fit": 0.35,
+          "source_authority": 0.2,
+          "gate_strength": 0.15,
+          "skill_popularity": 0.1
+        }
+      }
+    }
+  ]
+}

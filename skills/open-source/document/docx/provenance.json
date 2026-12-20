@@ -1,0 +1,46 @@
+{
+  "display_name": "docx",
+  "class": "open-source",
+  "primary_category": "document",
+  "source_platform": "github",
+  "repo": "anthropics/skills",
+  "repo_path": "skills/docx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
+  "author": "anthropics",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE.txt",
+      "source": "package",
+      "upstream_path": "LICENSE.txt"
+    },
+    {
+      "path": "licenses/upstream/skills/docx/LICENSE.txt",
+      "source": "upstream",
+      "upstream_path": "skills/docx/LICENSE.txt"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "2d8c045d86ef6cf1e15e25f3894f658e21e9ada87929dfaf3fe0e90c841ae157",
+  "source_files": 61,
+  "source_bytes": 1166158,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx"
+}

@@ -1,0 +1,41 @@
+{
+  "display_name": "assessment-first-design",
+  "class": "open-source",
+  "primary_category": "assessment",
+  "source_platform": "github",
+  "repo": "pblsketch/k-teacher-skills",
+  "repo_path": "skills/assessment/assessment-first-design",
+  "commit": "e99694df5899be83a4c17bf25370170d9c59906c",
+  "source_url": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/assessment-first-design",
+  "author": "pblsketch",
+  "license": [
+    "MIT"
+  ],
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "c54a3188b01e6094830c8eee540ada890e30fbae116815a04e82ad6d5e1625b5",
+  "source_files": 2,
+  "source_bytes": 6222,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/assessment/assessment-first-design"
+}

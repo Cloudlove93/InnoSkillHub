@@ -1,0 +1,170 @@
+{
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "generated_at": "2026-12-20T06:30:18.018382+00:00",
+  "finished_at": "2026-12-20T05:48:57.066225+00:00",
+  "platforms": {
+    "clawhub": {
+      "requested": 100,
+      "obtained": 100,
+      "missing": 0,
+      "verified_top": true,
+      "metric": "downloads"
+    },
+    "skillhub": {
+      "requested": 100,
+      "obtained": 100,
+      "missing": 0,
+      "verified_top": true,
+      "metric": "downloads"
+    },
+    "modelscope": {
+      "requested": 100,
+      "obtained": 100,
+      "missing": 0,
+      "verified_top": true,
+      "metric": "computed downloads descending from ModelScope public catalog",
+      "rank_source": "computed_public_catalog",
+      "catalog_total": 89626,
+      "covered": 89612,
+      "coverage": 0.999844,
+      "coverage_complete": false,
+      "uncovered": 14,
+      "cache_used": true,
+      "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89612/89626, 99.98%); 14 unclassified rows not reachable via L1 filters"
+    },
+    "skills_sh": {
+      "requested": 100,
+      "obtained": 100,
+      "missing": 0,
+      "verified_top": true,
+      "metric": "Skills.sh lifetime installs via public API"
+    }
+  },
+  "targeted": {
+    "requested": 100,
+    "obtained": 100,
+    "raw_search_rows": 221,
+    "missing": 0,
+    "by_category": {
+      "courseware": 10,
+      "lesson_design": 10,
+      "assessment": 10,
+      "grading": 10,
+      "tutoring": 10,
+      "document": 10,
+      "data_visual": 10,
+      "communication_admin": 10,
+      "research_teaching": 10,
+      "tools_integration": 10
+    }
+  },
+  "selected": 120,
+  "packages": 87,
+  "static_attempts": 55,
+  "static_passes": 38,
+  "high_quality_candidates": 29,
+  "unsorted": 57,
+  "rejected": 524,
+  "errors": 37,
+  "blockers": 2,
+  "category_counts": {
+    "courseware": 8,
+    "lesson_design": 2,
+    "assessment": 5,
+    "grading": 1,
+    "tutoring": 6,
+    "document": 2,
+    "data_visual": 1,
+    "communication_admin": 2,
+    "research_teaching": 1,
+    "tools_integration": 1
+  },
+  "priority_counts": {
+    "P0": 15,
+    "P1": 10,
+    "P2": 4
+  },
+  "tiers": {
+    "T1_official_benchmark": 5,
+    "T2_verified_registry": 0,
+    "T3_high_star_repo": 11,
+    "T4_long_tail": 13
+  },
+  "authority": {
+    "official_org": 5,
+    "community": 22,
+    "known_maintainer": 2
+  },
+  "freshness_bands": {
+    "0-30": 9,
+    "181-365": 3,
+    "31-120": 11,
+    "121-180": 6
+  },
+  "repo_stars_bands": {
+    "1000+": 5,
+    "100-999": 11,
+    "20-99": 10,
+    "<20": 2,
+    "unknown": 1
+  },
+  "gates": {
+    "spec_valid": {
+      "pass_rate": 0.9425,
+      "attempted": 87,
+      "passed": 82,
+      "failed": 5,
+      "unknown": 0
+    },
+    "license_clear": {
+      "pass_rate": 0.6437,
+      "attempted": 87,
+      "passed": 56,
+      "failed": 31,
+      "unknown": 0
+    },
+    "security_pass": {
+      "pass_rate": 0.6909,
+      "attempted": 55,
+      "passed": 38,
+      "failed": 14,
+      "unknown": 3
+    },
+    "static_quality_pass": {
+      "pass_rate": 0.9636,
+      "attempted": 55,
+      "passed": 53,
+      "failed": 0,
+      "unknown": 2
+    }
+  },
+  "unsorted_rate": 0.0934,
+  "duplicate_rate": 0.0,
+  "source_discovery": {
+    "query_count": 25,
+    "discovered_repos": 250,
+    "validation_attempts": 60,
+    "validated": 28,
+    "new_sources": 0,
+    "needs_spec": 3,
+    "api_blocked": false,
+    "cache_fallback_validated": 0
+  },
+  "snapshot_validation": {
+    "status": "pass",
+    "errors": 0,
+    "warnings": 0
+  },
+  "source_health": {
+    "total": 252,
+    "enabled": 227,
+    "health": {
+      "active": 222,
+      "stale": 16,
+      "pending": 5,
+      "disabled": 9
+    }
+  },
+  "external_model_tokens": 0,
+  "candidate_code_executions": 0
+}

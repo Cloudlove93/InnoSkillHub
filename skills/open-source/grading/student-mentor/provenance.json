@@ -1,0 +1,41 @@
+{
+  "display_name": "student-mentor",
+  "class": "open-source",
+  "primary_category": "grading",
+  "source_platform": "github",
+  "repo": "YujxZJCN/teaching-skills",
+  "repo_path": "student-mentor",
+  "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+  "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/student-mentor",
+  "author": "YujxZJCN",
+  "license": [
+    "MIT"
+  ],
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "12c8d5ff89d0cb6a491feb10b4799f753be6ff4664270671c0ca9a559389f832",
+  "source_files": 14,
+  "source_bytes": 64664,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/student-mentor"
+}

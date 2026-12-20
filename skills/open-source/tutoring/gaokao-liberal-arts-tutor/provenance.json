@@ -1,0 +1,41 @@
+{
+  "display_name": "gaokao-liberal-arts-tutor",
+  "class": "open-source",
+  "primary_category": "tutoring",
+  "source_platform": "github",
+  "repo": "flysheep-ai/education-skills",
+  "repo_path": "gaokao-liberal-arts-tutor",
+  "commit": "b4c935210206d38cc4990cfe7dc02ba2f946c29f",
+  "source_url": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-liberal-arts-tutor",
+  "author": "flysheep-ai",
+  "license": [
+    "MIT"
+  ],
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "fa1056152280d7c4341151591a1e6adec9f066429188a2b1d5f51f24e4623a31",
+  "source_files": 3,
+  "source_bytes": 25518,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-20T05:48:57.066225+00:00",
+  "run_id": "edu-20261220-v02-token-pilot-full",
+  "source_link": "https://github.com/flysheep-ai/education-skills/tree/b4c935210206d38cc4990cfe7dc02ba2f946c29f/gaokao-liberal-arts-tutor"
+}
