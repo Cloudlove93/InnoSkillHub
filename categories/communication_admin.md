@@ -6,5 +6,5 @@
 
 | Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |
 |---|---|---|---|---:|---|
-| [academic-correspondence](../skills/open-source/communication_admin/academic-correspondence/README.md) | T4_long_tail | other / unknown | MIT | 0.803 | EtherealMingo/university-teacher-skills/skills/academic-correspondence |
-| [course-scheduling-plan](../skills/open-source/communication_admin/course-scheduling-plan/README.md) | T4_long_tail | other / unknown | MIT | 0.784 | skillhub |
+| [academic-correspondence](../skills/open-source/communication_admin/academic-correspondence/README.md) | T4_long_tail | other / unknown | MIT | 0.825 | EtherealMingo/university-teacher-skills/skills/academic-correspondence |
+| [course-scheduling-plan](../skills/open-source/communication_admin/course-scheduling-plan/README.md) | T4_long_tail | other / unknown | MIT | 0.809 | skillhub |

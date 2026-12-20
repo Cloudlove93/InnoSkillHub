@@ -5,10 +5,10 @@
     "note": "抓取信号排序，不是质量分/Bench；缺失分量按剩余权重归一化。",
     "is_quality_score": false,
     "weights": {
-      "education_fit": 0.35,
-      "source_authority": 0.2,
+      "education_fit": 0.45,
+      "source_authority": 0.15,
       "freshness": 0.15,
-      "gate_strength": 0.15,
+      "gate_strength": 0.1,
       "repo_signal": 0.05,
       "skill_popularity": 0.1
     }
@@ -43,10 +43,10 @@
           "repo_signal": 0.5695
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -71,7 +71,7 @@
       "freshness_days": 12,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.9539,
+        "signal_score": 0.9595,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 1.0,
@@ -80,10 +80,10 @@
           "repo_signal": 0.5695
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -108,7 +108,7 @@
       "freshness_days": 2,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.9241,
+        "signal_score": 0.913,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 1.0,
@@ -117,88 +117,14 @@
           "repo_signal": 1.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
       "path": "skills/open-source/courseware/pptx"
-    },
-    {
-      "id": "open-source:github:anthropics/skills:skills/docx",
-      "display_name": "docx",
-      "slug": "docx",
-      "class": "open-source",
-      "primary_category": "document",
-      "source_tier": "T1_official_benchmark",
-      "authority": "official_org",
-      "repo": "anthropics/skills",
-      "repo_path": "skills/docx",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
-      "license": [
-        "Apache-2.0"
-      ],
-      "repo_stars": 209958,
-      "freshness_days": 2,
-      "platform_metrics": [],
-      "ranking": {
-        "signal_score": 0.8463,
-        "signal_components": {
-          "education_fit": 0.65,
-          "source_authority": 1.0,
-          "freshness": 0.9945,
-          "gate_strength": 0.9,
-          "repo_signal": 1.0
-        },
-        "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "freshness": 0.15,
-          "gate_strength": 0.15,
-          "repo_signal": 0.05
-        }
-      },
-      "path": "skills/open-source/document/docx"
-    },
-    {
-      "id": "open-source:github:anthropics/skills:skills/xlsx",
-      "display_name": "xlsx",
-      "slug": "xlsx",
-      "class": "open-source",
-      "primary_category": "data_visual",
-      "source_tier": "T1_official_benchmark",
-      "authority": "official_org",
-      "repo": "anthropics/skills",
-      "repo_path": "skills/xlsx",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx",
-      "license": [
-        "Apache-2.0"
-      ],
-      "repo_stars": 209958,
-      "freshness_days": 2,
-      "platform_metrics": [],
-      "ranking": {
-        "signal_score": 0.8463,
-        "signal_components": {
-          "education_fit": 0.65,
-          "source_authority": 1.0,
-          "freshness": 0.9945,
-          "gate_strength": 0.9,
-          "repo_signal": 1.0
-        },
-        "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "freshness": 0.15,
-          "gate_strength": 0.15,
-          "repo_signal": 0.05
-        }
-      },
-      "path": "skills/open-source/data_visual/xlsx"
     },
     {
       "id": "open-source:github:yujxzjcn/teaching-skills:assessment-architect",
@@ -219,7 +145,7 @@
       "freshness_days": 18,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -228,10 +154,10 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -256,7 +182,7 @@
       "freshness_days": 18,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -265,10 +191,10 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -293,7 +219,7 @@
       "freshness_days": 18,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -302,14 +228,88 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
       "path": "skills/open-source/grading/student-mentor"
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/deck-template-retouch",
+      "display_name": "deck-template-retouch",
+      "slug": "deck-template-retouch",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/deck-template-retouch",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/deck-template-retouch",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 0,
+      "freshness_days": 34,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8456,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "freshness": 0.15,
+          "gate_strength": 0.1,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/deck-template-retouch"
+    },
+    {
+      "id": "open-source:github:dongfff/courseware-skills:skills/textbook-to-courseware",
+      "display_name": "textbook-to-courseware",
+      "slug": "textbook-to-courseware",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "repo": "DongFFF/courseware-skills",
+      "repo_path": "skills/textbook-to-courseware",
+      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
+      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/textbook-to-courseware",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 0,
+      "freshness_days": 34,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.8456,
+        "signal_components": {
+          "education_fit": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9068,
+          "gate_strength": 1.0,
+          "repo_signal": 0.0
+        },
+        "weights_used": {
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "freshness": 0.15,
+          "gate_strength": 0.1,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/textbook-to-courseware"
     },
     {
       "id": "open-source:github:minimax-ai/skills:skills/pptx-generator",
@@ -344,7 +344,7 @@
         }
       ],
       "ranking": {
-        "signal_score": 0.8282,
+        "signal_score": 0.8257,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 0.75,
@@ -354,89 +354,15 @@
           "skill_popularity": 0.5523
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05,
           "skill_popularity": 0.1
         }
       },
       "path": "skills/open-source/courseware/pptx-generator"
-    },
-    {
-      "id": "open-source:github:dongfff/courseware-skills:skills/deck-template-retouch",
-      "display_name": "deck-template-retouch",
-      "slug": "deck-template-retouch",
-      "class": "open-source",
-      "primary_category": "courseware",
-      "source_tier": "T4_long_tail",
-      "authority": "community",
-      "repo": "DongFFF/courseware-skills",
-      "repo_path": "skills/deck-template-retouch",
-      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
-      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/deck-template-retouch",
-      "license": [
-        "MIT"
-      ],
-      "repo_stars": 0,
-      "freshness_days": 34,
-      "platform_metrics": [],
-      "ranking": {
-        "signal_score": 0.8178,
-        "signal_components": {
-          "education_fit": 1.0,
-          "source_authority": 0.5,
-          "freshness": 0.9068,
-          "gate_strength": 1.0,
-          "repo_signal": 0.0
-        },
-        "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "freshness": 0.15,
-          "gate_strength": 0.15,
-          "repo_signal": 0.05
-        }
-      },
-      "path": "skills/open-source/courseware/deck-template-retouch"
-    },
-    {
-      "id": "open-source:github:dongfff/courseware-skills:skills/textbook-to-courseware",
-      "display_name": "textbook-to-courseware",
-      "slug": "textbook-to-courseware",
-      "class": "open-source",
-      "primary_category": "courseware",
-      "source_tier": "T4_long_tail",
-      "authority": "community",
-      "repo": "DongFFF/courseware-skills",
-      "repo_path": "skills/textbook-to-courseware",
-      "commit": "b6c40eaff133a90854527698b141601f053e9cd0",
-      "source_url": "https://github.com/DongFFF/courseware-skills/tree/b6c40eaff133a90854527698b141601f053e9cd0/skills/textbook-to-courseware",
-      "license": [
-        "MIT"
-      ],
-      "repo_stars": 0,
-      "freshness_days": 34,
-      "platform_metrics": [],
-      "ranking": {
-        "signal_score": 0.8178,
-        "signal_components": {
-          "education_fit": 1.0,
-          "source_authority": 0.5,
-          "freshness": 0.9068,
-          "gate_strength": 1.0,
-          "repo_signal": 0.0
-        },
-        "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "freshness": 0.15,
-          "gate_strength": 0.15,
-          "repo_signal": 0.05
-        }
-      },
-      "path": "skills/open-source/courseware/textbook-to-courseware"
     },
     {
       "id": "open-source:github:etherealmingo/university-teacher-skills:skills/academic-correspondence",
@@ -457,7 +383,7 @@
       "freshness_days": 59,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -466,10 +392,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -494,7 +420,7 @@
       "freshness_days": 59,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -503,10 +429,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -531,7 +457,7 @@
       "freshness_days": 59,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -540,10 +466,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -568,7 +494,7 @@
       "freshness_days": 154,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -577,10 +503,10 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -605,7 +531,7 @@
       "freshness_days": 154,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -614,10 +540,10 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -642,7 +568,7 @@
       "freshness_days": 154,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -651,14 +577,88 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
       "path": "skills/open-source/tutoring/tutor"
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/docx",
+      "display_name": "docx",
+      "slug": "docx",
+      "class": "open-source",
+      "primary_category": "document",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/docx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 209958,
+      "freshness_days": 2,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.813,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "freshness": 0.15,
+          "gate_strength": 0.1,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/document/docx"
+    },
+    {
+      "id": "open-source:github:anthropics/skills:skills/xlsx",
+      "display_name": "xlsx",
+      "slug": "xlsx",
+      "class": "open-source",
+      "primary_category": "data_visual",
+      "source_tier": "T1_official_benchmark",
+      "authority": "official_org",
+      "repo": "anthropics/skills",
+      "repo_path": "skills/xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx",
+      "license": [
+        "Apache-2.0"
+      ],
+      "repo_stars": 209958,
+      "freshness_days": 2,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.813,
+        "signal_components": {
+          "education_fit": 0.65,
+          "source_authority": 1.0,
+          "freshness": 0.9945,
+          "gate_strength": 0.9,
+          "repo_signal": 1.0
+        },
+        "weights_used": {
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "freshness": 0.15,
+          "gate_strength": 0.1,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/data_visual/xlsx"
     },
     {
       "id": "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
@@ -693,7 +693,7 @@
         }
       ],
       "ranking": {
-        "signal_score": 0.7837,
+        "signal_score": 0.8087,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -701,9 +701,9 @@
           "skill_popularity": 0.4447
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "gate_strength": 0.15,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "gate_strength": 0.1,
           "skill_popularity": 0.1
         }
       },
@@ -728,7 +728,7 @@
       "freshness_days": 156,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -737,10 +737,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -765,7 +765,7 @@
       "freshness_days": 156,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -774,10 +774,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -802,7 +802,7 @@
       "freshness_days": 156,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -811,10 +811,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -839,7 +839,7 @@
       "freshness_days": 43,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7595,
+        "signal_score": 0.7651,
         "signal_components": {
           "education_fit": 0.8,
           "source_authority": 0.5,
@@ -848,51 +848,14 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
       "path": "skills/open-source/courseware/fetch-slides"
-    },
-    {
-      "id": "open-source:github:lewislulu/html-ppt-skill:.",
-      "display_name": "html-ppt",
-      "slug": "html-ppt",
-      "class": "open-source",
-      "primary_category": "courseware",
-      "source_tier": "T3_high_star_repo",
-      "authority": "known_maintainer",
-      "repo": "lewislulu/html-ppt-skill",
-      "repo_path": ".",
-      "commit": "fd1629067909ff55b36b905476de4e5f26062a1f",
-      "source_url": "https://github.com/lewislulu/html-ppt-skill/tree/fd1629067909ff55b36b905476de4e5f26062a1f",
-      "license": [
-        "MIT"
-      ],
-      "repo_stars": 9476,
-      "freshness_days": 96,
-      "platform_metrics": [],
-      "ranking": {
-        "signal_score": 0.7559,
-        "signal_components": {
-          "education_fit": 0.7,
-          "source_authority": 0.75,
-          "freshness": 0.737,
-          "gate_strength": 0.9,
-          "repo_signal": 0.7953
-        },
-        "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "freshness": 0.15,
-          "gate_strength": 0.15,
-          "repo_signal": 0.05
-        }
-      },
-      "path": "skills/open-source/courseware/html-ppt"
     },
     {
       "id": "open-source:github:hsuliang/generate-ai-presentations-skill:skills/generate-ai-presentations",
@@ -913,7 +876,7 @@
       "freshness_days": 118,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7422,
+        "signal_score": 0.7533,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 0.5,
@@ -922,14 +885,51 @@
           "repo_signal": 0.3795
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
       "path": "skills/open-source/courseware/generate-ai-presentations"
+    },
+    {
+      "id": "open-source:github:lewislulu/html-ppt-skill:.",
+      "display_name": "html-ppt",
+      "slug": "html-ppt",
+      "class": "open-source",
+      "primary_category": "courseware",
+      "source_tier": "T3_high_star_repo",
+      "authority": "known_maintainer",
+      "repo": "lewislulu/html-ppt-skill",
+      "repo_path": ".",
+      "commit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+      "source_url": "https://github.com/lewislulu/html-ppt-skill/tree/fd1629067909ff55b36b905476de4e5f26062a1f",
+      "license": [
+        "MIT"
+      ],
+      "repo_stars": 9476,
+      "freshness_days": 96,
+      "platform_metrics": [],
+      "ranking": {
+        "signal_score": 0.742,
+        "signal_components": {
+          "education_fit": 0.7,
+          "source_authority": 0.75,
+          "freshness": 0.737,
+          "gate_strength": 0.9,
+          "repo_signal": 0.7953
+        },
+        "weights_used": {
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "freshness": 0.15,
+          "gate_strength": 0.1,
+          "repo_signal": 0.05
+        }
+      },
+      "path": "skills/open-source/courseware/html-ppt"
     },
     {
       "id": "open-source:github:flysheep-ai/education-skills:gaokao-chinese-tutor",
@@ -950,7 +950,7 @@
       "freshness_days": 324,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -959,10 +959,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -987,7 +987,7 @@
       "freshness_days": 324,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -996,10 +996,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -1024,7 +1024,7 @@
       "freshness_days": 324,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -1033,10 +1033,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -1061,7 +1061,7 @@
       "freshness_days": 43,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7012,
+        "signal_score": 0.6901,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 0.5,
@@ -1070,10 +1070,10 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },
@@ -1098,7 +1098,7 @@
       "freshness_days": 43,
       "platform_metrics": [],
       "ranking": {
-        "signal_score": 0.7012,
+        "signal_score": 0.6901,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 0.5,
@@ -1107,10 +1107,10 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       },

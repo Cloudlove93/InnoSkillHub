@@ -6,4 +6,4 @@
 
 | Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |
 |---|---|---|---|---:|---|
-| [edu-ai-tools](../skills/open-source/tools_integration/edu-ai-tools/README.md) | T4_long_tail | other / unknown | MIT | 0.803 | EtherealMingo/university-teacher-skills/skills/education-skills/edu-ai-tools |
+| [edu-ai-tools](../skills/open-source/tools_integration/edu-ai-tools/README.md) | T4_long_tail | other / unknown | MIT | 0.825 | EtherealMingo/university-teacher-skills/skills/education-skills/edu-ai-tools |

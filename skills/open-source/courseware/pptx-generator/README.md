@@ -5,7 +5,7 @@
 **受众**：both  
 **输出格式**：pptx · **可编辑性**：unknown  
 **许可**：MIT · **规范**：standard  
-**抓取信号分**：`0.828`（不是质量分）
+**抓取信号分**：`0.826`（不是质量分）
 
 ## 使用场景
 
@@ -37,10 +37,10 @@ Generate, edit, and read PowerPoint presentations. Create from scratch with Pptx
 
 | 信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| education_fit | 0.850 | 0.35 |
-| source_authority | 0.750 | 0.20 |
+| education_fit | 0.850 | 0.45 |
+| source_authority | 0.750 | 0.15 |
 | freshness | 0.893 | 0.15 |
-| gate_strength | 1.000 | 0.15 |
+| gate_strength | 1.000 | 0.10 |
 | repo_signal | 0.829 | 0.05 |
 | skill_popularity | 0.552 | 0.10 |
 

@@ -6,10 +6,10 @@
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|
-| education_fit | 0.35 | 教育/教师匹配：主类、教师受众、是否 also_general、课件输出格式与可编辑性 |
-| source_authority | 0.20 | 来源权威：official_org / benchmark_author / known_maintainer / community |
+| education_fit | 0.45 | 教育/教师匹配：主类、教师受众、是否 also_general、课件输出格式与可编辑性 |
+| source_authority | 0.15 | 来源权威：official_org / benchmark_author / known_maintainer / community |
 | freshness | 0.15 | 更新新鲜度：1 - 更新天数 / 当前层级更新窗口；窄领域教师/PPT 专项可放宽到 365 天 |
-| gate_strength | 0.15 | 门禁完整度：spec、license、security、static 全通过；部分 SkillSpector caveat 略降权 |
+| gate_strength | 0.10 | 门禁完整度：spec、license、security、static 全通过；部分 SkillSpector caveat 略降权 |
 | repo_signal | 0.05 | 仓库级信号：log10(1+repo_stars)/5，只代表仓库，不代表单 Skill 热度 |
 | skill_popularity | 0.10 | 平台 Skill 热度：ClawHub/SkillHub/ModelScope/Skills.sh 的下载或安装量按 log 归一化；没有平台指标时不参与该分量 |
 
@@ -34,12 +34,12 @@
 当前 Top 10：
 
 1. [k12-lesson-prep](../skills/open-source/lesson_design/k12-lesson-prep/README.md) — `0.971`
-2. [k12-check-for-understanding](../skills/open-source/lesson_design/k12-check-for-understanding/README.md) — `0.954`
-3. [pptx](../skills/open-source/courseware/pptx/README.md) — `0.924`
-4. [docx](../skills/open-source/document/docx/README.md) — `0.846`
-5. [xlsx](../skills/open-source/data_visual/xlsx/README.md) — `0.846`
-6. [assessment-architect](../skills/open-source/assessment/assessment-architect/README.md) — `0.844`
-7. [lab-forge](../skills/open-source/assessment/lab-forge/README.md) — `0.844`
-8. [student-mentor](../skills/open-source/grading/student-mentor/README.md) — `0.844`
-9. [pptx-generator](../skills/open-source/courseware/pptx-generator/README.md) — `0.828`
-10. [deck-template-retouch](../skills/open-source/courseware/deck-template-retouch/README.md) — `0.818`
+2. [k12-check-for-understanding](../skills/open-source/lesson_design/k12-check-for-understanding/README.md) — `0.960`
+3. [pptx](../skills/open-source/courseware/pptx/README.md) — `0.913`
+4. [assessment-architect](../skills/open-source/assessment/assessment-architect/README.md) — `0.872`
+5. [lab-forge](../skills/open-source/assessment/lab-forge/README.md) — `0.872`
+6. [student-mentor](../skills/open-source/grading/student-mentor/README.md) — `0.872`
+7. [deck-template-retouch](../skills/open-source/courseware/deck-template-retouch/README.md) — `0.846`
+8. [textbook-to-courseware](../skills/open-source/courseware/textbook-to-courseware/README.md) — `0.846`
+9. [pptx-generator](../skills/open-source/courseware/pptx-generator/README.md) — `0.826`
+10. [academic-correspondence](../skills/open-source/communication_admin/academic-correspondence/README.md) — `0.825`

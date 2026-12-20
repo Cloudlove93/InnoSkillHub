@@ -66,10 +66,10 @@ AUTHORITY_SCORES = {
 }
 CORE_EDUCATION = {"courseware", "lesson_design", "assessment", "grading", "tutoring"}
 DEFAULT_WEIGHTS = {
-    "education_fit": 0.35,
-    "source_authority": 0.20,
+    "education_fit": 0.45,
+    "source_authority": 0.15,
     "freshness": 0.15,
-    "gate_strength": 0.15,
+    "gate_strength": 0.10,
     "repo_signal": 0.05,
     "skill_popularity": 0.10,
 }

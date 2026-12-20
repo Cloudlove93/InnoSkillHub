@@ -6,4 +6,4 @@
 
 | Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |
 |---|---|---|---|---:|---|
-| [student-mentor](../skills/open-source/grading/student-mentor/README.md) | T4_long_tail | other / unknown | MIT | 0.844 | YujxZJCN/teaching-skills/student-mentor |
+| [student-mentor](../skills/open-source/grading/student-mentor/README.md) | T4_long_tail | other / unknown | MIT | 0.872 | YujxZJCN/teaching-skills/student-mentor |

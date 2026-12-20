@@ -5,7 +5,7 @@
 **受众**：both  
 **输出格式**：image · **可编辑性**：image_only  
 **许可**：MIT · **规范**：standard  
-**抓取信号分**：`0.701`（不是质量分）
+**抓取信号分**：`0.690`（不是质量分）
 
 ## 使用场景
 
@@ -37,10 +37,10 @@ Convert a PDF file into individual PNG images, one per page/slide. Uses poppler'
 
 | 信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| education_fit | 0.650 | 0.35 |
-| source_authority | 0.500 | 0.20 |
+| education_fit | 0.650 | 0.45 |
+| source_authority | 0.500 | 0.15 |
 | freshness | 0.882 | 0.15 |
-| gate_strength | 1.000 | 0.15 |
+| gate_strength | 1.000 | 0.10 |
 | repo_signal | 0.425 | 0.05 |
 
 > 信号分只用于目录排序（来源权威、教育匹配、更新、门禁、仓库信号、平台热度可见）。本阶段未做 LLM rubric、Bench 或最终质量评分；它不是“质量认证”。

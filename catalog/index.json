@@ -122,7 +122,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.9539,
+        "signal_score": 0.9595,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 1.0,
@@ -131,10 +131,10 @@
           "repo_signal": 0.5695
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -217,10 +217,10 @@
           "repo_signal": 0.5695
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -297,7 +297,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8463,
+        "signal_score": 0.813,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 1.0,
@@ -306,10 +306,10 @@
           "repo_signal": 1.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -388,7 +388,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.9241,
+        "signal_score": 0.913,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 1.0,
@@ -397,10 +397,10 @@
           "repo_signal": 1.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -478,7 +478,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8463,
+        "signal_score": 0.813,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 1.0,
@@ -487,10 +487,10 @@
           "repo_signal": 1.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -562,7 +562,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -571,10 +571,10 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -648,7 +648,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -657,10 +657,10 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -732,7 +732,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7878,
+        "signal_score": 0.8156,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -741,10 +741,10 @@
           "repo_signal": 0.4466
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -820,7 +820,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8178,
+        "signal_score": 0.8456,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -829,10 +829,10 @@
           "repo_signal": 0.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -907,7 +907,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8178,
+        "signal_score": 0.8456,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -916,10 +916,10 @@
           "repo_signal": 0.0
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -995,7 +995,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -1004,10 +1004,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1080,7 +1080,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -1089,10 +1089,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1167,7 +1167,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8029,
+        "signal_score": 0.8251,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -1176,10 +1176,10 @@
           "repo_signal": 0.2863
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1251,7 +1251,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -1260,10 +1260,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1335,7 +1335,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -1344,10 +1344,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1421,7 +1421,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7092,
+        "signal_score": 0.7369,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -1430,10 +1430,10 @@
           "repo_signal": 0.428
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1511,7 +1511,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7422,
+        "signal_score": 0.7533,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 0.5,
@@ -1520,10 +1520,10 @@
           "repo_signal": 0.3795
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1600,7 +1600,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7559,
+        "signal_score": 0.742,
         "signal_components": {
           "education_fit": 0.7,
           "source_authority": 0.75,
@@ -1609,10 +1609,10 @@
           "repo_signal": 0.7953
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1702,7 +1702,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8282,
+        "signal_score": 0.8257,
         "signal_components": {
           "education_fit": 0.85,
           "source_authority": 0.75,
@@ -1712,10 +1712,10 @@
           "skill_popularity": 0.5523
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05,
           "skill_popularity": 0.1
         }
@@ -1791,7 +1791,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7012,
+        "signal_score": 0.6901,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 0.5,
@@ -1800,10 +1800,10 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1878,7 +1878,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7012,
+        "signal_score": 0.6901,
         "signal_components": {
           "education_fit": 0.65,
           "source_authority": 0.5,
@@ -1887,10 +1887,10 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -1966,7 +1966,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7595,
+        "signal_score": 0.7651,
         "signal_components": {
           "education_fit": 0.8,
           "source_authority": 0.5,
@@ -1975,10 +1975,10 @@
           "repo_signal": 0.4248
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2050,7 +2050,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2059,10 +2059,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2134,7 +2134,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2143,10 +2143,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2218,7 +2218,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7772,
+        "signal_score": 0.805,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2227,10 +2227,10 @@
           "repo_signal": 0.2723
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2308,7 +2308,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2317,10 +2317,10 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2392,7 +2392,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2401,10 +2401,10 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2478,7 +2478,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.8444,
+        "signal_score": 0.8721,
         "signal_components": {
           "education_fit": 1.0,
           "source_authority": 0.5,
@@ -2487,10 +2487,10 @@
           "repo_signal": 0.3465
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
           "freshness": 0.15,
-          "gate_strength": 0.15,
+          "gate_strength": 0.1,
           "repo_signal": 0.05
         }
       }
@@ -2578,7 +2578,7 @@
       "collected_at": "2026-12-20T05:48:57.066225+00:00",
       "source_binding": null,
       "ranking": {
-        "signal_score": 0.7837,
+        "signal_score": 0.8087,
         "signal_components": {
           "education_fit": 0.95,
           "source_authority": 0.5,
@@ -2586,9 +2586,9 @@
           "skill_popularity": 0.4447
         },
         "weights_used": {
-          "education_fit": 0.35,
-          "source_authority": 0.2,
-          "gate_strength": 0.15,
+          "education_fit": 0.45,
+          "source_authority": 0.15,
+          "gate_strength": 0.1,
           "skill_popularity": 0.1
         }
       }

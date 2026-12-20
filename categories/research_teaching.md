@@ -6,4 +6,4 @@
 
 | Skill | 类别/层级 | 格式 / 可编辑性 | 许可 | 信号分 | 来源 |
 |---|---|---|---|---:|---|
-| [peer-review](../skills/open-source/research_teaching/peer-review/README.md) | T4_long_tail | other / unknown | MIT | 0.803 | EtherealMingo/university-teacher-skills/skills/peer-review |
+| [peer-review](../skills/open-source/research_teaching/peer-review/README.md) | T4_long_tail | other / unknown | MIT | 0.825 | EtherealMingo/university-teacher-skills/skills/peer-review |

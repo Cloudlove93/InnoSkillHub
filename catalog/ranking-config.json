@@ -3,10 +3,10 @@
   "note": "抓取信号排序，不是质量分/Bench；缺失分量按剩余权重归一化。",
   "is_quality_score": false,
   "weights": {
-    "education_fit": 0.35,
-    "source_authority": 0.2,
+    "education_fit": 0.45,
+    "source_authority": 0.15,
     "freshness": 0.15,
-    "gate_strength": 0.15,
+    "gate_strength": 0.1,
     "repo_signal": 0.05,
     "skill_popularity": 0.1
   }

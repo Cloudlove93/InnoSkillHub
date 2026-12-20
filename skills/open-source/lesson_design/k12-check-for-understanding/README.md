@@ -5,7 +5,7 @@
 **受众**：both  
 **输出格式**：other · **可编辑性**：unknown  
 **许可**：Apache-2.0 · **规范**：standard  
-**抓取信号分**：`0.954`（不是质量分）
+**抓取信号分**：`0.960`（不是质量分）
 
 ## 使用场景
 
@@ -37,10 +37,10 @@ Creates a Check for Understanding (CFU) for a math topic or standard: 1–3 targ
 
 | 信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| education_fit | 1.000 | 0.35 |
-| source_authority | 1.000 | 0.20 |
+| education_fit | 1.000 | 0.45 |
+| source_authority | 1.000 | 0.15 |
 | freshness | 0.967 | 0.15 |
-| gate_strength | 0.900 | 0.15 |
+| gate_strength | 0.900 | 0.10 |
 | repo_signal | 0.570 | 0.05 |
 
 > 信号分只用于目录排序（来源权威、教育匹配、更新、门禁、仓库信号、平台热度可见）。本阶段未做 LLM rubric、Bench 或最终质量评分；它不是“质量认证”。

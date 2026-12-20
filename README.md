@@ -23,15 +23,15 @@
 | # | Skill | 主类 | 来源层级 | 信号分 | 来源 |
 |---:|---|---|---|---:|---|
 | 1 | [k12-lesson-prep](skills/open-source/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | T1_official_benchmark | 0.971 | anthropics/k12-teacher-skills/plugin/skills/k12-lesson-prep |
-| 2 | [k12-check-for-understanding](skills/open-source/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | T1_official_benchmark | 0.954 | anthropics/k12-teacher-skills/plugin/skills/k12-check-for-understanding |
-| 3 | [pptx](skills/open-source/courseware/pptx/README.md) | 课件 / PPT | T1_official_benchmark | 0.924 | anthropics/skills/skills/pptx |
-| 4 | [docx](skills/open-source/document/docx/README.md) | 文档处理 | T1_official_benchmark | 0.846 | anthropics/skills/skills/docx |
-| 5 | [xlsx](skills/open-source/data_visual/xlsx/README.md) | 数据 / 表格 / 图表 | T1_official_benchmark | 0.846 | anthropics/skills/skills/xlsx |
-| 6 | [assessment-architect](skills/open-source/assessment/assessment-architect/README.md) | 出题 / 作业 / 测评 | T4_long_tail | 0.844 | YujxZJCN/teaching-skills/assessment-architect |
-| 7 | [lab-forge](skills/open-source/assessment/lab-forge/README.md) | 出题 / 作业 / 测评 | T4_long_tail | 0.844 | YujxZJCN/teaching-skills/lab-forge |
-| 8 | [student-mentor](skills/open-source/grading/student-mentor/README.md) | 批改与反馈 | T4_long_tail | 0.844 | YujxZJCN/teaching-skills/student-mentor |
-| 9 | [pptx-generator](skills/open-source/courseware/pptx-generator/README.md) | 课件 / PPT | T3_high_star_repo | 0.828 | MiniMax-AI/skills/skills/pptx-generator |
-| 10 | [deck-template-retouch](skills/open-source/courseware/deck-template-retouch/README.md) | 课件 / PPT | T4_long_tail | 0.818 | DongFFF/courseware-skills/skills/deck-template-retouch |
+| 2 | [k12-check-for-understanding](skills/open-source/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | T1_official_benchmark | 0.960 | anthropics/k12-teacher-skills/plugin/skills/k12-check-for-understanding |
+| 3 | [pptx](skills/open-source/courseware/pptx/README.md) | 课件 / PPT | T1_official_benchmark | 0.913 | anthropics/skills/skills/pptx |
+| 4 | [assessment-architect](skills/open-source/assessment/assessment-architect/README.md) | 出题 / 作业 / 测评 | T4_long_tail | 0.872 | YujxZJCN/teaching-skills/assessment-architect |
+| 5 | [lab-forge](skills/open-source/assessment/lab-forge/README.md) | 出题 / 作业 / 测评 | T4_long_tail | 0.872 | YujxZJCN/teaching-skills/lab-forge |
+| 6 | [student-mentor](skills/open-source/grading/student-mentor/README.md) | 批改与反馈 | T4_long_tail | 0.872 | YujxZJCN/teaching-skills/student-mentor |
+| 7 | [deck-template-retouch](skills/open-source/courseware/deck-template-retouch/README.md) | 课件 / PPT | T4_long_tail | 0.846 | DongFFF/courseware-skills/skills/deck-template-retouch |
+| 8 | [textbook-to-courseware](skills/open-source/courseware/textbook-to-courseware/README.md) | 课件 / PPT | T4_long_tail | 0.846 | DongFFF/courseware-skills/skills/textbook-to-courseware |
+| 9 | [pptx-generator](skills/open-source/courseware/pptx-generator/README.md) | 课件 / PPT | T3_high_star_repo | 0.826 | MiniMax-AI/skills/skills/pptx-generator |
+| 10 | [academic-correspondence](skills/open-source/communication_admin/academic-correspondence/README.md) | 家校沟通与教务 | T4_long_tail | 0.825 | EtherealMingo/university-teacher-skills/skills/academic-correspondence |
 
 完整榜单：[`catalog/leaderboard.json`](catalog/leaderboard.json)；权重和计算方式：[`docs/ranking.md`](docs/ranking.md)。
 
@@ -39,7 +39,7 @@
 
 | 主类 | 数量 | 信号分 Top 3 |
 |---|---:|---|
-| [课件 / PPT](categories/courseware.md) | 8 | [pptx](skills/open-source/courseware/pptx/README.md)、[pptx-generator](skills/open-source/courseware/pptx-generator/README.md)、[deck-template-retouch](skills/open-source/courseware/deck-template-retouch/README.md) |
+| [课件 / PPT](categories/courseware.md) | 8 | [pptx](skills/open-source/courseware/pptx/README.md)、[deck-template-retouch](skills/open-source/courseware/deck-template-retouch/README.md)、[textbook-to-courseware](skills/open-source/courseware/textbook-to-courseware/README.md) |
 | [教案与教学设计](categories/lesson_design.md) | 2 | [k12-lesson-prep](skills/open-source/lesson_design/k12-lesson-prep/README.md)、[k12-check-for-understanding](skills/open-source/lesson_design/k12-check-for-understanding/README.md) |
 | [出题 / 作业 / 测评](categories/assessment.md) | 5 | [assessment-architect](skills/open-source/assessment/assessment-architect/README.md)、[lab-forge](skills/open-source/assessment/lab-forge/README.md)、[ai-resilient-assignment-redesign](skills/open-source/assessment/ai-resilient-assignment-redesign/README.md) |
 | [批改与反馈](categories/grading.md) | 1 | [student-mentor](skills/open-source/grading/student-mentor/README.md) |
