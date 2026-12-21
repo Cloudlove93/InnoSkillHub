@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
@@ -26,5 +27,48 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+      # GitHub's artifact index can lag a few seconds behind upload.  Wait for
+      # it before deploy-pages fetches metadata; a re-run of this workflow
+      # uploads a second artifact with the same name, so a failed deploy should
+      # be retried with a fresh workflow_dispatch, not a job re-run.
+      - name: Wait for Pages artifact visibility
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PAGES_RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+
+          url = (
+              f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/"
+              f"actions/runs/{os.environ['PAGES_RUN_ID']}/artifacts?name=github-pages"
+          )
+          headers = {
+              "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "inno-pages-deploy",
+          }
+          last = None
+          for attempt in range(12):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  payload = json.load(response)
+              count = int(payload.get("total_count", len(payload.get("artifacts", []))))
+              if count == 1:
+                  print("github-pages artifact is visible", flush=True)
+                  break
+              if count > 1:
+                  raise SystemExit(
+                      f"multiple github-pages artifacts found ({count}); "
+                      "dispatch a fresh run instead of re-running this workflow"
+                  )
+              last = count
+              print(f"waiting for github-pages artifact (visible={count})", flush=True)
+              time.sleep(5)
+          else:
+              raise SystemExit(
+                  f"github-pages artifact did not become visible (last={last})"
+              )
+          PY
       - id: deployment
         uses: actions/deploy-pages@v4
