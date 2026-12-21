@@ -1,0 +1,47 @@
+{
+  "display_name": "gpu-document-processing",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "langchain-ai/deepagents",
+  "repo_path": "examples/nvidia_deep_agent/skills/gpu-document-processing",
+  "commit": "d5ae2aafbc8b510e24d42aa60e2699277101cc1f",
+  "source_url": "https://github.com/langchain-ai/deepagents/tree/d5ae2aafbc8b510e24d42aa60e2699277101cc1f/examples/nvidia_deep_agent/skills/gpu-document-processing",
+  "author": "langchain-ai",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "9454fc9276ec7b85612b9aa0dc95df88960678854ea523709fe888742ec4f5fc",
+  "source_files": 1,
+  "source_bytes": 3745,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/langchain-ai/deepagents/tree/d5ae2aafbc8b510e24d42aa60e2699277101cc1f/examples/nvidia_deep_agent/skills/gpu-document-processing"
+}

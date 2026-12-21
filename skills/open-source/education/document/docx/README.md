@@ -4,7 +4,7 @@
 **领域**：教育 / 文档与讲义  
 **收录类别**：第三类：开源溯源 · **按原许可证使用**  
 **受众**：both  
-**输出格式**：docx · **可编辑性**：unknown  
+**输出格式**：other · **可编辑性**：unknown  
 **许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）  
 **规范**：standard · **安全**：pass_with_caveat · **静态质量**：pass  
 **候选排序信号**：`0.927`（不是质量分）
@@ -34,7 +34,7 @@ Use this skill whenever the user wants to create, read, edit, or manipulate Word
 |---|---|
 | 来源层级 | T1_official_benchmark |
 | authority | official_org |
-| repo stars（仓库级） | 210479 |
+| repo stars（仓库级） | 210508 |
 | 更新天数 / 窗口 | 3 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
@@ -53,4 +53,4 @@ Use this skill whenever the user wants to create, read, edit, or manipulate Word
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

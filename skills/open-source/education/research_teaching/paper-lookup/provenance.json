@@ -1,0 +1,47 @@
+{
+  "display_name": "paper-lookup",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "research_teaching",
+  "primary_category": "research_teaching",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "zLanqing/codex-claude-academic-skills",
+  "repo_path": "scientific-toolkit-skill/references/scientific-skills/paper-lookup",
+  "commit": "7ed6377f0efb6a38951b48ef03b19d996e454b1f",
+  "source_url": "https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/scientific-toolkit-skill/references/scientific-skills/paper-lookup",
+  "author": "zLanqing",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "f464a05a26dcd76d5d84c1e616ef978378b5c4ab6de42832a318153bca573ba6",
+  "source_files": 11,
+  "source_bytes": 53883,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/scientific-toolkit-skill/references/scientific-skills/paper-lookup"
+}

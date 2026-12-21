@@ -1,0 +1,47 @@
+{
+  "display_name": "cloud-monitoring-chart-generation",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "data_visual",
+  "primary_category": "data_visual",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "google/skills",
+  "repo_path": "skills/cloud/cloud-monitoring-chart-generation",
+  "commit": "7a82f41ee9c481903c043c50e95e9f8f87a903df",
+  "source_url": "https://github.com/google/skills/tree/7a82f41ee9c481903c043c50e95e9f8f87a903df/skills/cloud/cloud-monitoring-chart-generation",
+  "author": "google",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "4e1478d8e8dcde692ab02e68185533772993ca655b70234bdd97b37035ff9e64",
+  "source_files": 11,
+  "source_bytes": 72265,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/google/skills/tree/7a82f41ee9c481903c043c50e95e9f8f87a903df/skills/cloud/cloud-monitoring-chart-generation"
+}

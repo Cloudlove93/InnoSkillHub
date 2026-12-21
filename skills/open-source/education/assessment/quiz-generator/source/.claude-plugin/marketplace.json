@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "quiz-generator",
+  "description": "Exam-style multiple-choice question writing for Claude Code.",
+  "owner": {
+    "name": "Simone Elia",
+    "url": "https://github.com/Simooo45"
+  },
+  "plugins": [
+    {
+      "name": "quiz-generator",
+      "source": "./",
+      "description": "Write MCQs with distractors that require real subject knowledge to eliminate, not tone, length, or absurdity."
+    }
+  ]
+}

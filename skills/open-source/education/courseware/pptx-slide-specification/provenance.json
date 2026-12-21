@@ -1,0 +1,47 @@
+{
+  "display_name": "pptx-slide-specification",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "courseware",
+  "primary_category": "courseware",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "wshobson/agents",
+  "repo_path": "plugins/pptx-deck-creation/skills/pptx-slide-specification",
+  "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/pptx-deck-creation/skills/pptx-slide-specification",
+  "author": "wshobson",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "affc1a77ad3775dd13275d0c5d32bd3d4a81ab5c7fd587d8c0388eafb95a60dd",
+  "source_files": 2,
+  "source_bytes": 3436,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/pptx-deck-creation/skills/pptx-slide-specification"
+}

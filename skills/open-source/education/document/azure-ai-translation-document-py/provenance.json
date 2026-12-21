@@ -1,0 +1,47 @@
+{
+  "display_name": "azure-ai-translation-document-py",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "microsoft/skills",
+  "repo_path": ".github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py",
+  "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+  "source_url": "https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py",
+  "author": "microsoft",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "0f34b5339764ab694b727c7df68e90ebcf5a6bcaf00e16ef130ec5caada9c23d",
+  "source_files": 3,
+  "source_bytes": 16123,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py"
+}

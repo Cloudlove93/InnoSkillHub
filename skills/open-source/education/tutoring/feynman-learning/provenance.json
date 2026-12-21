@@ -1,0 +1,47 @@
+{
+  "display_name": "feynman-learning",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tutoring",
+  "primary_category": "tutoring",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "THU-MAIC/OpenMAIC",
+  "repo_path": "skills/agent-runtime/feynman-learning",
+  "commit": "b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9",
+  "source_url": "https://github.com/THU-MAIC/OpenMAIC/tree/b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9/skills/agent-runtime/feynman-learning",
+  "author": "THU-MAIC",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "c46b7aeb3f0f56c064fd725f36e7d9e3601ac598b4011fdb5ee20d7f4d19f1a9",
+  "source_files": 1,
+  "source_bytes": 8253,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/THU-MAIC/OpenMAIC/tree/b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9/skills/agent-runtime/feynman-learning"
+}

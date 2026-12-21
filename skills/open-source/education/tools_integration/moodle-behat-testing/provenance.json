@@ -1,0 +1,47 @@
+{
+  "display_name": "moodle-behat-testing",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tools_integration",
+  "primary_category": "tools_integration",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "SaadRahman01/claude-moodle-dev",
+  "repo_path": "skills/moodle-behat-testing",
+  "commit": "8d4e160450a0537c16b98b3286fcd3b85fc047a9",
+  "source_url": "https://github.com/SaadRahman01/claude-moodle-dev/tree/8d4e160450a0537c16b98b3286fcd3b85fc047a9/skills/moodle-behat-testing",
+  "author": "SaadRahman01",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "0056835cea1a4bda045d3c810dea14c15e69e0f4fa2370cc6cb22990f6307218",
+  "source_files": 1,
+  "source_bytes": 7590,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/SaadRahman01/claude-moodle-dev/tree/8d4e160450a0537c16b98b3286fcd3b85fc047a9/skills/moodle-behat-testing"
+}

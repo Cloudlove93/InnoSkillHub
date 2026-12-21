@@ -1,0 +1,47 @@
+{
+  "display_name": "mermaid-diagrams",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "data_visual",
+  "primary_category": "data_visual",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "langchain-ai/openwiki",
+  "repo_path": "skills/mermaid-diagrams",
+  "commit": "777fd9f70eb0aa11ffaee519167b99a3d2d34419",
+  "source_url": "https://github.com/langchain-ai/openwiki/tree/777fd9f70eb0aa11ffaee519167b99a3d2d34419/skills/mermaid-diagrams",
+  "author": "langchain-ai",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "59dd303a9686811368df6f9287b3d4c95137812a4ab9b7898871b14b910483b0",
+  "source_files": 1,
+  "source_bytes": 3810,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/langchain-ai/openwiki/tree/777fd9f70eb0aa11ffaee519167b99a3d2d34419/skills/mermaid-diagrams"
+}

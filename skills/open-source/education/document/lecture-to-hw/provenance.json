@@ -1,0 +1,47 @@
+{
+  "display_name": "lecture-to-hw",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "vect-G/lecture-to-hw",
+  "repo_path": ".",
+  "commit": "75654b2e4ed12d739969cb9058f9771140dee788",
+  "source_url": "https://github.com/vect-G/lecture-to-hw/tree/75654b2e4ed12d739969cb9058f9771140dee788",
+  "author": "vect-G",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "d9db0d06d2a19b534b41d14f00ad516b370789013dab690ff15ba36b593f3075",
+  "source_files": 6,
+  "source_bytes": 19780,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/vect-G/lecture-to-hw/tree/75654b2e4ed12d739969cb9058f9771140dee788"
+}

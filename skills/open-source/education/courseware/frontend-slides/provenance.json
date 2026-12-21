@@ -1,0 +1,47 @@
+{
+  "display_name": "frontend-slides",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "courseware",
+  "primary_category": "courseware",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "affaan-m/ECC",
+  "repo_path": ".agents/skills/frontend-slides",
+  "commit": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+  "source_url": "https://github.com/affaan-m/ECC/tree/2cf567c031dc11b42375b90924b6bbeed6bed43e/.agents/skills/frontend-slides",
+  "author": "affaan-m",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "fdad9bcf3bb61901f4767dc8ba065cc75d337d88e07272033be5aa0eb713cbe4",
+  "source_files": 3,
+  "source_bytes": 15971,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/affaan-m/ECC/tree/2cf567c031dc11b42375b90924b6bbeed6bed43e/.agents/skills/frontend-slides"
+}

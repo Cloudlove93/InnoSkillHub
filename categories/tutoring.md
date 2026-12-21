@@ -2,53 +2,60 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**9** 条
+- 已发布 `high_quality_candidate`：**16** 条
 - 教育观察池：**39** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
+| [feynman-learning](../skills/open-source/education/tutoring/feynman-learning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.916 |
+| [pbl-tutor](../skills/open-source/education/tutoring/pbl-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.910 |
 | [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.859 |
 | [ai-tutor](../skills/open-source/education/tutoring/ai-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.803 |
 | [bloom-tutor](../skills/open-source/education/tutoring/bloom-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.790 |
+| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor-c92d4c6d/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.709 |
+| [ai-socratic-tutor](../skills/open-source/education/tutoring/ai-socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.696 |
 | [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
 | [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
 | [tutor](../skills/open-source/education/tutoring/tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
+| [concept-based-inquiry-designer](../skills/open-source/education/tutoring/concept-based-inquiry-designer/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 | [gaokao-liberal-arts-tutor](../skills/open-source/education/tutoring/gaokao-liberal-arts-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.588 |
 | [gaokao-science-tutor](../skills/open-source/education/tutoring/gaokao-science-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.588 |
 | [gaokao-chinese-tutor](../skills/open-source/education/tutoring/gaokao-chinese-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
+| [gaokao-english-tutor](../skills/open-source/education/tutoring/gaokao-english-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
+| [gaokao-general-tech-tutor](../skills/open-source/education/tutoring/gaokao-general-tech-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
 | [teach](https://skills.sh/mattpocock/skills/teach) | Skills.sh #27 | 1/4 | mattpocock/skills |
-| [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | ModelScope #70 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
+| [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | ModelScope #71 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
 | [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | SkillHub #393 | 1/4 | SkillHub:user_863b76c8/learning-feynman |
-| [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | ModelScope #146 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
-| [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | ModelScope #309 | 1/4 | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
-| [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | ModelScope #147 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |
-| [装修风格选择与搭配指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-fengge-dapei-zhinan) | ModelScope #400 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-fengge-dapei-zhinan |
-| [橱柜定制避坑指南](https://modelscope.cn/skills/zx029zx/chugui-dingzhi-bikeng-zhinan) | ModelScope #402 | 1/4 | zx029w/zhuangxiu-skills/chugui-dingzhi-bikeng-zhinan |
-| [装修五金选购指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-wujin-xuangou-zhinan) | ModelScope #406 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-wujin-xuangou-zhinan |
-| [AI通识课V7(Workbuddy)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v7-workbuddy) | ModelScope #266 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v7-workbuddy |
+| [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | ModelScope #147 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
+| [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | ModelScope #310 | 1/4 | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
+| [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | ModelScope #148 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |
+| [装修风格选择与搭配指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-fengge-dapei-zhinan) | ModelScope #402 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-fengge-dapei-zhinan |
+| [橱柜定制避坑指南](https://modelscope.cn/skills/zx029zx/chugui-dingzhi-bikeng-zhinan) | ModelScope #405 | 1/4 | zx029w/zhuangxiu-skills/chugui-dingzhi-bikeng-zhinan |
+| [装修五金选购指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-wujin-xuangou-zhinan) | ModelScope #409 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-wujin-xuangou-zhinan |
 | [复式·跃层·LOFT装修指南](https://modelscope.cn/skills/zx029zx/fushi-yuelou-loft-zhuangxiu-zhinan) | ModelScope #411 | 1/4 | zx029w/zhuangxiu-skills/fushi-yuelou-loft-zhuangxiu-zhinan |
 | [精装修改造避坑指南](https://modelscope.cn/skills/zx029zx/jingzhuangxiu-gaizao-bikeng-zhinan) | ModelScope #412 | 1/4 | zx029w/zhuangxiu-skills/jingzhuangxiu-gaizao-bikeng-zhinan |
-| [装修采光技巧](https://modelscope.cn/skills/zx029zx/zhuangxiu-caiguang-jiqiao) | ModelScope #414 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-caiguang-jiqiao |
-| [灯光照明避坑指南](https://modelscope.cn/skills/zx029zx/dengguang-zhaoming-bikeng-zhinan) | ModelScope #417 | 1/4 | zx029w/zhuangxiu-skills/dengguang-zhaoming-bikeng-zhinan |
-| [装修验收指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-yanshou-zhinan) | ModelScope #418 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-yanshou-zhinan |
-| [门窗封窗避坑指南](https://modelscope.cn/skills/zx029zx/menchuang-fengchuang-bikeng-zhinan) | ModelScope #419 | 1/4 | zx029w/zhuangxiu-skills/menchuang-fengchuang-bikeng-zhinan |
-| [飘窗窗户装修指南](https://modelscope.cn/skills/zx029zx/piaochuang-chuanghu-zhuangxiu-zhinan) | ModelScope #421 | 1/4 | zx029w/zhuangxiu-skills/piaochuang-chuanghu-zhuangxiu-zhinan |
+| [AI通识课V7(Workbuddy)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v7-workbuddy) | ModelScope #267 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v7-workbuddy |
+| [装修采光技巧](https://modelscope.cn/skills/zx029zx/zhuangxiu-caiguang-jiqiao) | ModelScope #413 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-caiguang-jiqiao |
+| [灯光照明避坑指南](https://modelscope.cn/skills/zx029zx/dengguang-zhaoming-bikeng-zhinan) | ModelScope #415 | 1/4 | zx029w/zhuangxiu-skills/dengguang-zhaoming-bikeng-zhinan |
+| [装修验收指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-yanshou-zhinan) | ModelScope #416 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-yanshou-zhinan |
+| [门窗封窗避坑指南](https://modelscope.cn/skills/zx029zx/menchuang-fengchuang-bikeng-zhinan) | ModelScope #418 | 1/4 | zx029w/zhuangxiu-skills/menchuang-fengchuang-bikeng-zhinan |
+| [飘窗窗户装修指南](https://modelscope.cn/skills/zx029zx/piaochuang-chuanghu-zhuangxiu-zhinan) | ModelScope #420 | 1/4 | zx029w/zhuangxiu-skills/piaochuang-chuanghu-zhuangxiu-zhinan |
+| [墙面施工避坑指南](https://modelscope.cn/skills/zx029zx/qiangmian-shigong-bikeng-zhinan) | ModelScope #421 | 1/4 | zx029w/zhuangxiu-skills/qiangmian-shigong-bikeng-zhinan |
 | [小户型装修避坑指南](https://modelscope.cn/skills/zx029zx/xiaohuxing-zhuangxiu-bikeng-zhinan) | ModelScope #422 | 1/4 | zx029w/zhuangxiu-skills/xiaohuxing-zhuangxiu-bikeng-zhinan |
-| [墙面施工避坑指南](https://modelscope.cn/skills/zx029zx/qiangmian-shigong-bikeng-zhinan) | ModelScope #424 | 1/4 | zx029w/zhuangxiu-skills/qiangmian-shigong-bikeng-zhinan |
-| [吊顶装修指南](https://modelscope.cn/skills/zx029zx/diaoding-zhuangxiu-zhinan) | ModelScope #425 | 1/4 | zx029w/zhuangxiu-skills/diaoding-zhuangxiu-zhinan |
-| [装修省钱指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-shengqian-zhinan) | ModelScope #426 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-shengqian-zhinan |
-| [阳台避坑指南](https://modelscope.cn/skills/zx029zx/yangtai-bikeng-zhinan) | ModelScope #427 | 1/4 | zx029w/zhuangxiu-skills/yangtai-bikeng-zhinan |
-| [老人房装修指南](https://modelscope.cn/skills/zx029zx/laorenfang-zhuangxiu-zhinan) | ModelScope #429 | 1/4 | zx029w/zhuangxiu-skills/laorenfang-zhuangxiu-zhinan |
-| [瓷砖木地板选购指南](https://modelscope.cn/skills/zx029zx/cizhuan-mudiban-xuangou-zhinan) | ModelScope #430 | 1/4 | zx029w/zhuangxiu-skills/cizhuan-mudiban-xuangou-zhinan |
-| [装修设计技巧大全](https://modelscope.cn/skills/zx029zx/zhuangxiu-sheji-jiqiao-daquan) | ModelScope #474 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-sheji-jiqiao-daquan |
-| [数学建模](https://modelscope.cn/skills/wenchy/math-modeling-skill) | ModelScope #265 | 1/4 | XiaoMaColtAI/math-modeling-skill |
+| [吊顶装修指南](https://modelscope.cn/skills/zx029zx/diaoding-zhuangxiu-zhinan) | ModelScope #427 | 1/4 | zx029w/zhuangxiu-skills/diaoding-zhuangxiu-zhinan |
+| [装修省钱指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-shengqian-zhinan) | ModelScope #428 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-shengqian-zhinan |
+| [阳台避坑指南](https://modelscope.cn/skills/zx029zx/yangtai-bikeng-zhinan) | ModelScope #429 | 1/4 | zx029w/zhuangxiu-skills/yangtai-bikeng-zhinan |
+| [老人房装修指南](https://modelscope.cn/skills/zx029zx/laorenfang-zhuangxiu-zhinan) | ModelScope #430 | 1/4 | zx029w/zhuangxiu-skills/laorenfang-zhuangxiu-zhinan |
+| [瓷砖木地板选购指南](https://modelscope.cn/skills/zx029zx/cizhuan-mudiban-xuangou-zhinan) | ModelScope #432 | 1/4 | zx029w/zhuangxiu-skills/cizhuan-mudiban-xuangou-zhinan |
+| [装修设计技巧大全](https://modelscope.cn/skills/zx029zx/zhuangxiu-sheji-jiqiao-daquan) | ModelScope #476 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-sheji-jiqiao-daquan |
+| [数学建模](https://modelscope.cn/skills/wenchy/math-modeling-skill) | ModelScope #260 | 1/4 | XiaoMaColtAI/math-modeling-skill |
 | [Trading](https://clawhub.ai/ivangdavila/skills/trading) | ClawHub #431 | 1/4 | ClawHub:ivangdavila/trading |
 | [Clawdbot Security Check](https://clawhub.ai/thesethrose/skills/clawdbot-security-check) | ClawHub #468 | 1/4 | ClawHub:thesethrose/clawdbot-security-check |
 | [python-tutor](https://clawhub.ai/ogiksuckie/skills/python-tutor) | ClawHub 搜索#4 | 1/4 | ClawHub:ogiksuckie/python-tutor |

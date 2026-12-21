@@ -35,7 +35,7 @@ Extract text from each page of a PDF into a markdown file using pdftotext. Produ
 | 来源层级 | T3_high_star_repo |
 | authority | community |
 | repo stars（仓库级） | 132 |
-| 更新天数 / 窗口 | 44 / 365 |
+| 更新天数 / 窗口 | 45 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
@@ -43,7 +43,7 @@ Extract text from each page of a PDF into a markdown file using pdftotext. Produ
 |---|---:|---:|
 | gate_strength | 1.000 | 0.29 |
 | source_authority | 0.500 | 0.24 |
-| freshness | 0.879 | 0.24 |
+| freshness | 0.877 | 0.24 |
 | repo_signal | 0.425 | 0.12 |
 | education_deliverable | 0.650 | 0.12 |
 
@@ -53,4 +53,4 @@ Extract text from each page of a PDF into a markdown file using pdftotext. Produ
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

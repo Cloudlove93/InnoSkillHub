@@ -6,7 +6,7 @@
 
 > 这是**领域分榜**：同一领域内使用统一的跨平台信号排序（`domain_rank`）。观察池只展示来源元数据；已发布源码候选单独列出。
 
-- 观察池：**80** 条（全平台总榜命中 80 条）
+- 观察池：**81** 条（全平台总榜命中 81 条）
 - 已发布源码候选：**0** 条
 - 子类：5 个
 
@@ -18,7 +18,7 @@
 | 财务 / 会计 / 发票 | 7 | 7 | 0 |
 | 法律 / 合同 / 诉讼 | 15 | 15 | 0 |
 | 知识产权 / 印章 / 存证 | 2 | 2 | 0 |
-| 其他金融与法务 | 2 | 2 | 0 |
+| 其他金融与法务 | 3 | 3 | 0 |
 
 ## 领域分榜
 
@@ -51,58 +51,59 @@
 | #25 | [小包公智能合同审查](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-review) | 法律 / 合同 / 诉讼 | ModelScope #9 | 1/4 | 社区 / 个人 | 0 | 0.574 | — | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-review |
 | #26 | [小包公合同自动纠错工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-error) | 法律 / 合同 / 诉讼 | ModelScope #10 | 1/4 | 社区 / 个人 | 0 | 0.574 | — | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-error |
 | #27 | [小包公合同自动排版工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-typesetting) | 法律 / 合同 / 诉讼 | ModelScope #11 | 1/4 | 社区 / 个人 | 0 | 0.573 | — | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-typesetting |
-| #28 | [小包公合同风险评估工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-risk) | 法律 / 合同 / 诉讼 | ModelScope #12 | 1/4 | 社区 / 个人 | 0 | 0.573 | — | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-risk |
-| #29 | [Cournot](https://clawhub.ai/cournot-ai/skills/cournot) | 股票 / 量化 / 金融数据 | ClawHub #177 | 1/4 | 社区 / 个人 | — | 0.572 | — | ClawHub:cournot-ai/cournot |
-| #30 | [local-docguard-skill](https://modelscope.cn/skills/Lethehong/docguard-skill) | 法律 / 合同 / 诉讼 | ModelScope #60 | 1/4 | 社区 / 个人 | 0 | 0.526 | — | Leterhong/docguard-skill |
-| #31 | [天衍量化作战助手](https://modelscope.cn/skills/bnpysse/tianyan-quant-helper) | 股票 / 量化 / 金融数据 | ModelScope #91 | 1/4 | 社区 / 个人 | 0 | 0.525 | — | ModelScope:bnpysse/bnpysse/tianyan-quant-helper |
-| #32 | [opennews](https://clawhub.ai/infra403/skills/opennews-mcp) | 股票 / 量化 / 金融数据 | ClawHub #169 | 1/4 | 社区 / 个人 | — | 0.509 | — | ClawHub:infra403/opennews-mcp |
+| #28 | [小包公合同风险评估工具](https://modelscope.cn/skills/xbgai123/xiaobaogongai-contract-risk) | 法律 / 合同 / 诉讼 | ModelScope #12 | 1/4 | 社区 / 个人 | 0 | 0.572 | — | ModelScope:xbgai123/xbgai123/xiaobaogongai-contract-risk |
+| #29 | [Cournot](https://clawhub.ai/cournot-ai/skills/cournot) | 股票 / 量化 / 金融数据 | ClawHub #177 | 1/4 | 社区 / 个人 | — | 0.571 | — | ClawHub:cournot-ai/cournot |
+| #30 | [天衍量化作战助手](https://modelscope.cn/skills/bnpysse/tianyan-quant-helper) | 股票 / 量化 / 金融数据 | ModelScope #86 | 1/4 | 社区 / 个人 | 0 | 0.528 | — | ModelScope:bnpysse/bnpysse/tianyan-quant-helper |
+| #31 | [local-docguard-skill](https://modelscope.cn/skills/Lethehong/docguard-skill) | 法律 / 合同 / 诉讼 | ModelScope #61 | 1/4 | 社区 / 个人 | 0 | 0.526 | — | Leterhong/docguard-skill |
+| #32 | [opennews](https://clawhub.ai/infra403/skills/opennews-mcp) | 股票 / 量化 / 金融数据 | ClawHub #169 | 1/4 | 社区 / 个人 | — | 0.508 | — | ClawHub:infra403/opennews-mcp |
 | #33 | [Stock Watcher](https://clawhub.ai/robin797860/skills/stock-watcher) | 股票 / 量化 / 金融数据 | ClawHub #81 | 1/4 | 社区 / 个人 | — | 0.496 | — | ClawHub:robin797860/stock-watcher |
-| #34 | [降AI率 · 去AI味 · 中文专用优化](https://skillhub.cn/skills/jiangai) | 股票 / 量化 / 金融数据 | SkillHub #383 | 1/4 | 社区 / 个人 | — | 0.493 | — | SkillHub:user_34343d1f/jiangai |
+| #34 | [降AI率 · 去AI味 · 中文专用优化](https://skillhub.cn/skills/jiangai) | 股票 / 量化 / 金融数据 | SkillHub #384 | 1/4 | 社区 / 个人 | — | 0.493 | — | SkillHub:user_34343d1f/jiangai |
 | #35 | [Stock Market Pro](https://clawhub.ai/kys42/skills/stock-market-pro) | 股票 / 量化 / 金融数据 | ClawHub #101 | 1/4 | 社区 / 个人 | — | 0.484 | — | ClawHub:kys42/stock-market-pro |
 | #36 | [China Stock Analysis](https://clawhub.ai/paulshe/skills/china-stock-analysis) | 股票 / 量化 / 金融数据 | ClawHub #116 | 1/4 | 社区 / 个人 | — | 0.475 | — | ClawHub:paulshe/china-stock-analysis |
 | #37 | [支付宝 AI 付 Skill](https://modelscope.cn/skills/Alipay/alipay-aipay) | 其他金融与法务 | ModelScope #118 | 1/4 | 社区 / 个人 | 0 | 0.474 | — | ModelScope:aimeow/Alipay/alipay-aipay |
-| #38 | [OCR 财务提取 Skill](https://modelscope.cn/skills/WEIAIb/ocr-finance-skill) | 财务 / 会计 / 发票 | ModelScope #46 | 1/4 | 社区 / 个人 | 0 | 0.473 | — | ModelScope:WEIAIb/WEIAIb/ocr-finance-skill |
+| #38 | [OCR 财务提取 Skill](https://modelscope.cn/skills/WEIAIb/ocr-finance-skill) | 财务 / 会计 / 发票 | ModelScope #47 | 1/4 | 社区 / 个人 | 0 | 0.472 | — | ModelScope:WEIAIb/WEIAIb/ocr-finance-skill |
 | #39 | [本地合同审阅套件](https://modelscope.cn/skills/Neolnfra/locallegal-suite) | 法律 / 合同 / 诉讼 | ModelScope #155 | 1/4 | 社区 / 个人 | 0 | 0.470 | — | ModelScope:Neolnfra/Neolnfra/locallegal-suite |
 | #40 | [通达信股票专业数据源](https://skillhub.cn/skills/tdx-pro) | 股票 / 量化 / 金融数据 | SkillHub #435 | 1/4 | 社区 / 个人 | — | 0.466 | — | SkillHub:user_8c7f0f65/tdx-pro |
 | #41 | [Intelligent Stocks Screener](https://clawhub.ai/financial-ai-analyst/skills/mx-stocks-screener) | 股票 / 量化 / 金融数据 | ClawHub #132 | 1/4 | 社区 / 个人 | — | 0.465 | — | ClawHub:financial-ai-analyst/mx-stocks-screener |
-| #42 | [tushare-finance](https://modelscope.cn/skills/@leoyeai/tushare-finance) | 股票 / 量化 / 金融数据 | ModelScope #62 | 1/4 | 社区 / 个人 | 0 | 0.462 | — | leoyeai/openclaw-master-skills/skills/tushare-finance |
+| #42 | [tushare-finance](https://modelscope.cn/skills/@leoyeai/tushare-finance) | 股票 / 量化 / 金融数据 | ModelScope #59 | 1/4 | 社区 / 个人 | 0 | 0.464 | — | leoyeai/openclaw-master-skills/skills/tushare-finance |
 | #43 | [tushare-finance](https://clawhub.ai/stanleychanh/skills/tushare-finance) | 股票 / 量化 / 金融数据 | ClawHub #141 | 1/4 | 社区 / 个人 | — | 0.460 | — | ClawHub:stanleychanh/tushare-finance |
 | #44 | [同花顺](https://skillhub.cn/skills/straightflush) | 股票 / 量化 / 金融数据 | SkillHub #451 | 1/4 | 社区 / 个人 | — | 0.457 | — | SkillHub:user_6b3ace61/straightflush |
-| #45 | [法律服务](https://skillhub.cn/skills/law-skills) | 法律 / 合同 / 诉讼 | SkillHub #454 | 1/4 | 社区 / 个人 | — | 0.456 | — | SkillHub:user_5fa95d36/law-skills |
+| #45 | [法律服务](https://skillhub.cn/skills/law-skills) | 法律 / 合同 / 诉讼 | SkillHub #453 | 1/4 | 社区 / 个人 | — | 0.456 | — | SkillHub:user_5fa95d36/law-skills |
 | #46 | [命理大师](https://clawhub.ai/wscats/skills/university-applications) | 财务 / 会计 / 发票 | ClawHub #149 | 1/4 | 社区 / 个人 | — | 0.455 | — | ClawHub:wscats/university-applications |
-| #47 | [glmv-stock-analyst](https://modelscope.cn/skills/@zai-org/glmv-stock-analyst) | 股票 / 量化 / 金融数据 | ModelScope #74 | 1/4 | 社区 / 个人 | 142 | 0.453 | — | zai-org/GLM-skills/skills/glmv-stock-analyst |
+| #47 | [glmv-stock-analyst](https://modelscope.cn/skills/@zai-org/glmv-stock-analyst) | 股票 / 量化 / 金融数据 | ModelScope #74 | 1/4 | 社区 / 个人 | 142 | 0.454 | — | zai-org/GLM-skills/skills/glmv-stock-analyst |
 | #48 | [同花顺股票接口](https://skillhub.cn/skills/ths-advanced-analysis) | 股票 / 量化 / 金融数据 | SkillHub #466 | 1/4 | 社区 / 个人 | — | 0.449 | — | SkillHub:clawhub_bensema/ths-advanced-analysis |
 | #49 | [Yahoo Finance](https://clawhub.ai/ajanraj/skills/yahoo-finance) | 股票 / 量化 / 金融数据 | ClawHub #168 | 1/4 | 社区 / 个人 | — | 0.444 | — | ClawHub:ajanraj/yahoo-finance |
 | #50 | [LNBits Wallet wtih QR Code](https://clawhub.ai/jamestsetsekas/skills/lnbits-with-qrcode) | 财务 / 会计 / 发票 | ClawHub #170 | 1/4 | 社区 / 个人 | — | 0.443 | — | ClawHub:jamestsetsekas/lnbits-with-qrcode |
 | #51 | [T Trading](https://clawhub.ai/wscats/skills/t-trading) | 股票 / 量化 / 金融数据 | ClawHub #178 | 1/4 | 社区 / 个人 | — | 0.439 | — | ClawHub:wscats/t-trading |
 | #52 | [A股量化回测策略引擎](https://skillhub.cn/skills/quant-backtest-strategy) | 股票 / 量化 / 金融数据 | SkillHub #492 | 1/4 | 社区 / 个人 | — | 0.436 | — | SkillHub:user_a9caeb3c/quant-backtest-strategy |
-| #53 | [AI 面试陪练官](https://modelscope.cn/skills/ayuannn/interview-coach-agent) | 股票 / 量化 / 金融数据 | ModelScope #216 | 1/4 | 社区 / 个人 | 0 | 0.426 | — | ModelScope:ayuannn/ayuannn/interview-coach-agent |
-| #54 | [支付宝租赁集成](https://modelscope.cn/skills/AntGroup/alipay-rental-integration) | 其他金融与法务 | ModelScope #235 | 1/4 | 社区 / 个人 | 0 | 0.420 | — | ModelScope:dongl1111/AntGroup/alipay-rental-integration |
+| #53 | [AI 面试陪练官](https://modelscope.cn/skills/ayuannn/interview-coach-agent) | 股票 / 量化 / 金融数据 | ModelScope #215 | 1/4 | 社区 / 个人 | 0 | 0.426 | — | ModelScope:ayuannn/ayuannn/interview-coach-agent |
+| #54 | [支付宝租赁集成](https://modelscope.cn/skills/AntGroup/alipay-rental-integration) | 其他金融与法务 | ModelScope #239 | 1/4 | 社区 / 个人 | 0 | 0.418 | — | ModelScope:dongl1111/AntGroup/alipay-rental-integration |
 | #55 | [tushare](https://clawhub.ai/lidayan/skills/tushare-data) | 股票 / 量化 / 金融数据 | ClawHub #244 | 1/4 | 社区 / 个人 | — | 0.415 | — | ClawHub:lidayan/tushare-data |
 | #56 | [Stock Monitor](https://clawhub.ai/thirtyfang/skills/stock-monitor-skill) | 股票 / 量化 / 金融数据 | ClawHub #225 | 1/4 | 社区 / 个人 | — | 0.413 | — | ClawHub:thirtyfang/stock-monitor-skill |
-| #57 | [本地发票台账助手](https://modelscope.cn/skills/xiongwenhao/local-invoice-ocr) | 财务 / 会计 / 发票 | ModelScope #223 | 1/4 | 社区 / 个人 | 0 | 0.407 | — | xiongwenhao112/local-invoice-ocr |
+| #57 | [本地发票台账助手](https://modelscope.cn/skills/xiongwenhao/local-invoice-ocr) | 财务 / 会计 / 发票 | ModelScope #219 | 1/4 | 社区 / 个人 | 0 | 0.409 | — | xiongwenhao112/local-invoice-ocr |
 | #58 | [Crypto Market Data Skill (No Key Required)](https://clawhub.ai/liam8/skills/crypto-market-data) | 股票 / 量化 / 金融数据 | ClawHub #246 | 1/4 | 社区 / 个人 | — | 0.402 | — | ClawHub:liam8/crypto-market-data |
-| #59 | [stock-analysis](https://modelscope.cn/skills/@liusai0820/stock-analysis-skill) | 股票 / 量化 / 金融数据 | ModelScope #164 | 1/4 | 社区 / 个人 | 14 | 0.401 | — | liusai0820/stock-analysis-skill |
+| #59 | [stock-analysis](https://modelscope.cn/skills/@liusai0820/stock-analysis-skill) | 股票 / 量化 / 金融数据 | ModelScope #166 | 1/4 | 社区 / 个人 | 14 | 0.400 | — | liusai0820/stock-analysis-skill |
 | #60 | [Global Macro Database Assistant](https://clawhub.ai/financial-ai-analyst/skills/mx-macro-data) | 股票 / 量化 / 金融数据 | ClawHub #251 | 1/4 | 社区 / 个人 | — | 0.399 | — | ClawHub:financial-ai-analyst/mx-macro-data |
-| #61 | [九宽趋势投研](https://modelscope.cn/skills/kb8183/jiukuan-stock-rps) | 股票 / 量化 / 金融数据 | ModelScope #409 | 1/4 | 社区 / 个人 | 0 | 0.390 | — | ModelScope:kb8183/kb8183/jiukuan-stock-rps |
-| #62 | [Local Document AI OpenVINO: MinerU Invoice Field Extraction](https://modelscope.cn/skills/yoyowz/local-document-ai-OpenVINO) | 财务 / 会计 / 发票 | ModelScope #194 | 1/4 | 社区 / 个人 | 0 | 0.384 | — | ModelScope:yoyowz/yoyowz/local-document-ai-OpenVINO |
-| #63 | [investoday-finance-data](https://modelscope.cn/skills/@kenneth-bro/investoday-finance-data) | 股票 / 量化 / 金融数据 | ModelScope #195 | 1/4 | 社区 / 个人 | 0 | 0.383 | — | ModelScope:jakexiao/@kenneth-bro/investoday-finance-data |
+| #61 | [九宽趋势投研](https://modelscope.cn/skills/kb8183/jiukuan-stock-rps) | 股票 / 量化 / 金融数据 | ModelScope #401 | 1/4 | 社区 / 个人 | 0 | 0.394 | — | ModelScope:kb8183/kb8183/jiukuan-stock-rps |
+| #62 | [investoday-finance-data](https://modelscope.cn/skills/@kenneth-bro/investoday-finance-data) | 股票 / 量化 / 金融数据 | ModelScope #194 | 1/4 | 社区 / 个人 | 0 | 0.384 | — | ModelScope:jakexiao/@kenneth-bro/investoday-finance-data |
+| #63 | [Local Document AI OpenVINO: MinerU Invoice Field Extraction](https://modelscope.cn/skills/yoyowz/local-document-ai-OpenVINO) | 财务 / 会计 / 发票 | ModelScope #197 | 1/4 | 社区 / 个人 | 0 | 0.382 | — | ModelScope:yoyowz/yoyowz/local-document-ai-OpenVINO |
 | #64 | [Stock Monitor](https://clawhub.ai/shengbinxu/skills/stock-monitor) | 股票 / 量化 / 金融数据 | ClawHub #291 | 1/4 | 社区 / 个人 | — | 0.377 | — | ClawHub:shengbinxu/stock-monitor |
 | #65 | [ming-doc-intel：本地文档情报四色卡片](https://modelscope.cn/skills/magicsumi/ming-doc-intel) | 法律 / 合同 / 诉讼 | ModelScope #300 | 1/4 | 社区 / 个人 | 0 | 0.377 | — | ModelScope:magicsumi/magicsumi/ming-doc-intel |
 | #66 | [finance](https://clawhub.ai/anton-roos/skills/finance) | 股票 / 量化 / 金融数据 | ClawHub #315 | 1/4 | 社区 / 个人 | — | 0.364 | — | ClawHub:anton-roos/finance |
 | #67 | [租赁电子合同回传Skill](https://modelscope.cn/skills/AntGroup/alipay-rental-econtract-attach) | 法律 / 合同 / 诉讼 | ModelScope #242 | 1/4 | 社区 / 个人 | 0 | 0.357 | — | ModelScope:dongl1111/AntGroup/alipay-rental-econtract-attach |
 | #68 | [Stock Info Explorer](https://clawhub.ai/kys42/skills/stock-info-explorer) | 股票 / 量化 / 金融数据 | ClawHub #329 | 1/4 | 社区 / 个人 | — | 0.357 | — | ClawHub:kys42/stock-info-explorer |
 | #69 | [Tushare Pro](https://clawhub.ai/manifoldor/skills/tushare) | 股票 / 量化 / 金融数据 | ClawHub #380 | 1/4 | 社区 / 个人 | — | 0.330 | — | ClawHub:manifoldor/tushare |
-| #70 | [akshare-stock](https://clawhub.ai/sunshine-del-ux/skills/new-akshare-stock) | 股票 / 量化 / 金融数据 | ClawHub #390 | 1/4 | 社区 / 个人 | — | 0.324 | — | ClawHub:sunshine-del-ux/new-akshare-stock |
-| #71 | [热门题材挖掘](https://modelscope.cn/skills/gdfed7/xjx-hot-theme-miner) | 股票 / 量化 / 金融数据 | ModelScope #306 | 1/4 | 社区 / 个人 | 0 | 0.323 | — | ModelScope:gdfed7/gdfed7/xjx-hot-theme-miner |
-| #72 | [eastmoney skills](https://clawhub.ai/qqk000/skills/eastmoney-stock-simulator) | 股票 / 量化 / 金融数据 | ClawHub #398 | 1/4 | 社区 / 个人 | — | 0.320 | — | ClawHub:qqk000/eastmoney-stock-simulator |
-| #73 | [Qveris](https://clawhub.ai/hqman/skills/qveris) | 股票 / 量化 / 金融数据 | ClawHub #402 | 1/4 | 社区 / 个人 | — | 0.318 | — | ClawHub:hqman/qveris |
-| #74 | [Trading Coach](https://clawhub.ai/benzema216/skills/trading-coach) | 股票 / 量化 / 金融数据 | ClawHub #410 | 1/4 | 社区 / 个人 | — | 0.314 | — | ClawHub:benzema216/trading-coach |
-| #75 | [Fundamental Stock Analysis](https://clawhub.ai/nickfiorani/skills/fundamental-stock-analysis) | 股票 / 量化 / 金融数据 | ClawHub #421 | 1/4 | 社区 / 个人 | — | 0.308 | — | ClawHub:nickfiorani/fundamental-stock-analysis |
-| #76 | [Binance Pro](https://clawhub.ai/totaleasy/skills/binance-pro) | 股票 / 量化 / 金融数据 | ClawHub #472 | 1/4 | 社区 / 个人 | — | 0.281 | — | ClawHub:totaleasy/binance-pro |
-| #77 | [Portfolio Watcher](https://clawhub.ai/jhillin8/skills/portfolio-watcher) | 股票 / 量化 / 金融数据 | ClawHub #475 | 1/4 | 社区 / 个人 | — | 0.279 | — | ClawHub:jhillin8/portfolio-watcher |
-| #78 | [App Store 审核图自动生成器](https://modelscope.cn/skills/dudu007/appstore-screenshot-generator) | 股票 / 量化 / 金融数据 | ModelScope #390 | 1/4 | 社区 / 个人 | 0 | 0.278 | — | ModelScope:dudu007/dudu007/appstore-screenshot-generator |
-| #79 | [content-stock](https://clawhub.ai/fonilye/skills/content-stock) | 股票 / 量化 / 金融数据 | ClawHub #480 | 1/4 | 社区 / 个人 | — | 0.277 | — | ClawHub:fonilye/content-stock |
-| #80 | [akshare](https://modelscope.cn/skills/@arcaneorion/akshare) | 股票 / 量化 / 金融数据 | ModelScope #487 | 1/4 | 社区 / 个人 | 13 | 0.227 | — | arcaneorion/alice-single/skills/akshare |
+| #70 | [pricing](https://skills.sh/coreyhaines31/marketingskills/pricing) | 其他金融与法务 | Skills.sh #495 | 1/4 | 社区 / 个人 | — | 0.328 | — | coreyhaines31/marketingskills |
+| #71 | [热门题材挖掘](https://modelscope.cn/skills/gdfed7/xjx-hot-theme-miner) | 股票 / 量化 / 金融数据 | ModelScope #303 | 1/4 | 社区 / 个人 | 0 | 0.324 | — | ModelScope:gdfed7/gdfed7/xjx-hot-theme-miner |
+| #72 | [akshare-stock](https://clawhub.ai/sunshine-del-ux/skills/new-akshare-stock) | 股票 / 量化 / 金融数据 | ClawHub #390 | 1/4 | 社区 / 个人 | — | 0.324 | — | ClawHub:sunshine-del-ux/new-akshare-stock |
+| #73 | [eastmoney skills](https://clawhub.ai/qqk000/skills/eastmoney-stock-simulator) | 股票 / 量化 / 金融数据 | ClawHub #398 | 1/4 | 社区 / 个人 | — | 0.320 | — | ClawHub:qqk000/eastmoney-stock-simulator |
+| #74 | [Qveris](https://clawhub.ai/hqman/skills/qveris) | 股票 / 量化 / 金融数据 | ClawHub #402 | 1/4 | 社区 / 个人 | — | 0.318 | — | ClawHub:hqman/qveris |
+| #75 | [Trading Coach](https://clawhub.ai/benzema216/skills/trading-coach) | 股票 / 量化 / 金融数据 | ClawHub #410 | 1/4 | 社区 / 个人 | — | 0.314 | — | ClawHub:benzema216/trading-coach |
+| #76 | [Fundamental Stock Analysis](https://clawhub.ai/nickfiorani/skills/fundamental-stock-analysis) | 股票 / 量化 / 金融数据 | ClawHub #421 | 1/4 | 社区 / 个人 | — | 0.308 | — | ClawHub:nickfiorani/fundamental-stock-analysis |
+| #77 | [Binance Pro](https://clawhub.ai/totaleasy/skills/binance-pro) | 股票 / 量化 / 金融数据 | ClawHub #472 | 1/4 | 社区 / 个人 | — | 0.281 | — | ClawHub:totaleasy/binance-pro |
+| #78 | [Portfolio Watcher](https://clawhub.ai/jhillin8/skills/portfolio-watcher) | 股票 / 量化 / 金融数据 | ClawHub #475 | 1/4 | 社区 / 个人 | — | 0.279 | — | ClawHub:jhillin8/portfolio-watcher |
+| #79 | [App Store 审核图自动生成器](https://modelscope.cn/skills/dudu007/appstore-screenshot-generator) | 股票 / 量化 / 金融数据 | ModelScope #390 | 1/4 | 社区 / 个人 | 0 | 0.278 | — | ModelScope:dudu007/dudu007/appstore-screenshot-generator |
+| #80 | [content-stock](https://clawhub.ai/fonilye/skills/content-stock) | 股票 / 量化 / 金融数据 | ClawHub #480 | 1/4 | 社区 / 个人 | — | 0.277 | — | ClawHub:fonilye/content-stock |
+| #81 | [akshare](https://modelscope.cn/skills/@arcaneorion/akshare) | 股票 / 量化 / 金融数据 | ModelScope #493 | 1/4 | 社区 / 个人 | 13 | 0.224 | — | arcaneorion/alice-single/skills/akshare |
 
 > 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-500 的条目不强行计算排名。

@@ -19,8 +19,8 @@ Build or edit a slide deck (.pptx or Google Slides), render every slide to an im
 
 - 原仓库：`langchain-ai/open-swe`
 - 仓库内路径：`mda/skills/slide-decks`
-- 固定 commit：`d972937f5c46e721c60518a25051dc6ce7f91a38`
-- 来源链接：<https://github.com/langchain-ai/open-swe/tree/d972937f5c46e721c60518a25051dc6ce7f91a38/mda/skills/slide-decks>
+- 固定 commit：`f68b3e0ce367620d7e9c8a01c9022104148cca98`
+- 来源链接：<https://github.com/langchain-ai/open-swe/tree/f68b3e0ce367620d7e9c8a01c9022104148cca98/mda/skills/slide-decks>
 - 作者/组织：langchain-ai
 - 许可：MIT（`verified_file`）
 - 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
@@ -53,4 +53,4 @@ Build or edit a slide deck (.pptx or Google Slides), render every slide to an im
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T16:51:31.040437+00:00",
-  "current_snapshot_id": "edu-20261221-v02-daily-5",
-  "current_as_of": "2026-12-21T13:58:50.920013+00:00",
+  "generated_at": "2026-12-21T19:01:17.047740+00:00",
+  "current_snapshot_id": "edu-20261221-v02-daily-6",
+  "current_as_of": "2026-12-21T17:39:03.328913+00:00",
   "previous_snapshot_id": null,
   "previous_day": null,
   "has_history": false,
@@ -10,10 +10,10 @@
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
   "snapshots": [
     {
-      "id": "edu-20261221-v02-daily-5",
-      "run_id": "edu-20261221-v02-daily-5",
+      "id": "edu-20261221-v02-daily-6",
+      "run_id": "edu-20261221-v02-daily-6",
       "day": "2026-12-21",
-      "as_of": "2026-12-21T13:58:50.920013+00:00",
+      "as_of": "2026-12-21T17:39:03.328913+00:00",
       "platform_rows": 2000,
       "platform_row_counts": {
         "clawhub": 500,
@@ -23,7 +23,7 @@
       },
       "identities": 1901,
       "is_current": true,
-      "content_sha256": "71e1c82a807c53f2546a1e95de2cc19849db6f5c6c487de0b1496956f2b78ec1"
+      "content_sha256": "1cadd235805fa1f8590a23ac0d45b31eb27a461fc8ba06ad9028761e16878ef4"
     }
   ],
   "counts": {
@@ -42,20 +42,20 @@
   },
   "domain_counts": {
     "agent_tools": {
-      "total": 293,
+      "total": 294,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 293
+      "no_history": 294
     },
     "security": {
-      "total": 38,
+      "total": 37,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 38
+      "no_history": 37
     },
     "lifestyle": {
       "total": 32,
@@ -66,44 +66,44 @@
       "no_history": 32
     },
     "software": {
-      "total": 252,
+      "total": 242,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 252
+      "no_history": 242
     },
     "creative": {
-      "total": 303,
+      "total": 281,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 303
+      "no_history": 281
     },
     "business": {
-      "total": 133,
+      "total": 137,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 133
+      "no_history": 137
     },
     "office": {
-      "total": 253,
+      "total": 256,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 253
+      "no_history": 256
     },
     "finance_legal": {
-      "total": 80,
+      "total": 81,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 80
+      "no_history": 81
     },
     "data_ai": {
       "total": 54,
@@ -114,20 +114,20 @@
       "no_history": 54
     },
     "research": {
-      "total": 70,
+      "total": 71,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 70
+      "no_history": 71
     },
     "unsorted": {
-      "total": 339,
+      "total": 362,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 339
+      "no_history": 362
     },
     "engineering": {
       "total": 5,

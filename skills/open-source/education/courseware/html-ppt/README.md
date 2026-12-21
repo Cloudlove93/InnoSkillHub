@@ -34,7 +34,7 @@ HTML PPT Studio — author professional static HTML presentations in many styles
 |---|---|
 | 来源层级 | T3_high_star_repo |
 | authority | known_maintainer |
-| repo stars（仓库级） | 9494 |
+| repo stars（仓库级） | 9495 |
 | 更新天数 / 窗口 | 98 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
@@ -53,4 +53,4 @@ HTML PPT Studio — author professional static HTML presentations in many styles
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

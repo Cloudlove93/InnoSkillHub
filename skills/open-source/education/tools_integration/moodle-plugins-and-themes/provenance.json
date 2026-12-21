@@ -1,0 +1,52 @@
+{
+  "display_name": "moodle-plugins-and-themes",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tools_integration",
+  "primary_category": "tools_integration",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "saddamalsalfi/moodle-plugins-and-themes",
+  "repo_path": "skills/moodle-plugins-and-themes",
+  "commit": "7a0457229b793ee32ec763eaab6cd4418afe406f",
+  "source_url": "https://github.com/saddamalsalfi/moodle-plugins-and-themes/tree/7a0457229b793ee32ec763eaab6cd4418afe406f/skills/moodle-plugins-and-themes",
+  "author": "saddamalsalfi",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/upstream/skills/moodle-plugins-and-themes/LICENSE",
+      "source": "upstream",
+      "upstream_path": "skills/moodle-plugins-and-themes/LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "836ebba520424a4c3ab56e1ef30056f404abc9a1dabd9b11a630a81361cc78ec",
+  "source_files": 9,
+  "source_bytes": 36162,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/saddamalsalfi/moodle-plugins-and-themes/tree/7a0457229b793ee32ec763eaab6cd4418afe406f/skills/moodle-plugins-and-themes"
+}

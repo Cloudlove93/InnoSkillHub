@@ -19,8 +19,8 @@
 
 - 原仓库：`affaan-m/ECC`
 - 仓库内路径：`docs/ja-JP/skills/scientific-thinking-literature-review`
-- 固定 commit：`16726de9670960963ea7e8fac0253f3d23c89a5d`
-- 来源链接：<https://github.com/affaan-m/ECC/tree/16726de9670960963ea7e8fac0253f3d23c89a5d/docs/ja-JP/skills/scientific-thinking-literature-review>
+- 固定 commit：`2cf567c031dc11b42375b90924b6bbeed6bed43e`
+- 来源链接：<https://github.com/affaan-m/ECC/tree/2cf567c031dc11b42375b90924b6bbeed6bed43e/docs/ja-JP/skills/scientific-thinking-literature-review>
 - 作者/组织：affaan-m
 - 许可：MIT（`verified_file`）
 - 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
@@ -34,7 +34,7 @@
 |---|---|
 | 来源层级 | T3_high_star_repo |
 | authority | known_maintainer |
-| repo stars（仓库级） | 326117 |
+| repo stars（仓库级） | 326158 |
 | 更新天数 / 窗口 | 0 / 120 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
@@ -53,4 +53,4 @@
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

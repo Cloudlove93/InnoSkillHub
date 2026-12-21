@@ -1,0 +1,47 @@
+{
+  "display_name": "canvas",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tools_integration",
+  "primary_category": "tools_integration",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "iblai/k-12-agents",
+  "repo_path": "skills/canvas",
+  "commit": "54ee9d91eecd964fc100f4ec4bb2dbf500c82985",
+  "source_url": "https://github.com/iblai/k-12-agents/tree/54ee9d91eecd964fc100f4ec4bb2dbf500c82985/skills/canvas",
+  "author": "iblai",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "13e0244f6405de8d2f70dd5eb8eda78203d3a39421a5ea3deb89674dfda585ca",
+  "source_files": 1,
+  "source_bytes": 2546,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/iblai/k-12-agents/tree/54ee9d91eecd964fc100f4ec4bb2dbf500c82985/skills/canvas"
+}

@@ -19,8 +19,8 @@ Searches arXiv for preprints and academic papers, retrieves abstracts, and filte
 
 - 原仓库：`langchain-ai/deepagents`
 - 仓库内路径：`libs/code/examples/skills/arxiv-search`
-- 固定 commit：`d40db2a66a8f45395f3bdcc3d7e4c9728be8b99f`
-- 来源链接：<https://github.com/langchain-ai/deepagents/tree/d40db2a66a8f45395f3bdcc3d7e4c9728be8b99f/libs/code/examples/skills/arxiv-search>
+- 固定 commit：`d5ae2aafbc8b510e24d42aa60e2699277101cc1f`
+- 来源链接：<https://github.com/langchain-ai/deepagents/tree/d5ae2aafbc8b510e24d42aa60e2699277101cc1f/libs/code/examples/skills/arxiv-search>
 - 作者/组织：langchain-ai
 - 许可：MIT（`verified_file`）
 - 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
@@ -34,7 +34,7 @@ Searches arXiv for preprints and academic papers, retrieves abstracts, and filte
 |---|---|
 | 来源层级 | T1_official_benchmark |
 | authority | official_org |
-| repo stars（仓库级） | 32141 |
+| repo stars（仓库级） | 32142 |
 | 更新天数 / 窗口 | 0 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
@@ -53,4 +53,4 @@ Searches arXiv for preprints and academic papers, retrieves abstracts, and filte
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

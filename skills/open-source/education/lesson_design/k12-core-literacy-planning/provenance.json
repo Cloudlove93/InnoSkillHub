@@ -1,0 +1,47 @@
+{
+  "display_name": "k12-core-literacy-planning",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "THU-MAIC/OpenMAIC",
+  "repo_path": "skills/agent-runtime/k12-core-literacy-planning",
+  "commit": "b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9",
+  "source_url": "https://github.com/THU-MAIC/OpenMAIC/tree/b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9/skills/agent-runtime/k12-core-literacy-planning",
+  "author": "THU-MAIC",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "ea1db5262698708218151422a19e02b85b41c9b2ddd600a9f7b722102d90f868",
+  "source_files": 6,
+  "source_bytes": 21800,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/THU-MAIC/OpenMAIC/tree/b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9/skills/agent-runtime/k12-core-literacy-planning"
+}

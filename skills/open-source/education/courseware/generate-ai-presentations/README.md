@@ -35,7 +35,7 @@
 | 来源层级 | T4_long_tail |
 | authority | community |
 | repo stars（仓库级） | 78 |
-| 更新天数 / 窗口 | 118 / 365 |
+| 更新天数 / 窗口 | 119 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
@@ -43,7 +43,7 @@
 |---|---:|---:|
 | gate_strength | 1.000 | 0.29 |
 | source_authority | 0.500 | 0.24 |
-| freshness | 0.677 | 0.24 |
+| freshness | 0.674 | 0.24 |
 | repo_signal | 0.380 | 0.12 |
 | education_deliverable | 0.780 | 0.12 |
 
@@ -53,4 +53,4 @@
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

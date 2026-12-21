@@ -1,0 +1,47 @@
+{
+  "display_name": "homework-grader",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "grading",
+  "primary_category": "grading",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "ChantillyAn/homework-grader",
+  "repo_path": ".",
+  "commit": "5e9aab47822f87075c355c9bd661f8e073f8830a",
+  "source_url": "https://github.com/ChantillyAn/homework-grader/tree/5e9aab47822f87075c355c9bd661f8e073f8830a",
+  "author": "ChantillyAn",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "f4f656ddf3bedde98ba1ea96955a1e13675f40f201d45619b26e7c018304d936",
+  "source_files": 26,
+  "source_bytes": 300146,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/ChantillyAn/homework-grader/tree/5e9aab47822f87075c355c9bd661f8e073f8830a"
+}

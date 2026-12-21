@@ -1,0 +1,12 @@
+{
+  "name": "quiz-generator",
+  "description": "Write exam-style multiple-choice questions with distractors that require real subject knowledge to eliminate, not tone, length, or absurdity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Simone Elia",
+    "url": "https://github.com/Simooo45"
+  },
+  "homepage": "https://github.com/Simooo45/quiz-generator",
+  "repository": "https://github.com/Simooo45/quiz-generator",
+  "license": "MIT"
+}

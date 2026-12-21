@@ -1,0 +1,42 @@
+{
+  "display_name": "excel",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "data_visual",
+  "primary_category": "data_visual",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "overmind1980/office_file_skill",
+  "repo_path": "skills/excel",
+  "commit": "e4bb6d9acf798acd3f0130857cfef0b001431d4b",
+  "source_url": "https://github.com/overmind1980/office_file_skill/tree/e4bb6d9acf798acd3f0130857cfef0b001431d4b/skills/excel",
+  "author": "overmind1980",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "frontmatter_declared",
+  "license_basis": "Declared in SKILL.md frontmatter (MIT); no standalone LICENSE file was provided upstream.",
+  "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
+  "license_files": [
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "98305bc27cbefa35ab0832e4c292a54e6a668e33e1064bd95b242a9cdd173470",
+  "source_files": 7,
+  "source_bytes": 28094,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/overmind1980/office_file_skill/tree/e4bb6d9acf798acd3f0130857cfef0b001431d4b/skills/excel"
+}

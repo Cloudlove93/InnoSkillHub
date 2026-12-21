@@ -7,7 +7,7 @@
 **输出格式**：md · **可编辑性**：unknown  
 **许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
 **规范**：standard · **安全**：pass · **静态质量**：pass  
-**候选排序信号**：`0.883`（不是质量分）
+**候选排序信号**：`0.881`（不是质量分）
 
 ## 使用场景
 
@@ -34,8 +34,8 @@ Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, pro
 |---|---|
 | 来源层级 | T3_high_star_repo |
 | authority | known_maintainer |
-| repo stars（仓库级） | 59500 |
-| 更新天数 / 窗口 | 6 / 120 |
+| repo stars（仓库级） | 59512 |
+| 更新天数 / 窗口 | 7 / 120 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
@@ -43,7 +43,7 @@ Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, pro
 |---|---:|---:|
 | gate_strength | 1.000 | 0.29 |
 | source_authority | 0.750 | 0.24 |
-| freshness | 0.950 | 0.24 |
+| freshness | 0.942 | 0.24 |
 | repo_signal | 0.955 | 0.12 |
 | education_deliverable | 0.650 | 0.12 |
 
@@ -53,4 +53,4 @@ Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, pro
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。

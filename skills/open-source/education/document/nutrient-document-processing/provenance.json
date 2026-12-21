@@ -1,0 +1,47 @@
+{
+  "display_name": "nutrient-document-processing",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "affaan-m/ECC",
+  "repo_path": "docs/ja-JP/skills/nutrient-document-processing",
+  "commit": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+  "source_url": "https://github.com/affaan-m/ECC/tree/2cf567c031dc11b42375b90924b6bbeed6bed43e/docs/ja-JP/skills/nutrient-document-processing",
+  "author": "affaan-m",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "7e9838d2d8a235457bb783a78d6ccf5656de38d5cb2835c2657b063222f10f0d",
+  "source_files": 1,
+  "source_bytes": 6605,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/affaan-m/ECC/tree/2cf567c031dc11b42375b90924b6bbeed6bed43e/docs/ja-JP/skills/nutrient-document-processing"
+}

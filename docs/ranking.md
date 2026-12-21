@@ -14,7 +14,7 @@
 | freshness | 15% | 1 - 最近更新时间距今 / 180 天（以快照采集时间 as_of 计算）。 |
 | authority | 10% | 平台官方标记或已知官方组织 1.0；平台认证发布者 0.85；社区/个人 0.5。 |
 
-当前跨平台分布：2 平台 **75**、3 平台 **7**、4 平台 **0**。
+当前跨平台分布：2 平台 **76**、3 平台 **7**、4 平台 **0**。
 
 **仓库 star 的处理：** 仓库 star 是仓库级信号，不能当作单个 Skill 的平台热度，因此不进入全平台总榜；它单独展示，并在 GitHub 热榜和已发布教育候选榜中计权。
 
@@ -37,7 +37,7 @@
 | **SkillHub** | 500 | 平台原生下载量 Top-500 |
 | **ModelScope** | 500 | 公开目录扫描后按下载量计算（非官方下载榜） |
 | **Skills.sh** | 500 | 公开 all-time 安装量 |
-| **GitHub** | 158 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
+| **GitHub** | 191 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
 
 数据：[`catalog/platform-leaderboards.json`](../catalog/platform-leaderboards.json) · 交互视图：[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform)。
 
@@ -65,7 +65,7 @@
 
 ## 5. 已发布教育候选榜
 
-范围：67 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
+范围：105 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|
@@ -102,31 +102,31 @@
 
 | # | 仓库 | 主领域 | 仓库 star | 权威 | 信号 |
 |---:|---|---|---:|---|---:|
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.4k | 官方组织 | 0.957 |
-| 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.1k | 官方组织 | 0.932 |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.5k | 官方组织 | 0.957 |
+| 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.2k | 官方组织 | 0.932 |
 | 3 | [openai/codex](https://github.com/openai/codex) | 智能体与工具 | 139.5k | 官方组织 | 0.927 |
 | 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.7k | 官方组织 | 0.926 |
-| 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.7k | 官方组织 | 0.905 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.3k | 机构维护者 | 0.899 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.4k | 社区 / 个人 | 0.892 |
+| 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.8k | 官方组织 | 0.904 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.4k | 机构维护者 | 0.899 |
+| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.6k | 社区 / 个人 | 0.892 |
 | 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.5k | 机构维护者 | 0.891 |
 | 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 113k | 机构维护者 | 0.887 |
-| 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.4k | 机构维护者 | 0.887 |
+| 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.5k | 机构维护者 | 0.887 |
 
 ## 当前教育候选榜 Top 10
 
 | # | Skill | 主类 | 许可状态 | 候选信号 |
 |---:|---|---|---|---:|
-| 1 | [ppt-generation](../skills/open-source/education/courseware/ppt-generation/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.973 |
-| 2 | [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.957 |
-| 3 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.952 |
-| 4 | [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
-| 5 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.943 |
-| 6 | [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
-| 7 | [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | 成绩 / 学情数据与图表 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
-| 8 | [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.923 |
-| 9 | [pptx-deck-context](../skills/open-source/education/courseware/pptx-deck-context/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
-| 10 | [pptx-quality-gates](../skills/open-source/education/courseware/pptx-quality-gates/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
+| 1 | [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.957 |
+| 2 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.952 |
+| 3 | [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
+| 4 | [gpu-document-processing](../skills/open-source/education/document/gpu-document-processing/README.md) | 文档与讲义 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
+| 5 | [mermaid-diagrams](../skills/open-source/education/data_visual/mermaid-diagrams/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.942 |
+| 6 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.937 |
+| 7 | [systematic-literature-review](../skills/open-source/education/research_teaching/systematic-literature-review/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
+| 8 | [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
+| 9 | [slide-making-skill](../skills/open-source/education/courseware/slide-making-skill/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
+| 10 | [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
 
 ## 数据口径
 

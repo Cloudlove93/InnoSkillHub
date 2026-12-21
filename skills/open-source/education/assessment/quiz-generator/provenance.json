@@ -1,0 +1,47 @@
+{
+  "display_name": "quiz-generator",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "Simooo45/quiz-generator",
+  "repo_path": ".",
+  "commit": "60478730ac96fe6687578019ece4fff244a83ea7",
+  "source_url": "https://github.com/Simooo45/quiz-generator/tree/60478730ac96fe6687578019ece4fff244a83ea7",
+  "author": "Simooo45",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "7cdfbad5e738b46f6eca62fc378052f2ed99a96ae9325624f91f9a6348d32d6d",
+  "source_files": 7,
+  "source_bytes": 770573,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/Simooo45/quiz-generator/tree/60478730ac96fe6687578019ece4fff244a83ea7"
+}

@@ -1,0 +1,47 @@
+{
+  "display_name": "using-open-exam-skills",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "serenakeyitan/open-exam-skills",
+  "repo_path": "skills/using-open-exam-skills",
+  "commit": "fe13bb2239c45aa7674e08e22e46e9dea7d12f9b",
+  "source_url": "https://github.com/serenakeyitan/open-exam-skills/tree/fe13bb2239c45aa7674e08e22e46e9dea7d12f9b/skills/using-open-exam-skills",
+  "author": "serenakeyitan",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "0c2615a15368c7c63ed138be6caafd5851c992d2000026e32ebb502ff79eba9a",
+  "source_files": 1,
+  "source_bytes": 1087,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/serenakeyitan/open-exam-skills/tree/fe13bb2239c45aa7674e08e22e46e9dea7d12f9b/skills/using-open-exam-skills"
+}

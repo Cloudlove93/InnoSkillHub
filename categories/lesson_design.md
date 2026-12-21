@@ -2,7 +2,7 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**2** 条
+- 已发布 `high_quality_candidate`：**5** 条
 - 教育观察池：**14** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
@@ -10,7 +10,10 @@
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
 | [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.923 |
+| [k12-core-literacy-planning](../skills/open-source/education/lesson_design/k12-core-literacy-planning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.916 |
 | [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.894 |
+| [grill-with-curriculum](../skills/open-source/education/lesson_design/grill-with-curriculum/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
+| [improve-lesson-architecture](../skills/open-source/education/lesson_design/improve-lesson-architecture/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 
@@ -18,8 +21,8 @@
 |---|---|---:|---|
 | [教师个性化备课助手](https://skillhub.cn/skills/teacher-prep-skill) | SkillHub #222 | 1/4 | SkillHub:org-3plub05j/teacher-prep-skill |
 | [workbuddy-guide](https://skillhub.cn/skills/workbuddy-guide) | SkillHub #272 | 1/4 | SkillHub:user_814dbe54/workbuddy-guide |
-| [备课方案-万维易源](https://skillhub.cn/skills/lesson-plan-image-showapi) | SkillHub #406 | 1/4 | SkillHub:showapi/lesson-plan-image-showapi |
-| [教师备课助手](https://skillhub.cn/skills/teacher-lesson-planner) | SkillHub #495 | 1/4 | SkillHub:douease/teacher-lesson-planner |
+| [备课方案-万维易源](https://skillhub.cn/skills/lesson-plan-image-showapi) | SkillHub #405 | 1/4 | SkillHub:showapi/lesson-plan-image-showapi |
+| [教师备课助手](https://skillhub.cn/skills/teacher-lesson-planner) | SkillHub #494 | 1/4 | SkillHub:douease/teacher-lesson-planner |
 | [batch-lesson-plan](https://clawhub.ai/yon-gjun/skills/batch-lesson-plan) | ClawHub 搜索#3 | 1/4 | ClawHub:yon-gjun/batch-lesson-plan |
 | [curriculum-designer](https://modelscope.cn/skills/@diegosouzapw/curriculum-designer) | ModelScope 搜索#2 | 1/4 | diegosouzapw/awesome-omni-skill/skills/design/curriculum-designer |
 | [Lesson Plan Architect](https://clawhub.ai/archlab-space/skills/lesson-plan-architect) | ClawHub 搜索#1 | 1/4 | ClawHub:archlab-space/lesson-plan-architect |

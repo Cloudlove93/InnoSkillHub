@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moodle Plugins and Themes"
+  short_description: "Build and verify Moodle plugins and themes"
+  default_prompt: "Use $moodle-plugins-and-themes. Prepare this Moodle plugin for an upgrade that adds a user-linked record. Confirm the component and code root, use the matching upgrade savepoint and Privacy API interfaces, and verify clean installation, upgrade, and role boundaries."

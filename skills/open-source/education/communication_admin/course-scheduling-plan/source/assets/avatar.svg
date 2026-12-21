@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="排课核查">
-  <rect width="120" height="120" rx="26" fill="#165DFF"/>
-  <g><rect x="24" y="34" width="72" height="62" rx="10" fill="#FFFFFF"/><path d="M24 44a10 10 0 0 1 10-10h52a10 10 0 0 1 10 10v8H24Z" fill="#9BBCFF"/><g fill="#FFFFFF"><rect x="38" y="22" width="9" height="18" rx="4.5"/><rect x="73" y="22" width="9" height="18" rx="4.5"/></g><g fill="#C7D9FF"><circle cx="42" cy="70" r="5"/><circle cx="60" cy="70" r="5"/><circle cx="78" cy="70" r="5"/><circle cx="42" cy="85" r="5"/></g></g>
-</svg>

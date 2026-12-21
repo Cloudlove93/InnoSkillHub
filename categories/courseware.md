@@ -2,33 +2,38 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**20** 条
+- 已发布 `high_quality_candidate`：**25** 条
 - 教育观察池：**9** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [ppt-generation](../skills/open-source/education/courseware/ppt-generation/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.973 |
 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.952 |
-| [pptx](../skills/open-source/education/courseware/pptx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.943 |
+| [pptx](../skills/open-source/education/courseware/pptx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.937 |
+| [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.928 |
+| [slide-making-skill](../skills/open-source/education/courseware/slide-making-skill/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.928 |
+| [pptx-import](../skills/open-source/education/courseware/pptx-import/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.922 |
+| [color-font-skill](../skills/open-source/education/courseware/color-font-skill/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.922 |
+| [design-style-skill](../skills/open-source/education/courseware/design-style-skill/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.922 |
 | [pptx-deck-context](../skills/open-source/education/courseware/pptx-deck-context/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.919 |
 | [pptx-quality-gates](../skills/open-source/education/courseware/pptx-quality-gates/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.919 |
+| [pptx-slide-specification](../skills/open-source/education/courseware/pptx-slide-specification/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.919 |
+| [frontend-slides](../skills/open-source/education/courseware/frontend-slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.909 |
 | [slides](../skills/open-source/education/courseware/slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.898 |
-| [nature-paper2ppt](../skills/open-source/education/courseware/nature-paper2ppt/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.879 |
-| [web-design-engineer](../skills/open-source/education/courseware/web-design-engineer/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.846 |
-| [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.822 |
+| [ppt-generation](../skills/open-source/education/courseware/ppt-generation/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.894 |
+| [nature-paper2ppt](../skills/open-source/education/courseware/nature-paper2ppt/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.873 |
+| [pptx-generator](../skills/open-source/education/courseware/pptx-generator-01814140/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.781 |
 | [html-ppt](../skills/open-source/education/courseware/html-ppt/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.781 |
-| [fetch-slides](../skills/open-source/education/courseware/fetch-slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.755 |
-| [ai-hive-assistant-ppt-create](../skills/open-source/education/courseware/ai-hive-assistant-ppt-create/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.750 |
-| [ai-hive-assistant-teaching-slides](../skills/open-source/education/courseware/ai-hive-assistant-teaching-slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.750 |
-| [convert-slides-to-images](../skills/open-source/education/courseware/convert-slides-to-images/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.737 |
-| [deck-template-retouch](../skills/open-source/education/courseware/deck-template-retouch/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.731 |
-| [textbook-to-courseware](../skills/open-source/education/courseware/textbook-to-courseware/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.725 |
-| [office-academic-skill](../skills/open-source/education/courseware/office-academic-skill/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.716 |
+| [fetch-slides](../skills/open-source/education/courseware/fetch-slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.754 |
+| [convert-slides-to-images](../skills/open-source/education/courseware/convert-slides-to-images/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.736 |
+| [deck-template-retouch](../skills/open-source/education/courseware/deck-template-retouch/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.730 |
+| [textbook-to-courseware](../skills/open-source/education/courseware/textbook-to-courseware/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.724 |
 | [interactive-courseware](../skills/open-source/education/courseware/interactive-courseware/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.710 |
 | [generate-ai-presentations](../skills/open-source/education/courseware/generate-ai-presentations/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.707 |
+| [ppt-agent](../skills/open-source/education/courseware/ppt-agent/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.661 |
 | [powerpoint-slides](../skills/open-source/education/courseware/powerpoint-slides/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.609 |
+| [glmv-pdf-to-ppt](../skills/open-source/education/courseware/glmv-pdf-to-ppt/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.570 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 
@@ -36,8 +41,8 @@
 |---|---|---:|---|
 | [课程配音工作室](https://skillhub.cn/skills/course-narration-studio) | SkillHub #253 | 1/4 | SkillHub:beatra-ai/course-narration-studio |
 | [第四代交互式课件](https://skillhub.cn/skills/interactive-courseware-builder) | SkillHub #218 | 1/4 | SkillHub:user_2761353a/interactive-courseware-builder |
-| [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | SkillHub #250 | 1/4 | SkillHub:user_738c00b9/micro-lesson-maker |
-| [课件配音](https://skillhub.cn/skills/slide-narration-studio) | SkillHub #275 | 1/4 | SkillHub:user_738c00b9/slide-narration-studio |
+| [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | SkillHub #247 | 1/4 | SkillHub:user_738c00b9/micro-lesson-maker |
+| [课件配音](https://skillhub.cn/skills/slide-narration-studio) | SkillHub #274 | 1/4 | SkillHub:user_738c00b9/slide-narration-studio |
 | [数字人讲课·教学视频与讲课视频](https://skillhub.cn/skills/lecture-video-maker) | SkillHub #307 | 1/4 | SkillHub:user_738c00b9/lecture-video-maker |
 | [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | SkillHub #363 | 1/4 | SkillHub:user_738c00b9/ai-courseware-maker |
 | [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | SkillHub #433 | 1/4 | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |

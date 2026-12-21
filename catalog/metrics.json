@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261221-v02-daily-5",
-  "candidate_run_id": "edu-20261221-v02-top500-published",
-  "github_run_id": "edu-20261221-v02-daily-5",
-  "generated_at": "2026-12-21T16:51:31.040437+00:00",
-  "finished_at": "2026-12-21T14:08:11.749196+00:00",
+  "run_id": "edu-20261221-v02-daily-6",
+  "candidate_run_id": "edu-20261221-v02-top500-published-r3",
+  "github_run_id": "edu-20261221-v02-daily-6",
+  "generated_at": "2026-12-21T19:01:17.047740+00:00",
+  "finished_at": "2026-12-21T17:51:11.986755+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -26,13 +26,13 @@
       "verified_top": true,
       "metric": "computed downloads descending from ModelScope public catalog",
       "rank_source": "computed_public_catalog",
-      "catalog_total": 89647,
-      "covered": 89633,
+      "catalog_total": 89659,
+      "covered": 89645,
       "coverage": 0.999844,
       "coverage_complete": false,
       "uncovered": 14,
-      "cache_used": true,
-      "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89633/89647, 99.98%); 14 unclassified rows not reachable via L1 filters"
+      "cache_used": false,
+      "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89645/89659, 99.98%); 14 unclassified rows not reachable via L1 filters"
     },
     "skills_sh": {
       "requested": 500,
@@ -45,7 +45,7 @@
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 229,
+    "raw_search_rows": 230,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -60,110 +60,111 @@
       "tools_integration": 10
     }
   },
-  "selected": 320,
-  "packages": 254,
-  "static_attempts": 176,
-  "static_passes": 109,
-  "high_quality_candidates": 67,
-  "unsorted": 276,
-  "rejected": 2547,
-  "errors": 70,
+  "selected": 507,
+  "packages": 327,
+  "static_attempts": 187,
+  "static_passes": 110,
+  "high_quality_candidates": 105,
+  "unsorted": 327,
+  "rejected": 2399,
+  "errors": 212,
   "blockers": 3,
   "category_counts": {
-    "courseware": 20,
-    "lesson_design": 2,
-    "assessment": 9,
-    "grading": 2,
-    "tutoring": 9,
-    "document": 3,
-    "data_visual": 5,
+    "courseware": 25,
+    "lesson_design": 5,
+    "assessment": 8,
+    "grading": 5,
+    "tutoring": 16,
+    "document": 12,
+    "data_visual": 10,
     "communication_admin": 5,
-    "research_teaching": 6,
-    "tools_integration": 6
+    "research_teaching": 9,
+    "tools_integration": 10
   },
   "priority_counts": {
-    "P0": 31,
-    "P1": 19,
-    "P2": 17
+    "P0": 38,
+    "P1": 43,
+    "P2": 24
   },
   "tiers": {
-    "T1_official_benchmark": 9,
-    "T2_verified_registry": 0,
-    "T3_high_star_repo": 35,
-    "T4_long_tail": 23
+    "T1_official_benchmark": 20,
+    "T2_verified_registry": 2,
+    "T3_high_star_repo": 47,
+    "T4_long_tail": 36
   },
   "authority": {
-    "official_org": 9,
-    "community": 41,
-    "known_maintainer": 17
+    "official_org": 20,
+    "community": 62,
+    "known_maintainer": 21,
+    "curated_registry": 2
   },
   "freshness_bands": {
-    "0-30": 39,
-    "181-365": 5,
-    "31-120": 17,
-    "121-180": 6
+    "0-30": 57,
+    "31-120": 25,
+    "181-365": 15,
+    "121-180": 8
   },
   "repo_stars_bands": {
-    "1000+": 24,
-    "100-999": 20,
-    "20-99": 17,
-    "<20": 4,
-    "unknown": 2
+    "1000+": 40,
+    "100-999": 28,
+    "unknown": 5,
+    "20-99": 20,
+    "<20": 12
   },
   "gates": {
     "spec_valid": {
-      "passed": 230,
-      "attempted": 254,
-      "pass_rate": 0.9055,
-      "failed": 24,
+      "passed": 292,
+      "attempted": 327,
+      "pass_rate": 0.893,
+      "failed": 35,
       "unknown": 0
     },
     "license_clear": {
-      "passed": 191,
-      "attempted": 254,
-      "pass_rate": 0.752,
-      "failed": 63,
+      "passed": 209,
+      "attempted": 327,
+      "pass_rate": 0.6391,
+      "failed": 118,
       "unknown": 0
     },
     "security_pass": {
-      "passed": 109,
-      "attempted": 176,
-      "pass_rate": 0.6193,
-      "failed": 59,
-      "unknown": 8
+      "passed": 110,
+      "attempted": 187,
+      "pass_rate": 0.5882,
+      "failed": 70,
+      "unknown": 7
     },
     "static_quality_pass": {
-      "passed": 171,
-      "attempted": 176,
-      "pass_rate": 0.9716,
+      "passed": 180,
+      "attempted": 187,
+      "pass_rate": 0.9626,
       "failed": 0,
-      "unknown": 5
+      "unknown": 7
     }
   },
-  "unsorted_rate": 0.0955,
-  "duplicate_rate": 0.1111,
+  "unsorted_rate": 0.1155,
+  "duplicate_rate": 0.0106,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 416,
+    "discovered_repos": 350,
     "validation_attempts": 60,
     "validated": 22,
     "new_sources": 0,
     "needs_spec": 2,
-    "api_blocked": false,
+    "api_blocked": true,
     "cache_fallback_validated": 0
   },
   "snapshot_validation": {
     "status": "pass",
     "errors": 0,
-    "warnings": 0
+    "warnings": 1
   },
   "source_health": {
-    "total": 372,
-    "enabled": 312,
+    "total": 400,
+    "enabled": 346,
     "health": {
-      "active": 312,
-      "stale": 32,
-      "disabled": 28
+      "active": 346,
+      "stale": 31,
+      "disabled": 23
     }
   },
   "external_model_tokens": 0,
@@ -172,16 +173,16 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261221-v02-top500-published",
-    "identities": 67,
+    "source_run_id": "edu-20261221-v02-top500-published-r3",
+    "identities": 105,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
       "inno-spark-only": 0,
       "commercial-apply": 0,
-      "open-source": 67
+      "open-source": 105
     },
     "domain_counts": {
-      "education": 67,
+      "education": 105,
       "research": 0,
       "office": 0,
       "software": 0,
@@ -195,24 +196,28 @@
       "lifestyle": 0
     },
     "education_subcategory_counts": {
-      "courseware": 20,
-      "lesson_design": 2,
-      "assessment": 9,
-      "grading": 2,
-      "tutoring": 9,
-      "document": 3,
-      "data_visual": 5,
+      "courseware": 25,
+      "lesson_design": 5,
+      "assessment": 8,
+      "grading": 5,
+      "tutoring": 16,
+      "document": 12,
+      "data_visual": 10,
       "communication_admin": 5,
-      "research_teaching": 6,
-      "tools_integration": 6
+      "research_teaching": 9,
+      "tools_integration": 10
     },
     "license_status_counts": {
-      "verified_file": 65,
-      "frontmatter_declared": 2
+      "verified_file": 99,
+      "frontmatter_declared": 6
     },
     "frontmatter_only": [
-      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
-      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication"
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication",
+      "open-source:registry:skillhub:org-ln4nqpas/pptx-generator",
+      "open-source:registry:skillhub:user_87f6522b/excel-xlsx",
+      "open-source:github:overmind1980/office_file_skill:skills/excel",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-renewal-report",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-solo-dashboard"
     ]
   },
   "observed_pool": {
@@ -221,74 +226,74 @@
     "platform_top_rows": 2000,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 1908,
-      "2": 76,
+      "1": 1907,
+      "2": 77,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
-      "education": 103,
-      "research": 79,
-      "office": 270,
-      "software": 252,
+      "education": 106,
+      "research": 80,
+      "office": 269,
+      "software": 242,
       "data_ai": 59,
-      "creative": 303,
-      "business": 135,
-      "finance_legal": 80,
-      "security": 38,
-      "agent_tools": 294,
+      "creative": 281,
+      "business": 139,
+      "finance_legal": 81,
+      "security": 37,
+      "agent_tools": 295,
       "engineering": 7,
       "lifestyle": 32,
-      "unsorted": 339
+      "unsorted": 363
     },
-    "unsorted": 339,
-    "unsorted_rate": 0.1703,
+    "unsorted": 363,
+    "unsorted_rate": 0.1823,
     "authority_counts": {
-      "official_org": 149,
+      "official_org": 167,
       "verified_publisher": 210,
-      "community": 1632
+      "community": 1614
     },
     "repo_star_band_counts": {
       "1000+": 20,
-      "100-999": 33,
+      "100-999": 30,
       "20-99": 11,
       "<20": 457,
-      "unknown": 1470
+      "unknown": 1473
     },
     "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261221-v02-daily-5",
-    "repositories": 158,
-    "sampled_skills": 856,
+    "run_id": "edu-20261221-v02-daily-6",
+    "repositories": 191,
+    "sampled_skills": 959,
     "domain_counts": {
-      "office": 29,
-      "software": 43,
-      "agent_tools": 14,
-      "research": 8,
-      "creative": 13,
+      "office": 32,
+      "software": 49,
+      "agent_tools": 13,
+      "research": 9,
+      "creative": 16,
       "security": 4,
-      "data_ai": 7,
+      "data_ai": 9,
+      "education": 51,
       "lifestyle": 1,
-      "business": 7,
-      "education": 32
+      "business": 7
     },
     "authority_counts": {
-      "official_org": 32,
-      "known_maintainer": 22,
-      "community": 104
+      "official_org": 33,
+      "known_maintainer": 25,
+      "community": 133
     },
     "star_band_counts": {
-      "1000+": 115,
-      "100-999": 18,
-      "20-99": 12,
-      "<20": 13
+      "1000+": 124,
+      "100-999": 26,
+      "20-99": 18,
+      "<20": 23
     },
-    "query_count": 55,
-    "discovered_repos": 258,
-    "new_sources": 1,
+    "query_count": 56,
+    "discovered_repos": 255,
+    "new_sources": 0,
     "api_blocked": false,
     "token_present": true
   },
@@ -297,37 +302,37 @@
     "requested_per_platform": 500,
     "identities": 1901,
     "cross_platform_counts": {
-      "1": 1819,
-      "2": 75,
+      "1": 1818,
+      "2": 76,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
       "education": 49,
-      "research": 70,
-      "office": 253,
-      "software": 252,
+      "research": 71,
+      "office": 256,
+      "software": 242,
       "data_ai": 54,
-      "creative": 303,
-      "business": 133,
-      "finance_legal": 80,
-      "security": 38,
-      "agent_tools": 293,
+      "creative": 281,
+      "business": 137,
+      "finance_legal": 81,
+      "security": 37,
+      "agent_tools": 294,
       "engineering": 5,
       "lifestyle": 32,
-      "unsorted": 339
+      "unsorted": 362
     },
     "authority_counts": {
-      "official_org": 149,
+      "official_org": 167,
       "verified_publisher": 201,
-      "community": 1551
+      "community": 1533
     },
     "repo_star_band_counts": {
       "1000+": 20,
       "100-999": 23,
       "20-99": 10,
-      "<20": 437,
-      "unknown": 1411
+      "<20": 438,
+      "unknown": 1410
     },
     "weights": {
       "platform_coverage": 0.3,
@@ -340,7 +345,7 @@
   },
   "history": {
     "has_history": false,
-    "current_snapshot_id": "edu-20261221-v02-daily-5",
+    "current_snapshot_id": "edu-20261221-v02-daily-6",
     "previous_snapshot_id": null,
     "snapshot_count": 1,
     "counts": {

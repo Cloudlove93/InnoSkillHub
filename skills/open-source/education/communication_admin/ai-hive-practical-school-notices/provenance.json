@@ -1,0 +1,47 @@
+{
+  "display_name": "ai-hive-practical-school-notices",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "communication_admin",
+  "primary_category": "communication_admin",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "wubin1836/ai-hive-agent-skills",
+  "repo_path": "skills/ai-hive-practical-school-notices",
+  "commit": "769b697f97059bfe1ff4b5a5202499946b4aa2de",
+  "source_url": "https://github.com/wubin1836/ai-hive-agent-skills/tree/769b697f97059bfe1ff4b5a5202499946b4aa2de/skills/ai-hive-practical-school-notices",
+  "author": "wubin1836",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "0b239d07f5fd97480e6b6dc5a0df419a666afb81c0a60a99287e36de01693e83",
+  "source_files": 11,
+  "source_bytes": 34135,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/wubin1836/ai-hive-agent-skills/tree/769b697f97059bfe1ff4b5a5202499946b4aa2de/skills/ai-hive-practical-school-notices"
+}

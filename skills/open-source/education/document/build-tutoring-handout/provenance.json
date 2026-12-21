@@ -1,0 +1,47 @@
+{
+  "display_name": "build-tutoring-handout",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "potergh/build-tutoring-handout",
+  "repo_path": ".",
+  "commit": "af91b853aefd8f0be048e54ea593578c5af81a7a",
+  "source_url": "https://github.com/potergh/build-tutoring-handout/tree/af91b853aefd8f0be048e54ea593578c5af81a7a",
+  "author": "potergh",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "bc868dad21ac724dcb6eec2b32a2ee3b224295e7ab0437f0fc0d44bd8bf82eff",
+  "source_files": 22,
+  "source_bytes": 250876,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T18:58:03.490296+00:00",
+  "run_id": "edu-20261221-v02-top500-published-r3",
+  "source_link": "https://github.com/potergh/build-tutoring-handout/tree/af91b853aefd8f0be048e54ea593578c5af81a7a"
+}

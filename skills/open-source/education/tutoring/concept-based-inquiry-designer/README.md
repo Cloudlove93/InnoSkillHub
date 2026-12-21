@@ -1,0 +1,56 @@
+# concept-based-inquiry-designer
+
+**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  
+**领域**：教育 / 辅导与答疑  
+**收录类别**：第三类：开源溯源 · **按原许可证使用**  
+**受众**：teacher  
+**输出格式**：other · **可编辑性**：unknown  
+**许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
+**规范**：standard · **安全**：pass · **静态质量**：pass  
+**候选排序信号**：`0.678`（不是质量分）
+
+## 使用场景
+
+辅导与答疑：성취기준과 단원 내용을 핵심 개념, 일반화, 사실적·개념적·논쟁적 질문으로 재구성해 개념 기반 탐구 수업을 설계한다. 사용자가 "개념 기반", "탐구 질문", "일반화", "핵심 개념", "전이", "개념적 렌즈"를 말할 때 사용한다.
+
+성취기준과 단원 내용을 핵심 개념, 일반화, 사실적·개념적·논쟁적 질문으로 재구성해 개념 기반 탐구 수업을 설계한다. 사용자가 "개념 기반", "탐구 질문", "일반화", "핵심 개념", "전이", "개념적 렌즈"를 말할 때 사용한다.
+
+## 来源与许可
+
+- 原仓库：`pblsketch/k-teacher-skills`
+- 仓库内路径：`skills/inquiry-pbl/concept-based-inquiry-designer`
+- 固定 commit：`e99694df5899be83a4c17bf25370170d9c59906c`
+- 来源链接：<https://github.com/pblsketch/k-teacher-skills/tree/e99694df5899be83a4c17bf25370170d9c59906c/skills/inquiry-pbl/concept-based-inquiry-designer>
+- 作者/组织：pblsketch
+- 许可：MIT（`verified_file`）
+- 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
+- 许可说明：Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
+- 许可证文件：`licenses/upstream/LICENSE`、`licenses/README.md`
+- 源码目录：[`source/`](source/)
+
+## 抓取信号与门禁
+
+| 项目 | 值 |
+|---|---|
+| 来源层级 | T4_long_tail |
+| authority | community |
+| repo stars（仓库级） | 22 |
+| 更新天数 / 窗口 | 157 / 365 |
+| 平台下载/安装 | [] |
+| spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
+
+| 候选信号分量 | 归一化值 | 权重 |
+|---|---:|---:|
+| gate_strength | 1.000 | 0.29 |
+| source_authority | 0.500 | 0.24 |
+| freshness | 0.570 | 0.24 |
+| repo_signal | 0.272 | 0.12 |
+| education_deliverable | 0.850 | 0.12 |
+
+> 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
+
+## 其它文件
+
+- [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
+
+> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。
