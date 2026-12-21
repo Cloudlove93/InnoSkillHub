@@ -90,10 +90,12 @@
     /* layout */
     .layout {
       display: grid; grid-template-columns: 238px minmax(0, 1fr); gap: 16px;
-      align-items: stretch; height: clamp(680px, calc(100vh - 300px), 920px);
-      min-height: 0;
+      align-items: start; min-height: 0;
     }
-    .sidebar-shell { position: relative; min-width: 0; min-height: 0; height: 100%; }
+    .sidebar-shell {
+      position: sticky; top: 72px; align-self: start; min-width: 0; height: auto;
+      max-height: calc(100vh - 88px);
+    }
     .sidebar-shell::after {
       content: ""; position: absolute; left: 0; right: 8px; bottom: 0; height: 26px;
       border-radius: 0 0 11px 11px; pointer-events: none; opacity: 0;
@@ -102,15 +104,14 @@
     }
     .sidebar-shell.is-scrollable::after { opacity: 1; }
     .sidebar {
-      min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column;
-      gap: 11px; overflow-y: auto; overscroll-behavior: contain; padding: 0 2px 2px 0;
-      scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent;
+      min-width: 0; display: flex; flex-direction: column; gap: 11px;
+      max-height: calc(100vh - 88px); overflow-y: auto; overscroll-behavior: contain;
+      padding: 0 2px 2px 0; scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent;
     }
     .sidebar::-webkit-scrollbar { width: 6px; }
     .sidebar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
     .sidebar::-webkit-scrollbar-track { background: transparent; }
     .side-card { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; overflow: hidden; flex: 0 0 auto; }
-    .sidebar > .side-card:last-child { flex: 1 0 auto; }
     .side-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--line-soft); color: var(--ink-soft); font-size: 11.5px; font-weight: 700; }
     .side-head span:last-child { color: var(--faint); font: 600 9px/1 var(--font-mono); letter-spacing: .08em; }
     .text-btn, .link-btn { border: 0; background: none; padding: 0; color: var(--accent); font-size: 10.5px; font-weight: 600; }
@@ -140,12 +141,13 @@
 
     /* main panel */
     .main-panel {
-      min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column;
-      background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+      min-width: 0; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      overflow: hidden; overflow: clip;
     }
-    #leaderboard-wrap { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
-    #leaderboard-wrap > .board-host { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
-    #leaderboard-wrap > .empty-state { flex: 1 1 auto; display: grid; place-content: center; }
+    #leaderboard-wrap { flex: none; display: flex; flex-direction: column; overflow: visible; }
+    #leaderboard-wrap > .board-host { flex: none; display: flex; flex-direction: column; }
+    #leaderboard-wrap > .empty-state { flex: none; display: grid; place-content: center; min-height: 260px; }
     .main-toolbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 0 16px; border-bottom: 1px solid var(--line-soft); flex-wrap: wrap; }
     .tabs { display: flex; align-items: center; gap: 19px; min-height: 47px; }
     .tab { position: relative; border: 0; background: none; padding: 14px 0 11px; color: var(--muted); font-size: 12px; font-weight: 650; white-space: nowrap; }
@@ -189,7 +191,7 @@
     .back-overview { border: 1px solid var(--line); background: #fff; color: var(--accent-ink); border-radius: 6px; padding: 4px 8px; font-size: 10.5px; font-weight: 650; }
 
     /* table */
-    .table-scroll { flex: 1 1 auto; min-height: 0; max-height: none; overflow: auto; overscroll-behavior: contain; border-top: 1px solid var(--line-soft); }
+    .table-scroll { flex: none; min-height: 0; max-height: none; overflow: visible; border-top: 1px solid var(--line-soft); }
     .leaderboard { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
     .leaderboard col.col-rank { width: 54px; }
     .leaderboard col.col-domain { width: 148px; }
@@ -204,7 +206,7 @@
     .leaderboard col.col-metric { width: 130px; }
     .leaderboard col.col-update { width: 108px; }
     .leaderboard col.col-skills { width: 82px; }
-    .leaderboard thead th { position: sticky; top: 0; z-index: 3; background: #fbfcfd; border-bottom: 1px solid var(--line); padding: 8px 10px; color: #8492a6; font: 650 9.5px/1.2 var(--font-mono); letter-spacing: .07em; text-transform: uppercase; text-align: left; white-space: nowrap; }
+    .leaderboard thead th { position: sticky; top: 56px; z-index: 6; background: #fbfcfd; border-bottom: 1px solid var(--line); padding: 8px 10px; color: #8492a6; font: 650 9.5px/1.2 var(--font-mono); letter-spacing: .07em; text-transform: uppercase; text-align: left; white-space: nowrap; }
     .leaderboard thead th.right { text-align: right; }
     .leaderboard thead th.sortable { cursor: pointer; user-select: none; }
     .leaderboard thead th.sortable:hover { color: var(--ink); }
@@ -255,16 +257,16 @@
     .score-unit { color: var(--faint); font: 400 9px/1 var(--font-mono); }
     .score-bar { width: 76px; height: 3px; background: #eef1f5; border-radius: 99px; overflow: hidden; }
     .score-bar i { display: block; height: 100%; border-radius: 99px; background: var(--accent); opacity: .8; }
-    .trend-cell { display: flex; align-items: center; gap: 5px; min-width: 0; }
-    .trend-cell .sparkline { flex: 0 0 auto; width: 46px; height: 18px; overflow: visible; color: #94a3b8; }
+    .trend-cell { display: flex; align-items: center; gap: 6px; min-width: 0; }
+    .trend-cell .sparkline { flex: 0 0 auto; width: 40px; height: 14px; overflow: visible; color: #cbd5e1; }
     .trend-cell.trend-up .sparkline { color: var(--green); }
     .trend-cell.trend-down .sparkline { color: var(--red); }
-    .trend-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; padding: 1px 4px; border-radius: 4px; font: 650 9px/1.45 var(--font-mono); white-space: nowrap; }
-    .trend-badge.up { color: var(--green); background: #eef8f2; }
-    .trend-badge.down { color: var(--red); background: #fef2f2; }
-    .trend-badge.new { color: var(--accent-ink); background: var(--accent-soft); }
-    .trend-badge.flat { color: #64748b; background: #f1f5f9; }
-    .trend-badge.none { color: var(--faint); background: transparent; }
+    .trend-badge { display: inline-flex; align-items: center; gap: 2px; font: 650 9.5px/1.2 var(--font-mono); white-space: nowrap; color: var(--faint); }
+    .trend-badge.up { color: var(--green); }
+    .trend-badge.down { color: var(--red); }
+    .trend-badge.new { color: var(--accent-ink); }
+    .trend-badge.flat { color: var(--faint); }
+    .trend-badge.none { color: var(--faint); }
     .license-cell { display: grid; gap: 2px; min-width: 0; }
     .license-name { color: var(--ink-soft); font: 650 10.5px/1.2 var(--font-mono); }
     .license-note { color: var(--faint); font-size: 9.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -284,7 +286,7 @@
     .update-cell { color: var(--muted); font: 500 10px/1.3 var(--font-mono); }
 
     /* cards */
-    .card-grid { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; align-content: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; padding: 13px; }
+    .card-grid { flex: none; align-content: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; padding: 13px; }
     .skill-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 13px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: border-color .14s ease, box-shadow .14s ease, transform .14s ease; }
     .skill-card:hover { border-color: var(--line-strong); box-shadow: 0 5px 16px rgba(15,23,42,.06); transform: translateY(-1px); }
     .skill-card.is-top-1 { border-top: 2px solid #c89c43; }
@@ -292,7 +294,10 @@
     .skill-card.is-top-3 { border-top: 2px solid #bf845f; }
     .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .card-top-left { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; min-width: 0; }
-    .card-trend { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; }
+    .card-trend { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; }
+    .card-trend .sparkline { flex: 0 0 auto; width: 38px; height: 14px; overflow: visible; color: #cbd5e1; }
+    .card-trend.trend-up .sparkline { color: var(--green); }
+    .card-trend.trend-down .sparkline { color: var(--red); }
     .skill-card h3 { margin: 0; font-size: 14px; line-height: 1.3; letter-spacing: -.01em; }
     .skill-card h3 a { color: var(--ink); }
     .skill-card h3 a:hover { color: var(--accent); }
@@ -304,7 +309,7 @@
     .card-foot a { color: var(--accent); }
 
     /* domain overview */
-    .domain-overview { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px; }
+    .domain-overview { flex: none; padding: 14px; }
     .overview-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 11px; flex-wrap: wrap; }
     .overview-head h2 { margin: 0; font-size: 15px; letter-spacing: -.02em; }
     .overview-head span { color: var(--faint); font-size: 10.5px; }
@@ -328,10 +333,6 @@
 
     .empty-state { padding: 54px 20px; text-align: center; color: var(--muted); }
     .empty-state b { display: block; margin-bottom: 4px; color: var(--ink-soft); font-size: 15px; }
-    .more-wrap { display: flex; justify-content: center; padding: 14px; border-top: 1px solid var(--line-soft); flex: 0 0 auto; }
-    .more-wrap:empty { display: none; }
-    .more-btn { border: 1px solid var(--line); background: #fff; color: var(--ink-soft); border-radius: 7px; padding: 7px 13px; font-size: 11px; }
-    .more-btn:hover { background: var(--surface-muted); }
 
     /* footer */
     .foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 24px 2px 0; color: var(--faint); font-size: 10.5px; }
@@ -381,10 +382,29 @@
     .gate-box b { color: var(--green); font: 700 10px/1 var(--font-mono); }
     .gate-box.fail b { color: var(--red); }
     .gate-box span { color: var(--muted); font-size: 10px; }
-    .history-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .history-spark { width: 100%; height: 46px; color: #94a3b8; }
-    .history-spark.trend-up { color: var(--green); }
-    .history-spark.trend-down { color: var(--red); }
+    .trend-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+    .trend-kpi { min-width: 0; display: grid; gap: 2px; padding: 8px 10px; border: 1px solid var(--line-soft); border-radius: 8px; background: var(--surface-soft); }
+    .trend-kpi-label { color: var(--faint); font: 600 8.5px/1.2 var(--font-mono); letter-spacing: .06em; }
+    .trend-kpi-value { color: var(--ink); font: 750 17px/1.15 var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .trend-kpi-value.up { color: var(--green); }
+    .trend-kpi-value.down { color: var(--red); }
+    .trend-kpi-value.new { color: var(--accent-ink); }
+    .trend-kpi-value.flat, .trend-kpi-value.none { color: var(--muted); }
+    .trend-kpi-sub { color: var(--faint); font: 500 9px/1.25 var(--font-mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .history-chart { display: block; width: 100%; height: auto; overflow: visible; color: #94a3b8; }
+    .history-chart.trend-up { color: var(--green); }
+    .history-chart.trend-down { color: var(--red); }
+    .history-chart .chart-grid { stroke: #edf1f5; stroke-width: 1; }
+    .history-chart .chart-area { fill: currentColor; opacity: .07; }
+    .history-chart .chart-line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .history-chart .chart-dot { fill: #fff; stroke: currentColor; stroke-width: 1.6; }
+    .history-chart .chart-dot.latest { fill: currentColor; }
+    .history-chart text { font-family: var(--font-mono); }
+    .history-chart .chart-value { fill: var(--muted); font-size: 9px; font-weight: 500; }
+    .history-chart .chart-value.latest { fill: var(--ink); font-weight: 700; }
+    .history-chart .chart-date, .history-chart .chart-axis { fill: var(--faint); font-size: 8px; }
+    .history-note { color: var(--faint); font-size: 9.5px; line-height: 1.45; }
+    .history-table tr.current-row td { background: #f7fbfa; color: var(--ink); font-weight: 650; }
     .drawer-note { color: var(--faint); font-size: 10px; line-height: 1.45; }
     .repo-link { font-family: var(--font-mono); font-size: 11px; overflow-wrap: anywhere; }
     .sample-table .skill-path { color: var(--faint); font: 400 9px/1.3 var(--font-mono); }
@@ -394,6 +414,10 @@
       .leaderboard col.col-platforms { width: 140px; }
       .leaderboard col.col-authority { width: 118px; }
     }
+    @media (max-width: 1040px) {
+      .table-scroll { overflow-x: auto; }
+      .leaderboard thead th { position: static; }
+    }
     @media (max-width: 980px) {
       .page { padding: 22px 12px 38px; }
       .page-head { align-items: flex-start; flex-direction: column; gap: 13px; }
@@ -401,21 +425,19 @@
       .summary-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .summary-item:nth-child(3) { border-right: 0; }
       .summary-item:nth-child(n+4) { border-top: 1px solid var(--line); }
-      .layout { grid-template-columns: 1fr; height: auto; }
-      .sidebar-shell { height: auto; }
+      .layout { grid-template-columns: 1fr; }
+      .sidebar-shell { position: static; max-height: none; height: auto; }
       .sidebar-shell::after { display: none; }
-      .sidebar { height: auto; overflow: visible; padding-right: 0; }
-      .main-panel { height: auto; }
-      #leaderboard-wrap { overflow: visible; }
-      #leaderboard-wrap > .board-host { flex: none; }
+      .sidebar { max-height: none; overflow: visible; padding-right: 0; }
+      .main-panel { overflow: hidden; }
       .domain-list { max-height: 260px; overflow: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
       .domain-group-label { grid-column: 1 / -1; }
       .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .note-card { display: none; }
       .leaderboard col.col-platforms, .leaderboard col.col-source { display: none; }
       .c-platforms, .c-source { display: none; }
-      .table-scroll { flex: none; min-height: 430px; max-height: none; }
-      .card-grid, .domain-overview { flex: none; overflow: visible; }
+      .table-scroll { overflow-x: auto; }
+      .leaderboard thead th { position: static; }
     }
     @media (max-width: 680px) {
       .topbar { position: static; }
@@ -581,7 +603,6 @@
         </div>
       </div>
       <div id="leaderboard-wrap"><div class="empty-state">正在加载排行榜…</div></div>
-      <div class="more-wrap" id="more-wrap"></div>
     </section>
   </div>
 
@@ -629,7 +650,6 @@
     source_authority: "来源权威", skill_popularity: "平台热度", repo_signal: "仓库 star",
     education_deliverable: "教育交付物", stars: "仓库 star", skill_breadth: "技能覆盖"
   };
-  const DEFAULT_LIMIT = 100;
 
   let DATA = null;
   let DOMAINS = {};
@@ -649,8 +669,7 @@
     view: "global", platformBoard: "clawhub", domain: "", subcategory: "", q: "",
     coverage: "", platformFilter: "", license: "", authority: "", stars: "", focus: "",
     sort: "default", sortDir: "desc",
-    layout: window.matchMedia("(max-width: 760px)").matches ? "cards" : "table",
-    limit: DEFAULT_LIMIT
+    layout: window.matchMedia("(max-width: 760px)").matches ? "cards" : "table"
   };
   function viewKey() {
     return (state.view === "platform" && state.platformBoard === "github") ? "github" : state.view;
@@ -852,15 +871,21 @@
     if (last > first) return "down";
     return "flat";
   }
-  function trendBadgeEl(info) {
-    let cls = "none", text = "—";
-    if (info.isNew || info.trend === "new") { cls = "new"; text = "NEW"; }
-    else if (info.change != null && info.change > 0) { cls = "up"; text = "▲" + info.change; }
-    else if (info.change != null && info.change < 0) { cls = "down"; text = "▼" + Math.abs(info.change); }
-    else if (info.change === 0) { cls = "flat"; text = "持平"; }
-    return el("span", "trend-badge " + cls, text);
+  function deltaInfo(change, isNew) {
+    if (isNew) return { cls: "new", text: "NEW", title: "本次新上榜" };
+    if (change == null) return { cls: "none", text: "—", title: "暂无上一快照" };
+    const n = Number(change);
+    if (n > 0) return { cls: "up", text: "↑ " + n, title: "较上一快照上升 " + n + " 位" };
+    if (n < 0) return { cls: "down", text: "↓ " + Math.abs(n), title: "较上一快照下降 " + Math.abs(n) + " 位" };
+    return { cls: "flat", text: "持平", title: "较上一快照持平" };
   }
-  function sparklineSVG(series, field, width = 46, height = 16) {
+  function trendBadgeEl(info) {
+    const d = deltaInfo(info.change, info.isNew || info.trend === "new");
+    const node = el("span", "trend-badge " + d.cls, d.text);
+    node.title = d.title;
+    return node;
+  }
+  function sparklineSVG(series, field, width = 40, height = 14) {
     const values = (series || []).map((entry, idx) => entry && entry.present && entry[field] != null ? { idx, value: Number(entry[field]) } : null);
     const present = values.filter(Boolean);
     if (present.length < 2) return null;
@@ -868,31 +893,28 @@
     const max = Math.max(...present.map(x => x.value));
     const flat = max === min;
     const span = Math.max(1, max - min);
-    const xFor = idx => 2 + (values.length <= 1 ? 0 : idx / (values.length - 1)) * (width - 4);
-    const yFor = value => flat ? height / 2 : 2 + ((value - min) / span) * (height - 4);
+    const pad = 2;
+    const xFor = idx => pad + (values.length <= 1 ? 0 : idx / (values.length - 1)) * (width - pad * 2);
+    const yFor = value => flat ? height / 2 : pad + ((value - min) / span) * (height - pad * 2);
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
     svg.setAttribute("class", "sparkline");
-    svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "历史名次趋势");
-    const points = present.map(p => `${xFor(p.idx).toFixed(1)},${yFor(p.value).toFixed(1)}`).join(" ");
+    svg.setAttribute("aria-hidden", "true");
     const line = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
-    line.setAttribute("points", points);
+    line.setAttribute("points", present.map(p => `${xFor(p.idx).toFixed(1)},${yFor(p.value).toFixed(1)}`).join(" "));
     line.setAttribute("fill", "none");
     line.setAttribute("stroke", "currentColor");
-    line.setAttribute("stroke-width", "1.5");
+    line.setAttribute("stroke-width", "1.6");
     line.setAttribute("stroke-linecap", "round");
     line.setAttribute("stroke-linejoin", "round");
-    if (flat) line.setAttribute("stroke-dasharray", "2 2.5");
     svg.appendChild(line);
-    present.forEach(p => {
-      const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-      c.setAttribute("cx", xFor(p.idx).toFixed(1));
-      c.setAttribute("cy", yFor(p.value).toFixed(1));
-      c.setAttribute("r", "1.7");
-      c.setAttribute("fill", "currentColor");
-      svg.appendChild(c);
-    });
+    const last = present[present.length - 1];
+    const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    dot.setAttribute("cx", xFor(last.idx).toFixed(1));
+    dot.setAttribute("cy", yFor(last.value).toFixed(1));
+    dot.setAttribute("r", "1.7");
+    dot.setAttribute("fill", "currentColor");
+    svg.appendChild(dot);
     return svg;
   }
   function trendCell(item, view) {
@@ -900,13 +922,15 @@
     const info = trendInfo(item, view);
     const direction = trendDirection(info);
     cell.classList.add("trend-" + direction);
-    const sp = sparklineSVG(info.series, info.field, 46, 18);
+    const sp = sparklineSVG(info.series, info.field, 40, 14);
     if (sp) cell.appendChild(sp);
-    cell.appendChild(trendBadgeEl(info));
+    const delta = deltaInfo(info.change, info.isNew || info.trend === "new");
+    const badge = el("span", "trend-badge " + delta.cls, delta.text);
+    badge.title = delta.title;
+    cell.appendChild(badge);
     const present = (info.series || []).filter(entry => entry && entry.present && entry[info.field] != null);
-    const dayText = info.isNew || info.trend === "new" ? "本次新上榜" : info.change == null ? "暂无上一快照" : info.change === 0 ? "较上一快照持平" : `较上一快照${info.change > 0 ? "上升" : "下降"} ${Math.abs(info.change)} 位`;
-    const windowText = present.length >= 2 ? `近 ${present.length} 次快照： #${present[0][info.field]} → #${present[present.length - 1][info.field]}` : "";
-    cell.title = [dayText, windowText, "▲ 上升 · ▼ 下降 · 持平 不变"].filter(Boolean).join("；");
+    const windowText = present.length >= 2 ? `近 ${present.length} 次快照：#${present[0][info.field]} → #${present[present.length - 1][info.field]}` : "";
+    cell.title = [delta.title, windowText, "↑ 名次上升 · ↓ 名次下降 · 持平 不变"].filter(Boolean).join("；");
     return cell;
   }
   function trendRankFor(item, view, index) {
@@ -1136,7 +1160,7 @@
       b.setAttribute("aria-pressed", state.platformBoard === p ? "true" : "false");
       b.addEventListener("click", async () => {
         state.platformBoard = p;
-        state.sort = "default"; state.sortDir = "desc"; state.limit = DEFAULT_LIMIT;
+        state.sort = "default"; state.sortDir = "desc";
         try { await ensureViewData(); } catch (err) { renderLoadError(err); return; }
         updateSortOptions(); updateControls(); render();
       });
@@ -1408,7 +1432,7 @@
       trHead.appendChild(makeTh("平台热度", "metric", "c-metric right", true));
       trHead.appendChild(makeTh("权威 / Star", "authority", "c-authority"));
       trHead.appendChild(makeTh("全平台信号", "signal", "c-score right", true));
-      trHead.appendChild(makeTh("趋势（较昨日）", "", "c-trend", false, "较上一快照的名次变化：▲ 上升 · ▼ 下降 · 持平 不变；小图为近几次快照名次走势"));
+      trHead.appendChild(makeTh("趋势", "", "c-trend", false, "较上一快照：↑ 名次上升 · ↓ 名次下降 · 持平 不变；小图为近几次快照名次走势"));
       trHead.appendChild(makeTh("", "", "c-open"));
     } else {
       trHead.appendChild(makeTh(view === "domain" ? "分榜 #" : "#", "rank", "c-rank"));
@@ -1417,7 +1441,7 @@
       trHead.appendChild(makeTh("平台覆盖", "coverage", "c-platforms"));
       trHead.appendChild(makeTh("权威 / Star", "authority", "c-authority"));
       trHead.appendChild(makeTh("信号", "signal", "c-score right", true));
-      trHead.appendChild(makeTh("趋势（较昨日）", "", "c-trend", false, "较上一快照的名次变化：▲ 上升 · ▼ 下降 · 持平 不变；小图为近几次快照名次走势"));
+      trHead.appendChild(makeTh("趋势", "", "c-trend", false, "较上一快照：↑ 名次上升 · ↓ 名次下降 · 持平 不变；小图为近几次快照名次走势"));
       trHead.appendChild(makeTh("", "", "c-open"));
     }
     trHead.querySelectorAll("th.sortable").forEach(th => {
@@ -1427,7 +1451,6 @@
         if (state.sort === key) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
         else { state.sort = key; state.sortDir = defaultDir(key); }
         updateSortOptions();
-        state.limit = DEFAULT_LIMIT;
         render();
       });
     });
@@ -1505,8 +1528,8 @@
     top.appendChild(left);
     if (view !== "published" && view !== "github") {
       const info = trendInfo(item, view);
-      const tw = el("div", "card-trend");
-      const sp = sparklineSVG(info.series, info.field, 44, 16); if (sp) tw.appendChild(sp);
+      const tw = el("div", "card-trend trend-" + trendDirection(info));
+      const sp = sparklineSVG(info.series, info.field, 38, 14); if (sp) tw.appendChild(sp);
       tw.appendChild(trendBadgeEl(info)); top.appendChild(tw);
     }
     card.appendChild(top);
@@ -1612,8 +1635,6 @@
     const scopeNote = document.getElementById("scope-note");
     const countEl = document.getElementById("count");
     const sortWrap = document.getElementById("sort-wrap");
-    const more = document.getElementById("more-wrap");
-    more.replaceChildren();
     const layoutToggle = document.getElementById("layout-toggle");
     const filterCard = document.getElementById("filter-card");
     const isOverview = state.view === "domain" && !state.domain;
@@ -1641,25 +1662,18 @@
       updateSidebarFade();
       return;
     }
-    const shown = rows.slice(0, state.limit);
     viewLabel.textContent = state.view === "domain" && state.domain ? `${DOMAINS[state.domain]?.label || state.domain}分榜` : (state.view === "platform" && state.platformBoard === "github" ? "GitHub 热榜" : (VIEW_LABELS[state.view] || ""));
     scopeNote.textContent = state.view === "platform" ? (state.platformBoard === "github" ? "仓库级 star + 机构权威 + 更新 + 覆盖" : platformLabel(state.platformBoard) + " Top-100") : (state.view === "published" ? "四门禁候选" : state.view === "domain" ? "领域内排序" : "4 平台 Top-100");
-    countEl.textContent = `显示 ${shown.length} / ${rows.length} 条`;
+    countEl.textContent = `共 ${rows.length} 条`;
     const host = el("div", "board-host");
     if (state.layout === "cards" && renderView !== "published") {
       const grid = el("div", "card-grid");
-      shown.forEach((item, idx) => grid.appendChild(buildCard(item, renderView, idx)));
+      rows.forEach((item, idx) => grid.appendChild(buildCard(item, renderView, idx)));
       host.appendChild(grid);
     } else {
-      host.appendChild(buildTable(shown, renderView));
+      host.appendChild(buildTable(rows, renderView));
     }
     wrap.replaceChildren(host);
-    if (rows.length > shown.length) {
-      const btn = el("button", "more-btn", `加载更多（还剩 ${rows.length - shown.length} 条）`);
-      btn.type = "button";
-      btn.addEventListener("click", () => { state.limit += DEFAULT_LIMIT; render(); });
-      more.appendChild(btn);
-    }
     updateActiveFilters();
     updateSidebarFade();
   }
@@ -1740,7 +1754,6 @@
     state.authority = document.getElementById("authority").value;
     state.stars = document.getElementById("stars").value;
     state.focus = "";
-    state.limit = DEFAULT_LIMIT;
     toggleSearchClear(); syncUrl(); render();
   }
   async function setView(view) {
@@ -1748,7 +1761,7 @@
     state.view = view;
     state.domain = (view === "observed" && priorDomain === "__unsorted__") ? "__unsorted__" : "";
     if (view !== "platform") state.platformFilter = state.platformFilter || "";
-    state.subcategory = ""; state.limit = DEFAULT_LIMIT; state.sort = "default"; state.sortDir = "desc"; state.focus = "";
+    state.subcategory = ""; state.sort = "default"; state.sortDir = "desc"; state.focus = "";
     if (view === "published" || (view === "platform" && state.platformBoard === "github")) state.coverage = "";
     if (view === "published" || (view === "platform" && state.platformBoard === "github")) state.platformFilter = "";
     if (view !== "published") state.license = "";
@@ -1758,21 +1771,21 @@
   }
   function selectDomain(domain) {
     if (domain === "__unsorted__") { selectUnsorted(); return; }
-    state.view = "domain"; state.domain = domain; state.subcategory = ""; state.limit = DEFAULT_LIMIT; state.sort = "default"; state.sortDir = "asc"; state.focus = "";
+    state.view = "domain"; state.domain = domain; state.subcategory = ""; state.sort = "default"; state.sortDir = "asc"; state.focus = "";
     updateSortOptions(); renderTabs(); fillSubcategories(); updateControls(); syncUrl(); syncControls(); render();
   }
   function selectUnsorted() {
-    state.view = "observed"; state.domain = "__unsorted__"; state.subcategory = ""; state.sort = "default"; state.sortDir = "desc"; state.limit = DEFAULT_LIMIT; state.focus = "";
+    state.view = "observed"; state.domain = "__unsorted__"; state.subcategory = ""; state.sort = "default"; state.sortDir = "desc"; state.focus = "";
     updateSortOptions(); renderTabs(); fillSubcategories(); updateControls(); syncUrl(); syncControls(); render();
   }
   function showDomainOverview() {
-    state.view = "domain"; state.domain = ""; state.subcategory = ""; state.limit = DEFAULT_LIMIT; state.sort = "default"; state.sortDir = "asc"; state.focus = "";
+    state.view = "domain"; state.domain = ""; state.subcategory = ""; state.sort = "default"; state.sortDir = "asc"; state.focus = "";
     updateSortOptions(); renderTabs(); fillSubcategories(); updateControls(); syncUrl(); syncControls(); render();
   }
   function resetFilters() {
     state.view = "global"; state.platformBoard = "clawhub"; state.domain = ""; state.subcategory = ""; state.q = "";
     state.coverage = ""; state.platformFilter = ""; state.license = ""; state.authority = ""; state.stars = ""; state.focus = "";
-    state.sort = "default"; state.sortDir = "desc"; state.limit = DEFAULT_LIMIT;
+    state.sort = "default"; state.sortDir = "desc";
     updateSortOptions(); renderTabs(); fillSubcategories(); syncControls(); updateControls(); syncUrl(); render();
   }
   function applyFocus(key) {
@@ -1780,7 +1793,7 @@
     if (state.focus === "authority") { state.authority = ""; state.stars = ""; }
     if (state.focus === "stars") { state.authority = ""; state.stars = ""; }
     if (state.focus === "trending") { state.authority = ""; state.stars = ""; }
-    state.limit = DEFAULT_LIMIT; syncControls(); render();
+    syncControls(); render();
   }
 
   /* URL */
@@ -1861,37 +1874,130 @@
     });
     return wrap;
   }
+  function historyChartSVG(hist, field, direction) {
+    const width = 360, height = 78, left = 30, right = 14, top = 20, bottom = 22;
+    const present = (hist || []).map((h, idx) => h && h.present && h[field] != null ? { idx, day: h.day, value: Number(h[field]) } : null).filter(Boolean);
+    if (present.length < 2) return null;
+    const min = Math.min(...present.map(p => p.value));
+    const max = Math.max(...present.map(p => p.value));
+    const flat = min === max;
+    const span = Math.max(1, max - min);
+    const plotH = height - top - bottom;
+    const xFor = idx => left + (hist.length <= 1 ? 0 : idx / (hist.length - 1)) * (width - left - right);
+    const yFor = v => flat ? top + plotH / 2 : top + ((v - min) / span) * plotH;
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    svg.setAttribute("class", "history-chart trend-" + direction);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", `近 ${hist.length} 次快照名次变化`);
+    [top, height - bottom].forEach(y => {
+      const g = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      g.setAttribute("x1", left); g.setAttribute("x2", width - right);
+      g.setAttribute("y1", y); g.setAttribute("y2", y);
+      g.setAttribute("class", "chart-grid");
+      svg.appendChild(g);
+    });
+    const pts = present.map(p => `${xFor(p.idx).toFixed(1)},${yFor(p.value).toFixed(1)}`);
+    const area = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+    area.setAttribute("points", `${xFor(present[0].idx).toFixed(1)},${height - bottom} ${pts.join(" ")} ${xFor(present[present.length - 1].idx).toFixed(1)},${height - bottom}`);
+    area.setAttribute("class", "chart-area");
+    svg.appendChild(area);
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
+    line.setAttribute("points", pts.join(" "));
+    line.setAttribute("class", "chart-line");
+    svg.appendChild(line);
+    const dayStep = hist.length <= 4 ? 1 : Math.ceil(hist.length / 3);
+    present.forEach((p, i) => {
+      const x = xFor(p.idx), y = yFor(p.value), latest = p.idx === hist.length - 1;
+      const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", y.toFixed(1));
+      c.setAttribute("r", latest ? "3.2" : "2.6");
+      c.setAttribute("class", "chart-dot" + (latest ? " latest" : ""));
+      svg.appendChild(c);
+      const v = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      v.setAttribute("x", x.toFixed(1));
+      v.setAttribute("y", Math.max(10, y - 7).toFixed(1));
+      v.setAttribute("text-anchor", "middle");
+      v.setAttribute("class", "chart-value" + (latest ? " latest" : ""));
+      v.textContent = "#" + p.value;
+      svg.appendChild(v);
+      if (p.day && (i === 0 || i === present.length - 1 || i % dayStep === 0)) {
+        const d = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        d.setAttribute("x", x.toFixed(1));
+        d.setAttribute("y", String(height - 6));
+        d.setAttribute("text-anchor", "middle");
+        d.setAttribute("class", "chart-date");
+        d.textContent = String(p.day).slice(5);
+        svg.appendChild(d);
+      }
+    });
+    if (!flat) {
+      [[min, yFor(min)], [max, yFor(max)]].forEach(([val, y]) => {
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("x", String(left - 7));
+        t.setAttribute("y", (y + 3).toFixed(1));
+        t.setAttribute("text-anchor", "end");
+        t.setAttribute("class", "chart-axis");
+        t.textContent = "#" + val;
+        svg.appendChild(t);
+      });
+    }
+    return svg;
+  }
   function historySectionEl(item, view) {
     const hist = Array.isArray(item.history) ? item.history : [];
     if (!hist.length) return null;
     const domainMode = view === "domain" && item.domain && item.domain !== "unsorted";
     const field = domainMode ? "domain_rank" : "rank";
-    const prev = hist.length >= 2 ? hist[hist.length - 2] : null;
     const currVal = domainMode ? item.domain_rank : item.global_rank;
+    const prev = hist.length >= 2 ? hist[hist.length - 2] : null;
     const prevVal = prev && prev.present ? prev[field] : null;
-    const sec = drawerSection("历史趋势");
-    const head = el("div", "history-head");
-    const summary = el("div", "metric-left");
-    const text = prev
-      ? (prevVal != null ? `${domainMode ? "领域" : "全榜"}：上一快照 #${prevVal} → 当前 #${currVal ?? "—"}` : `${domainMode ? "领域" : "全榜"}：上一快照未上榜 → 当前 #${currVal ?? "—"}`)
-      : `${domainMode ? "领域" : "全榜"}：当前 #${currVal ?? "—"}`;
-    summary.appendChild(el("span", "muted", text)); head.appendChild(summary);
+    const present = hist.filter(h => h && h.present && h[field] != null);
+    const firstVal = present.length ? Number(present[0][field]) : null;
+    const lastVal = present.length ? Number(present[present.length - 1][field]) : (currVal != null ? Number(currVal) : null);
     const info = trendInfo(item, view);
     const direction = trendDirection(info);
-    head.appendChild(trendBadgeEl(info)); sec.appendChild(head);
-    const sp = sparklineSVG(hist, field, 240, 44); if (sp) { sp.classList.add("history-spark", "trend-" + direction); sec.appendChild(sp); }
+    const delta = deltaInfo(info.change, info.isNew || info.trend === "new");
+    let period = { cls: "none", text: "—", title: "暂无历史快照" };
+    if (firstVal != null && lastVal != null && present.length >= 2) {
+      const diff = firstVal - lastVal;
+      if (diff > 0) period = { cls: "up", text: "↑ " + diff, title: `近 ${present.length} 次快照上升 ${diff} 位` };
+      else if (diff < 0) period = { cls: "down", text: "↓ " + Math.abs(diff), title: `近 ${present.length} 次快照下降 ${Math.abs(diff)} 位` };
+      else period = { cls: "flat", text: "持平", title: `近 ${present.length} 次快照名次持平` };
+    }
+    const sec = drawerSection("历史趋势");
+    const kpis = el("div", "trend-kpis");
+    const kpi = (label, value, sub, cls = "") => {
+      const cell = el("div", "trend-kpi");
+      cell.appendChild(el("span", "trend-kpi-label", label));
+      cell.appendChild(el("span", "trend-kpi-value" + (cls ? " " + cls : ""), value));
+      if (sub) cell.appendChild(el("span", "trend-kpi-sub", sub));
+      return cell;
+    };
+    const kind = domainMode ? "领域" : "全榜";
+    const latestDay = hist[hist.length - 1]?.day;
+    const daySub = info.isNew || info.trend === "new" ? "上一快照未上榜" : prevVal != null ? `#${prevVal} → #${currVal ?? "—"}` : `当前 #${currVal ?? "—"}`;
+    kpis.appendChild(kpi(`当前${kind}`, currVal != null ? "#" + currVal : "—", latestDay ? `最新快照 ${String(latestDay).slice(5)}` : ""));
+    kpis.appendChild(kpi("较昨日", delta.text, daySub, delta.cls));
+    kpis.appendChild(kpi(present.length >= 2 ? `近 ${present.length} 次` : "历史", period.text, present.length >= 2 && firstVal != null && lastVal != null ? `#${firstVal} → #${lastVal}` : "仅当前快照", period.cls));
+    sec.appendChild(kpis);
+    const chart = historyChartSVG(hist, field, direction);
+    if (chart) sec.appendChild(chart);
+    sec.appendChild(el("div", "history-note", "名次越小越靠前：↑ 名次上升，↓ 名次下降；较昨日按上一份快照计算。"));
     const table = el("table", "history-table");
     const thead = document.createElement("thead"); const htr = document.createElement("tr");
-    ["日期", "全榜 #", "领域 #", "信号", "覆盖"].forEach(t => htr.appendChild(el("th", "", t)));
+    htr.appendChild(el("th", "", "日期"));
+    ["全榜 #", "领域 #", "信号", "覆盖"].forEach(t => htr.appendChild(el("th", "num", t)));
     thead.appendChild(htr); table.appendChild(thead);
     const tbody = document.createElement("tbody");
-    hist.forEach(h => {
+    hist.forEach((h, idx) => {
       const tr = document.createElement("tr");
+      if (idx === hist.length - 1) tr.className = "current-row";
       tr.appendChild(el("td", "", h.day || "—"));
-      tr.appendChild(el("td", "", h.present && h.rank != null ? h.rank : "—"));
-      tr.appendChild(el("td", "", h.present && h.domain_rank != null ? h.domain_rank : "—"));
-      tr.appendChild(el("td", "", h.present && h.score != null ? Number(h.score).toFixed(3) : "—"));
-      tr.appendChild(el("td", "", h.present ? String(h.coverage ?? 0) + "/4" : "—"));
+      tr.appendChild(el("td", "num", h.present && h.rank != null ? h.rank : "—"));
+      tr.appendChild(el("td", "num", h.present && h.domain_rank != null ? h.domain_rank : "—"));
+      tr.appendChild(el("td", "num", h.present && h.score != null ? Number(h.score).toFixed(3) : "—"));
+      tr.appendChild(el("td", "num", h.present ? String(h.coverage ?? 0) + "/4" : "—"));
       tbody.appendChild(tr);
     });
     table.appendChild(tbody); sec.appendChild(table);
@@ -1902,9 +2008,12 @@
     if (!entries.length) return null;
     entries.sort((a, b) => (a.raw_rank == null ? 9999 : a.raw_rank) - (b.raw_rank == null ? 9999 : b.raw_rank) || PLATFORM_ORDER.indexOf(a.platform) - PLATFORM_ORDER.indexOf(b.platform));
     const sec = drawerSection("平台表现");
+    const changes = item.platform_rank_changes || {};
     const table = el("table", "platform-table");
     const thead = document.createElement("thead"); const htr = document.createElement("tr");
-    ["平台", "名次", "热度", "最近更新"].forEach(t => htr.appendChild(el("th", "", t)));
+    htr.appendChild(el("th", "", "平台"));
+    ["名次", "变化", "热度"].forEach(t => htr.appendChild(el("th", "num", t)));
+    htr.appendChild(el("th", "", "最近更新"));
     thead.appendChild(htr); table.appendChild(thead);
     const tbody = document.createElement("tbody");
     entries.forEach(e => {
@@ -1913,6 +2022,13 @@
       const ptd = el("td");
       const dot = makeDot(PLATFORM_COLORS[e.platform] || "#94a3b8"); ptd.appendChild(dot); ptd.appendChild(document.createTextNode(" " + platformLabel(e.platform))); tr.appendChild(ptd);
       tr.appendChild(el("td", "num", e.raw_rank != null ? "#" + e.raw_rank : (e.search_rank != null ? "搜索 #" + e.search_rank : "—")));
+      const chg = changes[e.platform] || null;
+      const isNew = !!(chg && chg.previous == null && chg.current != null);
+      const d = deltaInfo(chg && chg.change != null ? Number(chg.change) : null, isNew);
+      const ctd = el("td", "num");
+      const badge = el("span", "trend-badge " + d.cls, d.text);
+      badge.title = d.title;
+      ctd.appendChild(badge); tr.appendChild(ctd);
       const mp = metricParts(e); tr.appendChild(el("td", "num", mp.value ? mp.label + " " + mp.value : "—"));
       tr.appendChild(el("td", "", e.last_update ? String(e.last_update).slice(0, 10) : "—"));
       tbody.appendChild(tr);
@@ -2108,7 +2224,7 @@
       document.getElementById(id).addEventListener("change", applyFilters);
     });
     document.getElementById("sort").addEventListener("change", () => {
-      state.sort = document.getElementById("sort").value; state.sortDir = defaultDir(state.sort); state.limit = DEFAULT_LIMIT; render();
+      state.sort = document.getElementById("sort").value; state.sortDir = defaultDir(state.sort); render();
     });
     document.querySelectorAll("#layout-toggle button").forEach(btn => btn.addEventListener("click", () => { state.layout = btn.dataset.layout; syncUrl(); updateControls(); render(); }));
     document.getElementById("reset").addEventListener("click", resetFilters);
