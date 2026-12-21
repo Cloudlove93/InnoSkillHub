@@ -37,7 +37,7 @@
 | **SkillHub** | 100 | 平台原生下载量 Top-100 |
 | **ModelScope** | 100 | 公开目录扫描后按下载量计算（非官方下载榜） |
 | **Skills.sh** | 100 | 公开 all-time 安装量 |
-| **GitHub** | 130 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
+| **GitHub** | 146 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
 
 数据：[`catalog/platform-leaderboards.json`](../catalog/platform-leaderboards.json) · 交互视图：[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform)。
 
@@ -84,10 +84,10 @@
 |---:|---|---|---:|---|---:|
 | 1 | [self-improving agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.840 |
 | 2 | [Self-Improving + Proactive Agent](https://clawhub.ai/ivangdavila/skills/self-improving) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.820 |
-| 3 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 官方组织 | 0.800 |
-| 4 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 安全与合规 / 漏洞 / 安全扫描 | 3/4 | 社区 / 个人 | 0.790 |
+| 3 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 官方组织 | 0.799 |
+| 4 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 安全与合规 / 漏洞 / 安全扫描 | 3/4 | 社区 / 个人 | 0.791 |
 | 5 | [frontend-design](https://modelscope.cn/skills/@anthropics/frontend-design) | 创意与媒体 / 视觉 / UI 设计 | 2/4 | 官方组织 | 0.782 |
-| 6 | [Github](https://clawhub.ai/steipete/skills/github) | 研发 / 软件 / DevOps / 云 / 部署 | 3/4 | 社区 / 个人 | 0.777 |
+| 6 | [Github](https://clawhub.ai/steipete/skills/github) | 研发 / 软件 / DevOps / 云 / 部署 | 3/4 | 社区 / 个人 | 0.778 |
 | 7 | [腾讯文档 TENCENT DOCS](https://skillhub.cn/skills/tencent-docs) | 办公 / 文档 / Word | 1/4 | 认证发布者 | 0.760 |
 | 8 | [全国电子印章互认平台](https://skillhub.cn/skills/cic) | 金融与法务 / 知识产权 / 印章 / 存证 | 1/4 | 认证发布者 | 0.756 |
 | 9 | [视频号爆款短视频拆解（付费版：全能）【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-video-decomposer-plus) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 | 认证发布者 | 0.749 |
@@ -95,23 +95,23 @@
 | 11 | [视频短视频图片音乐音频配音口播数字人全能创作](https://skillhub.cn/skills/beatra) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 | 认证发布者 | 0.746 |
 | 12 | [ima-skills](https://skillhub.cn/skills/ima-skills) | 办公 / 项目 / 知识库 / 文件管理 | 1/4 | 认证发布者 | 0.743 |
 | 13 | [技能发现·Find Skills](https://skillhub.cn/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 1/4 | 认证发布者 | 0.737 |
-| 14 | [视频号挂车爆单短视频脚本生成【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-video-script-creator-plus) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 | 认证发布者 | 0.730 |
+| 14 | [视频号挂车爆单短视频脚本生成【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-video-script-creator-plus) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 | 认证发布者 | 0.728 |
 | 15 | [ontology](https://clawhub.ai/oswalpalash/skills/ontology) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 社区 / 个人 | 0.726 |
 
 ## 当前 GitHub 热榜 Top 10
 
 | # | 仓库 | 主领域 | 仓库 star | 权威 | 信号 |
 |---:|---|---|---:|---|---:|
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.1k | 官方组织 | 0.958 |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.3k | 官方组织 | 0.957 |
 | 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.1k | 官方组织 | 0.932 |
-| 3 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.6k | 官方组织 | 0.926 |
-| 4 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.6k | 官方组织 | 0.906 |
-| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166k | 机构维护者 | 0.899 |
-| 6 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 505.4k | 社区 / 个人 | 0.892 |
-| 7 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.3k | 机构维护者 | 0.891 |
-| 8 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 112.9k | 机构维护者 | 0.887 |
-| 9 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 110.9k | 机构维护者 | 0.886 |
-| 10 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 研发 / 软件 | 97.1k | 机构维护者 | 0.881 |
+| 3 | [openai/codex](https://github.com/openai/codex) | 智能体与工具 | 139.4k | 官方组织 | 0.927 |
+| 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.7k | 官方组织 | 0.926 |
+| 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.7k | 官方组织 | 0.905 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.1k | 机构维护者 | 0.899 |
+| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 505.7k | 社区 / 个人 | 0.892 |
+| 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.3k | 机构维护者 | 0.891 |
+| 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 112.9k | 机构维护者 | 0.887 |
+| 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.1k | 机构维护者 | 0.886 |
 
 ## 当前教育候选榜 Top 10
 
@@ -132,5 +132,5 @@
 
 - **ModelScope**：没有官方下载量榜；按公开目录扫描（89,612/89,626，99.98%）后计算下载量排序，14 条未分类条目不进入计算榜。
 - **Skills.sh**：使用公开 all-time 接口获取 Top-100；安装量与下载量分平台记录，不跨平台相加。
-- **历史趋势**：只使用真实每日快照；当前共有 3 个快照，新上榜 3、上升 110、下降 108。
+- **历史趋势**：只使用真实每日快照；当前共有 4 个快照，新上榜 1、上升 42、下降 78。
 - **阶段边界**：本阶段不做 LLM rubric、最终质量评分或 Bench，不执行候选代码；自动发现与抓取详见 [`docs/discovery.md`](discovery.md)。

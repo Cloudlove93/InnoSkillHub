@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261220-v02-daily-3",
+  "run_id": "edu-20261221-v02-daily",
   "candidate_run_id": "edu-20261220-v02-token-pilot-full",
-  "github_run_id": "edu-20261220-v02-daily-3",
-  "generated_at": "2026-12-20T16:50:01.418847+00:00",
-  "finished_at": "2026-12-20T16:49:59.920628+00:00",
+  "github_run_id": "edu-20261221-v02-daily",
+  "generated_at": "2026-12-21T02:39:11.893847+00:00",
+  "finished_at": "2026-12-21T02:39:10.321247+00:00",
   "platforms": {
     "clawhub": {
       "requested": 100,
@@ -45,7 +45,7 @@
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 219,
+    "raw_search_rows": 230,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -144,11 +144,11 @@
   "duplicate_rate": 0.0,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 339,
+    "discovered_repos": 354,
     "validation_attempts": 60,
-    "validated": 22,
-    "new_sources": 0,
-    "needs_spec": 1,
+    "validated": 24,
+    "new_sources": 2,
+    "needs_spec": 2,
     "api_blocked": false,
     "cache_fallback_validated": 0
   },
@@ -158,11 +158,11 @@
     "warnings": 0
   },
   "source_health": {
-    "total": 344,
-    "enabled": 285,
+    "total": 360,
+    "enabled": 300,
     "health": {
-      "active": 285,
-      "stale": 31,
+      "active": 300,
+      "stale": 32,
       "disabled": 28
     }
   },
@@ -215,79 +215,79 @@
     ]
   },
   "observed_pool": {
-    "identities": 474,
+    "identities": 475,
     "raw_rows": 500,
     "platform_top_rows": 400,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 456,
+      "1": 457,
       "2": 14,
       "3": 4,
       "4": 0
     },
     "domain_counts": {
       "education": 58,
-      "research": 18,
-      "office": 105,
-      "software": 48,
-      "data_ai": 13,
-      "creative": 71,
-      "business": 35,
+      "research": 20,
+      "office": 106,
+      "software": 49,
+      "data_ai": 12,
+      "creative": 70,
+      "business": 36,
       "finance_legal": 23,
       "security": 4,
       "agent_tools": 70,
-      "engineering": 1,
-      "lifestyle": 14,
-      "unsorted": 14
+      "engineering": 3,
+      "lifestyle": 13,
+      "unsorted": 11
     },
-    "unsorted": 14,
-    "unsorted_rate": 0.0295,
+    "unsorted": 11,
+    "unsorted_rate": 0.0232,
     "authority_counts": {
-      "official_org": 42,
-      "verified_publisher": 52,
-      "community": 380
+      "official_org": 41,
+      "verified_publisher": 48,
+      "community": 386
     },
     "repo_star_band_counts": {
       "1000+": 10,
-      "100-999": 8,
-      "20-99": 1,
-      "<20": 103,
-      "unknown": 352
+      "100-999": 14,
+      "20-99": 2,
+      "<20": 106,
+      "unknown": 343
     },
     "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261220-v02-daily-3",
-    "repositories": 130,
-    "sampled_skills": 736,
+    "run_id": "edu-20261221-v02-daily",
+    "repositories": 146,
+    "sampled_skills": 816,
     "domain_counts": {
-      "office": 24,
-      "software": 36,
+      "office": 25,
+      "software": 42,
+      "agent_tools": 14,
       "research": 7,
       "creative": 12,
-      "agent_tools": 10,
-      "security": 3,
-      "data_ai": 6,
+      "security": 4,
+      "data_ai": 7,
       "lifestyle": 1,
-      "business": 6,
-      "education": 25
+      "business": 7,
+      "education": 27
     },
     "authority_counts": {
-      "official_org": 22,
-      "known_maintainer": 20,
-      "community": 88
+      "official_org": 31,
+      "known_maintainer": 21,
+      "community": 94
     },
     "star_band_counts": {
-      "1000+": 93,
+      "1000+": 107,
       "100-999": 16,
       "20-99": 10,
-      "<20": 11
+      "<20": 13
     },
-    "query_count": 46,
-    "discovered_repos": 214,
-    "new_sources": 0,
+    "query_count": 45,
+    "discovered_repos": 201,
+    "new_sources": 16,
     "api_blocked": false,
     "token_present": true
   },
@@ -303,8 +303,8 @@
     "domain_counts": {
       "education": 2,
       "research": 11,
-      "office": 86,
-      "software": 48,
+      "office": 85,
+      "software": 49,
       "data_ai": 7,
       "creative": 70,
       "business": 34,
@@ -316,9 +316,9 @@
       "unsorted": 11
     },
     "authority_counts": {
-      "official_org": 40,
+      "official_org": 41,
       "verified_publisher": 39,
-      "community": 300
+      "community": 299
     },
     "repo_star_band_counts": {
       "1000+": 10,
@@ -338,21 +338,21 @@
   },
   "history": {
     "has_history": true,
-    "current_snapshot_id": "edu-20261220-v02-daily-3",
-    "previous_snapshot_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-    "snapshot_count": 3,
+    "current_snapshot_id": "edu-20261221-v02-daily",
+    "previous_snapshot_id": "edu-20261220-v02-daily-3",
+    "snapshot_count": 4,
     "counts": {
       "current_identities": 379,
       "previous_identities": 379,
-      "new": 3,
-      "removed": 3,
-      "up": 110,
-      "down": 108,
-      "flat": 158,
+      "new": 1,
+      "removed": 1,
+      "up": 42,
+      "down": 78,
+      "flat": 258,
       "no_history": 0,
       "coverage_up": 0,
       "coverage_down": 0,
-      "coverage_flat": 376,
+      "coverage_flat": 378,
       "unmatched_current_items": 0
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"

@@ -9,7 +9,7 @@
 - 观察池：**4** 条（全平台总榜命中 4 条）
 - 已发布源码候选：**0** 条
 - 子类：5 个
-- 历史趋势：3 个每日快照；上一期新上榜 **0**、上升 **1**、下降 **1**
+- 历史趋势：4 个每日快照；上一期新上榜 **0**、上升 **0**、下降 **0**
 
 ## 子类
 
@@ -25,9 +25,9 @@
 
 | 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |
 |---:|---|---|---|---:|---|---:|---:|---|---|
-| #1 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 漏洞 / 安全扫描 | ClawHub #2、ModelScope #52、SkillHub #85 | 3/4 | 社区 / 个人 | 0 | 0.790 | – | ClawHub:spclaudehome/skill-vetter |
+| #1 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 漏洞 / 安全扫描 | ClawHub #2、ModelScope #52、SkillHub #85 | 3/4 | 社区 / 个人 | 0 | 0.791 | – | ClawHub:spclaudehome/skill-vetter |
 | #2 | [SkillScan](https://clawhub.ai/tokauthai/skills/skillscan) | 漏洞 / 安全扫描 | ClawHub #7 | 1/4 | 社区 / 个人 | — | 0.545 | – | ClawHub:tokauthai/skillscan |
-| #3 | [vuln-research](https://modelscope.cn/skills/@lu1sdv/vuln-research) | 应用安全 / 代码审计 | ModelScope #57 | 1/4 | 社区 / 个人 | 1 | 0.496 | – | lu1sdv/skillsmd/vuln-research |
+| #3 | [vuln-research](https://modelscope.cn/skills/@lu1sdv/vuln-research) | 应用安全 / 代码审计 | ModelScope #57 | 1/4 | 社区 / 个人 | 1 | 0.495 | – | lu1sdv/skillsmd/vuln-research |
 | #4 | [1password](https://clawhub.ai/steipete/skills/1password) | 合规 / 隐私 / 凭证 | ClawHub #89 | 1/4 | 社区 / 个人 | — | 0.312 | – | ClawHub:steipete/1password |
 
 > 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-100 的条目不强行计算排名。
