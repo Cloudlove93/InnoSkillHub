@@ -4,9 +4,9 @@
 Sources of truth (written by the private crawler/exporter):
   catalog/index.json              published high_quality_candidate entries only
   catalog/observed.json           metadata-only discovery pool (no source)
-  catalog/global-leaderboard.json 4-platform Top-100 total board
+  catalog/global-leaderboard.json 4-platform platform-board total board
   catalog/domain-leaderboards.json per-domain discovery boards
-  catalog/platform-leaderboards.json native per-platform Top-100 boards + GitHub
+  catalog/platform-leaderboards.json native per-platform boards + GitHub
   catalog/github-leaderboard.json GitHub repo-level discovery board
   catalog/taxonomy.json           12 domains + granular subcategories
   catalog/ranking-config.json     global, platform, GitHub and published weights
@@ -297,6 +297,38 @@ def platform_board_count(platform_boards: dict | None, platform: str) -> int:
     return int((boards.get(platform) or {}).get("count") or 0)
 
 
+def platform_top_limit(observed: dict | None, global_board: dict | None = None) -> int:
+    """Return the per-platform board size (500 for the current 4x500 crawl)."""
+    scope = (global_board or {}).get("scope") or {}
+    value = scope.get("requested_per_platform")
+    try:
+        if value is not None and int(value) > 0:
+            return int(value)
+    except (TypeError, ValueError):
+        pass
+    counts = (observed or {}).get("counts") or {}
+    row_counts = counts.get("platform_row_counts") or {}
+    if isinstance(row_counts, dict) and row_counts:
+        try:
+            return max(int(x or 0) for x in row_counts.values())
+        except (TypeError, ValueError):
+            return 0
+    rows = int(counts.get("platform_top_rows") or 0)
+    return int(round(rows / 4)) if rows else 0
+
+
+def platform_top_label(limit: int) -> str:
+    return f"Top-{int(limit)}" if limit else "Top-N"
+
+
+def history_top_limit(history: dict | None) -> int:
+    snapshots = (history or {}).get("snapshots") or []
+    current = next((item for item in snapshots if item.get("is_current")), snapshots[-1] if snapshots else {})
+    row_counts = (current or {}).get("platform_row_counts") or {}
+    counts = row_counts.values() if isinstance(row_counts, dict) else row_counts
+    return max((int(x or 0) for x in counts), default=0)
+
+
 def ensure_structure(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict) -> tuple[dict, dict, dict]:
     global_weights = (config.get("global_leaderboard") or {}).get("weights") or {}
     published_weights = (config.get("published_candidate_board") or {}).get("weights") or {}
@@ -410,6 +442,8 @@ def _write_svg(name: str, body: str, width: int, height: int, label: str) -> Non
 def write_visual_assets(published: dict, observed: dict, global_board: dict, taxonomy: dict, history: dict | None = None, github_board: dict | None = None, platform_boards: dict | None = None) -> None:
     """Generate README/Pages SVG cards and charts from the catalog data."""
     obs_counts = observed.get("counts") or {}
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     pub_items = published.get("items") or []
     global_items = global_board.get("items") or []
     domains = taxonomy.get("domains") or {}
@@ -436,10 +470,10 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
         '<circle cx="790" cy="210" r="4" fill="#5eead4" opacity="0.8"/>',
         _svg_text(48, 52, "INNOSKILLHUB / SKILL DISCOVERY", size=13, fill="#7dd3c7", weight=700),
         _svg_text(48, 112, "全领域 Skill 总榜与开源目录", size=40, fill="#ffffff", weight=700),
-        _svg_text(48, 150, f"4 平台 Top-100 · {len(domain_order)} 个领域 · GitHub 热榜 · 教育 10 主类", size=16, fill="#dbeafe", opacity=0.88),
+        _svg_text(48, 150, f"4 平台 {platform_label} · {len(domain_order)} 个领域 · GitHub 热榜 · 教育 10 主类", size=16, fill="#dbeafe", opacity=0.88),
         _svg_text(48, 190, "跨平台总榜 · 分平台榜 · 领域分榜 · 来源 / 许可 / 权威可追溯", size=13, fill="#b9d5df", opacity=0.86),
         '<rect x="48" y="208" width="154" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
-        _svg_text(125, 227, "4 平台 × Top-100", size=12, fill="#d7eef1", anchor="middle"),
+        _svg_text(125, 227, f"4 平台 × {platform_label}", size=12, fill="#d7eef1", anchor="middle"),
         '<rect x="212" y="208" width="118" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
         _svg_text(271, 227, f"{len(domain_order)} 个领域", size=12, fill="#d7eef1", anchor="middle"),
         '<rect x="340" y="208" width="152" height="28" rx="14" fill="#ffffff" opacity="0.09"/>',
@@ -466,9 +500,9 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
     # 2) Stat cards
     cards = [
         ("stat-global.svg", str(obs_counts.get("global_leaderboard_identities", 0)), "全平台总榜身份",
-         f"4 平台 × Top-100 = {obs_counts.get('platform_top_rows', 0)} 行", "#2dd4bf"),
+         f"4 平台 × {platform_label} = {obs_counts.get('platform_top_rows', 0)} 行", "#2dd4bf"),
         ("stat-observed.svg", str(obs_counts.get("identities", 0)), "观察池身份",
-         f"Top-100 + 定向 {obs_counts.get('targeted_rows', 0)}；仅元数据", "#60a5fa"),
+         f"{platform_label} + 定向 {obs_counts.get('targeted_rows', 0)}；仅元数据", "#60a5fa"),
         ("stat-published.svg", str(len(pub_items)), "已发布源码候选",
          "high_quality_candidate；四门禁通过", "#fbbf24"),
         ("stat-domains.svg", str(len(domain_order)), "领域",
@@ -568,7 +602,7 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
     domain_svg = [
         '<rect width="1200" height="600" rx="22" fill="#0d1a2b"/>',
         _svg_text(34, 45, f"{len(domain_order)} 个领域：观察池 vs 全平台总榜", size=26, fill="#ffffff", weight=700),
-        _svg_text(34, 70, "观察池包含 Top-100 与教育定向；总榜只看 4 平台 Top-100", size=12, fill="#93a4b8"),
+        _svg_text(34, 70, f"观察池包含 {platform_label} 与教育定向；总榜只看 4 平台 {platform_label}", size=12, fill="#93a4b8"),
         '<circle cx="842" cy="40" r="5" fill="#2dd4bf"/>',
         _svg_text(854, 45, "观察池身份", size=12, fill="#cbd5e1"),
         '<circle cx="956" cy="40" r="5" fill="#fbbf24"/>',
@@ -694,6 +728,8 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
     github_items = (github_board or {}).get("items") or []
     github_counts = (github_board or {}).get("counts") or {}
     obs_counts = observed.get("counts") or {}
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     classes = class_counts(pub_items)
     domains = taxonomy.get("domains") or {}
     domain_order = taxonomy.get("domain_order") or list(domains)
@@ -727,7 +763,7 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         board = boards.get(platform) or {}
         metric = "仓库 star + 权威 + 更新 + 技能覆盖" if platform == "github" else (
             "Skills.sh 安装量" if platform == "skills_sh" else
-            "ModelScope 公开目录下载量（计算榜）" if platform == "modelscope" else "平台原生 Top-100"
+            "ModelScope 公开目录下载量（计算榜）" if platform == "modelscope" else f"平台原生 {platform_label}"
         )
         platform_rows.append((PLATFORM_LABELS.get(platform, platform), int(board.get("count") or 0), metric))
 
@@ -757,7 +793,7 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         '',
         "## 四句话看懂",
         '',
-        "- **全平台总榜**：4 个平台 Top-100 里谁同时上榜、名次如何、平台内热度如何；跨平台出现是核心信号，同名不同作者不合并。",
+        f"- **全平台总榜**：4 个平台 {platform_label} 里谁同时上榜、名次如何、平台内热度如何；跨平台出现是核心信号，同名不同作者不合并。",
         "- **分平台榜**：ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生名次，不把不同平台的热度相加。",
         "- **GitHub 热榜 + 领域分榜**：GitHub 按仓库 star、机构权威、更新和技能覆盖排序；12 个领域各自有分榜，教育保留 10 主类，科研细分 9 个子类。",
         f"- **观察池 / 已发布候选**：观察池（{obs_counts.get('identities', 0)} 个身份）只看来源元数据；已发布候选（{len(pub_items)} 条）通过规范 / 许可 / 安全 / 静态四门禁，公开源码并保留来源和许可证。",
@@ -766,11 +802,11 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         '',
         "| 榜单 | 数量 | 口径 | 数据 |",
         "|---|---:|---|---|",
-        f"| **全平台总榜** | **{obs_counts.get('global_leaderboard_identities', 0)}** 个身份 | 4 平台 Top-100（{obs_counts.get('platform_top_rows', 0)} 条原始行）跨平台聚合 | [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) |",
-        f"| **分平台榜** | **{sum(int(r[1]) for r in platform_rows[:4])}** 条 | 4 个平台各自 Top-100，保留原平台名次 | [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) |",
+        f"| **全平台总榜** | **{obs_counts.get('global_leaderboard_identities', 0)}** 个身份 | 4 平台 {platform_label}（{obs_counts.get('platform_top_rows', 0)} 条原始行）跨平台聚合 | [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) |",
+        f"| **分平台榜** | **{sum(int(r[1]) for r in platform_rows[:4])}** 条 | 4 个平台各自 {platform_label}，保留原平台名次 | [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) |",
         f"| **GitHub 热榜** | **{len(github_items)}** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |",
         f"| **领域分榜** | **{len(domain_order)}** 个领域 | 同领域内按跨平台信号排序（`domain_rank`） | [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) |",
-        f"| **观察池** | **{obs_counts.get('identities', 0)}** 个身份 | Top-100 + 教育定向 {obs_counts.get('targeted_rows', 0)} 条；只展示元数据 | [`catalog/observed.json`](catalog/observed.json) |",
+        f"| **观察池** | **{obs_counts.get('identities', 0)}** 个身份 | {platform_label} + 教育定向 {obs_counts.get('targeted_rows', 0)} 条；只展示元数据 | [`catalog/observed.json`](catalog/observed.json) |",
         f"| **已发布候选** | **{len(pub_items)}** 条 | 四门禁通过；状态固定 `high_quality_candidate` | [`catalog/index.json`](catalog/index.json) |",
         '',
         "## 全平台总榜 Top 10",
@@ -832,7 +868,7 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         lines.append(f"| **{label}** | {count} | {metric} |")
     lines.extend([
         "",
-        "分平台榜保留每个平台自己的 Top-100 名次；在[在线排行榜](" + pages.rstrip("/") + "/search/?view=platform) 顶部切换到“分平台榜”查看各平台明细。",
+        f"分平台榜保留每个平台自己的 {platform_label} 名次；在[在线排行榜](" + pages.rstrip("/") + "/search/?view=platform) 顶部切换到“分平台榜”查看各平台明细。",
         "",
         f"## 领域分榜（{len(domain_order)} 个领域）",
         "",
@@ -910,7 +946,7 @@ def render_readme(published: dict, observed: dict, global_board: dict, taxonomy:
         "|---|---|",
         f"| [`catalog/index.json`](catalog/index.json) | {len(pub_items)} 个已过四门禁的 `high_quality_candidate` |",
         f"| [`catalog/observed.json`](catalog/observed.json) | {obs_counts.get('identities', 0)} 个观察身份（无源码） |",
-        "| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-100，含历史趋势） |",
+        f"| [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×{platform_label}，含历史趋势） |",
         "| [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) | 4 平台原生分榜 + GitHub 入口 |",
         "| [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) | GitHub 热榜（仓库 star、权威、更新、技能覆盖） |",
         "| [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) | 12 个领域 + unsorted 的领域分榜 |",
@@ -957,6 +993,8 @@ def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict, 
     meta = (taxonomy.get("domains") or {}).get(domain) or {}
     label = meta.get("label") or domain
     history = history or {}
+    platform_limit = platform_top_limit(observed)
+    platform_label = platform_top_label(platform_limit)
     obs_items = [i for i in (observed.get("items") or []) if i.get("domain") == domain]
     pub_items = sorted_published([i for i in (published.get("items") or []) if i.get("domain") == domain])
     obs_items = sorted(obs_items, key=lambda x: (
@@ -1021,7 +1059,7 @@ def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict, 
         "| 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |",
         "|---:|---|---|---|---:|---|---:|---:|---|---|",
     ])
-    for item in obs_items[:100]:
+    for item in obs_items:
         name = md(item.get("display_name") or "skill")
         url = primary_source_url(item)
         name_cell = f"[{name}]({html.escape(url)})" if url else name
@@ -1035,11 +1073,9 @@ def render_domain(domain: str, taxonomy: dict, observed: dict, published: dict, 
         )
     if not obs_items:
         lines.append("| — | 暂无观察条目 | — | — | — | — | — | — | — | — |")
-    if len(obs_items) > 100:
-        lines.extend(["", f"> 仅展示分榜前 100 条；完整数据见 [`catalog/domain-leaderboards.json`](../catalog/domain-leaderboards.json) 和 [`catalog/observed.json`](../catalog/observed.json)。"])
     lines.extend([
         "",
-        "> 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-100 的条目不强行计算排名。",
+        f"> 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 {platform_label} 的条目不强行计算排名。",
     ])
     return "\n".join(lines) + "\n"
 
@@ -1195,6 +1231,8 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
     github_items = (github_board or {}).get("items") or []
     pub_items = sorted_published(published.get("items") or [])
     obs_counts = observed.get("counts") or {}
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     history = history or {}
     snapshots = history.get("snapshots") or []
     hcounts = history.get("counts") or {}
@@ -1207,7 +1245,7 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
         "",
         "## 1. 全平台总榜（全领域）",
         "",
-        f"范围：4 平台 Top-100（{obs_counts.get('platform_top_rows', 0)} 条原始行）→ **{obs_counts.get('global_leaderboard_identities', 0)}** 个严格身份。不按领域、教育或教师身份加减分。",
+        f"范围：4 平台 {platform_label}（{obs_counts.get('platform_top_rows', 0)} 条原始行）→ **{obs_counts.get('global_leaderboard_identities', 0)}** 个严格身份。不按领域、教育或教师身份加减分。",
         "",
         "| 分量 | 权重 | 含义 |",
         "|---|---:|---|",
@@ -1231,7 +1269,7 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
         "",
         "## 2. 分平台榜",
         "",
-        "每个平台保留自己的 Top-100 排序，不把不同平台的下载量、安装量或仓库 star 相加。",
+        f"每个平台保留自己的 {platform_label} 排序，不把不同平台的下载量、安装量或仓库 star 相加。",
         "",
         "| 平台 | 条数 | 口径 |",
         "|---|---:|---|",
@@ -1246,7 +1284,7 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
         elif platform == "skills_sh":
             metric = "公开 all-time 安装量"
         else:
-            metric = "平台原生下载量 Top-100"
+            metric = f"平台原生下载量 {platform_label}"
         lines.append(f"| **{label}** | {count} | {metric} |")
     lines.extend([
         "",
@@ -1329,8 +1367,8 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
         "",
         "## 数据口径",
         "",
-        "- **ModelScope**：没有官方下载量榜；按公开目录扫描（89,612/89,626，99.98%）后计算下载量排序，14 条未分类条目不进入计算榜。",
-        "- **Skills.sh**：使用公开 all-time 接口获取 Top-100；安装量与下载量分平台记录，不跨平台相加。",
+        "- **ModelScope**：没有官方下载量榜；按公开目录分区扫描后本地按下载量计算，少量无分类项未覆盖，非官方榜。",
+        f"- **Skills.sh**：使用公开 all-time 接口获取 {platform_label}；安装量与下载量分平台记录，不跨平台相加。",
         "- **历史趋势**：只使用真实每日快照；当前共有 " + str(len(snapshots)) + " 个快照，" + (f"新上榜 {hcounts.get('new', '—')}、上升 {hcounts.get('up', '—')}、下降 {hcounts.get('down', '—')}。" if len(snapshots) > 1 else "后续周期继续累计。"),
         "- **阶段边界**：本阶段不做 LLM rubric、最终质量评分或 Bench，不执行候选代码；自动发现与抓取详见 [`docs/discovery.md`](discovery.md)。",
         "",
@@ -1339,6 +1377,8 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
 def render_discovery(observed: dict, global_board: dict, taxonomy: dict, history: dict | None = None,
                      github_board: dict | None = None, platform_boards: dict | None = None) -> str:
     counts = observed.get("counts") or {}
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     global_items = global_board.get("items") or []
     domains = taxonomy.get("domains") or {}
     domain_order = taxonomy.get("domain_order") or list(domains)
@@ -1354,7 +1394,7 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict, history
         "",
         "## 当前范围",
         "",
-        f"- 4 平台 Top-100：{counts.get('platform_top_rows', 0)} 条原始行（ClawHub / SkillHub / ModelScope / Skills.sh 各 100）",
+        f"- 4 平台 {platform_label}：{counts.get('platform_top_rows', 0)} 条原始行（ClawHub / SkillHub / ModelScope / Skills.sh 各 {platform_limit}）",
         f"- 教育定向检索：{counts.get('targeted_rows', 0)} 条",
         f"- 合并观察池：{counts.get('identities', 0)} 个身份（仅定向发现 {counts.get('targeted_only_identities', 0)} 个）",
         f"- 全平台总榜：{counts.get('global_leaderboard_identities', 0)} 个身份",
@@ -1367,7 +1407,7 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict, history
         "|---|---|---|---|---|",
         "| 平台观察池 | `catalog/observed.json` | `observed` | 否 | 未跑（`not_evaluated`） |",
         "| 全平台总榜 | `catalog/global-leaderboard.json` | 观察排序 | 否 | 未跑 |",
-        "| 分平台榜 | `catalog/platform-leaderboards.json` | 各平台原生 Top-100 | 否 | 未跑 |",
+        f"| 分平台榜 | `catalog/platform-leaderboards.json` | 各平台原生 {platform_label} | 否 | 未跑 |",
         "| GitHub 热榜 | `catalog/github-leaderboard.json` | 仓库级发现榜 | 否 | 仓库/逐 Skill 许可 + SKILL.md 已验证 |",
         "| 已发布候选 | `catalog/index.json` | `high_quality_candidate` | 仅许可允许的开源源 | spec / license / security / static 四门禁 |",
         "",
@@ -1394,7 +1434,7 @@ def render_discovery(observed: dict, global_board: dict, taxonomy: dict, history
         elif platform == "skills_sh":
             metric = "公开 all-time 安装量"
         else:
-            metric = "平台原生 Top-100"
+            metric = f"平台原生 {platform_label}"
         lines.append(f"| **{label}** | {count} | {metric} |")
     lines.extend([
         "",
@@ -1517,6 +1557,8 @@ def render_history_doc(history: dict, taxonomy: dict) -> str:
     history = history or {}
     snapshots = history.get("snapshots") or []
     counts = history.get("counts") or {}
+    platform_limit = history_top_limit(history)
+    platform_label = platform_top_label(platform_limit)
     lines = [
         "# 历史趋势与领域分榜",
         "",
@@ -1525,7 +1567,7 @@ def render_history_doc(history: dict, taxonomy: dict) -> str:
         "## 快照策略",
         "",
         "- 每个 UTC 日只取最新完整 4 平台快照；平台行数必须与当前快照一致；当前日固定使用当前 run；不会把同日多次刷新混成多个趋势点。",
-        "- 只选择与当前快照平台行数相同的历史快照（当前为 4 平台 × Top-100）。",
+        f"- 只选择与当前快照平台行数相同的历史快照（当前为 4 平台 × {platform_label}）。",
         "- 没有历史点时保持缺席，不插值、不生成假 sparkline。",
         "",
         "## 本次快照",
@@ -1565,7 +1607,7 @@ def render_history_doc(history: dict, taxonomy: dict) -> str:
         "",
         "- 领域内使用与全平台总榜**相同的抓取信号口径**，只是在当前领域内排序；不另外编造领域权重。",
         "- 教育领域保留 10 个主类，教育科研在 `research_teaching`；通用科研在独立 `research` 分榜的 9 个子类中。",
-        "- 领域分榜包含观察池中的 Top-100 与教育定向条目；只有进入全平台 Top-100 的条目才有历史趋势，定向-only 条目显示 `—`。",
+        f"- 领域分榜包含观察池中的 {platform_label} 与教育定向条目；只有进入全平台 {platform_label} 的条目才有历史趋势，定向-only 条目显示 `—`。",
         "",
         "## 相关文件",
         "",
@@ -1625,11 +1667,14 @@ def render_notice(published_items: list[dict], observed: dict) -> str:
             f"{md(', '.join(item.get('license') or []))} | {md(item.get('license_status') or 'unknown')} | [`{md(item.get('path'))}/`]({item.get('path')}/) |"
         )
     counts = observed.get("counts") or {}
+    row_counts = counts.get("platform_row_counts") or {}
+    per_platform = max((int(v or 0) for v in row_counts.values()), default=0) if isinstance(row_counts, dict) else 0
+    platform_label = platform_top_label(per_platform)
     lines.extend([
         "",
         "## 观察池元数据",
         "",
-        f"`catalog/observed.json` 包含 {counts.get('identities', 0)} 个平台观察身份（400 条 Top-100 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。",
+        f"`catalog/observed.json` 包含 {counts.get('identities', 0)} 个平台观察身份（{counts.get('platform_top_rows', 0)} 条 {platform_label} + {counts.get('targeted_rows', 0)} 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。",
         "",
     ])
     return "\n".join(lines)
@@ -1712,12 +1757,14 @@ def search_projection(published: dict, observed: dict, global_board: dict, taxon
         ) if k in history
     }
     boards = platform_boards.get("platforms") or {}
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     platform_summary = {
         p: {
             "label": PLATFORM_LABELS.get(p, p),
             "count": int((boards.get(p) or {}).get("count") or 0),
             "metric": (boards.get(p) or {}).get("metric") or (
-                "仓库 star / 权威 / 更新 / 技能覆盖" if p == "github" else "平台原生 Top-100"
+                "仓库 star / 权威 / 更新 / 技能覆盖" if p == "github" else f"平台原生 {platform_label}"
             ),
         }
         for p in PLATFORM_ORDER
@@ -1819,6 +1866,8 @@ def write_search_data(published: dict, observed: dict, global_board: dict, taxon
                       metrics: dict, compatibility: dict, history: dict,
                       github_board: dict | None = None, platform_boards: dict | None = None) -> None:
     """Write compact search payload, lazy per-domain details, and platform/GitHub boards."""
+    platform_limit = platform_top_limit(observed, global_board)
+    platform_label = platform_top_label(platform_limit)
     domain_order = list(taxonomy.get("domain_order") or [])
     detail_maps = {d: {} for d in domain_order + ["unsorted"]}
     for item in observed.get("items") or []:
@@ -1834,7 +1883,7 @@ def write_search_data(published: dict, observed: dict, global_board: dict, taxon
     for domain, mapping in detail_maps.items():
         write_json_compact(DETAILS_DIR / f"{domain}.json", mapping)
 
-    # Lazy platform boards: native Top-100 per platform, plus a GitHub board.
+    # Lazy platform boards: native platform boards, plus a GitHub board.
     boards = (platform_boards or {}).get("platforms") or {}
     platform_payload = {}
     for platform in PLATFORM_ORDER:
@@ -1851,7 +1900,7 @@ def write_search_data(published: dict, observed: dict, global_board: dict, taxon
         "schema_version": 1,
         "generated_at": (platform_boards or {}).get("generated_at") or published.get("generated_at"),
         "as_of": (platform_boards or {}).get("as_of") or observed.get("as_of"),
-        "note": "分平台榜保留各平台自己的 Top-100 名次；不跨平台相加。",
+        "note": f"分平台榜保留各平台自己的 {platform_label} 名次；不跨平台相加。",
         "platforms": platform_payload,
     })
 
@@ -1901,6 +1950,7 @@ def main() -> int:
         return 1
 
     published, observed, global_board = ensure_structure(published, observed, global_board, taxonomy, config)
+    platform_label = platform_top_label(platform_top_limit(observed, global_board))
     pub_items = published.get("items") or []
     obs_items = observed.get("items") or []
 
@@ -1922,20 +1972,20 @@ def main() -> int:
             "count": len(obs_domain),
             "global_leaderboard_count": sum(1 for x in obs_domain if x.get("in_global_leaderboard")),
             "published_count": len(pub_domain),
-            "items": obs_domain[:100],
-            "published_items": pub_domain[:100],
+            "items": obs_domain,
+            "published_items": pub_domain,
         }
     domains["unsorted"] = {
         "domain": None,
         "label": "待分类",
         "count": sum(1 for x in obs_items if not x.get("domain")),
-        "items": [x for x in obs_items if not x.get("domain")][:100],
+        "items": [x for x in obs_items if not x.get("domain")],
     }
     domain_boards = {
         "schema_version": 2,
         "generated_at": published.get("generated_at") or observed.get("generated_at"),
         "as_of": observed.get("as_of"),
-        "note": "按领域过滤的观察榜；全平台总榜在前，定向/搜索发现仅在无 Top-100 排名时列后。",
+        "note": f"按领域过滤的观察榜；全平台总榜在前，定向/搜索发现仅在无 {platform_label} 排名时列后。",
         "domains": domains,
     }
 

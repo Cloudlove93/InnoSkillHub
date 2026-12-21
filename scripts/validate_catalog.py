@@ -262,7 +262,7 @@ def check_observed(observed: dict, taxonomy: dict, errors: list[str]) -> None:
             url = str(entry.get("source_url") or "")
             if url and not url.startswith(("https://", "http://")):
                 errors.append(f"{iid}: non-http source_url {url!r}")
-            if entry.get("raw_rank") is not None and "platform_top100" in (entry.get("sample_scopes") or []):
+            if entry.get("raw_rank") is not None and ({"platform_top", "platform_top100"} & set(entry.get("sample_scopes") or [])):
                 top_entry_count += 1
         if sorted(platforms) != sorted(item.get("source_platforms") or []):
             errors.append(f"{iid}: source_platforms mismatch")
@@ -280,7 +280,7 @@ def check_observed(observed: dict, taxonomy: dict, errors: list[str]) -> None:
     if counts.get("platform_top_rows") != 400 or top_entry_count != 400:
         # Allow future 4x500 runs, but require raw row count consistency.
         if counts.get("platform_top_rows") not in (400, 2000) or top_entry_count != counts.get("platform_top_rows"):
-            errors.append(f"observed: expected 400 (or 2000 future) platform_top_rows entries, got counts={counts.get('platform_top_rows')} entries={top_entry_count}")
+            errors.append(f"observed: expected 400 (4x100) or 2000 (4x500) platform-board entries, got counts={counts.get('platform_top_rows')} entries={top_entry_count}")
     if counts.get("targeted_rows") != 100:
         errors.append(f"observed: targeted_rows must be 100 for this pilot, got {counts.get('targeted_rows')}")
     if counts.get("raw_rows") != (counts.get("platform_top_rows") or 0) + (counts.get("targeted_rows") or 0):
@@ -372,8 +372,14 @@ def check_platform_boards(boards: dict, observed: dict, github: dict, errors: li
         if board.get("count") != len(items):
             errors.append(f"platform-leaderboards {platform}: count mismatch")
         top_rows = int((observed.get("counts") or {}).get("platform_top_rows") or 0)
-        if top_rows and top_rows == 400 and len(items) != 100:
-            errors.append(f"platform-leaderboards {platform}: items {len(items)} != 100 for 4x100 pilot")
+        row_counts = (observed.get("counts") or {}).get("platform_row_counts") or {}
+        expected_count = row_counts.get(platform)
+        if expected_count is None and top_rows in (400, 2000):
+            expected_count = top_rows // 4
+        if expected_count is not None and len(items) != int(expected_count):
+            errors.append(
+                f"platform-leaderboards {platform}: items {len(items)} != expected {int(expected_count)}"
+            )
         ranks = [x.get("platform_rank") for x in items]
         if ranks != sorted(ranks):
             errors.append(f"platform-leaderboards {platform}: not sorted by native rank")

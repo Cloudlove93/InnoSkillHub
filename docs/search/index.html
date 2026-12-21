@@ -484,7 +484,7 @@
     <div>
       <div class="eyebrow" id="eyebrow">SKILL DISCOVERY</div>
       <h1>Skill 排行榜</h1>
-      <p>聚合 4 平台 Top-100 与 GitHub 高星技能仓库，按<strong>跨平台表现</strong>、<strong>机构权威</strong>和<strong>更新活跃度</strong>呈现。</p>
+      <p>聚合 4 平台 <span data-top-label>Top-500</span> 与 GitHub 高星技能仓库，按<strong>跨平台表现</strong>、<strong>机构权威</strong>和<strong>更新活跃度</strong>呈现。</p>
     </div>
     <div class="head-meta">
       <span class="meta-label">UPDATED</span>
@@ -556,7 +556,7 @@
         </section>
         <section class="side-card note-card">
           <div class="note-title">榜单口径</div>
-          <div class="note-row"><i class="dot" style="background:#0f766e"></i><b>全平台总榜</b><span>4 平台 Top-100，严格身份聚合</span></div>
+          <div class="note-row"><i class="dot" style="background:#0f766e"></i><b>全平台总榜</b><span>4 平台 <span data-top-label>Top-500</span>，严格身份聚合</span></div>
           <div class="note-row"><i class="dot" style="background:#2563eb"></i><b>分平台榜</b><span>保留各平台原生名次，不跨平台相加</span></div>
           <div class="note-row"><i class="dot" style="background:#84cc16"></i><b>GitHub 热榜</b><span>仓库 star · 权威 · 更新 · 覆盖</span></div>
           <p class="note-link"><a href="../taxonomy.md">分类体系</a> · <a href="../ranking.md">权重口径</a></p>
@@ -661,6 +661,7 @@
   let OBS_BY_ID = new Map();
   let PLATFORM_DATA = null;
   let GITHUB_DATA = null;
+  let PLATFORM_LIMIT = 500;
   const DETAIL_CACHE = new Map();
   let DRAWER_SEQ = 0;
   let LAST_FOCUS = null;
@@ -729,6 +730,7 @@
     return found ? found.label : sub;
   }
   function platformLabel(p) { return PLATFORM_LABELS[p] || p || "platform"; }
+  function topLabel() { return `Top-${PLATFORM_LIMIT}`; }
   function authorityOf(item) { return item.authority || "community"; }
   function authorityLabel(item) { return item.authority_label || AUTHORITY_LABELS[authorityOf(item)] || authorityOf(item); }
   function repoStars(item) {
@@ -813,7 +815,7 @@
       platforms = [item.platform];
     }
     const count = item.global_cross_platform_count != null ? Number(item.global_cross_platform_count) : (item.cross_platform_count != null ? Number(item.cross_platform_count) : platforms.length);
-    const best = item.best_rank != null ? `最佳 #${item.best_rank} · ${platformLabel(item.best_rank_platform)}` : (item.in_global_leaderboard === false ? "定向观察" : "未入 Top-100");
+    const best = item.best_rank != null ? `最佳 #${item.best_rank} · ${platformLabel(item.best_rank_platform)}` : (item.in_global_leaderboard === false ? "定向观察" : `未入 ${topLabel()}`);
     return { count, platforms, text: `${count}/4 · ${best}` };
   }
   function coverageMeter(info) {
@@ -956,7 +958,7 @@
     const gh = DATA.github_summary?.repositories || 0;
     const pub = PUBLISHED.length;
     const items = [
-      [String(g), "全平台总榜", "4 平台 Top-100"],
+      [String(g), "全平台总榜", `4 平台 ${topLabel()}`],
       [String(o), "观察池", `跨 ${DOMAIN_ORDER.length} 个领域`],
       [String(gh), "GitHub 仓库", "宽松许可 + SKILL.md"],
       [String(pub), "已发布候选", "四门禁通过"],
@@ -1663,7 +1665,7 @@
       return;
     }
     viewLabel.textContent = state.view === "domain" && state.domain ? `${DOMAINS[state.domain]?.label || state.domain}分榜` : (state.view === "platform" && state.platformBoard === "github" ? "GitHub 热榜" : (VIEW_LABELS[state.view] || ""));
-    scopeNote.textContent = state.view === "platform" ? (state.platformBoard === "github" ? "仓库级 star + 机构权威 + 更新 + 覆盖" : platformLabel(state.platformBoard) + " Top-100") : (state.view === "published" ? "四门禁候选" : state.view === "domain" ? "领域内排序" : "4 平台 Top-100");
+    scopeNote.textContent = state.view === "platform" ? (state.platformBoard === "github" ? "仓库级 star + 机构权威 + 更新 + 覆盖" : platformLabel(state.platformBoard) + " " + topLabel()) : (state.view === "published" ? "四门禁候选" : state.view === "domain" ? "领域内排序" : "4 平台 " + topLabel());
     countEl.textContent = `共 ${rows.length} 条`;
     const host = el("div", "board-host");
     if (state.layout === "cards" && renderView !== "published") {
@@ -2247,6 +2249,9 @@
       const res = await fetch("../data/index.json", { cache: "no-store" });
       if (!res.ok) throw new Error("HTTP " + res.status);
       DATA = await res.json();
+      const scopeLimit = Number(DATA.global_leaderboard?.scope?.requested_per_platform || DATA.metrics?.global_leaderboard?.requested_per_platform);
+      if (Number.isFinite(scopeLimit) && scopeLimit > 0) PLATFORM_LIMIT = scopeLimit;
+      document.querySelectorAll("[data-top-label]").forEach(node => { node.textContent = topLabel(); });
       DOMAINS = (DATA.taxonomy || {}).domains || {};
       DOMAIN_ORDER = (DATA.taxonomy || {}).domain_order || Object.keys(DOMAINS);
       DOMAIN_GROUPS = (DATA.taxonomy || {}).groups || [];
