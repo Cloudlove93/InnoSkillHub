@@ -88,9 +88,29 @@
     .summary-sub { display: block; margin-top: 2px; color: var(--faint); font: 400 10px/1.35 var(--font-mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
     /* layout */
-    .layout { display: grid; grid-template-columns: 238px minmax(0, 1fr); gap: 16px; align-items: start; }
-    .sidebar { min-width: 0; display: grid; gap: 11px; }
-    .side-card { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; overflow: hidden; }
+    .layout {
+      display: grid; grid-template-columns: 238px minmax(0, 1fr); gap: 16px;
+      align-items: stretch; height: clamp(680px, calc(100vh - 300px), 920px);
+      min-height: 0;
+    }
+    .sidebar-shell { position: relative; min-width: 0; min-height: 0; height: 100%; }
+    .sidebar-shell::after {
+      content: ""; position: absolute; left: 0; right: 8px; bottom: 0; height: 26px;
+      border-radius: 0 0 11px 11px; pointer-events: none; opacity: 0;
+      background: linear-gradient(to bottom, rgba(245,247,249,0), var(--bg));
+      transition: opacity .15s ease;
+    }
+    .sidebar-shell.is-scrollable::after { opacity: 1; }
+    .sidebar {
+      min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column;
+      gap: 11px; overflow-y: auto; overscroll-behavior: contain; padding: 0 2px 2px 0;
+      scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent;
+    }
+    .sidebar::-webkit-scrollbar { width: 6px; }
+    .sidebar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
+    .sidebar::-webkit-scrollbar-track { background: transparent; }
+    .side-card { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; overflow: hidden; flex: 0 0 auto; }
+    .sidebar > .side-card:last-child { flex: 1 0 auto; }
     .side-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--line-soft); color: var(--ink-soft); font-size: 11.5px; font-weight: 700; }
     .side-head span:last-child { color: var(--faint); font: 600 9px/1 var(--font-mono); letter-spacing: .08em; }
     .text-btn, .link-btn { border: 0; background: none; padding: 0; color: var(--accent); font-size: 10.5px; font-weight: 600; }
@@ -119,7 +139,13 @@
     .note-link { margin: 2px 0 0; padding-top: 8px; border-top: 1px solid var(--line-soft); font-size: 10.5px; }
 
     /* main panel */
-    .main-panel { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .main-panel {
+      min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+    }
+    #leaderboard-wrap { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+    #leaderboard-wrap > .board-host { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+    #leaderboard-wrap > .empty-state { flex: 1 1 auto; display: grid; place-content: center; }
     .main-toolbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding: 0 16px; border-bottom: 1px solid var(--line-soft); flex-wrap: wrap; }
     .tabs { display: flex; align-items: center; gap: 19px; min-height: 47px; }
     .tab { position: relative; border: 0; background: none; padding: 14px 0 11px; color: var(--muted); font-size: 12px; font-weight: 650; white-space: nowrap; }
@@ -163,7 +189,7 @@
     .back-overview { border: 1px solid var(--line); background: #fff; color: var(--accent-ink); border-radius: 6px; padding: 4px 8px; font-size: 10.5px; font-weight: 650; }
 
     /* table */
-    .table-scroll { max-height: calc(100vh - 300px); min-height: 430px; overflow: auto; border-top: 1px solid var(--line-soft); }
+    .table-scroll { flex: 1 1 auto; min-height: 0; max-height: none; overflow: auto; overscroll-behavior: contain; border-top: 1px solid var(--line-soft); }
     .leaderboard { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
     .leaderboard col.col-rank { width: 54px; }
     .leaderboard col.col-domain { width: 148px; }
@@ -256,7 +282,7 @@
     .update-cell { color: var(--muted); font: 500 10px/1.3 var(--font-mono); }
 
     /* cards */
-    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; padding: 13px; }
+    .card-grid { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; align-content: start; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; padding: 13px; }
     .skill-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 13px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: border-color .14s ease, box-shadow .14s ease, transform .14s ease; }
     .skill-card:hover { border-color: var(--line-strong); box-shadow: 0 5px 16px rgba(15,23,42,.06); transform: translateY(-1px); }
     .skill-card.is-top-1 { border-top: 2px solid #c89c43; }
@@ -276,7 +302,7 @@
     .card-foot a { color: var(--accent); }
 
     /* domain overview */
-    .domain-overview { padding: 14px; }
+    .domain-overview { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 14px; }
     .overview-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 11px; flex-wrap: wrap; }
     .overview-head h2 { margin: 0; font-size: 15px; letter-spacing: -.02em; }
     .overview-head span { color: var(--faint); font-size: 10.5px; }
@@ -300,7 +326,8 @@
 
     .empty-state { padding: 54px 20px; text-align: center; color: var(--muted); }
     .empty-state b { display: block; margin-bottom: 4px; color: var(--ink-soft); font-size: 15px; }
-    .more-wrap { display: flex; justify-content: center; padding: 14px; border-top: 1px solid var(--line-soft); }
+    .more-wrap { display: flex; justify-content: center; padding: 14px; border-top: 1px solid var(--line-soft); flex: 0 0 auto; }
+    .more-wrap:empty { display: none; }
     .more-btn { border: 1px solid var(--line); background: #fff; color: var(--ink-soft); border-radius: 7px; padding: 7px 13px; font-size: 11px; }
     .more-btn:hover { background: var(--surface-muted); }
 
@@ -370,15 +397,21 @@
       .summary-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .summary-item:nth-child(3) { border-right: 0; }
       .summary-item:nth-child(n+4) { border-top: 1px solid var(--line); }
-      .layout { grid-template-columns: 1fr; }
-      .sidebar { grid-template-columns: 1fr; }
+      .layout { grid-template-columns: 1fr; height: auto; }
+      .sidebar-shell { height: auto; }
+      .sidebar-shell::after { display: none; }
+      .sidebar { height: auto; overflow: visible; padding-right: 0; }
+      .main-panel { height: auto; }
+      #leaderboard-wrap { overflow: visible; }
+      #leaderboard-wrap > .board-host { flex: none; }
       .domain-list { max-height: 260px; overflow: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
       .domain-group-label { grid-column: 1 / -1; }
       .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .note-card { display: none; }
       .leaderboard col.col-platforms, .leaderboard col.col-source { display: none; }
       .c-platforms, .c-source { display: none; }
-      .table-scroll { max-height: none; }
+      .table-scroll { flex: none; min-height: 430px; max-height: none; }
+      .card-grid, .domain-overview { flex: none; overflow: visible; }
     }
     @media (max-width: 680px) {
       .topbar { position: static; }
@@ -437,71 +470,73 @@
   <section class="summary-strip" id="summary-strip" aria-label="核心统计"></section>
 
   <div class="layout">
-    <aside class="sidebar" aria-label="领域与筛选">
-      <section class="side-card">
-        <div class="side-head"><span>领域分榜</span><button class="link-btn" id="domain-overview-btn" type="button">总览</button></div>
-        <div class="domain-list" id="domain-list"></div>
-      </section>
-      <section class="side-card" id="filter-card">
-        <div class="side-head"><span>筛选</span><button class="text-btn" id="reset" type="button">重置</button></div>
-        <div class="filter-fields">
-          <label class="field" id="domain-filter-wrap">领域
-            <select id="domain-filter"><option value="">全部领域</option></select>
-          </label>
-          <label class="field" id="subcategory-wrap">子类
-            <select id="subcategory"><option value="">全部子类</option></select>
-          </label>
-          <label class="field" id="authority-wrap">来源权威
-            <select id="authority">
-              <option value="">全部</option>
-              <option value="official_org">官方组织</option>
-              <option value="verified">认证 / 精选发布者</option>
-              <option value="known_maintainer">机构维护者</option>
-              <option value="community">社区 / 个人</option>
-            </select>
-          </label>
-          <label class="field" id="stars-wrap">仓库 star
-            <select id="stars">
-              <option value="">不限</option>
-              <option value="1000">1,000+</option>
-              <option value="100">100+</option>
-              <option value="20">20+</option>
-              <option value="known">有 star 数据</option>
-              <option value="unknown">未知</option>
-            </select>
-          </label>
-          <label class="field" id="coverage-wrap">平台覆盖
-            <select id="coverage">
-              <option value="">不限</option>
-              <option value="multi">至少 2 个平台</option>
-              <option value="2">恰好 2 个</option>
-              <option value="3">恰好 3 个</option>
-              <option value="4">4 个平台</option>
-              <option value="1">仅 1 个平台</option>
-            </select>
-          </label>
-          <label class="field" id="platform-wrap">平台
-            <select id="platform-filter">
-              <option value="">全部平台</option>
-            </select>
-          </label>
-          <label class="field" id="license-wrap">许可证据
-            <select id="license">
-              <option value="">全部</option>
-              <option value="verified_file">独立 LICENSE 文件</option>
-              <option value="frontmatter_declared">仅 frontmatter 声明</option>
-            </select>
-          </label>
-        </div>
-      </section>
-      <section class="side-card note-card">
-        <div class="note-title">榜单口径</div>
-        <div class="note-row"><i class="dot" style="background:#0f766e"></i><b>全平台总榜</b><span>4 平台 Top-100，严格身份聚合</span></div>
-        <div class="note-row"><i class="dot" style="background:#2563eb"></i><b>分平台榜</b><span>保留各平台原生名次，不跨平台相加</span></div>
-        <div class="note-row"><i class="dot" style="background:#84cc16"></i><b>GitHub 热榜</b><span>仓库 star · 权威 · 更新 · 覆盖</span></div>
-        <p class="note-link"><a href="../taxonomy.md">分类体系</a> · <a href="../ranking.md">权重口径</a></p>
-      </section>
-    </aside>
+    <div class="sidebar-shell">
+      <aside class="sidebar" aria-label="领域与筛选">
+        <section class="side-card">
+          <div class="side-head"><span>领域分榜</span><button class="link-btn" id="domain-overview-btn" type="button">总览</button></div>
+          <div class="domain-list" id="domain-list"></div>
+        </section>
+        <section class="side-card" id="filter-card">
+          <div class="side-head"><span>筛选</span><button class="text-btn" id="reset" type="button">重置</button></div>
+          <div class="filter-fields">
+            <label class="field" id="domain-filter-wrap">领域
+              <select id="domain-filter"><option value="">全部领域</option></select>
+            </label>
+            <label class="field" id="subcategory-wrap">子类
+              <select id="subcategory"><option value="">全部子类</option></select>
+            </label>
+            <label class="field" id="authority-wrap">来源权威
+              <select id="authority">
+                <option value="">全部</option>
+                <option value="official_org">官方组织</option>
+                <option value="verified">认证 / 精选发布者</option>
+                <option value="known_maintainer">机构维护者</option>
+                <option value="community">社区 / 个人</option>
+              </select>
+            </label>
+            <label class="field" id="stars-wrap">仓库 star
+              <select id="stars">
+                <option value="">不限</option>
+                <option value="1000">1,000+</option>
+                <option value="100">100+</option>
+                <option value="20">20+</option>
+                <option value="known">有 star 数据</option>
+                <option value="unknown">未知</option>
+              </select>
+            </label>
+            <label class="field" id="coverage-wrap">平台覆盖
+              <select id="coverage">
+                <option value="">不限</option>
+                <option value="multi">至少 2 个平台</option>
+                <option value="2">恰好 2 个</option>
+                <option value="3">恰好 3 个</option>
+                <option value="4">4 个平台</option>
+                <option value="1">仅 1 个平台</option>
+              </select>
+            </label>
+            <label class="field" id="platform-wrap">平台
+              <select id="platform-filter">
+                <option value="">全部平台</option>
+              </select>
+            </label>
+            <label class="field" id="license-wrap">许可证据
+              <select id="license">
+                <option value="">全部</option>
+                <option value="verified_file">独立 LICENSE 文件</option>
+                <option value="frontmatter_declared">仅 frontmatter 声明</option>
+              </select>
+            </label>
+          </div>
+        </section>
+        <section class="side-card note-card">
+          <div class="note-title">榜单口径</div>
+          <div class="note-row"><i class="dot" style="background:#0f766e"></i><b>全平台总榜</b><span>4 平台 Top-100，严格身份聚合</span></div>
+          <div class="note-row"><i class="dot" style="background:#2563eb"></i><b>分平台榜</b><span>保留各平台原生名次，不跨平台相加</span></div>
+          <div class="note-row"><i class="dot" style="background:#84cc16"></i><b>GitHub 热榜</b><span>仓库 star · 权威 · 更新 · 覆盖</span></div>
+          <p class="note-link"><a href="../taxonomy.md">分类体系</a> · <a href="../ranking.md">权重口径</a></p>
+        </section>
+      </aside>
+    </div>
 
     <section class="main-panel" aria-label="排行榜">
       <div class="main-toolbar">
@@ -1541,6 +1576,13 @@
     });
     overview.appendChild(grid); wrap.replaceChildren(overview);
   }
+  function updateSidebarFade() {
+    const sidebar = document.querySelector(".sidebar");
+    const shell = document.querySelector(".sidebar-shell");
+    if (!sidebar || !shell) return;
+    const more = sidebar.scrollHeight - sidebar.clientHeight - sidebar.scrollTop > 4;
+    shell.classList.toggle("is-scrollable", more);
+  }
   function render() {
     renderPlatformBar();
     renderFocusStrip();
@@ -1562,6 +1604,7 @@
       sortWrap.hidden = true; layoutToggle.hidden = true;
       renderDomainOverview();
       updateActiveFilters();
+      updateSidebarFade();
       return;
     }
     sortWrap.hidden = false; layoutToggle.hidden = false;
@@ -1574,13 +1617,14 @@
       countEl.textContent = "0 条";
       wrap.replaceChildren(el("div", "empty-state", "没有符合筛选条件的条目"));
       updateActiveFilters();
+      updateSidebarFade();
       return;
     }
     const shown = rows.slice(0, state.limit);
     viewLabel.textContent = state.view === "domain" && state.domain ? `${DOMAINS[state.domain]?.label || state.domain}分榜` : (state.view === "platform" && state.platformBoard === "github" ? "GitHub 热榜" : (VIEW_LABELS[state.view] || ""));
     scopeNote.textContent = state.view === "platform" ? (state.platformBoard === "github" ? "仓库级 star + 机构权威 + 更新 + 覆盖" : platformLabel(state.platformBoard) + " Top-100") : (state.view === "published" ? "四门禁候选" : state.view === "domain" ? "领域内排序" : "4 平台 Top-100");
     countEl.textContent = `显示 ${shown.length} / ${rows.length} 条`;
-    const host = el("div", "");
+    const host = el("div", "board-host");
     if (state.layout === "cards" && renderView !== "published") {
       const grid = el("div", "card-grid");
       shown.forEach((item, idx) => grid.appendChild(buildCard(item, renderView, idx)));
@@ -1596,6 +1640,7 @@
       more.appendChild(btn);
     }
     updateActiveFilters();
+    updateSidebarFade();
   }
 
   /* controls */
@@ -2048,6 +2093,9 @@
     document.querySelectorAll(".focus-chip").forEach(btn => btn.addEventListener("click", () => applyFocus(btn.dataset.focus || "")));
     document.getElementById("drawer-close").addEventListener("click", closeDrawer);
     document.getElementById("drawer-overlay").addEventListener("click", closeDrawer);
+    const sidebar = document.querySelector(".sidebar");
+    if (sidebar) sidebar.addEventListener("scroll", updateSidebarFade, { passive: true });
+    window.addEventListener("resize", updateSidebarFade);
     document.addEventListener("keydown", ev => {
       const t = ev.target;
       const typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable);
