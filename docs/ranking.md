@@ -4,17 +4,17 @@
 
 ## 1. 全平台总榜（全领域）
 
-范围：4 平台 Top-100（400 条原始行）→ **379** 个严格身份。不按领域、教育或教师身份加减分。
+范围：4 平台 Top-500（2000 条原始行）→ **1901** 个严格身份。不按领域、教育或教师身份加减分。
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|
-| platform_coverage | 30% | 在 4 个平台 Top-100 中出现的平台数 / 4；仅严格身份匹配，不按同名合并。 |
-| platform_rank | 25% | 各平台名次归一化（1 - (rank-1)/99）后：0.6*best + 0.4*mean。 |
+| platform_coverage | 30% | 在 4 个平台 Top-500 中出现的平台数 / 4；仅严格身份匹配，不按同名合并。 |
+| platform_rank | 25% | 各平台名次按本轮平台榜规模 N 归一化（1 - (rank-1)/(N-1)）后：0.6*best + 0.4*mean。 |
 | platform_popularity | 20% | 各平台内下载/安装量按平台最大值取 log 归一化，再对有指标的平台取平均；不跨平台相加。 |
 | freshness | 15% | 1 - 最近更新时间距今 / 180 天（以快照采集时间 as_of 计算）。 |
 | authority | 10% | 平台官方标记或已知官方组织 1.0；平台认证发布者 0.85；社区/个人 0.5。 |
 
-当前跨平台分布：2 平台 **13**、3 平台 **4**、4 平台 **0**。
+当前跨平台分布：2 平台 **75**、3 平台 **7**、4 平台 **0**。
 
 **仓库 star 的处理：** 仓库 star 是仓库级信号，不能当作单个 Skill 的平台热度，因此不进入全平台总榜；它单独展示，并在 GitHub 热榜和已发布教育候选榜中计权。
 
@@ -29,15 +29,15 @@
 
 ## 2. 分平台榜
 
-每个平台保留自己的 Top-100 排序，不把不同平台的下载量、安装量或仓库 star 相加。
+每个平台保留自己的 Top-500 排序，不把不同平台的下载量、安装量或仓库 star 相加。
 
 | 平台 | 条数 | 口径 |
 |---|---:|---|
-| **ClawHub** | 100 | 平台原生下载量 Top-100 |
-| **SkillHub** | 100 | 平台原生下载量 Top-100 |
-| **ModelScope** | 100 | 公开目录扫描后按下载量计算（非官方下载榜） |
-| **Skills.sh** | 100 | 公开 all-time 安装量 |
-| **GitHub** | 146 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
+| **ClawHub** | 500 | 平台原生下载量 Top-500 |
+| **SkillHub** | 500 | 平台原生下载量 Top-500 |
+| **ModelScope** | 500 | 公开目录扫描后按下载量计算（非官方下载榜） |
+| **Skills.sh** | 500 | 公开 all-time 安装量 |
+| **GitHub** | 157 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
 
 数据：[`catalog/platform-leaderboards.json`](../catalog/platform-leaderboards.json) · 交互视图：[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform)。
 
@@ -82,36 +82,36 @@
 
 | # | Skill | 领域 | 跨平台 | 权威 | 信号 |
 |---:|---|---|---:|---|---:|
-| 1 | [self-improving agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.840 |
-| 2 | [Self-Improving + Proactive Agent](https://clawhub.ai/ivangdavila/skills/self-improving) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.820 |
-| 3 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 官方组织 | 0.799 |
-| 4 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 安全与合规 / 漏洞 / 安全扫描 | 3/4 | 社区 / 个人 | 0.791 |
-| 5 | [frontend-design](https://modelscope.cn/skills/@anthropics/frontend-design) | 创意与媒体 / 视觉 / UI 设计 | 2/4 | 官方组织 | 0.782 |
-| 6 | [Github](https://clawhub.ai/steipete/skills/github) | 研发 / 软件 / DevOps / 云 / 部署 | 3/4 | 社区 / 个人 | 0.778 |
-| 7 | [腾讯文档 TENCENT DOCS](https://skillhub.cn/skills/tencent-docs) | 办公 / 文档 / Word | 1/4 | 认证发布者 | 0.760 |
-| 8 | [全国电子印章互认平台](https://skillhub.cn/skills/cic) | 金融与法务 / 知识产权 / 印章 / 存证 | 1/4 | 认证发布者 | 0.756 |
-| 9 | [视频号爆款短视频拆解（付费版：全能）【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-video-decomposer-plus) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 | 认证发布者 | 0.749 |
-| 10 | [Proactive Agent](https://clawhub.ai/halthelobster/skills/proactive-agent) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 社区 / 个人 | 0.748 |
-| 11 | [视频短视频图片音乐音频配音口播数字人全能创作](https://skillhub.cn/skills/beatra) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 | 认证发布者 | 0.746 |
-| 12 | [ima-skills](https://skillhub.cn/skills/ima-skills) | 办公 / 项目 / 知识库 / 文件管理 | 1/4 | 认证发布者 | 0.743 |
-| 13 | [技能发现·Find Skills](https://skillhub.cn/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 1/4 | 认证发布者 | 0.737 |
-| 14 | [视频号挂车爆单短视频脚本生成【零一数科·出品】](https://skillhub.cn/skills/lingyi-wx-video-script-creator-plus) | 商业与运营 / 营销 / 增长 / 社媒 | 1/4 | 认证发布者 | 0.728 |
-| 15 | [ontology](https://clawhub.ai/oswalpalash/skills/ontology) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 社区 / 个人 | 0.726 |
+| 1 | [self-improving agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.848 |
+| 2 | [Self-Improving + Proactive Agent](https://clawhub.ai/ivangdavila/skills/self-improving) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.839 |
+| 3 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 安全与合规 / 漏洞 / 安全扫描 | 3/4 | 社区 / 个人 | 0.828 |
+| 4 | [Weather](https://clawhub.ai/steipete/skills/weather) | 生活与健康 / 家居 / 智能家居 / 天气 | 3/4 | 社区 / 个人 | 0.824 |
+| 5 | [Github](https://clawhub.ai/steipete/skills/github) | 研发 / 软件 / DevOps / 云 / 部署 | 3/4 | 社区 / 个人 | 0.823 |
+| 6 | [ontology](https://clawhub.ai/oswalpalash/skills/ontology) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.818 |
+| 7 | [Proactive Agent](https://clawhub.ai/halthelobster/skills/proactive-agent) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 3/4 | 社区 / 个人 | 0.808 |
+| 8 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 官方组织 | 0.806 |
+| 9 | [frontend-design](https://modelscope.cn/skills/@anthropics/frontend-design) | 创意与媒体 / 视觉 / UI 设计 | 2/4 | 官方组织 | 0.798 |
+| 10 | [skill-creator](https://modelscope.cn/skills/@anthropics/skill-creator) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 官方组织 | 0.775 |
+| 11 | [remotion-best-practices](https://skills.sh/remotion-dev/skills/remotion-best-practices) | 创意与媒体 / 视频 / 音频 / 动画 | 2/4 | 官方组织 | 0.772 |
+| 12 | [Humanizer](https://clawhub.ai/biostartechnology/skills/humanizer) | 创意与媒体 / 文案 / 写作 / 润色 | 2/4 | 社区 / 个人 | 0.769 |
+| 13 | [AdMapix](https://clawhub.ai/fly0pants/skills/admapix) | 商业与运营 / 营销 / 增长 / 社媒 | 2/4 | 社区 / 个人 | 0.769 |
+| 14 | [Skill Creator](https://clawhub.ai/chindden/skills/skill-creator) | 智能体与工具 / Skill 发现 / 创建 / 记忆 | 2/4 | 社区 / 个人 | 0.768 |
+| 15 | [腾讯文档 TENCENT DOCS](https://skillhub.cn/skills/tencent-docs) | 办公 / 文档 / Word | 1/4 | 认证发布者 | 0.760 |
 
 ## 当前 GitHub 热榜 Top 10
 
 | # | 仓库 | 主领域 | 仓库 star | 权威 | 信号 |
 |---:|---|---|---:|---|---:|
-| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.3k | 官方组织 | 0.957 |
+| 1 | [anthropics/skills](https://github.com/anthropics/skills) | 办公 | 210.4k | 官方组织 | 0.957 |
 | 2 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 研发 / 软件 | 110.1k | 官方组织 | 0.932 |
-| 3 | [openai/codex](https://github.com/openai/codex) | 智能体与工具 | 139.4k | 官方组织 | 0.927 |
+| 3 | [openai/codex](https://github.com/openai/codex) | 智能体与工具 | 139.5k | 官方组织 | 0.927 |
 | 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.7k | 官方组织 | 0.926 |
 | 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.7k | 官方组织 | 0.905 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.1k | 机构维护者 | 0.899 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 505.7k | 社区 / 个人 | 0.892 |
-| 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.3k | 机构维护者 | 0.891 |
-| 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 112.9k | 机构维护者 | 0.887 |
-| 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.1k | 机构维护者 | 0.886 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.3k | 机构维护者 | 0.899 |
+| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.3k | 社区 / 个人 | 0.892 |
+| 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.5k | 机构维护者 | 0.891 |
+| 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 113k | 机构维护者 | 0.887 |
+| 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.4k | 机构维护者 | 0.887 |
 
 ## 当前教育候选榜 Top 10
 
@@ -130,7 +130,7 @@
 
 ## 数据口径
 
-- **ModelScope**：没有官方下载量榜；按公开目录扫描（89,612/89,626，99.98%）后计算下载量排序，14 条未分类条目不进入计算榜。
-- **Skills.sh**：使用公开 all-time 接口获取 Top-100；安装量与下载量分平台记录，不跨平台相加。
-- **历史趋势**：只使用真实每日快照；当前共有 4 个快照，新上榜 1、上升 42、下降 78。
+- **ModelScope**：没有官方下载量榜；按公开目录分区扫描后本地按下载量计算，少量无分类项未覆盖，非官方榜。
+- **Skills.sh**：使用公开 all-time 接口获取 Top-500；安装量与下载量分平台记录，不跨平台相加。
+- **历史趋势**：只使用真实每日快照；当前共有 1 个快照，后续周期继续累计。
 - **阶段边界**：本阶段不做 LLM rubric、最终质量评分或 Bench，不执行候选代码；自动发现与抓取详见 [`docs/discovery.md`](discovery.md)。

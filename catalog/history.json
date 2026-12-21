@@ -1,208 +1,150 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T02:39:11.893847+00:00",
-  "current_snapshot_id": "edu-20261221-v02-daily",
-  "current_as_of": "2026-12-21T02:30:41.992145+00:00",
-  "previous_snapshot_id": "edu-20261220-v02-daily-3",
-  "previous_day": "2026-12-20",
-  "has_history": true,
+  "generated_at": "2026-12-21T13:56:26.434194+00:00",
+  "current_snapshot_id": "edu-20261221-v02-daily-4",
+  "current_as_of": "2026-12-21T13:47:06.810456+00:00",
+  "previous_snapshot_id": null,
+  "previous_day": null,
+  "has_history": false,
   "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
-  "caveat": "历史趋势来自本项目真实 4 平台 Top-100 每日快照（每个 UTC 日取最新完整快照）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
+  "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
   "snapshots": [
     {
-      "id": "edu-20261218-v02-pilot",
-      "run_id": "edu-20261218-v02-pilot",
-      "day": "2026-12-18",
-      "as_of": "2026-12-18T17:01:13.766261+00:00",
-      "platform_rows": 400,
-      "platform_row_counts": {
-        "clawhub": 100,
-        "skillhub": 100,
-        "modelscope": 100,
-        "skills_sh": 100
-      },
-      "identities": 372,
-      "is_current": false,
-      "content_sha256": "e7a6f5237cb4e787e2e5b77bca525e838c48a3984e8266b7e342156b846dfcec"
-    },
-    {
-      "id": "edu-20261219-v02-fetch-fix-discovery-r3",
-      "run_id": "edu-20261219-v02-fetch-fix-discovery-r3",
-      "day": "2026-12-19",
-      "as_of": "2026-12-19T15:49:29.201174+00:00",
-      "platform_rows": 400,
-      "platform_row_counts": {
-        "clawhub": 100,
-        "skillhub": 100,
-        "modelscope": 100,
-        "skills_sh": 100
-      },
-      "identities": 379,
-      "is_current": false,
-      "content_sha256": "41a3eba9605c5bec3e95f52c3242bc12d4d9a36bf2f86d45c1bbc1631c091750"
-    },
-    {
-      "id": "edu-20261220-v02-daily-3",
-      "run_id": "edu-20261220-v02-daily-3",
-      "day": "2026-12-20",
-      "as_of": "2026-12-20T16:36:49.303425+00:00",
-      "platform_rows": 400,
-      "platform_row_counts": {
-        "clawhub": 100,
-        "skillhub": 100,
-        "modelscope": 100,
-        "skills_sh": 100
-      },
-      "identities": 379,
-      "is_current": false,
-      "content_sha256": "51dc10a8470eb578d5d300d13ca205e2458992c89ec0fb5b29f3f23a7921b5b6"
-    },
-    {
-      "id": "edu-20261221-v02-daily",
-      "run_id": "edu-20261221-v02-daily",
+      "id": "edu-20261221-v02-daily-4",
+      "run_id": "edu-20261221-v02-daily-4",
       "day": "2026-12-21",
-      "as_of": "2026-12-21T02:30:41.992145+00:00",
-      "platform_rows": 400,
+      "as_of": "2026-12-21T13:47:06.810456+00:00",
+      "platform_rows": 2000,
       "platform_row_counts": {
-        "clawhub": 100,
-        "skillhub": 100,
-        "modelscope": 100,
-        "skills_sh": 100
+        "clawhub": 500,
+        "skillhub": 500,
+        "modelscope": 500,
+        "skills_sh": 500
       },
-      "identities": 379,
+      "identities": 1901,
       "is_current": true,
-      "content_sha256": "b95e29167dabfba0a2ebbbf75af7cf65c1799bc16011ad990312c0ed1b07a084"
+      "content_sha256": "8f627ef61a16388879aaa9365cd8b523f93301af1c36610457d8176f903c15b3"
     }
   ],
   "counts": {
-    "current_identities": 379,
-    "previous_identities": 379,
-    "new": 1,
-    "removed": 1,
-    "up": 42,
-    "down": 78,
-    "flat": 258,
-    "no_history": 0,
+    "current_identities": 1901,
+    "previous_identities": null,
+    "new": null,
+    "removed": null,
+    "up": null,
+    "down": null,
+    "flat": null,
+    "no_history": 1901,
     "coverage_up": 0,
     "coverage_down": 0,
-    "coverage_flat": 378,
+    "coverage_flat": 0,
     "unmatched_current_items": 0
   },
   "domain_counts": {
     "agent_tools": {
-      "total": 69,
-      "new": 0,
-      "up": 10,
-      "down": 18,
-      "flat": 41,
-      "no_history": 0
-    },
-    "security": {
-      "total": 4,
+      "total": 293,
       "new": 0,
       "up": 0,
       "down": 0,
-      "flat": 4,
-      "no_history": 0
+      "flat": 0,
+      "no_history": 293
     },
-    "creative": {
-      "total": 70,
+    "security": {
+      "total": 38,
       "new": 0,
-      "up": 9,
-      "down": 18,
-      "flat": 43,
-      "no_history": 0
-    },
-    "software": {
-      "total": 49,
-      "new": 1,
-      "up": 6,
-      "down": 11,
-      "flat": 31,
-      "no_history": 0
-    },
-    "office": {
-      "total": 85,
-      "new": 0,
-      "up": 8,
-      "down": 14,
-      "flat": 63,
-      "no_history": 0
-    },
-    "finance_legal": {
-      "total": 23,
-      "new": 0,
-      "up": 1,
-      "down": 4,
-      "flat": 18,
-      "no_history": 0
-    },
-    "business": {
-      "total": 34,
-      "new": 0,
-      "up": 3,
-      "down": 3,
-      "flat": 28,
-      "no_history": 0
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 38
     },
     "lifestyle": {
-      "total": 13,
+      "total": 32,
       "new": 0,
-      "up": 1,
-      "down": 1,
-      "flat": 11,
-      "no_history": 0
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 32
     },
-    "research": {
-      "total": 11,
+    "software": {
+      "total": 253,
       "new": 0,
-      "up": 1,
-      "down": 3,
-      "flat": 7,
-      "no_history": 0
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 253
     },
-    "unsorted": {
-      "total": 11,
+    "creative": {
+      "total": 303,
       "new": 0,
-      "up": 2,
-      "down": 2,
-      "flat": 7,
-      "no_history": 0
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 303
+    },
+    "business": {
+      "total": 133,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 133
+    },
+    "office": {
+      "total": 253,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 253
+    },
+    "finance_legal": {
+      "total": 80,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 80
     },
     "data_ai": {
-      "total": 7,
-      "new": 0,
-      "up": 1,
-      "down": 1,
-      "flat": 5,
-      "no_history": 0
-    },
-    "education": {
-      "total": 2,
+      "total": 54,
       "new": 0,
       "up": 0,
-      "down": 2,
+      "down": 0,
       "flat": 0,
-      "no_history": 0
+      "no_history": 54
+    },
+    "research": {
+      "total": 70,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 70
+    },
+    "unsorted": {
+      "total": 338,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 338
     },
     "engineering": {
-      "total": 1,
+      "total": 5,
       "new": 0,
       "up": 0,
-      "down": 1,
+      "down": 0,
       "flat": 0,
-      "no_history": 0
+      "no_history": 5
+    },
+    "education": {
+      "total": 49,
+      "new": 0,
+      "up": 0,
+      "down": 0,
+      "flat": 0,
+      "no_history": 49
     }
   },
-  "removed": [
-    {
-      "display_name": "lark-vc-agent",
-      "domain": "office",
-      "domain_label": "办公",
-      "previous_rank": 329,
-      "previous_score": 0.3568,
-      "previous_coverage": 1,
-      "last_seen_day": "2026-12-20"
-    }
-  ]
+  "removed": []
 }

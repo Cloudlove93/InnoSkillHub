@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**1** 条
-- 教育观察池：**1** 条（未门禁，只有元数据）
+- 教育观察池：**3** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -15,6 +15,8 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
+| [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | ModelScope #295 | 1/4 | newdeme/monograph-writing |
+| [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | ModelScope #401 | 1/4 | voidful/academic-skills |
 | [校内教学与教研总台套件](https://clawhub.ai/qizhitang/skills/xiaozhi-suite-school-teaching) | ClawHub 搜索#2 | 1/4 | ClawHub:qizhitang/xiaozhi-suite-school-teaching |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

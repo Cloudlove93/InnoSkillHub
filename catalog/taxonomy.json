@@ -108,18 +108,18 @@
         "grading skill",
         "tutoring skill"
       ],
-      "observed_count": 58,
-      "global_leaderboard_count": 2,
+      "observed_count": 103,
+      "global_leaderboard_count": 49,
       "subcategory_observed_counts": {
-        "courseware": 3,
-        "lesson_design": 10,
-        "assessment": 7,
-        "grading": 8,
-        "tutoring": 13,
+        "courseware": 9,
+        "lesson_design": 14,
+        "assessment": 8,
+        "grading": 9,
+        "tutoring": 39,
         "document": 3,
-        "data_visual": 0,
-        "communication_admin": 8,
-        "research_teaching": 1,
+        "data_visual": 2,
+        "communication_admin": 11,
+        "research_teaching": 3,
         "tools_integration": 5
       }
     },
@@ -171,17 +171,17 @@
         "citation management skill",
         "academic research skill"
       ],
-      "observed_count": 20,
-      "global_leaderboard_count": 11,
+      "observed_count": 79,
+      "global_leaderboard_count": 70,
       "subcategory_observed_counts": {
-        "literature_review": 6,
-        "paper_reading": 0,
-        "experiment_design": 0,
-        "scientific_writing": 2,
-        "citation_management": 6,
-        "peer_review": 0,
+        "literature_review": 13,
+        "paper_reading": 4,
+        "experiment_design": 1,
+        "scientific_writing": 15,
+        "citation_management": 15,
+        "peer_review": 2,
         "research_data": 1,
-        "research_projects": 4,
+        "research_projects": 27,
         "other": 1
       }
     },
@@ -229,17 +229,17 @@
         "powerpoint skill",
         "document processing skill"
       ],
-      "observed_count": 106,
-      "global_leaderboard_count": 85,
+      "observed_count": 270,
+      "global_leaderboard_count": 253,
       "subcategory_observed_counts": {
-        "documents": 26,
-        "spreadsheets": 9,
-        "presentations": 20,
-        "pdf_ocr": 6,
-        "email_calendar_meetings": 20,
-        "project_admin": 18,
-        "office_automation": 7,
-        "other": 0
+        "documents": 72,
+        "spreadsheets": 27,
+        "presentations": 46,
+        "pdf_ocr": 12,
+        "email_calendar_meetings": 56,
+        "project_admin": 37,
+        "office_automation": 18,
+        "other": 2
       }
     },
     "software": {
@@ -278,15 +278,15 @@
         "testing skill",
         "software engineering skill"
       ],
-      "observed_count": 49,
-      "global_leaderboard_count": 49,
+      "observed_count": 253,
+      "global_leaderboard_count": 253,
       "subcategory_observed_counts": {
-        "coding": 9,
-        "debugging_testing": 3,
-        "code_review": 1,
-        "devops_cloud": 28,
-        "architecture_design": 7,
-        "other": 1
+        "coding": 87,
+        "debugging_testing": 13,
+        "code_review": 9,
+        "devops_cloud": 109,
+        "architecture_design": 22,
+        "other": 13
       }
     },
     "data_ai": {
@@ -329,16 +329,16 @@
         "llm agent skill",
         "benchmark evaluation skill"
       ],
-      "observed_count": 12,
-      "global_leaderboard_count": 7,
+      "observed_count": 59,
+      "global_leaderboard_count": 54,
       "subcategory_observed_counts": {
-        "data_analysis": 1,
-        "data_visualization": 7,
-        "machine_learning": 0,
-        "llm_agents": 2,
-        "evaluation": 2,
-        "databases": 0,
-        "other": 0
+        "data_analysis": 14,
+        "data_visualization": 10,
+        "machine_learning": 5,
+        "llm_agents": 17,
+        "evaluation": 7,
+        "databases": 2,
+        "other": 4
       }
     },
     "creative": {
@@ -377,15 +377,15 @@
         "copywriting skill",
         "media processing skill"
       ],
-      "observed_count": 70,
-      "global_leaderboard_count": 70,
+      "observed_count": 303,
+      "global_leaderboard_count": 303,
       "subcategory_observed_counts": {
-        "image_generation": 8,
-        "video_audio": 35,
-        "design_visual": 13,
-        "writing_copy": 10,
-        "media_processing": 1,
-        "other": 3
+        "image_generation": 26,
+        "video_audio": 165,
+        "design_visual": 49,
+        "writing_copy": 31,
+        "media_processing": 2,
+        "other": 30
       }
     },
     "business": {
@@ -424,15 +424,15 @@
         "tender bidding skill",
         "operations skill"
       ],
-      "observed_count": 36,
-      "global_leaderboard_count": 34,
+      "observed_count": 135,
+      "global_leaderboard_count": 133,
       "subcategory_observed_counts": {
-        "marketing_growth": 12,
-        "sales_crm": 5,
-        "bidding_procurement": 5,
-        "customer_support": 7,
-        "operations_hr": 6,
-        "other": 1
+        "marketing_growth": 50,
+        "sales_crm": 9,
+        "bidding_procurement": 46,
+        "customer_support": 9,
+        "operations_hr": 13,
+        "other": 8
       }
     },
     "finance_legal": {
@@ -467,14 +467,14 @@
         "accounting skill",
         "compliance evidence skill"
       ],
-      "observed_count": 23,
-      "global_leaderboard_count": 23,
+      "observed_count": 80,
+      "global_leaderboard_count": 80,
       "subcategory_observed_counts": {
-        "markets_finance": 9,
-        "accounting_invoicing": 2,
-        "legal_contracts": 10,
+        "markets_finance": 54,
+        "accounting_invoicing": 7,
+        "legal_contracts": 15,
         "ip_seals_evidence": 2,
-        "other": 0
+        "other": 2
       }
     },
     "security": {
@@ -508,14 +508,14 @@
         "vulnerability scan skill",
         "privacy compliance skill"
       ],
-      "observed_count": 4,
-      "global_leaderboard_count": 4,
+      "observed_count": 38,
+      "global_leaderboard_count": 38,
       "subcategory_observed_counts": {
-        "appsec_audit": 1,
-        "vulnerability_scan": 2,
+        "appsec_audit": 10,
+        "vulnerability_scan": 9,
         "monitoring_incident": 0,
-        "compliance_privacy": 1,
-        "other": 0
+        "compliance_privacy": 11,
+        "other": 8
       }
     },
     "agent_tools": {
@@ -551,14 +551,14 @@
         "browser automation skill",
         "skill discovery"
       ],
-      "observed_count": 70,
-      "global_leaderboard_count": 69,
+      "observed_count": 294,
+      "global_leaderboard_count": 293,
       "subcategory_observed_counts": {
-        "skill_meta": 24,
-        "browser_search": 29,
-        "automation_integration": 12,
-        "communication": 4,
-        "other": 1
+        "skill_meta": 63,
+        "browser_search": 154,
+        "automation_integration": 60,
+        "communication": 11,
+        "other": 6
       }
     },
     "engineering": {
@@ -593,13 +593,13 @@
         "manufacturing skill",
         "industrial automation skill"
       ],
-      "observed_count": 3,
-      "global_leaderboard_count": 1,
+      "observed_count": 7,
+      "global_leaderboard_count": 5,
       "subcategory_observed_counts": {
         "process_safety": 1,
         "reliability_maintenance": 1,
-        "product_quality": 1,
-        "industrial_automation": 0,
+        "product_quality": 3,
+        "industrial_automation": 2,
         "other": 0
       }
     },
@@ -643,16 +643,16 @@
         "consumer safety skill",
         "lifestyle skill"
       ],
-      "observed_count": 13,
-      "global_leaderboard_count": 13,
+      "observed_count": 32,
+      "global_leaderboard_count": 32,
       "subcategory_observed_counts": {
-        "parenting_family": 4,
-        "health_wellness": 1,
+        "parenting_family": 6,
+        "health_wellness": 4,
         "consumer_safety": 3,
-        "home_living": 3,
-        "travel_local": 1,
-        "leisure_culture": 1,
-        "other": 0
+        "home_living": 5,
+        "travel_local": 9,
+        "leisure_culture": 4,
+        "other": 1
       }
     }
   },

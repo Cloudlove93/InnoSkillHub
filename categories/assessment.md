@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**5** 条
-- 教育观察池：**7** 条（未门禁，只有元数据）
+- 教育观察池：**8** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -19,6 +19,7 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
+| [Qwen-Image全类型提示词直出](https://modelscope.cn/skills/zuiqingfeng6/qwen-image-direct) | ModelScope #448 | 1/4 | tangwenqing123/qwen-image-direct |
 | [Jutiku_Quiz_Expert](https://modelscope.cn/skills/@majiayu000/jutiku-quiz-expert) | ModelScope 搜索#7 | 1/4 | majiayu000/claude-skill-registry/skills/data/jutiku-quiz-expert |
 | [Math Worksheets](https://clawhub.ai/trondw/skills/math-worksheets) | ClawHub 搜索#5 | 1/4 | ClawHub:trondw/math-worksheets |
 | [Sigma Prep Math Worksheets](https://clawhub.ai/enerdurovic/skills/sigma-prep-worksheets) | ClawHub 搜索#4 | 1/4 | ClawHub:enerdurovic/sigma-prep-worksheets |

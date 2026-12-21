@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**2** 条
-- 教育观察池：**10** 条（未门禁，只有元数据）
+- 教育观察池：**14** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -16,6 +16,10 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
+| [教师个性化备课助手](https://skillhub.cn/skills/teacher-prep-skill) | SkillHub #222 | 1/4 | SkillHub:org-3plub05j/teacher-prep-skill |
+| [workbuddy-guide](https://skillhub.cn/skills/workbuddy-guide) | SkillHub #272 | 1/4 | SkillHub:user_814dbe54/workbuddy-guide |
+| [备课方案-万维易源](https://skillhub.cn/skills/lesson-plan-image-showapi) | SkillHub #406 | 1/4 | SkillHub:showapi/lesson-plan-image-showapi |
+| [教师备课助手](https://skillhub.cn/skills/teacher-lesson-planner) | SkillHub #495 | 1/4 | SkillHub:douease/teacher-lesson-planner |
 | [batch-lesson-plan](https://clawhub.ai/yon-gjun/skills/batch-lesson-plan) | ClawHub 搜索#3 | 1/4 | ClawHub:yon-gjun/batch-lesson-plan |
 | [curriculum-designer](https://modelscope.cn/skills/@diegosouzapw/curriculum-designer) | ModelScope 搜索#2 | 1/4 | diegosouzapw/awesome-omni-skill/skills/design/curriculum-designer |
 | [Lesson Plan Architect](https://clawhub.ai/archlab-space/skills/lesson-plan-architect) | ClawHub 搜索#1 | 1/4 | ClawHub:archlab-space/lesson-plan-architect |

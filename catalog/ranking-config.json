@@ -4,7 +4,7 @@
   "note": "榜单展示平台表现、GitHub 仓库信号与抓取期发现信号；缺失分量按剩余权重归一化。",
   "global_leaderboard": {
     "name": "platform_presence_signal_v2",
-    "scope": "4 平台 Top-100（400 条原始行）按严格身份聚合；无领域偏置，不以教育/教师加权。",
+    "scope": "4 平台 Top-500 按严格身份聚合；无领域偏置，不以教育/教师加权。",
     "weights": {
       "platform_coverage": 0.3,
       "platform_rank": 0.25,
@@ -12,10 +12,10 @@
       "freshness": 0.15,
       "authority": 0.1
     },
-    "missing_component_policy": "按剩余权重归一化；不在 Top-100 的定向发现不进入总榜。",
+    "missing_component_policy": "按剩余权重归一化；不在平台榜的定向发现不进入总榜。",
     "definitions": {
-      "platform_coverage": "在 4 个平台 Top-100 中出现的平台数 / 4；仅严格身份匹配，不按同名合并。",
-      "platform_rank": "各平台名次归一化（1 - (rank-1)/99）后：0.6*best + 0.4*mean。",
+      "platform_coverage": "在 4 个平台 Top-500 中出现的平台数 / 4；仅严格身份匹配，不按同名合并。",
+      "platform_rank": "各平台名次按本轮平台榜规模 N 归一化（1 - (rank-1)/(N-1)）后：0.6*best + 0.4*mean。",
       "platform_popularity": "各平台内下载/安装量按平台最大值取 log 归一化，再对有指标的平台取平均；不跨平台相加。",
       "freshness": "1 - 最近更新时间距今 / 180 天（以快照采集时间 as_of 计算）。",
       "authority": "平台官方标记或已知官方组织 1.0；平台认证发布者 0.85；社区/个人 0.5。",
@@ -56,7 +56,7 @@
   },
   "platform_boards": {
     "name": "native_platform_top",
-    "scope": "ClawHub / SkillHub / ModelScope / Skills.sh 各保留平台自己的 Top-100 名次；不与仓库 star 混排。"
+    "scope": "ClawHub / SkillHub / ModelScope / Skills.sh 各保留平台自己的 Top-500 名次；不与仓库 star 混排。"
   },
   "github_leaderboard": {
     "name": "github_repo_discovery_signal_v1",
