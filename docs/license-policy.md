@@ -49,14 +49,14 @@ InnoSkillHub 是一个公开目录，不拥有第三方 Skill 的版权，也不
 
 ## 4. 观察池与候选的区别
 
-- `catalog/observed.json` 的 475 个观察身份（4 平台 Top-100 + 教育定向）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
+- `catalog/observed.json` 的 1991 个观察身份（4 平台 Top-500 + 教育定向 100）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
 - `license_hints` 只是平台提示，不等于许可确认；不得据此复制源码。
 - 只有 `catalog/index.json` 中的 `high_quality_candidate` 才经过四门禁并有公开源码。
 
 ## 5. ModelScope 与平台镜像
 
-- **ModelScope**：没有官方下载量榜；本目录按公开目录扫描（`89,612/89,626`，99.98%）本地按下载量排序，明确标注“非官方榜”，14 条无分类项未覆盖。
-- **Skills.sh**：使用公开 `/api/skills/all-time/` 接口获取本期 Top-100；早期需要认证的 `/api/v1/skills` 401 不作为本轮数据来源。
+- **ModelScope**：没有官方下载量榜；本目录按公开目录分区扫描后本地按下载量排序（当前覆盖约 99.98%，少量无分类项未覆盖），明确标注“非官方榜”。
+- **Skills.sh**：使用公开 `/api/skills/all-time/` 接口获取本期 Top-500；早期需要认证的 `/api/v1/skills` 401 不作为本轮数据来源。
 - 平台镜像只作入口；第三类源码必须能回源到原仓库/平台、固定 commit 或版本、作者和许可。跨平台身份不按同名合并（详见 `docs/ranking.md`）。
 
 ## 6. 下架与更正

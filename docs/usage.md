@@ -1,13 +1,13 @@
 # InnoSkillHub 使用与维护说明
 
-InnoSkillHub 是面向 **12 个领域** 的 Skill 公开发现目录：包含 4 平台 Top-100 的全平台总榜、分平台榜、GitHub 热榜、领域分榜、观察池，以及通过四门禁的 `high_quality_candidate` 公开源码。
+InnoSkillHub 是面向 **12 个领域** 的 Skill 公开发现目录：包含 4 平台 Top-500 的全平台总榜、分平台榜、GitHub 热榜、领域分榜、观察池，以及通过四门禁的 `high_quality_candidate` 公开源码。
 
 ## 目录结构
 
 ```text
 catalog/index.json                  # 已过四门禁的 high_quality_candidate（29 条）
-catalog/observed.json               # 观察池：4×Top-100 + 教育定向，475 个身份（无源码）
-catalog/global-leaderboard.json     # 全平台总榜（400 条原始行 → 379 个严格身份，含历史趋势）
+catalog/observed.json               # 观察池：4×Top-500 + 教育定向 100，1991 个身份（无源码）
+catalog/global-leaderboard.json     # 全平台总榜（2000 条原始行 → 1901 个严格身份，含历史趋势）
 catalog/platform-leaderboards.json  # ClawHub / SkillHub / ModelScope / Skills.sh / GitHub 分平台榜
 catalog/github-leaderboard.json     # GitHub 热榜（仓库 star + 机构权威 + 更新 + 技能覆盖）
 catalog/domain-leaderboards.json    # 12 个领域 + unsorted 的领域分榜（domain_rank）
@@ -64,12 +64,12 @@ scripts/validate_catalog.py         # 发布前 fail-closed 校验
 
 ### 全平台总榜
 
-数据为 4 平台 Top-100（400 条原始行）按严格身份聚合的 379 个身份。
+数据为 4 平台 Top-500（2000 条原始行）按严格身份聚合的 1901 个身份。
 
 | 分量 | 权重 | 说明 |
 |---|---:|---|
-| `platform_coverage` | 30% | 进入 Top-100 的平台数 / 4 |
-| `platform_rank` | 25% | 平台名次归一化：0.6×best + 0.4×mean |
+| `platform_coverage` | 30% | 进入 Top-500 的平台数 / 4 |
+| `platform_rank` | 25% | 平台名次按本轮平台榜规模 N 归一化（`1 - (rank-1)/(N-1)`）后：0.6×best + 0.4×mean |
 | `platform_popularity` | 20% | 各平台内下载/安装量 log 归一化后取平均，不跨平台相加 |
 | `freshness` | 15% | 按快照 `as_of` 计算，窗口 180 天 |
 | `authority` | 10% | 官方组织 1.0 / 平台认证 0.85 / 社区 0.5 |
@@ -78,7 +78,7 @@ scripts/validate_catalog.py         # 发布前 fail-closed 校验
 
 ### 分平台榜
 
-ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生 Top-100 名次；GitHub 单独为仓库级热榜。不同平台的下载量、安装量和 star 不相加。
+ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生 Top-500 名次；GitHub 单独为仓库级热榜。不同平台的下载量、安装量和 star 不相加。
 
 ### GitHub 热榜
 
@@ -100,7 +100,7 @@ ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生 Top-100 名次；
 
 ## 自动更新
 
-1. 私有爬虫 `InnoAgent-SkillHarvest` 自动运行 4 平台 Top-100 + 教育定向 100、GitHub 仓库发现与 `SKILL.md` 验证、回源、四门禁、去重和分类；`source_registry` 记录新源、健康度、ETag、cursor 和增量状态。
+1. 私有爬虫 `InnoAgent-SkillHarvest` 自动运行 4 平台 Top-500 + 教育定向 100、GitHub 仓库发现与 `SKILL.md` 验证、回源、四门禁、去重和分类；`source_registry` 记录新源、健康度、ETag、cursor 和增量状态。
 2. 导出器写入本仓库 `catalog/`，并只复制许可允许的第三类源码。
 3. GitHub Actions：`validate.yml` 运行 `python3 scripts/validate_catalog.py`；`rebuild.yml` 运行 `python3 scripts/build_display.py`；`pages.yml` 部署 `docs/` 到 GitHub Pages。
 4. 凭据只从运行环境读取，不写入仓库。
@@ -113,8 +113,8 @@ ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生 Top-100 名次；
 
 ## 口径
 
-- ModelScope：公开目录扫描 `89,612/89,626`（99.98%）后按下载量计算排序，14 条无分类条目不进入计算榜。
-- Skills.sh：公开 all-time 接口 Top-100；安装量与下载量分平台记录。
+- ModelScope：公开目录分区扫描后本地按下载量计算排序（覆盖约 99.98%，少量无分类项未覆盖，非官方榜）。
+- Skills.sh：公开 all-time 接口 Top-500；安装量与下载量分平台记录。
 - 观察池只展示来源元数据；已发布状态只到 `high_quality_candidate`。
-- 当前为 4×100 + 教育定向 100 小跑；4×500 扩量另行确认。
+- 当前为 4×500 + 教育定向 100；20k 与插件全量未开启。
 - 排行榜前端调研见 [`docs/design-research.md`](design-research.md)。

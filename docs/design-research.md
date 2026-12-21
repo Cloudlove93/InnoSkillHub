@@ -44,7 +44,7 @@
 
 ### 分平台榜与 GitHub 热榜
 
-- `分平台榜` 标签下用一排平台胶囊切换：ClawHub / SkillHub / ModelScope / Skills.sh / GitHub，各自保留自己的 Top-100 名次。
+- `分平台榜` 标签下用一排平台胶囊切换：ClawHub / SkillHub / ModelScope / Skills.sh / GitHub，各自保留自己的平台 Top-N 名次（当前 500）。
 - GitHub 视图使用仓库级表格：仓库、主领域、仓库 star、权威、技能数、更新、GitHub 信号；点击打开 GitHub 仓库抽屉，显示固定 commit、许可证、领域分布和抽样的 `SKILL.md`。
 - 仓库 star 始终标注为仓库级信号，不当作单 Skill 安装量。
 

@@ -186,10 +186,10 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 
 ## 自动更新
 
-- 私有爬虫 `InnoAgent-SkillHarvest` 自动运行 4×100 + 教育定向 100、GitHub 仓库发现与 `SKILL.md` 验证、回源、四门禁和分类；`source_registry` 自动记录新源、健康度、ETag 和增量状态。
+- 私有爬虫 `InnoAgent-SkillHarvest` 自动运行 4×500 + 教育定向 100、GitHub 仓库发现与 `SKILL.md` 验证、回源、四门禁和分类；`source_registry` 自动记录新源、健康度、ETag 和增量状态。
 - 本仓库 `scripts/build_display.py` 重建展示、SVG 图表和页面数据；`scripts/validate_catalog.py` 在 push 前校验。
 - 仓库 star 与平台安装/下载量分开存储、分开展示；跨平台指标不简单相加，同名不同作者不合并。
-- ModelScope 使用公开目录扫描后计算下载量排序（89,612/89,626，99.98%）；Skills.sh 使用公开 all-time 接口。
+- ModelScope 使用公开目录分区扫描后本地计算下载量排序（非官方榜）；Skills.sh 使用公开 all-time 接口。
 - 本阶段不做 LLM rubric、最终质量评分或 Bench，也不执行候选代码。
 
 更多说明：[`docs/ranking.md`](docs/ranking.md) · [`docs/taxonomy.md`](docs/taxonomy.md) · [`docs/discovery.md`](docs/discovery.md) · [`docs/history-trends.md`](docs/history-trends.md) · [`docs/license-policy.md`](docs/license-policy.md) · [`docs/design-research.md`](docs/design-research.md) · [`docs/compatibility.md`](docs/compatibility.md)
