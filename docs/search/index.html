@@ -196,7 +196,7 @@
     .leaderboard col.col-platforms { width: 176px; }
     .leaderboard col.col-authority { width: 142px; }
     .leaderboard col.col-score { width: 122px; }
-    .leaderboard col.col-trend { width: 98px; }
+    .leaderboard col.col-trend { width: 112px; }
     .leaderboard col.col-open { width: 38px; }
     .leaderboard col.col-license { width: 176px; }
     .leaderboard col.col-gates { width: 102px; }
@@ -256,7 +256,9 @@
     .score-bar { width: 76px; height: 3px; background: #eef1f5; border-radius: 99px; overflow: hidden; }
     .score-bar i { display: block; height: 100%; border-radius: 99px; background: var(--accent); opacity: .8; }
     .trend-cell { display: flex; align-items: center; gap: 5px; min-width: 0; }
-    .trend-cell .sparkline { flex: 0 0 auto; width: 44px; height: 16px; overflow: visible; color: var(--accent); }
+    .trend-cell .sparkline { flex: 0 0 auto; width: 46px; height: 18px; overflow: visible; color: #94a3b8; }
+    .trend-cell.trend-up .sparkline { color: var(--green); }
+    .trend-cell.trend-down .sparkline { color: var(--red); }
     .trend-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; padding: 1px 4px; border-radius: 4px; font: 650 9px/1.45 var(--font-mono); white-space: nowrap; }
     .trend-badge.up { color: var(--green); background: #eef8f2; }
     .trend-badge.down { color: var(--red); background: #fef2f2; }
@@ -380,7 +382,9 @@
     .gate-box.fail b { color: var(--red); }
     .gate-box span { color: var(--muted); font-size: 10px; }
     .history-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .history-spark { width: 100%; height: 46px; color: var(--accent); }
+    .history-spark { width: 100%; height: 46px; color: #94a3b8; }
+    .history-spark.trend-up { color: var(--green); }
+    .history-spark.trend-down { color: var(--red); }
     .drawer-note { color: var(--faint); font-size: 10px; line-height: 1.45; }
     .repo-link { font-family: var(--font-mono); font-size: 11px; overflow-wrap: anywhere; }
     .sample-table .skill-path { color: var(--faint); font: 400 9px/1.3 var(--font-mono); }
@@ -839,12 +843,21 @@
       series: Array.isArray(item.history) ? item.history : []
     };
   }
+  function trendDirection(info) {
+    const present = (info.series || []).filter(entry => entry && entry.present && entry[info.field] != null);
+    if (present.length < 2) return "flat";
+    const first = Number(present[0][info.field]);
+    const last = Number(present[present.length - 1][info.field]);
+    if (last < first) return "up";
+    if (last > first) return "down";
+    return "flat";
+  }
   function trendBadgeEl(info) {
     let cls = "none", text = "—";
     if (info.isNew || info.trend === "new") { cls = "new"; text = "NEW"; }
     else if (info.change != null && info.change > 0) { cls = "up"; text = "▲" + info.change; }
     else if (info.change != null && info.change < 0) { cls = "down"; text = "▼" + Math.abs(info.change); }
-    else if (info.change === 0) { cls = "flat"; text = "–"; }
+    else if (info.change === 0) { cls = "flat"; text = "持平"; }
     return el("span", "trend-badge " + cls, text);
   }
   function sparklineSVG(series, field, width = 46, height = 16) {
@@ -853,9 +866,10 @@
     if (present.length < 2) return null;
     const min = Math.min(...present.map(x => x.value));
     const max = Math.max(...present.map(x => x.value));
+    const flat = max === min;
     const span = Math.max(1, max - min);
     const xFor = idx => 2 + (values.length <= 1 ? 0 : idx / (values.length - 1)) * (width - 4);
-    const yFor = value => 2 + ((value - min) / span) * (height - 4);
+    const yFor = value => flat ? height / 2 : 2 + ((value - min) / span) * (height - 4);
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
     svg.setAttribute("class", "sparkline");
@@ -869,6 +883,7 @@
     line.setAttribute("stroke-width", "1.5");
     line.setAttribute("stroke-linecap", "round");
     line.setAttribute("stroke-linejoin", "round");
+    if (flat) line.setAttribute("stroke-dasharray", "2 2.5");
     svg.appendChild(line);
     present.forEach(p => {
       const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
@@ -883,10 +898,15 @@
   function trendCell(item, view) {
     const cell = el("div", "trend-cell");
     const info = trendInfo(item, view);
-    const sp = sparklineSVG(info.series, info.field, 44, 16);
+    const direction = trendDirection(info);
+    cell.classList.add("trend-" + direction);
+    const sp = sparklineSVG(info.series, info.field, 46, 18);
     if (sp) cell.appendChild(sp);
     cell.appendChild(trendBadgeEl(info));
-    if (!sp) cell.title = info.change == null ? "历史快照待累计" : "相对上一快照的名次变化";
+    const present = (info.series || []).filter(entry => entry && entry.present && entry[info.field] != null);
+    const dayText = info.isNew || info.trend === "new" ? "本次新上榜" : info.change == null ? "暂无上一快照" : info.change === 0 ? "较上一快照持平" : `较上一快照${info.change > 0 ? "上升" : "下降"} ${Math.abs(info.change)} 位`;
+    const windowText = present.length >= 2 ? `近 ${present.length} 次快照： #${present[0][info.field]} → #${present[present.length - 1][info.field]}` : "";
+    cell.title = [dayText, windowText, "▲ 上升 · ▼ 下降 · 持平 不变"].filter(Boolean).join("；");
     return cell;
   }
   function trendRankFor(item, view, index) {
@@ -1336,8 +1356,9 @@
     if (item.global_rank != null) cell.appendChild(el("span", "metric-sub", "全平台 #" + item.global_rank));
     return cell;
   }
-  function makeTh(label, sortKey, cls = "", alignRight = false) {
+  function makeTh(label, sortKey, cls = "", alignRight = false, title = "") {
     const th = el("th", (cls ? cls + " " : "") + (alignRight ? "right " : "") + (sortKey ? "sortable" : ""), label);
+    if (title) th.title = title;
     if (sortKey) {
       th.dataset.sort = sortKey;
       if (state.sort === sortKey) {
@@ -1387,7 +1408,7 @@
       trHead.appendChild(makeTh("平台热度", "metric", "c-metric right", true));
       trHead.appendChild(makeTh("权威 / Star", "authority", "c-authority"));
       trHead.appendChild(makeTh("全平台信号", "signal", "c-score right", true));
-      trHead.appendChild(makeTh("趋势", "", "c-trend"));
+      trHead.appendChild(makeTh("趋势（较昨日）", "", "c-trend", false, "较上一快照的名次变化：▲ 上升 · ▼ 下降 · 持平 不变；小图为近几次快照名次走势"));
       trHead.appendChild(makeTh("", "", "c-open"));
     } else {
       trHead.appendChild(makeTh(view === "domain" ? "分榜 #" : "#", "rank", "c-rank"));
@@ -1396,7 +1417,7 @@
       trHead.appendChild(makeTh("平台覆盖", "coverage", "c-platforms"));
       trHead.appendChild(makeTh("权威 / Star", "authority", "c-authority"));
       trHead.appendChild(makeTh("信号", "signal", "c-score right", true));
-      trHead.appendChild(makeTh("趋势", "", "c-trend"));
+      trHead.appendChild(makeTh("趋势（较昨日）", "", "c-trend", false, "较上一快照的名次变化：▲ 上升 · ▼ 下降 · 持平 不变；小图为近几次快照名次走势"));
       trHead.appendChild(makeTh("", "", "c-open"));
     }
     trHead.querySelectorAll("th.sortable").forEach(th => {
@@ -1855,8 +1876,10 @@
       ? (prevVal != null ? `${domainMode ? "领域" : "全榜"}：上一快照 #${prevVal} → 当前 #${currVal ?? "—"}` : `${domainMode ? "领域" : "全榜"}：上一快照未上榜 → 当前 #${currVal ?? "—"}`)
       : `${domainMode ? "领域" : "全榜"}：当前 #${currVal ?? "—"}`;
     summary.appendChild(el("span", "muted", text)); head.appendChild(summary);
-    head.appendChild(trendBadgeEl(trendInfo(item, view))); sec.appendChild(head);
-    const sp = sparklineSVG(hist, field, 240, 44); if (sp) { sp.classList.add("history-spark"); sec.appendChild(sp); }
+    const info = trendInfo(item, view);
+    const direction = trendDirection(info);
+    head.appendChild(trendBadgeEl(info)); sec.appendChild(head);
+    const sp = sparklineSVG(hist, field, 240, 44); if (sp) { sp.classList.add("history-spark", "trend-" + direction); sec.appendChild(sp); }
     const table = el("table", "history-table");
     const thead = document.createElement("thead"); const htr = document.createElement("tr");
     ["日期", "全榜 #", "领域 #", "信号", "覆盖"].forEach(t => htr.appendChild(el("th", "", t)));
