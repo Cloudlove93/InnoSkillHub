@@ -1,0 +1,47 @@
+{
+  "display_name": "open-book-exam-pack",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "X1a0heZzzz/open-book-exam-pack",
+  "repo_path": "skills/open-book-exam-pack",
+  "commit": "a61da53e83c1db7302c134407249c85f43406aad",
+  "source_url": "https://github.com/X1a0heZzzz/open-book-exam-pack/tree/a61da53e83c1db7302c134407249c85f43406aad/skills/open-book-exam-pack",
+  "author": "X1a0heZzzz",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE.md",
+      "source": "upstream",
+      "upstream_path": "LICENSE.md"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "be0cf705bd90c95d3483fb76bdf3cc8bb5a6a95ff435b49cb9edb5c8b069cc22",
+  "source_files": 11,
+  "source_bytes": 59270,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://github.com/X1a0heZzzz/open-book-exam-pack/tree/a61da53e83c1db7302c134407249c85f43406aad/skills/open-book-exam-pack"
+}

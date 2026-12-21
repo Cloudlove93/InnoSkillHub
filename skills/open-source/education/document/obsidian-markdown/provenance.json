@@ -1,0 +1,52 @@
+{
+  "display_name": "obsidian-markdown",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "obsidianmd/obsidian-skills",
+  "repo_path": "plugins/obsidian/skills/obsidian-markdown",
+  "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "source_url": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/obsidian-markdown",
+  "author": "obsidianmd",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/upstream/plugins/obsidian/LICENSE",
+      "source": "upstream",
+      "upstream_path": "plugins/obsidian/LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "c20535719404b4e042dd69bf2109cb7c690c9dc098bf8d5aa0455b1b4d2930f1",
+  "source_files": 4,
+  "source_bytes": 11290,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/skills/obsidian-markdown"
+}

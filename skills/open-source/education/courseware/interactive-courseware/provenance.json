@@ -1,0 +1,47 @@
+{
+  "display_name": "interactive-courseware",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "courseware",
+  "primary_category": "courseware",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "liangdabiao/dsh-interactive-courseware",
+  "repo_path": "skills/interactive-courseware",
+  "commit": "a1cdf7211761bdadc70786d8f0ccc28637350b20",
+  "source_url": "https://github.com/liangdabiao/dsh-interactive-courseware/tree/a1cdf7211761bdadc70786d8f0ccc28637350b20/skills/interactive-courseware",
+  "author": "liangdabiao",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "762d9216a07b8a72e10c21d5d9d43adac512b7b6366ee2dd86d57cf0eb78689c",
+  "source_files": 27,
+  "source_bytes": 632578,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://github.com/liangdabiao/dsh-interactive-courseware/tree/a1cdf7211761bdadc70786d8f0ccc28637350b20/skills/interactive-courseware"
+}

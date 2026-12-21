@@ -2,15 +2,18 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**2** 条
+- 已发布 `high_quality_candidate`：**5** 条
 - 教育观察池：**11** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
+| [email-marketing](../skills/open-source/education/communication_admin/email-marketing/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.900 |
+| [email-ops](../skills/open-source/education/communication_admin/email-ops/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.900 |
 | [course-scheduling-plan](../skills/open-source/education/communication_admin/course-scheduling-plan/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.771 |
-| [academic-correspondence](../skills/open-source/education/communication_admin/academic-correspondence/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.733 |
+| [academic-correspondence](../skills/open-source/education/communication_admin/academic-correspondence/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
+| [xiaozhi-teach-parent-communication](../skills/open-source/education/communication_admin/xiaozhi-teach-parent-communication/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.672 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

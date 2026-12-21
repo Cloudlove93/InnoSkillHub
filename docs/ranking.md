@@ -65,7 +65,7 @@
 
 ## 5. 已发布教育候选榜
 
-范围：29 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
+范围：67 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|
@@ -117,16 +117,16 @@
 
 | # | Skill | 主类 | 许可状态 | 候选信号 |
 |---:|---|---|---|---:|
-| 1 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.943 |
-| 2 | [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| 3 | [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | 成绩 / 学情数据与图表 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| 4 | [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.924 |
-| 5 | [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.895 |
-| 6 | [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.822 |
-| 7 | [html-ppt](../skills/open-source/education/courseware/html-ppt/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.782 |
-| 8 | [assessment-architect](../skills/open-source/education/assessment/assessment-architect/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
-| 9 | [lab-forge](../skills/open-source/education/assessment/lab-forge/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
-| 10 | [student-mentor](../skills/open-source/education/grading/student-mentor/README.md) | 批改与反馈 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
+| 1 | [ppt-generation](../skills/open-source/education/courseware/ppt-generation/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.973 |
+| 2 | [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.957 |
+| 3 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.952 |
+| 4 | [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
+| 5 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.943 |
+| 6 | [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
+| 7 | [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | 成绩 / 学情数据与图表 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
+| 8 | [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.923 |
+| 9 | [pptx-deck-context](../skills/open-source/education/courseware/pptx-deck-context/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
+| 10 | [pptx-quality-gates](../skills/open-source/education/courseware/pptx-quality-gates/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
 
 ## 数据口径
 

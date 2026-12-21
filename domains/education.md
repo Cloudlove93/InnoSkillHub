@@ -7,57 +7,95 @@
 > 这是**领域分榜**：同一领域内使用统一的跨平台信号排序（`domain_rank`）。观察池只展示来源元数据；已发布源码候选单独列出。
 
 - 观察池：**103** 条（全平台总榜命中 49 条）
-- 已发布源码候选：**29** 条
+- 已发布源码候选：**67** 条
 - 子类：10 个
 
 ## 子类
 
 | 子类 | 观察池 | 全平台总榜 | 已发布候选 |
 |---|---:|---:|---:|
-| [课件 / PPT](../categories/courseware.md) | 9 | 8 | 8 |
+| [课件 / PPT](../categories/courseware.md) | 9 | 8 | 20 |
 | [教案与教学设计](../categories/lesson_design.md) | 14 | 4 | 2 |
-| [出题 / 作业 / 测评](../categories/assessment.md) | 8 | 1 | 5 |
-| [批改与反馈](../categories/grading.md) | 9 | 1 | 1 |
-| [辅导与答疑](../categories/tutoring.md) | 39 | 28 | 6 |
-| [文档与讲义](../categories/document.md) | 3 | 0 | 2 |
-| [成绩 / 学情数据与图表](../categories/data_visual.md) | 2 | 2 | 1 |
-| [家校沟通与教务](../categories/communication_admin.md) | 11 | 3 | 2 |
-| [教研与教育科研](../categories/research_teaching.md) | 3 | 2 | 1 |
-| [教学工具与平台集成](../categories/tools_integration.md) | 5 | 0 | 1 |
+| [出题 / 作业 / 测评](../categories/assessment.md) | 8 | 1 | 9 |
+| [批改与反馈](../categories/grading.md) | 9 | 1 | 2 |
+| [辅导与答疑](../categories/tutoring.md) | 39 | 28 | 9 |
+| [文档与讲义](../categories/document.md) | 3 | 0 | 3 |
+| [成绩 / 学情数据与图表](../categories/data_visual.md) | 2 | 2 | 5 |
+| [家校沟通与教务](../categories/communication_admin.md) | 11 | 3 | 5 |
+| [教研与教育科研](../categories/research_teaching.md) | 3 | 2 | 6 |
+| [教学工具与平台集成](../categories/tools_integration.md) | 5 | 0 | 6 |
 
 ## 已发布源码候选
 
 | Skill | 子类 | 许可 | 候选信号 |
 |---|---|---|---:|
+| [ppt-generation](../skills/open-source/education/courseware/ppt-generation/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.973 |
+| [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.957 |
+| [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.952 |
+| [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.943 |
-| [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | 成绩 / 学情数据与图表 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.924 |
-| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.895 |
+| [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
+| [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | 成绩 / 学情数据与图表 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
+| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.923 |
+| [pptx-deck-context](../skills/open-source/education/courseware/pptx-deck-context/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
+| [pptx-quality-gates](../skills/open-source/education/courseware/pptx-quality-gates/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.919 |
+| [email-marketing](../skills/open-source/education/communication_admin/email-marketing/README.md) | 家校沟通与教务 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.900 |
+| [email-ops](../skills/open-source/education/communication_admin/email-ops/README.md) | 家校沟通与教务 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.900 |
+| [scientific-thinking-literature-review](../skills/open-source/education/research_teaching/scientific-thinking-literature-review/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.900 |
+| [slides](../skills/open-source/education/courseware/slides/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.898 |
+| [bgpt-paper-search](../skills/open-source/education/research_teaching/bgpt-paper-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.895 |
+| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.894 |
+| [ilya-sutskever-perspective](../skills/open-source/education/research_teaching/ilya-sutskever-perspective/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.891 |
+| [obsidian-markdown](../skills/open-source/education/document/obsidian-markdown/README.md) | 文档与讲义 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.883 |
+| [nature-paper2ppt](../skills/open-source/education/courseware/nature-paper2ppt/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.879 |
+| [nature-citation](../skills/open-source/education/research_teaching/nature-citation/README.md) | 教研与教育科研 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.861 |
+| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.859 |
+| [web-design-engineer](../skills/open-source/education/courseware/web-design-engineer/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.846 |
 | [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.822 |
-| [html-ppt](../skills/open-source/education/courseware/html-ppt/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.782 |
-| [assessment-architect](../skills/open-source/education/assessment/assessment-architect/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
-| [lab-forge](../skills/open-source/education/assessment/lab-forge/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
-| [student-mentor](../skills/open-source/education/grading/student-mentor/README.md) | 批改与反馈 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.776 |
+| [canvas-bulk-grading](../skills/open-source/education/grading/canvas-bulk-grading/README.md) | 批改与反馈 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.807 |
+| [ai-tutor](../skills/open-source/education/tutoring/ai-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.803 |
+| [exam-help](../skills/open-source/education/assessment/exam-help/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.803 |
+| [canvas-accessibility-auditor](../skills/open-source/education/tools_integration/canvas-accessibility-auditor/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.798 |
+| [canvas-course-builder](../skills/open-source/education/tools_integration/canvas-course-builder/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.798 |
+| [exam-ingest](../skills/open-source/education/assessment/exam-ingest/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.797 |
+| [bloom-tutor](../skills/open-source/education/tutoring/bloom-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.790 |
+| [html-ppt](../skills/open-source/education/courseware/html-ppt/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.781 |
+| [assessment-architect](../skills/open-source/education/assessment/assessment-architect/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.775 |
+| [lab-forge](../skills/open-source/education/assessment/lab-forge/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.775 |
+| [student-mentor](../skills/open-source/education/grading/student-mentor/README.md) | 批改与反馈 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.775 |
+| [exam-cram](../skills/open-source/education/assessment/exam-cram/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.774 |
 | [course-scheduling-plan](../skills/open-source/education/communication_admin/course-scheduling-plan/README.md) | 家校沟通与教务 | MIT（frontmatter-only，无独立 LICENSE 文件） | 0.771 |
 | [fetch-slides](../skills/open-source/education/courseware/fetch-slides/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.755 |
-| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | 文档与讲义 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.746 |
-| [convert-slides-to-images](../skills/open-source/education/courseware/convert-slides-to-images/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.738 |
-| [academic-correspondence](../skills/open-source/education/communication_admin/academic-correspondence/README.md) | 家校沟通与教务 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.733 |
+| [moodle-accessibility](../skills/open-source/education/tools_integration/moodle-accessibility/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.753 |
+| [moodle-amd-javascript](../skills/open-source/education/tools_integration/moodle-amd-javascript/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.753 |
+| [moodle-backup-restore](../skills/open-source/education/tools_integration/moodle-backup-restore/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.753 |
+| [ai-hive-assistant-ppt-create](../skills/open-source/education/courseware/ai-hive-assistant-ppt-create/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.750 |
+| [ai-hive-assistant-teaching-slides](../skills/open-source/education/courseware/ai-hive-assistant-teaching-slides/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.750 |
+| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | 文档与讲义 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.745 |
+| [convert-slides-to-images](../skills/open-source/education/courseware/convert-slides-to-images/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.737 |
 | [edu-ai-tools](../skills/open-source/education/tools_integration/edu-ai-tools/README.md) | 教学工具与平台集成 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.733 |
 | [peer-review](../skills/open-source/education/research_teaching/peer-review/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.733 |
+| [academic-correspondence](../skills/open-source/education/communication_admin/academic-correspondence/README.md) | 家校沟通与教务 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.732 |
 | [deck-template-retouch](../skills/open-source/education/courseware/deck-template-retouch/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.731 |
 | [textbook-to-courseware](../skills/open-source/education/courseware/textbook-to-courseware/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.725 |
+| [office-academic-skill](../skills/open-source/education/courseware/office-academic-skill/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.716 |
+| [animated-chart](../skills/open-source/education/data_visual/animated-chart/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.715 |
+| [interactive-courseware](../skills/open-source/education/courseware/interactive-courseware/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.710 |
 | [generate-ai-presentations](../skills/open-source/education/courseware/generate-ai-presentations/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.707 |
-| [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.694 |
-| [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.694 |
-| [tutor](../skills/open-source/education/tutoring/tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.694 |
+| [open-book-exam-pack](../skills/open-source/education/assessment/open-book-exam-pack/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.703 |
+| [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.693 |
+| [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.693 |
+| [tutor](../skills/open-source/education/tutoring/tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.693 |
+| [chart-to-message-mapper](../skills/open-source/education/data_visual/chart-to-message-mapper/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.693 |
+| [chart-type-selection](../skills/open-source/education/data_visual/chart-type-selection/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.693 |
 | [ai-resilient-assignment-redesign](../skills/open-source/education/assessment/ai-resilient-assignment-redesign/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.678 |
 | [assessment-first-design](../skills/open-source/education/assessment/assessment-first-design/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.678 |
 | [hinge-question-designer](../skills/open-source/education/assessment/hinge-question-designer/README.md) | 出题 / 作业 / 测评 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.678 |
-| [gaokao-liberal-arts-tutor](../skills/open-source/education/tutoring/gaokao-liberal-arts-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.589 |
-| [gaokao-science-tutor](../skills/open-source/education/tutoring/gaokao-science-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.589 |
-| [gaokao-chinese-tutor](../skills/open-source/education/tutoring/gaokao-chinese-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.583 |
+| [xiaozhi-teach-parent-communication](../skills/open-source/education/communication_admin/xiaozhi-teach-parent-communication/README.md) | 家校沟通与教务 | MIT（frontmatter-only，无独立 LICENSE 文件） | 0.672 |
+| [powerpoint-slides](../skills/open-source/education/courseware/powerpoint-slides/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.609 |
+| [gaokao-liberal-arts-tutor](../skills/open-source/education/tutoring/gaokao-liberal-arts-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.588 |
+| [gaokao-science-tutor](../skills/open-source/education/tutoring/gaokao-science-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.588 |
+| [gaokao-chinese-tutor](../skills/open-source/education/tutoring/gaokao-chinese-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.582 |
 
 ## 领域分榜
 

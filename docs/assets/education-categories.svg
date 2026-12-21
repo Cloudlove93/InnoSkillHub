@@ -2,56 +2,56 @@
 <rect width="1200" height="600" rx="22" fill="#0d1a2b"/>
 <text x="34" y="45" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start" opacity="1.0">教育 10 主类 · 已发布候选分布</text>
 <text x="34" y="70" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#93a4b8" text-anchor="start" opacity="1.0">按主导交付物分类；科研教学归 research_teaching；通用科研另设 research 领域</text>
-<text x="1166" y="45" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="end" opacity="1.0">共 29 条 high_quality_candidate</text>
+<text x="1166" y="45" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#fde68a" text-anchor="end" opacity="1.0">共 67 条 high_quality_candidate</text>
 <text x="34" y="119" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">课件 / PPT</text>
 <rect x="266" y="107" width="690" height="12" rx="6" fill="#17283c"/>
 <rect x="266" y="107" width="690.0" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="119" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">8 条</text>
+<text x="972" y="119" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">20 条</text>
 <text x="1042" y="119" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 9</text>
 <text x="34" y="164" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">教案与教学设计</text>
 <rect x="266" y="152" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="152" width="172.5" height="12" rx="6" fill="#2dd4bf"/>
+<rect x="266" y="152" width="69.0" height="12" rx="6" fill="#2dd4bf"/>
 <text x="972" y="164" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">2 条</text>
 <text x="1042" y="164" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 14</text>
 <text x="34" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">出题 / 作业 / 测评</text>
 <rect x="266" y="197" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="197" width="431.2" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">5 条</text>
+<rect x="266" y="197" width="310.5" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">9 条</text>
 <text x="1042" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 8</text>
 <text x="34" y="254" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">批改与反馈</text>
 <rect x="266" y="242" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="242" width="86.2" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="254" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">1 条</text>
+<rect x="266" y="242" width="69.0" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="254" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">2 条</text>
 <text x="1042" y="254" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 9</text>
 <text x="34" y="299" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">辅导与答疑</text>
 <rect x="266" y="287" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="287" width="517.5" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="299" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">6 条</text>
+<rect x="266" y="287" width="310.5" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="299" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">9 条</text>
 <text x="1042" y="299" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 39</text>
 <text x="34" y="344" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">文档与讲义</text>
 <rect x="266" y="332" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="332" width="172.5" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="344" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">2 条</text>
+<rect x="266" y="332" width="103.5" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="344" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">3 条</text>
 <text x="1042" y="344" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 3</text>
 <text x="34" y="389" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">成绩 / 学情数据与图表</text>
 <rect x="266" y="377" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="377" width="86.2" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="389" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">1 条</text>
+<rect x="266" y="377" width="172.5" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="389" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">5 条</text>
 <text x="1042" y="389" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 2</text>
 <text x="34" y="434" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">家校沟通与教务</text>
 <rect x="266" y="422" width="690" height="12" rx="6" fill="#17283c"/>
 <rect x="266" y="422" width="172.5" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="434" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">2 条</text>
+<text x="972" y="434" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">5 条</text>
 <text x="1042" y="434" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 11</text>
 <text x="34" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">教研与教育科研</text>
 <rect x="266" y="467" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="467" width="86.2" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">1 条</text>
+<rect x="266" y="467" width="207.0" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">6 条</text>
 <text x="1042" y="479" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 3</text>
 <text x="34" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">教学工具与平台集成</text>
 <rect x="266" y="512" width="690" height="12" rx="6" fill="#17283c"/>
-<rect x="266" y="512" width="86.2" height="12" rx="6" fill="#2dd4bf"/>
-<text x="972" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">1 条</text>
+<rect x="266" y="512" width="207.0" height="12" rx="6" fill="#2dd4bf"/>
+<text x="972" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#99f6e4" text-anchor="start" opacity="1.0">6 条</text>
 <text x="1042" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start" opacity="1.0">观察 5</text>
 <text x="34" y="586" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#7f91a6" text-anchor="start" opacity="1.0">未设 general 子类；跨领域只打 also_general 标签</text>
 </svg>

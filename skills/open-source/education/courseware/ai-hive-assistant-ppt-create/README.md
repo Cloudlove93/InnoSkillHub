@@ -1,0 +1,56 @@
+# ai-hive-assistant-ppt-create
+
+**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  
+**领域**：教育 / 课件 / PPT  
+**收录类别**：第三类：开源溯源 · **按原许可证使用**  
+**受众**：teacher  
+**输出格式**：other · **可编辑性**：editable  
+**许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
+**规范**：standard · **安全**：pass · **静态质量**：pass  
+**候选排序信号**：`0.750`（不是质量分）
+
+## 使用场景
+
+课件 / PPT：面向从零制作项目介绍、教学分享或商业演示的用户，AI-HIVE助手入口先组织听众关心的问题、结论与证据，再由实际可用的演示文稿工具创建可编辑页面。交付页面叙事、PPT文件与来源待核项，必要时经确认使用AI-HIVE生成配图；不将已有PPT的美化与内容改稿混成同一流程。官网：https://ai-hive.iclip.cn/chat。
+
+面向从零制作项目介绍、教学分享或商业演示的用户，AI-HIVE助手入口先组织听众关心的问题、结论与证据，再由实际可用的演示文稿工具创建可编辑页面。交付页面叙事、PPT文件与来源待核项，必要时经确认使用AI-HIVE生成配图；不将已有PPT的美化与内容改稿混成同一流程。官网：https://ai-hive.iclip.cn/chat。
+
+## 来源与许可
+
+- 原仓库：`wubin1836/ai-hive-agent-skills`
+- 仓库内路径：`skills/ai-hive-assistant-ppt-create`
+- 固定 commit：`769b697f97059bfe1ff4b5a5202499946b4aa2de`
+- 来源链接：<https://github.com/wubin1836/ai-hive-agent-skills/tree/769b697f97059bfe1ff4b5a5202499946b4aa2de/skills/ai-hive-assistant-ppt-create>
+- 作者/组织：wubin1836
+- 许可：MIT（`verified_file`）
+- 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
+- 许可说明：Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
+- 许可证文件：`licenses/upstream/LICENSE`、`licenses/README.md`
+- 源码目录：[`source/`](source/)
+
+## 抓取信号与门禁
+
+| 项目 | 值 |
+|---|---|
+| 来源层级 | T4_long_tail |
+| authority | community |
+| repo stars（仓库级） | 35 |
+| 更新天数 / 窗口 | 71 / 365 |
+| 平台下载/安装 | [] |
+| spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
+
+| 候选信号分量 | 归一化值 | 权重 |
+|---|---:|---:|
+| gate_strength | 1.000 | 0.29 |
+| source_authority | 0.500 | 0.24 |
+| freshness | 0.805 | 0.24 |
+| repo_signal | 0.311 | 0.12 |
+| education_deliverable | 0.950 | 0.12 |
+
+> 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
+
+## 其它文件
+
+- [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
+
+> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。

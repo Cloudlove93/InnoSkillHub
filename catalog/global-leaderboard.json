@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site": "InnoSkillHub",
   "run_id": "edu-20261221-v02-daily-5",
-  "generated_at": "2026-12-21T14:08:12.765791+00:00",
+  "generated_at": "2026-12-21T16:51:31.040437+00:00",
   "as_of": "2026-12-21T14:08:11.749196+00:00",
   "note": "全平台总榜：4 平台 Top-500（2000 条原始行）按严格身份聚合；跨平台出现是信号，不是质量分/Bench；不同作者的同名 Skill 不合并。",
   "scope": {
@@ -49772,8 +49772,8 @@
       "license_status": "hint_only",
       "gate_status": "not_evaluated",
       "has_source": false,
-      "published_candidate_id": null,
-      "published_path": null,
+      "published_candidate_id": "open-source:github:bytedance/deer-flow:skills/public/ppt-generation",
+      "published_path": "skills/open-source/education/courseware/ppt-generation",
       "platform_entries": [
         {
           "platform": "modelscope",

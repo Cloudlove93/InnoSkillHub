@@ -9,8 +9,8 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.924 |
-| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.895 |
+| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.923 |
+| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.894 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

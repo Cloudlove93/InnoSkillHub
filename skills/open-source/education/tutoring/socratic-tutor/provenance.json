@@ -1,0 +1,47 @@
+{
+  "display_name": "socratic-tutor",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tutoring",
+  "primary_category": "tutoring",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "janestreet/agent_skills",
+  "repo_path": "socratic-tutor",
+  "commit": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+  "source_url": "https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor",
+  "author": "janestreet",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE.md",
+      "source": "upstream",
+      "upstream_path": "LICENSE.md"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "adf16edef6846d36b4679f16d0d1e36995cb177bdb4a15460c06425d813cbf2a",
+  "source_files": 1,
+  "source_bytes": 5243,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor"
+}

@@ -1,0 +1,42 @@
+{
+  "display_name": "xiaozhi-teach-parent-communication",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "communication_admin",
+  "primary_category": "communication_admin",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "clawhub",
+  "repo": null,
+  "repo_path": null,
+  "commit": "3.0.5",
+  "source_url": "https://clawhub.ai/qizhitang/skills/xiaozhi-teach-parent-communication",
+  "author": "qizhitang",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "frontmatter_declared",
+  "license_basis": "Declared in SKILL.md frontmatter (MIT); no standalone LICENSE file was provided upstream.",
+  "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
+  "license_files": [
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "79cdaf85681bd8d7983afb94855b5b7f88a5f45b915e45f7f07276656af4f4e1",
+  "source_files": 14,
+  "source_bytes": 131853,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://clawhub.ai/qizhitang/skills/xiaozhi-teach-parent-communication"
+}

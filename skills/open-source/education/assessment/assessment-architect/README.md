@@ -7,7 +7,7 @@
 **输出格式**：md · **可编辑性**：unknown  
 **许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
 **规范**：standard · **安全**：pass · **静态质量**：pass  
-**候选排序信号**：`0.776`（不是质量分）
+**候选排序信号**：`0.775`（不是质量分）
 
 ## 使用场景
 
@@ -35,7 +35,7 @@ Builds assessment instruments for university professors: test blueprints, exams,
 | 来源层级 | T4_long_tail |
 | authority | community |
 | repo stars（仓库级） | 53 |
-| 更新天数 / 窗口 | 18 / 365 |
+| 更新天数 / 窗口 | 20 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
@@ -43,7 +43,7 @@ Builds assessment instruments for university professors: test blueprints, exams,
 |---|---:|---:|
 | gate_strength | 1.000 | 0.29 |
 | source_authority | 0.500 | 0.24 |
-| freshness | 0.951 | 0.24 |
+| freshness | 0.945 | 0.24 |
 | repo_signal | 0.346 | 0.12 |
 | education_deliverable | 0.850 | 0.12 |
 
@@ -53,4 +53,4 @@ Builds assessment instruments for university professors: test blueprints, exams,
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-20T05:48:57.066225+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。

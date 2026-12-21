@@ -6,13 +6,13 @@
   <a href="https://cloudlove93.github.io/InnoSkillHub/search/"><b>在线排行榜</b></a> · <a href="docs/taxonomy.md">分类体系</a> · <a href="docs/ranking.md">权重口径</a> · <a href="docs/discovery.md">发现与自动更新</a> · <a href="docs/license-policy.md">许可政策</a> · <a href="catalog/global-leaderboard.json">总榜 JSON</a>
 </p>
 
-> 数据批次 `edu-20261221-v02-daily-5` · 最近更新 `2026-12-21T14:08:12.765791+00:00` · 已发布状态只到 `high_quality_candidate`。
+> 数据批次 `edu-20261221-v02-daily-5` · 最近更新 `2026-12-21T16:51:31.040437+00:00` · 已发布状态只到 `high_quality_candidate`。
 
 <p align="center">
   <img src="docs/assets/stat-global.svg" width="190" alt="1901 个全平台总榜身份">
   <img src="docs/assets/stat-observed.svg" width="190" alt="1991 个观察池身份">
   <img src="docs/assets/stat-github.svg" width="190" alt="158 个 GitHub 技能仓库">
-  <img src="docs/assets/stat-published.svg" width="190" alt="29 个已发布源码候选">
+  <img src="docs/assets/stat-published.svg" width="190" alt="67 个已发布源码候选">
   <img src="docs/assets/stat-domains.svg" width="190" alt="12 个领域，教育 10 主类，科研 9 子类">
 </p>
 
@@ -21,7 +21,7 @@
 - **全平台总榜**：4 个平台 Top-500 里谁同时上榜、名次如何、平台内热度如何；跨平台出现是核心信号，同名不同作者不合并。
 - **分平台榜**：ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生名次，不把不同平台的热度相加。
 - **GitHub 热榜 + 领域分榜**：GitHub 按仓库 star、机构权威、更新和技能覆盖排序；12 个领域各自有分榜，教育保留 10 主类，科研细分 9 个子类。
-- **观察池 / 已发布候选**：观察池（1991 个身份）只看来源元数据；已发布候选（29 条）通过规范 / 许可 / 安全 / 静态四门禁，公开源码并保留来源和许可证。
+- **观察池 / 已发布候选**：观察池（1991 个身份）只看来源元数据；已发布候选（67 条）通过规范 / 许可 / 安全 / 静态四门禁，公开源码并保留来源和许可证。
 
 ## 榜单层级
 
@@ -32,7 +32,7 @@
 | **GitHub 热榜** | **158** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |
 | **领域分榜** | **12** 个领域 | 同领域内按跨平台信号排序（`domain_rank`） | [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) |
 | **观察池** | **1991** 个身份 | Top-500 + 教育定向 100 条；只展示元数据 | [`catalog/observed.json`](catalog/observed.json) |
-| **已发布候选** | **29** 条 | 四门禁通过；状态固定 `high_quality_candidate` | [`catalog/index.json`](catalog/index.json) |
+| **已发布候选** | **67** 条 | 四门禁通过；状态固定 `high_quality_candidate` | [`catalog/index.json`](catalog/index.json) |
 
 ## 全平台总榜 Top 10
 
@@ -97,7 +97,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 
 | 场景组 | 领域 | 观察池 | 全平台总榜 | 已发布 | 子类 | 入口 |
 |---|---|---:|---:|---:|---:|---|
-| 学习与科研 | **教育** | 103 | 49 | 29 | 10 | [`education.md`](domains/education.md) |
+| 学习与科研 | **教育** | 103 | 49 | 67 | 10 | [`education.md`](domains/education.md) |
 | 学习与科研 | **科研** | 79 | 70 | — | 9 | [`research.md`](domains/research.md) |
 | 工作与研发 | **办公** | 270 | 253 | — | 8 | [`office.md`](domains/office.md) |
 | 工作与研发 | **研发 / 软件** | 252 | 252 | — | 6 | [`software.md`](domains/software.md) |
@@ -128,16 +128,16 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 
 | 教育主类 | 已发布候选 | 观察池 | Top 候选 |
 |---|---:|---:|---|
-| [课件 / PPT](categories/courseware.md) | 8 | 9 | [pptx](skills/open-source/education/courseware/pptx/README.md)、[pptx-generator](skills/open-source/education/courseware/pptx-generator/README.md)、[html-ppt](skills/open-source/education/courseware/html-ppt/README.md) |
+| [课件 / PPT](categories/courseware.md) | 20 | 9 | [ppt-generation](skills/open-source/education/courseware/ppt-generation/README.md)、[slide-decks](skills/open-source/education/courseware/slide-decks/README.md)、[pptx](skills/open-source/education/courseware/pptx/README.md) |
 | [教案与教学设计](categories/lesson_design.md) | 2 | 14 | [k12-lesson-prep](skills/open-source/education/lesson_design/k12-lesson-prep/README.md)、[k12-check-for-understanding](skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) |
-| [出题 / 作业 / 测评](categories/assessment.md) | 5 | 8 | [assessment-architect](skills/open-source/education/assessment/assessment-architect/README.md)、[lab-forge](skills/open-source/education/assessment/lab-forge/README.md)、[ai-resilient-assignment-redesign](skills/open-source/education/assessment/ai-resilient-assignment-redesign/README.md) |
-| [批改与反馈](categories/grading.md) | 1 | 9 | [student-mentor](skills/open-source/education/grading/student-mentor/README.md) |
-| [辅导与答疑](categories/tutoring.md) | 6 | 39 | [math-tutor](skills/open-source/education/tutoring/math-tutor/README.md)、[programming-tutor](skills/open-source/education/tutoring/programming-tutor/README.md)、[tutor](skills/open-source/education/tutoring/tutor/README.md) |
-| [文档与讲义](categories/document.md) | 2 | 3 | [docx](skills/open-source/education/document/docx/README.md)、[extract-slide-text](skills/open-source/education/document/extract-slide-text/README.md) |
-| [成绩 / 学情数据与图表](categories/data_visual.md) | 1 | 2 | [xlsx](skills/open-source/education/data_visual/xlsx/README.md) |
-| [家校沟通与教务](categories/communication_admin.md) | 2 | 11 | [course-scheduling-plan](skills/open-source/education/communication_admin/course-scheduling-plan/README.md)、[academic-correspondence](skills/open-source/education/communication_admin/academic-correspondence/README.md) |
-| [教研与教育科研](categories/research_teaching.md) | 1 | 3 | [peer-review](skills/open-source/education/research_teaching/peer-review/README.md) |
-| [教学工具与平台集成](categories/tools_integration.md) | 1 | 5 | [edu-ai-tools](skills/open-source/education/tools_integration/edu-ai-tools/README.md) |
+| [出题 / 作业 / 测评](categories/assessment.md) | 9 | 8 | [exam-help](skills/open-source/education/assessment/exam-help/README.md)、[exam-ingest](skills/open-source/education/assessment/exam-ingest/README.md)、[assessment-architect](skills/open-source/education/assessment/assessment-architect/README.md) |
+| [批改与反馈](categories/grading.md) | 2 | 9 | [canvas-bulk-grading](skills/open-source/education/grading/canvas-bulk-grading/README.md)、[student-mentor](skills/open-source/education/grading/student-mentor/README.md) |
+| [辅导与答疑](categories/tutoring.md) | 9 | 39 | [socratic-tutor](skills/open-source/education/tutoring/socratic-tutor/README.md)、[ai-tutor](skills/open-source/education/tutoring/ai-tutor/README.md)、[bloom-tutor](skills/open-source/education/tutoring/bloom-tutor/README.md) |
+| [文档与讲义](categories/document.md) | 3 | 3 | [docx](skills/open-source/education/document/docx/README.md)、[obsidian-markdown](skills/open-source/education/document/obsidian-markdown/README.md)、[extract-slide-text](skills/open-source/education/document/extract-slide-text/README.md) |
+| [成绩 / 学情数据与图表](categories/data_visual.md) | 5 | 2 | [chart-visualization](skills/open-source/education/data_visual/chart-visualization/README.md)、[xlsx](skills/open-source/education/data_visual/xlsx/README.md)、[animated-chart](skills/open-source/education/data_visual/animated-chart/README.md) |
+| [家校沟通与教务](categories/communication_admin.md) | 5 | 11 | [email-marketing](skills/open-source/education/communication_admin/email-marketing/README.md)、[email-ops](skills/open-source/education/communication_admin/email-ops/README.md)、[course-scheduling-plan](skills/open-source/education/communication_admin/course-scheduling-plan/README.md) |
+| [教研与教育科研](categories/research_teaching.md) | 6 | 3 | [arxiv-search](skills/open-source/education/research_teaching/arxiv-search/README.md)、[scientific-thinking-literature-review](skills/open-source/education/research_teaching/scientific-thinking-literature-review/README.md)、[bgpt-paper-search](skills/open-source/education/research_teaching/bgpt-paper-search/README.md) |
+| [教学工具与平台集成](categories/tools_integration.md) | 6 | 5 | [canvas-accessibility-auditor](skills/open-source/education/tools_integration/canvas-accessibility-auditor/README.md)、[canvas-course-builder](skills/open-source/education/tools_integration/canvas-course-builder/README.md)、[moodle-accessibility](skills/open-source/education/tools_integration/moodle-accessibility/README.md) |
 
 分类页：[`categories/`](categories/README.md) · 教育领域页：[`domains/education.md`](domains/education.md)。
 
@@ -163,15 +163,15 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 |---|---:|---|---|---|
 | **第一类：InnoSpark 专属** | 0 | 使用场景 | 不公开源码 | **注册 InnoSpark 使用** |
 | **第二类：授权商用** | 0 | 使用场景 | 场景 + 源码（仅权利允许再分发的内容） | **商用需申请** |
-| **第三类：开源溯源** | 29 | 使用场景 | 场景 + 源码 + 来源/许可证 | **按原许可证使用** |
+| **第三类：开源溯源** | 67 | 使用场景 | 场景 + 源码 + 来源/许可证 | **按原许可证使用** |
 
-第三类当前 29 条，其中 28 条有独立 LICENSE 文件，1 条是 `frontmatter_declared`（`course-scheduling-plan`）。第一类、第二类当前均为 0，等待明确授权内容。规则与模板：[`docs/license-policy.md`](docs/license-policy.md)、[`docs/templates/`](docs/templates/)、[`NOTICE.md`](NOTICE.md)。
+第三类当前 67 条，其中 65 条有独立 LICENSE 文件，2 条是 `frontmatter_declared`（`course-scheduling-plan`、`xiaozhi-teach-parent-communication`）。第一类、第二类当前均为 0，等待明确授权内容。规则与模板：[`docs/license-policy.md`](docs/license-policy.md)、[`docs/templates/`](docs/templates/)、[`NOTICE.md`](NOTICE.md)。
 
 ## 仓库里有什么
 
 | 文件 / 目录 | 用途 |
 |---|---|
-| [`catalog/index.json`](catalog/index.json) | 29 个已过四门禁的 `high_quality_candidate` |
+| [`catalog/index.json`](catalog/index.json) | 67 个已过四门禁的 `high_quality_candidate` |
 | [`catalog/observed.json`](catalog/observed.json) | 1991 个观察身份（无源码） |
 | [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) | 全平台总榜（4×Top-500，含历史趋势） |
 | [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) | 4 平台原生分榜 + GitHub 入口 |

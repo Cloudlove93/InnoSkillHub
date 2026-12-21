@@ -2,15 +2,16 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**2** 条
+- 已发布 `high_quality_candidate`：**3** 条
 - 教育观察池：**3** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [docx](../skills/open-source/education/document/docx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.928 |
-| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.746 |
+| [docx](../skills/open-source/education/document/docx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.927 |
+| [obsidian-markdown](../skills/open-source/education/document/obsidian-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.883 |
+| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.745 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

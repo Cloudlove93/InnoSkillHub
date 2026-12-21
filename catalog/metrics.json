@@ -1,8 +1,8 @@
 {
   "run_id": "edu-20261221-v02-daily-5",
-  "candidate_run_id": "edu-20261220-v02-token-pilot-full",
+  "candidate_run_id": "edu-20261221-v02-top500-published",
   "github_run_id": "edu-20261221-v02-daily-5",
-  "generated_at": "2026-12-21T14:08:12.765791+00:00",
+  "generated_at": "2026-12-21T16:51:31.040437+00:00",
   "finished_at": "2026-12-21T14:08:11.749196+00:00",
   "platforms": {
     "clawhub": {
@@ -60,88 +60,88 @@
       "tools_integration": 10
     }
   },
-  "selected": 120,
-  "packages": 87,
-  "static_attempts": 55,
-  "static_passes": 38,
-  "high_quality_candidates": 29,
-  "unsorted": 57,
-  "rejected": 524,
-  "errors": 37,
-  "blockers": 2,
+  "selected": 320,
+  "packages": 254,
+  "static_attempts": 176,
+  "static_passes": 109,
+  "high_quality_candidates": 67,
+  "unsorted": 276,
+  "rejected": 2547,
+  "errors": 70,
+  "blockers": 3,
   "category_counts": {
-    "courseware": 8,
+    "courseware": 20,
     "lesson_design": 2,
-    "assessment": 5,
-    "grading": 1,
-    "tutoring": 6,
-    "document": 2,
-    "data_visual": 1,
-    "communication_admin": 2,
-    "research_teaching": 1,
-    "tools_integration": 1
+    "assessment": 9,
+    "grading": 2,
+    "tutoring": 9,
+    "document": 3,
+    "data_visual": 5,
+    "communication_admin": 5,
+    "research_teaching": 6,
+    "tools_integration": 6
   },
   "priority_counts": {
-    "P0": 15,
-    "P1": 10,
-    "P2": 4
+    "P0": 31,
+    "P1": 19,
+    "P2": 17
   },
   "tiers": {
-    "T1_official_benchmark": 5,
+    "T1_official_benchmark": 9,
     "T2_verified_registry": 0,
-    "T3_high_star_repo": 11,
-    "T4_long_tail": 13
+    "T3_high_star_repo": 35,
+    "T4_long_tail": 23
   },
   "authority": {
-    "official_org": 5,
-    "community": 22,
-    "known_maintainer": 2
+    "official_org": 9,
+    "community": 41,
+    "known_maintainer": 17
   },
   "freshness_bands": {
-    "0-30": 9,
-    "181-365": 3,
-    "31-120": 11,
+    "0-30": 39,
+    "181-365": 5,
+    "31-120": 17,
     "121-180": 6
   },
   "repo_stars_bands": {
-    "1000+": 5,
-    "100-999": 11,
-    "20-99": 10,
-    "<20": 2,
-    "unknown": 1
+    "1000+": 24,
+    "100-999": 20,
+    "20-99": 17,
+    "<20": 4,
+    "unknown": 2
   },
   "gates": {
     "spec_valid": {
-      "pass_rate": 0.9425,
-      "attempted": 87,
-      "passed": 82,
-      "failed": 5,
+      "passed": 230,
+      "attempted": 254,
+      "pass_rate": 0.9055,
+      "failed": 24,
       "unknown": 0
     },
     "license_clear": {
-      "pass_rate": 0.6437,
-      "attempted": 87,
-      "passed": 56,
-      "failed": 31,
+      "passed": 191,
+      "attempted": 254,
+      "pass_rate": 0.752,
+      "failed": 63,
       "unknown": 0
     },
     "security_pass": {
-      "pass_rate": 0.6909,
-      "attempted": 55,
-      "passed": 38,
-      "failed": 14,
-      "unknown": 3
+      "passed": 109,
+      "attempted": 176,
+      "pass_rate": 0.6193,
+      "failed": 59,
+      "unknown": 8
     },
     "static_quality_pass": {
-      "pass_rate": 0.9636,
-      "attempted": 55,
-      "passed": 53,
+      "passed": 171,
+      "attempted": 176,
+      "pass_rate": 0.9716,
       "failed": 0,
-      "unknown": 2
+      "unknown": 5
     }
   },
-  "unsorted_rate": 0.0934,
-  "duplicate_rate": 0.0,
+  "unsorted_rate": 0.0955,
+  "duplicate_rate": 0.1111,
   "source_discovery": {
     "query_count": 25,
     "discovered_repos": 416,
@@ -172,16 +172,16 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261220-v02-token-pilot-full",
-    "identities": 29,
+    "source_run_id": "edu-20261221-v02-top500-published",
+    "identities": 67,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
       "inno-spark-only": 0,
       "commercial-apply": 0,
-      "open-source": 29
+      "open-source": 67
     },
     "domain_counts": {
-      "education": 29,
+      "education": 67,
       "research": 0,
       "office": 0,
       "software": 0,
@@ -195,23 +195,24 @@
       "lifestyle": 0
     },
     "education_subcategory_counts": {
-      "courseware": 8,
+      "courseware": 20,
       "lesson_design": 2,
-      "assessment": 5,
-      "grading": 1,
-      "tutoring": 6,
-      "document": 2,
-      "data_visual": 1,
-      "communication_admin": 2,
-      "research_teaching": 1,
-      "tools_integration": 1
+      "assessment": 9,
+      "grading": 2,
+      "tutoring": 9,
+      "document": 3,
+      "data_visual": 5,
+      "communication_admin": 5,
+      "research_teaching": 6,
+      "tools_integration": 6
     },
     "license_status_counts": {
-      "verified_file": 28,
-      "frontmatter_declared": 1
+      "verified_file": 65,
+      "frontmatter_declared": 2
     },
     "frontmatter_only": [
-      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan"
+      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication"
     ]
   },
   "observed_pool": {

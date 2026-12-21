@@ -1,0 +1,47 @@
+{
+  "display_name": "animated-chart",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "data_visual",
+  "primary_category": "data_visual",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "charlie947/motion-graphics-skills",
+  "repo_path": "skills/animated-chart",
+  "commit": "229022ebca76972e119e36ada23a1648d51665ab",
+  "source_url": "https://github.com/charlie947/motion-graphics-skills/tree/229022ebca76972e119e36ada23a1648d51665ab/skills/animated-chart",
+  "author": "charlie947",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "f1bd1923e18eec39153602175a3829fbd244fed1322967b5fb82634768166d5a",
+  "source_files": 1,
+  "source_bytes": 2840,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-21T16:50:36.316075+00:00",
+  "run_id": "edu-20261221-v02-top500-published",
+  "source_link": "https://github.com/charlie947/motion-graphics-skills/tree/229022ebca76972e119e36ada23a1648d51665ab/skills/animated-chart"
+}

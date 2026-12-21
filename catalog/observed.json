@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site": "InnoSkillHub",
   "run_id": "edu-20261221-v02-daily-5",
-  "generated_at": "2026-12-21T14:08:12.765791+00:00",
+  "generated_at": "2026-12-21T16:51:31.040437+00:00",
   "as_of": "2026-12-21T14:08:11.749196+00:00",
   "note": "观察池只包含平台元数据/来源链接，不等于 high_quality_candidate；未跑源码门禁，has_source 始终为 false。",
   "counts": {
@@ -49763,8 +49763,8 @@
       "license_status": "hint_only",
       "gate_status": "not_evaluated",
       "has_source": false,
-      "published_candidate_id": null,
-      "published_path": null,
+      "published_candidate_id": "open-source:github:bytedance/deer-flow:skills/public/ppt-generation",
+      "published_path": "skills/open-source/education/courseware/ppt-generation",
       "platform_entries": [
         {
           "platform": "modelscope",
@@ -293050,8 +293050,8 @@
       "license_status": "unknown",
       "gate_status": "not_evaluated",
       "has_source": false,
-      "published_candidate_id": null,
-      "published_path": null,
+      "published_candidate_id": "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication",
+      "published_path": "skills/open-source/education/communication_admin/xiaozhi-teach-parent-communication",
       "platform_entries": [
         {
           "platform": "clawhub",

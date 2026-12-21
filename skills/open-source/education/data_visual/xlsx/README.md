@@ -7,7 +7,7 @@
 **输出格式**：xlsx · **可编辑性**：unknown  
 **许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）  
 **规范**：standard · **安全**：pass_with_caveat · **静态质量**：pass  
-**候选排序信号**：`0.928`（不是质量分）
+**候选排序信号**：`0.927`（不是质量分）
 
 ## 使用场景
 
@@ -34,8 +34,8 @@ Use this skill any time a spreadsheet file is the primary input or output. This 
 |---|---|
 | 来源层级 | T1_official_benchmark |
 | authority | official_org |
-| repo stars（仓库级） | 209958 |
-| 更新天数 / 窗口 | 2 / 365 |
+| repo stars（仓库级） | 210479 |
+| 更新天数 / 窗口 | 3 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
@@ -43,7 +43,7 @@ Use this skill any time a spreadsheet file is the primary input or output. This 
 |---|---:|---:|
 | gate_strength | 0.900 | 0.29 |
 | source_authority | 1.000 | 0.24 |
-| freshness | 0.995 | 0.24 |
+| freshness | 0.992 | 0.24 |
 | repo_signal | 1.000 | 0.12 |
 | education_deliverable | 0.650 | 0.12 |
 
@@ -53,4 +53,4 @@ Use this skill any time a spreadsheet file is the primary input or output. This 
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-20T05:48:57.066225+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-21T16:50:36.316075+00:00`。第三方内容版权归原作者，按原许可证使用。
