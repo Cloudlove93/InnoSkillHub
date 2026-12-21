@@ -34,7 +34,7 @@
 | #6 | [智能数据可视化](https://skillhub.cn/skills/generate-chart) | 数据可视化与看板 | SkillHub #169 | 1/4 | 社区 / 个人 | — | 0.610 | — | SkillHub:user_af28adda/generate-chart |
 | #7 | [写代码不求人](https://skillhub.cn/skills/code-review93) | LLM / 提示词 / 智能体框架 | SkillHub #239 | 1/4 | 社区 / 个人 | — | 0.570 | — | SkillHub:indiv-ayan/code-review93 |
 | #8 | [oeasy-python](https://modelscope.cn/skills/overmind1980/oeasy-python-skill) | 机器学习与模型训练 | ModelScope #163 | 1/4 | 社区 / 个人 | 0 | 0.550 | — | overmind1980/oeasy-python-skill |
-| #9 | [京东商品数据采集](https://skillhub.cn/skills/jd-data) | 数据分析与指标 | SkillHub #283 | 1/4 | 社区 / 个人 | — | 0.547 | — | SkillHub:user_3dced484/jd-data |
+| #9 | [京东商品数据采集](https://skillhub.cn/skills/jd-data) | 数据分析与指标 | SkillHub #284 | 1/4 | 社区 / 个人 | — | 0.546 | — | SkillHub:user_3dced484/jd-data |
 | #10 | [抖音直播数据采集skill](https://skillhub.cn/skills/dyzb) | 其他数据与 AI | SkillHub #352 | 1/4 | 认证发布者 | — | 0.544 | — | SkillHub:aidata/dyzb |
 | #11 | [本地私人知识库智能问答](https://modelscope.cn/skills/ylyhf2026/Knowledge_Base_Intelligent_QA_light) | LLM / 提示词 / 智能体框架 | ModelScope #54 | 1/4 | 社区 / 个人 | 0 | 0.530 | — | ModelScope:ylyhf2026/ylyhf2026/Knowledge_Base_Intelligent_QA_light |
 | #12 | [oeasy-postgresql](https://modelscope.cn/skills/overmind1980/oeasy_postgres_skill) | 数据库与 SQL | ModelScope #210 | 1/4 | 社区 / 个人 | 0 | 0.524 | — | overmind1980/oeasy_postgres_skill |
@@ -67,7 +67,7 @@
 | #39 | [智能小Q-数据分析](https://modelscope.cn/skills/wbxiejackson/quickbi-smartq-chat) | 数据分析与指标 | ModelScope #236 | 1/4 | 社区 / 个人 | 0 | 0.364 | — | ModelScope:wbxiejackson/wbxiejackson/quickbi-smartq-chat |
 | #40 | [long-context](https://modelscope.cn/skills/OpenScientificSkills/long-context) | LLM / 提示词 / 智能体框架 | ModelScope #330 | 1/4 | 社区 / 个人 | 0 | 0.361 | — | davila7/claude-code-templates |
 | #41 | [nnsight-remote-interpretability](https://modelscope.cn/skills/OpenScientificSkills/nnsight-remote-interpretability) | 机器学习与模型训练 | ModelScope #336 | 1/4 | 社区 / 个人 | 0 | 0.358 | — | Orchestra-Research/AI-Research-SKILLs |
-| #42 | [langchain-rag](https://skills.sh/langchain-rag-kit.surge.sh/langchain-rag) | LLM / 提示词 / 智能体框架 | Skills.sh #460 | 1/4 | 社区 / 个人 | — | 0.354 | — | Skills.sh:langchain-rag-kit.surge.sh/langchain-rag-kit.surge.sh/langchain-rag |
+| #42 | [langchain-rag](https://skills.sh/langchain-rag-kit.surge.sh/langchain-rag) | LLM / 提示词 / 智能体框架 | Skills.sh #461 | 1/4 | 社区 / 个人 | — | 0.353 | — | Skills.sh:langchain-rag-kit.surge.sh/langchain-rag-kit.surge.sh/langchain-rag |
 | #43 | [AI PC Doctor](https://modelscope.cn/skills/llmlearningX/ai-pc-doctor) | 评测 / Benchmark | ModelScope #389 | 1/4 | 社区 / 个人 | 0 | 0.334 | — | llmlearning-x/ai-pc-skill/skills/ai-pc-doctor |
 | #44 | [OpenVINO在AI PC上加速YOLO26](https://modelscope.cn/skills/yoyowz/openvino-yolo-aipc) | 评测 / Benchmark | ModelScope #296 | 1/4 | 社区 / 个人 | 0 | 0.328 | — | ModelScope:yoyowz/yoyowz/openvino-yolo-aipc |
 | #45 | [AI Agent Helper](https://clawhub.ai/katrina-jpg/skills/ai-agent-helper) | LLM / 提示词 / 智能体框架 | ClawHub #388 | 1/4 | 社区 / 个人 | — | 0.325 | — | ClawHub:katrina-jpg/ai-agent-helper |

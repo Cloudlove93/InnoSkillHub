@@ -71,7 +71,7 @@
 | #45 | [法律服务](https://skillhub.cn/skills/law-skills) | 法律 / 合同 / 诉讼 | SkillHub #454 | 1/4 | 社区 / 个人 | — | 0.456 | — | SkillHub:user_5fa95d36/law-skills |
 | #46 | [命理大师](https://clawhub.ai/wscats/skills/university-applications) | 财务 / 会计 / 发票 | ClawHub #149 | 1/4 | 社区 / 个人 | — | 0.455 | — | ClawHub:wscats/university-applications |
 | #47 | [glmv-stock-analyst](https://modelscope.cn/skills/@zai-org/glmv-stock-analyst) | 股票 / 量化 / 金融数据 | ModelScope #74 | 1/4 | 社区 / 个人 | 142 | 0.453 | — | zai-org/GLM-skills/skills/glmv-stock-analyst |
-| #48 | [同花顺股票接口](https://skillhub.cn/skills/ths-advanced-analysis) | 股票 / 量化 / 金融数据 | SkillHub #465 | 1/4 | 社区 / 个人 | — | 0.450 | — | SkillHub:clawhub_bensema/ths-advanced-analysis |
+| #48 | [同花顺股票接口](https://skillhub.cn/skills/ths-advanced-analysis) | 股票 / 量化 / 金融数据 | SkillHub #466 | 1/4 | 社区 / 个人 | — | 0.449 | — | SkillHub:clawhub_bensema/ths-advanced-analysis |
 | #49 | [Yahoo Finance](https://clawhub.ai/ajanraj/skills/yahoo-finance) | 股票 / 量化 / 金融数据 | ClawHub #168 | 1/4 | 社区 / 个人 | — | 0.444 | — | ClawHub:ajanraj/yahoo-finance |
 | #50 | [LNBits Wallet wtih QR Code](https://clawhub.ai/jamestsetsekas/skills/lnbits-with-qrcode) | 财务 / 会计 / 发票 | ClawHub #170 | 1/4 | 社区 / 个人 | — | 0.443 | — | ClawHub:jamestsetsekas/lnbits-with-qrcode |
 | #51 | [T Trading](https://clawhub.ai/wscats/skills/t-trading) | 股票 / 量化 / 金融数据 | ClawHub #178 | 1/4 | 社区 / 个人 | — | 0.439 | — | ClawHub:wscats/t-trading |

@@ -30,7 +30,7 @@
 | #2 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 育儿 / 家庭 | SkillHub #3 | 1/4 | 社区 / 个人 | — | 0.722 | — | SkillHub:user_c0c05774/parenting-expert |
 | #3 | [防骗大师.Skill](https://skillhub.cn/skills/anti-fraud) | 消费防骗 / 权益 | SkillHub #7 | 1/4 | 社区 / 个人 | — | 0.717 | — | SkillHub:indiv-ebandao/anti-fraud |
 | #4 | [anti-fraud](https://skillhub.cn/skills/anti-fraud) | 消费防骗 / 权益 | SkillHub #12 | 1/4 | 社区 / 个人 | — | 0.712 | — | SkillHub:user_814dbe54/anti-fraud |
-| #5 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 育儿 / 家庭 | SkillHub #14 | 1/4 | 社区 / 个人 | — | 0.710 | — | SkillHub:user_8b569cc9/parenting-expert |
+| #5 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 育儿 / 家庭 | SkillHub #14 | 1/4 | 社区 / 个人 | — | 0.711 | — | SkillHub:user_8b569cc9/parenting-expert |
 | #6 | [反诈专家](https://skillhub.cn/skills/anti-fraud) | 消费防骗 / 权益 | SkillHub #15 | 1/4 | 社区 / 个人 | — | 0.710 | — | SkillHub:indiv-skill/anti-fraud |
 | #7 | [parenting-expert](https://skillhub.cn/skills/parenting-expert) | 育儿 / 家庭 | SkillHub #16 | 1/4 | 社区 / 个人 | — | 0.709 | — | SkillHub:user_814dbe54/parenting-expert |
 | #8 | [Sonoscli](https://clawhub.ai/steipete/skills/sonoscli) | 家居 / 智能家居 / 天气 | ClawHub #26、SkillHub #483 | 2/4 | 社区 / 个人 | — | 0.707 | — | ClawHub:steipete/sonoscli |
@@ -48,7 +48,7 @@
 | #20 | [Home Assistant](https://clawhub.ai/iahmadzain/skills/home-assistant) | 家居 / 智能家居 / 天气 | ClawHub #150 | 1/4 | 社区 / 个人 | — | 0.454 | — | ClawHub:iahmadzain/home-assistant |
 | #21 | [Edge TTS](https://clawhub.ai/i3130002/skills/edge-tts) | 其他生活服务 | ClawHub #164 | 1/4 | 社区 / 个人 | — | 0.447 | — | ClawHub:i3130002/edge-tts |
 | #22 | [周易智慧](https://modelscope.cn/skills/@NanjingHJLP/yi) | 文化 / 娱乐 | ModelScope #88 | 1/4 | 社区 / 个人 | 0 | 0.444 | — | NanjingHJLP/hjlp-skills/skills/yi |
-| #23 | [Travel CN](https://skillhub.cn/skills/travel-cn) | 出行 / 地图 / 旅行 | SkillHub #489 | 1/4 | 社区 / 个人 | — | 0.437 | — | SkillHub:clawhub_guohongbin-git/travel-cn |
+| #23 | [Travel CN](https://skillhub.cn/skills/travel-cn) | 出行 / 地图 / 旅行 | SkillHub #490 | 1/4 | 社区 / 个人 | — | 0.437 | — | SkillHub:clawhub_guohongbin-git/travel-cn |
 | #24 | [bazi-mingli](https://modelscope.cn/skills/@cikichen/bazi-mingli) | 文化 / 娱乐 | ModelScope #230 | 1/4 | 社区 / 个人 | 0 | 0.396 | — | cikichen/skills/skills/bazi-mingli |
 | #25 | [高德个人专属地图 Skill](https://modelscope.cn/skills/Gaodekaifangpingtai/personal-map) | 出行 / 地图 / 旅行 | ModelScope #174 | 1/4 | 社区 / 个人 | 0 | 0.395 | — | amap-demo/amap-sdk-skills/personal-map |
 | #26 | [spectral-signet](https://modelscope.cn/skills/xiaobingcode123/SpectralSignet) | 健康 / 睡眠 / 饮食 | ModelScope #454 | 1/4 | 社区 / 个人 | 0 | 0.393 | — | xunyouren2026/SpectralSignet |

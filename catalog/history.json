@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T13:56:26.434194+00:00",
-  "current_snapshot_id": "edu-20261221-v02-daily-4",
-  "current_as_of": "2026-12-21T13:47:06.810456+00:00",
+  "generated_at": "2026-12-21T14:08:12.765791+00:00",
+  "current_snapshot_id": "edu-20261221-v02-daily-5",
+  "current_as_of": "2026-12-21T13:58:50.920013+00:00",
   "previous_snapshot_id": null,
   "previous_day": null,
   "has_history": false,
@@ -10,10 +10,10 @@
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
   "snapshots": [
     {
-      "id": "edu-20261221-v02-daily-4",
-      "run_id": "edu-20261221-v02-daily-4",
+      "id": "edu-20261221-v02-daily-5",
+      "run_id": "edu-20261221-v02-daily-5",
       "day": "2026-12-21",
-      "as_of": "2026-12-21T13:47:06.810456+00:00",
+      "as_of": "2026-12-21T13:58:50.920013+00:00",
       "platform_rows": 2000,
       "platform_row_counts": {
         "clawhub": 500,
@@ -23,7 +23,7 @@
       },
       "identities": 1901,
       "is_current": true,
-      "content_sha256": "8f627ef61a16388879aaa9365cd8b523f93301af1c36610457d8176f903c15b3"
+      "content_sha256": "71e1c82a807c53f2546a1e95de2cc19849db6f5c6c487de0b1496956f2b78ec1"
     }
   ],
   "counts": {
@@ -66,12 +66,12 @@
       "no_history": 32
     },
     "software": {
-      "total": 253,
+      "total": 252,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 253
+      "no_history": 252
     },
     "creative": {
       "total": 303,
@@ -122,12 +122,12 @@
       "no_history": 70
     },
     "unsorted": {
-      "total": 338,
+      "total": 339,
       "new": 0,
       "up": 0,
       "down": 0,
       "flat": 0,
-      "no_history": 338
+      "no_history": 339
     },
     "engineering": {
       "total": 5,

@@ -64,7 +64,7 @@
 | #37 | [充电桩招采商机雷达](https://skillhub.cn/skills/ev-charging-procurement-radar) | 招投标 / 采购 / 商机 | SkillHub #237 | 1/4 | 认证发布者 | — | 0.606 | — | SkillHub:org-whlskj/ev-charging-procurement-radar |
 | #38 | [数控机床招投标商机查询](https://skillhub.cn/skills/cnc-machine-tool-procurement-radar) | 招投标 / 采购 / 商机 | SkillHub #243 | 1/4 | 认证发布者 | — | 0.603 | — | SkillHub:org-lsejh13b/cnc-machine-tool-procurement-radar |
 | #39 | [电商套图·AI商品上架套图](https://skillhub.cn/skills/ecommerce-listing-image-set) | 其他商业 | SkillHub #244 | 1/4 | 认证发布者 | — | 0.603 | — | SkillHub:beatra-ai/ecommerce-listing-image-set |
-| #40 | [抖音互动数采集](https://skillhub.cn/skills/dy-collect) | 营销 / 增长 / 社媒 | SkillHub #248 | 1/4 | 认证发布者 | — | 0.601 | — | SkillHub:aidata/dy-collect |
+| #40 | [抖音互动数采集](https://skillhub.cn/skills/dy-collect) | 营销 / 增长 / 社媒 | SkillHub #248 | 1/4 | 认证发布者 | — | 0.600 | — | SkillHub:aidata/dy-collect |
 | #41 | [人工智能政务平台建设招投标商机](https://skillhub.cn/skills/ai-government-platform-construction-tender) | 招投标 / 采购 / 商机 | SkillHub #249 | 1/4 | 认证发布者 | — | 0.600 | — | SkillHub:org-lsejh13b/ai-government-platform-construction-tender |
 | #42 | [小红薯互动数采集](https://skillhub.cn/skills/xiaohs-dpt) | 营销 / 增长 / 社媒 | SkillHub #251 | 1/4 | 认证发布者 | — | 0.599 | — | SkillHub:aidata/xiaohs-dpt |
 | #43 | [供配电工程招投标商机雷达 【精选】](https://skillhub.cn/skills/power-distribution-engineering-procurement-radar-curated) | 招投标 / 采购 / 商机 | SkillHub #257 | 1/4 | 认证发布者 | — | 0.596 | — | SkillHub:org-unhar74t/power-distribution-engineering-procurement-radar-curated |
@@ -77,8 +77,8 @@
 | #50 | [twitter-automation](https://skills.sh/its-a-skill-issue/superpowers/twitter-automation) | 营销 / 增长 / 社媒 | Skills.sh #125 | 1/4 | 社区 / 个人 | — | 0.573 | — | its-a-skill-issue/superpowers |
 | #51 | [去AI味](https://skillhub.cn/skills/ai-image-realism) | 营销 / 增长 / 社媒 | SkillHub #240 | 1/4 | 社区 / 个人 | — | 0.570 | — | SkillHub:user_87b8e34f/ai-image-realism |
 | #52 | [企业基本信息查询](https://skillhub.cn/skills/company-profile-summary) | 招投标 / 采购 / 商机 | SkillHub #310 | 1/4 | 认证发布者 | — | 0.567 | — | SkillHub:org-g53goyv4/company-profile-summary |
-| #53 | [AI生成招中标信息搜索条件](https://skillhub.cn/skills/ai-search-condition-generator) | 招投标 / 采购 / 商机 | SkillHub #311 | 1/4 | 认证发布者 | — | 0.567 | — | SkillHub:org-g53goyv4/ai-search-condition-generator |
-| #54 | [企业供应商查询](https://skillhub.cn/skills/company-suppliers) | 招投标 / 采购 / 商机 | SkillHub #312 | 1/4 | 认证发布者 | — | 0.566 | — | SkillHub:org-g53goyv4/company-suppliers |
+| #53 | [企业供应商查询](https://skillhub.cn/skills/company-suppliers) | 招投标 / 采购 / 商机 | SkillHub #311 | 1/4 | 认证发布者 | — | 0.567 | — | SkillHub:org-g53goyv4/company-suppliers |
+| #54 | [AI生成招中标信息搜索条件](https://skillhub.cn/skills/ai-search-condition-generator) | 招投标 / 采购 / 商机 | SkillHub #312 | 1/4 | 认证发布者 | — | 0.566 | — | SkillHub:org-g53goyv4/ai-search-condition-generator |
 | #55 | [【AI模型训练定制化】招中标信息分类推理](https://skillhub.cn/skills/category-reasoning) | 招投标 / 采购 / 商机 | SkillHub #313 | 1/4 | 认证发布者 | — | 0.566 | — | SkillHub:org-g53goyv4/category-reasoning |
 | #56 | [企业合作客户查询](https://skillhub.cn/skills/company-customers) | 招投标 / 采购 / 商机 | SkillHub #314 | 1/4 | 认证发布者 | — | 0.565 | — | SkillHub:org-g53goyv4/company-customers |
 | #57 | [微博互动数采集](https://skillhub.cn/skills/wb-collect) | 营销 / 增长 / 社媒 | SkillHub #320 | 1/4 | 认证发布者 | — | 0.562 | — | SkillHub:aidata/wb-collect |
@@ -139,17 +139,17 @@
 | #112 | [爆款视频拆解·短视频复刻](https://modelscope.cn/skills/beatra01/viral-video-teardown-remake) | 营销 / 增长 / 社媒 | ModelScope #329 | 1/4 | 社区 / 个人 | 0 | 0.430 | — | ModelScope:beatra01/beatra01/viral-video-teardown-remake |
 | #113 | [Marketing Skills](https://clawhub.ai/jchopard69/skills/marketing-skills) | 营销 / 增长 / 社媒 | ClawHub #196 | 1/4 | 社区 / 个人 | — | 0.429 | — | ClawHub:jchopard69/marketing-skills |
 | #114 | [marketing-psychology](https://skills.sh/coreyhaines31/marketingskills/marketing-psychology) | 营销 / 增长 / 社媒 | Skills.sh #356 | 1/4 | 社区 / 个人 | — | 0.419 | — | coreyhaines31/marketingskills |
-| #115 | [ai-seo](https://skills.sh/coreyhaines31/marketingskills/ai-seo) | 营销 / 增长 / 社媒 | Skills.sh #384 | 1/4 | 社区 / 个人 | — | 0.402 | — | coreyhaines31/marketingskills |
+| #115 | [ai-seo](https://skills.sh/coreyhaines31/marketingskills/ai-seo) | 营销 / 增长 / 社媒 | Skills.sh #383 | 1/4 | 社区 / 个人 | — | 0.402 | — | coreyhaines31/marketingskills |
 | #116 | [nextjs-metadata-seo](https://skills.sh/vercel-react-kit.surge.sh/nextjs-metadata-seo) | 营销 / 增长 / 社媒 | Skills.sh #395 | 1/4 | 社区 / 个人 | — | 0.395 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-metadata-seo |
-| #117 | [programmatic-seo](https://skills.sh/coreyhaines31/marketingskills/programmatic-seo) | 营销 / 增长 / 社媒 | Skills.sh #400 | 1/4 | 社区 / 个人 | — | 0.391 | — | coreyhaines31/marketingskills |
+| #117 | [programmatic-seo](https://skills.sh/coreyhaines31/marketingskills/programmatic-seo) | 营销 / 增长 / 社媒 | Skills.sh #401 | 1/4 | 社区 / 个人 | — | 0.391 | — | coreyhaines31/marketingskills |
 | #118 | [marketing-ideas](https://skills.sh/coreyhaines31/marketingskills/marketing-ideas) | 营销 / 增长 / 社媒 | Skills.sh #409 | 1/4 | 社区 / 个人 | — | 0.386 | — | coreyhaines31/marketingskills |
 | #119 | [Translate](https://clawhub.ai/ivangdavila/skills/translate) | 营销 / 增长 / 社媒 | ClawHub #327 | 1/4 | 社区 / 个人 | — | 0.385 | — | ClawHub:ivangdavila/translate |
 | #120 | [Larry](https://clawhub.ai/olliewazza/skills/larry) | 营销 / 增长 / 社媒 | ClawHub #278 | 1/4 | 社区 / 个人 | — | 0.384 | — | ClawHub:olliewazza/larry |
-| #121 | [sales-funnel-blueprint](https://skills.sh/autonnel/autonnel-skills/sales-funnel-blueprint) | 销售 / CRM | Skills.sh #428 | 1/4 | 社区 / 个人 | — | 0.373 | — | autonnel/autonnel-skills |
+| #121 | [sales-funnel-blueprint](https://skills.sh/autonnel/autonnel-skills/sales-funnel-blueprint) | 销售 / CRM | Skills.sh #429 | 1/4 | 社区 / 个人 | — | 0.373 | — | autonnel/autonnel-skills |
 | #122 | [minimalist-product-ad-generator](https://modelscope.cn/skills/@MiniMax-AI/minimalist-product-ad-generator) | 营销 / 增长 / 社媒 | ModelScope #375 | 1/4 | 官方组织 | 775 | 0.372 | — | MiniMax-AI/MiniMax-H3/skills/minimalist-product-ad-generator |
 | #123 | [标书分析技能](https://modelscope.cn/skills/luckyblade/bid-analysis-skill) | 招投标 / 采购 / 商机 | ModelScope #232 | 1/4 | 社区 / 个人 | 0 | 0.363 | — | aidevsource/Bid-Analysis-Skill |
 | #124 | [Social Media Scheduler](https://clawhub.ai/1kalin/skills/social-media-scheduler) | 营销 / 增长 / 社媒 | ClawHub #320 | 1/4 | 社区 / 个人 | — | 0.361 | — | ClawHub:1kalin/social-media-scheduler |
-| #125 | [seo-audit](https://skills.sh/seo-audit-pro.surge.sh/seo-audit) | 营销 / 增长 / 社媒 | Skills.sh #461 | 1/4 | 社区 / 个人 | — | 0.353 | — | Skills.sh:seo-audit-pro.surge.sh/seo-audit-pro.surge.sh/seo-audit |
+| #125 | [seo-audit](https://skills.sh/seo-audit-pro.surge.sh/seo-audit) | 营销 / 增长 / 社媒 | Skills.sh #460 | 1/4 | 社区 / 个人 | — | 0.354 | — | Skills.sh:seo-audit-pro.surge.sh/seo-audit-pro.surge.sh/seo-audit |
 | #126 | [Database Operations](https://clawhub.ai/jgarrison929/skills/database-operations) | 运营 / 人事 / 行政 | ClawHub #349 | 1/4 | 社区 / 个人 | — | 0.346 | — | ClawHub:jgarrison929/database-operations |
 | #127 | [Tencent Cloud Lighthouse](https://clawhub.ai/lhanyun/skills/tencentcloud-lighthouse-skill) | 运营 / 人事 / 行政 | ClawHub #353 | 1/4 | 社区 / 个人 | — | 0.344 | — | ClawHub:lhanyun/tencentcloud-lighthouse-skill |
 | #128 | [RealTrace 社媒电商洞察](https://modelscope.cn/skills/realtrace/RealTrace) | 其他商业 | ModelScope #353 | 1/4 | 社区 / 个人 | 0 | 0.343 | — | ModelScope:realtrace/realtrace/RealTrace |

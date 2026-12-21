@@ -41,16 +41,16 @@
 | #15 | [Skill Vetter - Pre-Install Security Review](https://clawhub.ai/donovanpankratz-del/skills/openclaw-skill-vetter) | 漏洞 / 安全扫描 | ClawHub #135 | 1/4 | 社区 / 个人 | — | 0.463 | — | ClawHub:donovanpankratz-del/openclaw-skill-vetter |
 | #16 | [skill-guard](https://clawhub.ai/jamesouttake/skills/skill-guard) | 其他安全 | ClawHub #288 | 1/4 | 社区 / 个人 | — | 0.448 | — | ClawHub:jamesouttake/skill-guard |
 | #17 | [VoiceGuard 端侧语音合规质检助手](https://modelscope.cn/skills/gsym236998/voiceguard) | 合规 / 隐私 / 凭证 | ModelScope #365 | 1/4 | 社区 / 个人 | 0 | 0.440 | — | yigenfeng0707-netizen/voiceguard |
-| #18 | [firebase-security-rules-auditor](https://skills.sh/firebase/agent-skills/firebase-security-rules-auditor) | 其他安全 | Skills.sh #444 | 1/4 | 官方组织 | — | 0.422 | — | firebase/agent-skills |
-| #19 | [CTF Web &amp; Reverse Audit (Qwen)](https://modelscope.cn/skills/yxy050208/ctf-web-reverse-audit) | 应用安全 / 代码审计 | ModelScope #224 | 1/4 | 社区 / 个人 | 0 | 0.421 | — | yxy050208/qwen-ctf-skills/skills/ctf-web-reverse-audit |
+| #18 | [CTF Web &amp; Reverse Audit (Qwen)](https://modelscope.cn/skills/yxy050208/ctf-web-reverse-audit) | 应用安全 / 代码审计 | ModelScope #224 | 1/4 | 社区 / 个人 | 0 | 0.421 | — | yxy050208/qwen-ctf-skills/skills/ctf-web-reverse-audit |
+| #19 | [firebase-security-rules-auditor](https://skills.sh/firebase/agent-skills/firebase-security-rules-auditor) | 其他安全 | Skills.sh #447 | 1/4 | 官方组织 | — | 0.421 | — | firebase/agent-skills |
 | #20 | [ShieldCortex](https://clawhub.ai/jarvis-drakon/skills/shieldcortex) | 合规 / 隐私 / 凭证 | ClawHub #487 | 1/4 | 社区 / 个人 | — | 0.420 | — | ClawHub:jarvis-drakon/shieldcortex |
 | #21 | [Skill Vetting](https://clawhub.ai/eddygk/skills/skill-vetting) | 漏洞 / 安全扫描 | ClawHub #240 | 1/4 | 社区 / 个人 | — | 0.405 | — | ClawHub:eddygk/skill-vetting |
 | #22 | [Security Audit Toolkit](https://clawhub.ai/gitgoodordietrying/skills/security-audit-toolkit) | 应用安全 / 代码审计 | ClawHub #285 | 1/4 | 社区 / 个人 | — | 0.380 | — | ClawHub:gitgoodordietrying/security-audit-toolkit |
 | #23 | [安全资讯订阅](https://modelscope.cn/skills/SecNews/news-subscription-lite) | 其他安全 | ModelScope #204 | 1/4 | 社区 / 个人 | 0 | 0.378 | — | ModelScope:SecNews/SecNews/news-subscription-lite |
 | #24 | [LocalShield 本地出站隐私与合规预检](https://modelscope.cn/skills/wzf794/localshield) | 合规 / 隐私 / 凭证 | ModelScope #348 | 1/4 | 社区 / 个人 | 0 | 0.364 | — | ModelScope:wzf794/wzf794/localshield |
 | #25 | [🧠 Thinking Frameworks](https://clawhub.ai/wanikua/skills/thinking-frameworks) | 应用安全 / 代码审计 | ClawHub #328 | 1/4 | 社区 / 个人 | — | 0.357 | — | ClawHub:wanikua/thinking-frameworks |
-| #26 | [solidity-security](https://skills.sh/solidity-foundry-kit.surge.sh/solidity-security) | 其他安全 | Skills.sh #476 | 1/4 | 社区 / 个人 | — | 0.344 | — | Skills.sh:solidity-foundry-kit.surge.sh/solidity-foundry-kit.surge.sh/solidity-security |
-| #27 | [security-audit](https://skills.sh/security-owasp-kit.surge.sh/security-audit) | 应用安全 / 代码审计 | Skills.sh #481 | 1/4 | 社区 / 个人 | — | 0.341 | — | Skills.sh:security-owasp-kit.surge.sh/security-owasp-kit.surge.sh/security-audit |
+| #26 | [solidity-security](https://skills.sh/solidity-foundry-kit.surge.sh/solidity-security) | 其他安全 | Skills.sh #477 | 1/4 | 社区 / 个人 | — | 0.344 | — | Skills.sh:solidity-foundry-kit.surge.sh/solidity-foundry-kit.surge.sh/solidity-security |
+| #27 | [security-audit](https://skills.sh/security-owasp-kit.surge.sh/security-audit) | 应用安全 / 代码审计 | Skills.sh #479 | 1/4 | 社区 / 个人 | — | 0.343 | — | Skills.sh:security-owasp-kit.surge.sh/security-owasp-kit.surge.sh/security-audit |
 | #28 | [Prompt Injection Guard](https://clawhub.ai/maorun/skills/prompt-injection-guard) | 其他安全 | ClawHub #359 | 1/4 | 社区 / 个人 | — | 0.341 | — | ClawHub:maorun/prompt-injection-guard |
 | #29 | [Security Audit](https://clawhub.ai/chandrasekar-r/skills/security-audit) | 应用安全 / 代码审计 | ClawHub #361 | 1/4 | 社区 / 个人 | — | 0.340 | — | ClawHub:chandrasekar-r/security-audit |
 | #30 | [Ai Act Risk Check](https://clawhub.ai/bluesbell/skills/ai-act-risk-check) | 其他安全 | ClawHub #374 | 1/4 | 社区 / 个人 | — | 0.333 | — | ClawHub:bluesbell/ai-act-risk-check |

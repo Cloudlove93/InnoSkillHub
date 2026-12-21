@@ -278,12 +278,12 @@
         "testing skill",
         "software engineering skill"
       ],
-      "observed_count": 253,
-      "global_leaderboard_count": 253,
+      "observed_count": 252,
+      "global_leaderboard_count": 252,
       "subcategory_observed_counts": {
         "coding": 87,
         "debugging_testing": 13,
-        "code_review": 9,
+        "code_review": 8,
         "devops_cloud": 109,
         "architecture_design": 22,
         "other": 13

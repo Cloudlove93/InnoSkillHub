@@ -8,8 +8,8 @@
 - 教育定向检索：100 条
 - 合并观察池：1991 个身份（仅定向发现 90 个）
 - 全平台总榜：1901 个身份
-- GitHub 热榜：157 个仓库、855 个已分类 Skill
-- 证据不足保持 `unsorted`：338 个（16.98%）
+- GitHub 热榜：158 个仓库、856 个已分类 Skill
+- 证据不足保持 `unsorted`：339 个（17.03%）
 
 ## 数据层级
 
@@ -37,7 +37,7 @@
 | **SkillHub** | 500 | 平台原生 Top-500 |
 | **ModelScope** | 500 | 公开目录扫描后本地计算下载量 |
 | **Skills.sh** | 500 | 公开 all-time 安装量 |
-| **GitHub** | 157 | 仓库 star / 权威 / 更新 / 技能覆盖 |
+| **GitHub** | 158 | 仓库 star / 权威 / 更新 / 技能覆盖 |
 
 ## 12 个领域覆盖（观察池）
 
@@ -46,7 +46,7 @@
 | 教育 | 103 | 49 | 10 | [`domains/education.md`](../domains/education.md) |
 | 科研 | 79 | 70 | 9 | [`domains/research.md`](../domains/research.md) |
 | 办公 | 270 | 253 | 8 | [`domains/office.md`](../domains/office.md) |
-| 研发 / 软件 | 253 | 253 | 6 | [`domains/software.md`](../domains/software.md) |
+| 研发 / 软件 | 252 | 252 | 6 | [`domains/software.md`](../domains/software.md) |
 | 数据与 AI | 59 | 54 | 7 | [`domains/data_ai.md`](../domains/data_ai.md) |
 | 创意与媒体 | 303 | 303 | 6 | [`domains/creative.md`](../domains/creative.md) |
 | 商业与运营 | 135 | 133 | 6 | [`domains/business.md`](../domains/business.md) |
@@ -136,7 +136,7 @@
 | 74 | [AI数字人口播与虚拟主播视频](https://skillhub.cn/skills/talking-avatar-video) | 创意与媒体 / 视频 / 音频 / 动画 | 1/4 · SkillHub #60 | 60 | 认证发布者 | 0.712 |
 | 75 | [Stock Analysis](https://clawhub.ai/udiedrichsen/skills/stock-analysis) | 金融与法务 / 股票 / 量化 / 金融数据 | 2/4 · ClawHub #43、SkillHub #359 | 43 | 社区 / 个人 | 0.711 |
 | 76 | [法务辅助·客服问答Agent搭建](https://skillhub.cn/skills/aigc-agt-01-05) | 商业与运营 / 客服与支持 | 1/4 · SkillHub #61 | 61 | 认证发布者 | 0.711 |
-| 77 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 生活与健康 / 育儿 / 家庭 | 1/4 · SkillHub #14 | 14 | 社区 / 个人 | 0.710 |
+| 77 | [育儿专家](https://skillhub.cn/skills/parenting-expert) | 生活与健康 / 育儿 / 家庭 | 1/4 · SkillHub #14 | 14 | 社区 / 个人 | 0.711 |
 | 78 | [新春祝福GIF动图生成](https://skillhub.cn/skills/dev-expert-pro) | 创意与媒体 / 图像生成与编辑 | 1/4 · SkillHub #62 | 62 | 认证发布者 | 0.710 |
 | 79 | [反诈专家](https://skillhub.cn/skills/anti-fraud) | 生活与健康 / 消费防骗 / 权益 | 1/4 · SkillHub #15 | 15 | 社区 / 个人 | 0.710 |
 | 80 | [parenting-expert](https://skillhub.cn/skills/parenting-expert) | 生活与健康 / 育儿 / 家庭 | 1/4 · SkillHub #16 | 16 | 社区 / 个人 | 0.709 |
@@ -149,7 +149,7 @@
 
 | 日期 | 快照 run | 平台行 | 身份数 | 当前 |
 |---|---|---:|---:|---|
-| 2026-12-21 | `edu-20261221-v02-daily-4` | 2000 | 1901 | 是 |
+| 2026-12-21 | `edu-20261221-v02-daily-5` | 2000 | 1901 | 是 |
 
 历史策略：每个 UTC 日取最新完整快照，平台行数一致才比较；没有历史点不插值、不按同名合并。
 

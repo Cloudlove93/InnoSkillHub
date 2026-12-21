@@ -6,12 +6,12 @@
   <a href="https://cloudlove93.github.io/InnoSkillHub/search/"><b>在线排行榜</b></a> · <a href="docs/taxonomy.md">分类体系</a> · <a href="docs/ranking.md">权重口径</a> · <a href="docs/discovery.md">发现与自动更新</a> · <a href="docs/license-policy.md">许可政策</a> · <a href="catalog/global-leaderboard.json">总榜 JSON</a>
 </p>
 
-> 数据批次 `edu-20261221-v02-daily-4` · 最近更新 `2026-12-21T13:56:26.434194+00:00` · 已发布状态只到 `high_quality_candidate`。
+> 数据批次 `edu-20261221-v02-daily-5` · 最近更新 `2026-12-21T14:08:12.765791+00:00` · 已发布状态只到 `high_quality_candidate`。
 
 <p align="center">
   <img src="docs/assets/stat-global.svg" width="190" alt="1901 个全平台总榜身份">
   <img src="docs/assets/stat-observed.svg" width="190" alt="1991 个观察池身份">
-  <img src="docs/assets/stat-github.svg" width="190" alt="157 个 GitHub 技能仓库">
+  <img src="docs/assets/stat-github.svg" width="190" alt="158 个 GitHub 技能仓库">
   <img src="docs/assets/stat-published.svg" width="190" alt="29 个已发布源码候选">
   <img src="docs/assets/stat-domains.svg" width="190" alt="12 个领域，教育 10 主类，科研 9 子类">
 </p>
@@ -29,7 +29,7 @@
 |---|---:|---|---|
 | **全平台总榜** | **1901** 个身份 | 4 平台 Top-500（2000 条原始行）跨平台聚合 | [`catalog/global-leaderboard.json`](catalog/global-leaderboard.json) |
 | **分平台榜** | **2000** 条 | 4 个平台各自 Top-500，保留原平台名次 | [`catalog/platform-leaderboards.json`](catalog/platform-leaderboards.json) |
-| **GitHub 热榜** | **157** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |
+| **GitHub 热榜** | **158** 个仓库 | 12 领域；宽松许可；有效 `SKILL.md`；非 archived/fork | [`catalog/github-leaderboard.json`](catalog/github-leaderboard.json) |
 | **领域分榜** | **12** 个领域 | 同领域内按跨平台信号排序（`domain_rank`） | [`catalog/domain-leaderboards.json`](catalog/domain-leaderboards.json) |
 | **观察池** | **1991** 个身份 | Top-500 + 教育定向 100 条；只展示元数据 | [`catalog/observed.json`](catalog/observed.json) |
 | **已发布候选** | **29** 条 | 四门禁通过；状态固定 `high_quality_candidate` | [`catalog/index.json`](catalog/index.json) |
@@ -72,7 +72,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.7k | 官方组织 | 10 | 0.926 |
 | 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.7k | 官方组织 | 6 | 0.905 |
 | 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.3k | 机构维护者 | 9 | 0.899 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.3k | 社区 / 个人 | 8 | 0.892 |
+| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.4k | 社区 / 个人 | 8 | 0.892 |
 | 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.5k | 机构维护者 | 10 | 0.891 |
 | 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 113k | 机构维护者 | 10 | 0.887 |
 | 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.4k | 机构维护者 | 10 | 0.887 |
@@ -87,7 +87,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | **SkillHub** | 500 | 平台原生 Top-500 |
 | **ModelScope** | 500 | ModelScope 公开目录下载量（计算榜） |
 | **Skills.sh** | 500 | Skills.sh 安装量 |
-| **GitHub** | 157 | 仓库 star + 权威 + 更新 + 技能覆盖 |
+| **GitHub** | 158 | 仓库 star + 权威 + 更新 + 技能覆盖 |
 
 分平台榜保留每个平台自己的 Top-500 名次；在[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform) 顶部切换到“分平台榜”查看各平台明细。
 
@@ -100,7 +100,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | 学习与科研 | **教育** | 103 | 49 | 29 | 10 | [`education.md`](domains/education.md) |
 | 学习与科研 | **科研** | 79 | 70 | — | 9 | [`research.md`](domains/research.md) |
 | 工作与研发 | **办公** | 270 | 253 | — | 8 | [`office.md`](domains/office.md) |
-| 工作与研发 | **研发 / 软件** | 253 | 253 | — | 6 | [`software.md`](domains/software.md) |
+| 工作与研发 | **研发 / 软件** | 252 | 252 | — | 6 | [`software.md`](domains/software.md) |
 | 工作与研发 | **数据与 AI** | 59 | 54 | — | 7 | [`data_ai.md`](domains/data_ai.md) |
 | 内容与商业 | **创意与媒体** | 303 | 303 | — | 6 | [`creative.md`](domains/creative.md) |
 | 内容与商业 | **商业与运营** | 135 | 133 | — | 6 | [`business.md`](domains/business.md) |
@@ -110,7 +110,7 @@ GitHub 榜跨 12 个领域，只收录宽松许可、非 archived/fork、含有�
 | 专业与生活 | **工程与制造** | 7 | 5 | — | 5 | [`engineering.md`](domains/engineering.md) |
 | 专业与生活 | **生活与健康** | 32 | 32 | — | 7 | [`lifestyle.md`](domains/lifestyle.md) |
 
-证据不足的条目保持 `unsorted`：**338** 个（16.98%），不硬塞。分类依据、领域边界和子类定义见 [`docs/taxonomy.md`](docs/taxonomy.md)。
+证据不足的条目保持 `unsorted`：**339** 个（17.03%），不硬塞。分类依据、领域边界和子类定义见 [`docs/taxonomy.md`](docs/taxonomy.md)。
 
 ## 历史趋势
 

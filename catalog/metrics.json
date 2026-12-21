@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261221-v02-daily-4",
+  "run_id": "edu-20261221-v02-daily-5",
   "candidate_run_id": "edu-20261220-v02-token-pilot-full",
-  "github_run_id": "edu-20261221-v02-daily-4",
-  "generated_at": "2026-12-21T13:56:26.434194+00:00",
-  "finished_at": "2026-12-21T13:56:25.368194+00:00",
+  "github_run_id": "edu-20261221-v02-daily-5",
+  "generated_at": "2026-12-21T14:08:12.765791+00:00",
+  "finished_at": "2026-12-21T14:08:11.749196+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -144,7 +144,7 @@
   "duplicate_rate": 0.0,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 415,
+    "discovered_repos": 416,
     "validation_attempts": 60,
     "validated": 22,
     "new_sources": 0,
@@ -158,10 +158,10 @@
     "warnings": 0
   },
   "source_health": {
-    "total": 371,
-    "enabled": 311,
+    "total": 372,
+    "enabled": 312,
     "health": {
-      "active": 311,
+      "active": 312,
       "stale": 32,
       "disabled": 28
     }
@@ -229,7 +229,7 @@
       "education": 103,
       "research": 79,
       "office": 270,
-      "software": 253,
+      "software": 252,
       "data_ai": 59,
       "creative": 303,
       "business": 135,
@@ -238,10 +238,10 @@
       "agent_tools": 294,
       "engineering": 7,
       "lifestyle": 32,
-      "unsorted": 338
+      "unsorted": 339
     },
-    "unsorted": 338,
-    "unsorted_rate": 0.1698,
+    "unsorted": 339,
+    "unsorted_rate": 0.1703,
     "authority_counts": {
       "official_org": 149,
       "verified_publisher": 210,
@@ -259,9 +259,9 @@
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261221-v02-daily-4",
-    "repositories": 157,
-    "sampled_skills": 855,
+    "run_id": "edu-20261221-v02-daily-5",
+    "repositories": 158,
+    "sampled_skills": 856,
     "domain_counts": {
       "office": 29,
       "software": 43,
@@ -272,23 +272,23 @@
       "data_ai": 7,
       "lifestyle": 1,
       "business": 7,
-      "education": 31
+      "education": 32
     },
     "authority_counts": {
       "official_org": 32,
       "known_maintainer": 22,
-      "community": 103
+      "community": 104
     },
     "star_band_counts": {
       "1000+": 115,
       "100-999": 18,
-      "20-99": 11,
+      "20-99": 12,
       "<20": 13
     },
-    "query_count": 28,
+    "query_count": 55,
     "discovered_repos": 258,
-    "new_sources": 0,
-    "api_blocked": true,
+    "new_sources": 1,
+    "api_blocked": false,
     "token_present": true
   },
   "global_leaderboard": {
@@ -305,7 +305,7 @@
       "education": 49,
       "research": 70,
       "office": 253,
-      "software": 253,
+      "software": 252,
       "data_ai": 54,
       "creative": 303,
       "business": 133,
@@ -314,7 +314,7 @@
       "agent_tools": 293,
       "engineering": 5,
       "lifestyle": 32,
-      "unsorted": 338
+      "unsorted": 339
     },
     "authority_counts": {
       "official_org": 149,
@@ -339,7 +339,7 @@
   },
   "history": {
     "has_history": false,
-    "current_snapshot_id": "edu-20261221-v02-daily-4",
+    "current_snapshot_id": "edu-20261221-v02-daily-5",
     "previous_snapshot_id": null,
     "snapshot_count": 1,
     "counts": {

@@ -22,7 +22,7 @@
 |---|---|---:|---|
 | [teach](https://skills.sh/mattpocock/skills/teach) | Skills.sh #27 | 1/4 | mattpocock/skills |
 | [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | ModelScope #70 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
-| [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | SkillHub #394 | 1/4 | SkillHub:user_863b76c8/learning-feynman |
+| [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | SkillHub #393 | 1/4 | SkillHub:user_863b76c8/learning-feynman |
 | [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | ModelScope #146 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
 | [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | ModelScope #309 | 1/4 | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
 | [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | ModelScope #147 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |

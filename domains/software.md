@@ -6,7 +6,7 @@
 
 > 这是**领域分榜**：同一领域内使用统一的跨平台信号排序（`domain_rank`）。观察池只展示来源元数据；已发布源码候选单独列出。
 
-- 观察池：**253** 条（全平台总榜命中 253 条）
+- 观察池：**252** 条（全平台总榜命中 252 条）
 - 已发布源码候选：**0** 条
 - 子类：6 个
 
@@ -16,7 +16,7 @@
 |---|---:|---:|---:|
 | 代码生成与编辑 | 87 | 87 | 0 |
 | 调试与测试 | 13 | 13 | 0 |
-| 代码审查与重构 | 9 | 9 | 0 |
+| 代码审查与重构 | 8 | 8 | 0 |
 | DevOps / 云 / 部署 | 109 | 109 | 0 |
 | 架构 / 系统 / 数据库设计 | 22 | 22 | 0 |
 | 其他软件 | 13 | 13 | 0 |
@@ -36,7 +36,7 @@
 | #9 | [diagram-generator](https://clawhub.ai/matthewyin/skills/diagram-generator) | 架构 / 系统 / 数据库设计 | ClawHub #107、SkillHub #462 | 2/4 | 社区 / 个人 | — | 0.669 | — | ClawHub:matthewyin/diagram-generator |
 | #10 | [microsoft-foundry](https://skills.sh/microsoft/azure-skills/microsoft-foundry) | DevOps / 云 / 部署 | Skills.sh #76 | 1/4 | 官方组织 | — | 0.666 | — | microsoft/azure-skills |
 | #11 | [azure-diagnostics](https://skills.sh/microsoft/azure-skills/azure-diagnostics) | DevOps / 云 / 部署 | Skills.sh #80 | 1/4 | 官方组织 | — | 0.663 | — | microsoft/azure-skills |
-| #12 | [azure-prepare](https://skills.sh/microsoft/azure-skills/azure-prepare) | DevOps / 云 / 部署 | Skills.sh #82 | 1/4 | 官方组织 | — | 0.662 | — | microsoft/azure-skills |
+| #12 | [azure-prepare](https://skills.sh/microsoft/azure-skills/azure-prepare) | DevOps / 云 / 部署 | Skills.sh #81 | 1/4 | 官方组织 | — | 0.663 | — | microsoft/azure-skills |
 | #13 | [azure-ai](https://skills.sh/microsoft/azure-skills/azure-ai) | DevOps / 云 / 部署 | Skills.sh #83 | 1/4 | 官方组织 | — | 0.662 | — | microsoft/azure-skills |
 | #14 | [azure-deploy](https://skills.sh/microsoft/azure-skills/azure-deploy) | DevOps / 云 / 部署 | Skills.sh #84 | 1/4 | 官方组织 | — | 0.661 | — | microsoft/azure-skills |
 | #15 | [azure-validate](https://skills.sh/microsoft/azure-skills/azure-validate) | DevOps / 云 / 部署 | Skills.sh #85 | 1/4 | 官方组织 | — | 0.660 | — | microsoft/azure-skills |
@@ -76,7 +76,7 @@
 | #49 | [to-tickets](https://skills.sh/mattpocock/skills/to-tickets) | 架构 / 系统 / 数据库设计 | Skills.sh #77 | 1/4 | 社区 / 个人 | — | 0.607 | — | mattpocock/skills |
 | #50 | [YouTube](https://clawhub.ai/byungkyu/skills/youtube-api-skill) | DevOps / 云 / 部署 | ClawHub #119 | 1/4 | 社区 / 个人 | — | 0.603 | — | ClawHub:byungkyu/youtube-api-skill |
 | #51 | [azure-app-onboard](https://skills.sh/microsoft/azure-skills/azure-app-onboard) | DevOps / 云 / 部署 | Skills.sh #178 | 1/4 | 官方组织 | — | 0.597 | — | microsoft/azure-skills |
-| #52 | [azure-app-onboard-prereq](https://skills.sh/microsoft/azure-skills/azure-app-onboard-prereq) | DevOps / 云 / 部署 | Skills.sh #180 | 1/4 | 官方组织 | — | 0.595 | — | microsoft/azure-skills |
+| #52 | [azure-app-onboard-prereq](https://skills.sh/microsoft/azure-skills/azure-app-onboard-prereq) | DevOps / 云 / 部署 | Skills.sh #179 | 1/4 | 官方组织 | — | 0.596 | — | microsoft/azure-skills |
 | #53 | [架构图与流程图绘制专家](https://skillhub.cn/skills/diagram-builder) | 架构 / 系统 / 数据库设计 | SkillHub #205 | 1/4 | 社区 / 个人 | — | 0.589 | — | SkillHub:user_04c33885/diagram-builder |
 | #54 | [WhatsApp Business](https://clawhub.ai/byungkyu/skills/whatsapp-business) | DevOps / 云 / 部署 | ClawHub #146 | 1/4 | 社区 / 个人 | — | 0.587 | — | ClawHub:byungkyu/whatsapp-business |
 | #55 | [alibabacloud-agentloop-management](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-agentloop-management) | DevOps / 云 / 部署 | ModelScope #64 | 1/4 | 官方组织 | 0 | 0.586 | — | aliyun/alibabacloud-aiops-skills/skills/aiml/agentloop/alibabacloud-agentloop-management |
@@ -96,8 +96,8 @@
 | #69 | [typeform](https://clawhub.ai/byungkyu/skills/typeform) | DevOps / 云 / 部署 | ClawHub #202 | 1/4 | 社区 / 个人 | — | 0.556 | — | ClawHub:byungkyu/typeform |
 | #70 | [ClickUp](https://clawhub.ai/byungkyu/skills/clickup-api) | DevOps / 云 / 部署 | ClawHub #206 | 1/4 | 社区 / 个人 | — | 0.555 | — | ClawHub:byungkyu/clickup-api |
 | #71 | [芝麻先享 Skills](https://modelscope.cn/skills/zhima_credit_tech/zhima-credit-payafteruse-skill) | 代码生成与编辑 | ModelScope #143 | 1/4 | 社区 / 个人 | 0 | 0.554 | — | ant-credit/credit_payment/zhima-credit-payafteruse-skill |
-| #72 | [alibabacloud-dataworks-datastudio-develop](https://modelscope.cn/skills/@aliyun/alibabacloud-dataworks-datastudio-develop) | DevOps / 云 / 部署 | ModelScope #16、ModelScope #214 | 1/4 | 官方组织 | 0 | 0.552 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/dide/alibabacloud-dataworks-datastudio-develop |
-| #73 | [discover-azure-skills](https://skills.sh/microsoft/azure-skills/discover-azure-skills) | DevOps / 云 / 部署 | Skills.sh #247 | 1/4 | 官方组织 | — | 0.552 | — | microsoft/azure-skills |
+| #72 | [discover-azure-skills](https://skills.sh/microsoft/azure-skills/discover-azure-skills) | DevOps / 云 / 部署 | Skills.sh #247 | 1/4 | 官方组织 | — | 0.552 | — | microsoft/azure-skills |
+| #73 | [alibabacloud-dataworks-datastudio-develop](https://modelscope.cn/skills/@aliyun/alibabacloud-dataworks-datastudio-develop) | DevOps / 云 / 部署 | ModelScope #16、ModelScope #214 | 1/4 | 官方组织 | 0 | 0.552 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/dide/alibabacloud-dataworks-datastudio-develop |
 | #74 | [Calendly](https://clawhub.ai/byungkyu/skills/calendly-api) | DevOps / 云 / 部署 | ClawHub #211 | 1/4 | 社区 / 个人 | — | 0.551 | — | ClawHub:byungkyu/calendly-api |
 | #75 | [GitHub](https://clawhub.ai/byungkyu/skills/github-api) | DevOps / 云 / 部署 | ClawHub #216 | 1/4 | 社区 / 个人 | — | 0.550 | — | ClawHub:byungkyu/github-api |
 | #76 | [Asana](https://clawhub.ai/byungkyu/skills/asana-api) | DevOps / 云 / 部署 | ClawHub #214 | 1/4 | 社区 / 个人 | — | 0.549 | — | ClawHub:byungkyu/asana-api |
@@ -116,7 +116,7 @@
 | #89 | [llama-cpp-windows-deployment](https://modelscope.cn/skills/AKONE96/llama-cpp-windows-deployment-skill) | 调试与测试 | ModelScope #205 | 1/4 | 社区 / 个人 | 0 | 0.526 | — | KAN-H/llama-cpp-windows-deployment-skill |
 | #90 | [azure-cost](https://skills.sh/microsoft/azure-skills/azure-cost) | DevOps / 云 / 部署 | Skills.sh #290 | 1/4 | 官方组织 | — | 0.525 | — | microsoft/azure-skills |
 | #91 | [azure-hosted-copilot-sdk](https://skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk) | DevOps / 云 / 部署 | Skills.sh #293 | 1/4 | 官方组织 | — | 0.523 | — | microsoft/azure-skills |
-| #92 | [implement-spec](https://skills.sh/mattpocock/skills/implement-spec) | 其他软件 | Skills.sh #204 | 1/4 | 社区 / 个人 | — | 0.521 | — | mattpocock/skills |
+| #92 | [implement-spec](https://skills.sh/mattpocock/skills/implement-spec) | 其他软件 | Skills.sh #203 | 1/4 | 社区 / 个人 | — | 0.522 | — | mattpocock/skills |
 | #93 | [WooCommerce](https://clawhub.ai/byungkyu/skills/woocommerce) | DevOps / 云 / 部署 | ClawHub #270 | 1/4 | 社区 / 个人 | — | 0.518 | — | ClawHub:byungkyu/woocommerce |
 | #94 | [vercel-react-native-skills](https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills) | 代码生成与编辑 | Skills.sh #304 | 1/4 | 官方组织 | — | 0.515 | — | vercel-labs/agent-skills |
 | #95 | [Zoho CRM](https://clawhub.ai/byungkyu/skills/zoho-crm) | DevOps / 云 / 部署 | ClawHub #281 | 1/4 | 社区 / 个人 | — | 0.512 | — | ClawHub:byungkyu/zoho-crm |
@@ -130,8 +130,8 @@
 | #103 | [HMHA-RYST](https://modelscope.cn/skills/xiaobingcode123/HMHA-RYST) | DevOps / 云 / 部署 | ModelScope #39 | 1/4 | 社区 / 个人 | 0 | 0.496 | — | ModelScope:xiaobingcode123/xiaobingcode123/HMHA-RYST |
 | #104 | [alibabacloud-ecs-linux-os-troubleshooting](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-ecs-linux-os-troubleshooting) | DevOps / 云 / 部署 | ModelScope #169 | 1/4 | 官方组织 | 0 | 0.493 | — | aliyun/alibabacloud-aiops-skills/skills/computing/ecs/alibabacloud-ecs-linux-os-troubleshooting |
 | #105 | [LinkedIn](https://clawhub.ai/byungkyu/skills/linkedin-api) | DevOps / 云 / 部署 | ClawHub #319 | 1/4 | 社区 / 个人 | — | 0.492 | — | ClawHub:byungkyu/linkedin-api |
-| #106 | [alibabacloud-elasticsearch-log-config-generator](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-elasticsearch-log-config-generator) | DevOps / 云 / 部署 | ModelScope #114 | 1/4 | 官方组织 | 0 | 0.491 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/elasticsearch/alibabacloud-elasticsearch-log-config-generator |
-| #107 | [deploy-to-vercel](https://skills.sh/vercel-labs/agent-skills/deploy-to-vercel) | DevOps / 云 / 部署 | Skills.sh #336 | 1/4 | 官方组织 | — | 0.491 | — | vercel-labs/agent-skills |
+| #106 | [deploy-to-vercel](https://skills.sh/vercel-labs/agent-skills/deploy-to-vercel) | DevOps / 云 / 部署 | Skills.sh #336 | 1/4 | 官方组织 | — | 0.491 | — | vercel-labs/agent-skills |
+| #107 | [alibabacloud-elasticsearch-log-config-generator](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-elasticsearch-log-config-generator) | DevOps / 云 / 部署 | ModelScope #114 | 1/4 | 官方组织 | 0 | 0.491 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/elasticsearch/alibabacloud-elasticsearch-log-config-generator |
 | #108 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | 代码生成与编辑 | Skills.sh #337 | 1/4 | 官方组织 | — | 0.491 | — | vercel-labs/agent-skills |
 | #109 | [zoho-bigin](https://clawhub.ai/byungkyu/skills/zoho-bigin) | DevOps / 云 / 部署 | ClawHub #323 | 1/4 | 社区 / 个人 | — | 0.490 | — | ClawHub:byungkyu/zoho-bigin |
 | #110 | [zoho-people](https://clawhub.ai/byungkyu/skills/zoho-people) | DevOps / 云 / 部署 | ClawHub #325 | 1/4 | 社区 / 个人 | — | 0.489 | — | ClawHub:byungkyu/zoho-people |
@@ -187,39 +187,39 @@
 | #160 | [Eno Skills](https://clawhub.ai/wscats/skills/eno) | 架构 / 系统 / 数据库设计 | ClawHub #198 | 1/4 | 社区 / 个人 | — | 0.428 | — | ClawHub:wscats/eno |
 | #161 | [vercel-react-best-practices](https://skills.sh/vercel-react-kit.surge.sh/vercel-react-best-practices) | 代码生成与编辑 | Skills.sh #344 | 1/4 | 社区 / 个人 | — | 0.427 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vercel-react-best-practices |
 | #162 | [golang-gin-architect](https://modelscope.cn/skills/@henriqueatila/golang-gin-architect) | 架构 / 系统 / 数据库设计 | ModelScope #220 | 1/4 | 社区 / 个人 | 1 | 0.425 | — | henriqueatila/golang-gin-best-practices/skills/golang-gin-architect |
-| #163 | [N8n Monitor](https://clawhub.ai/smitti7971/skills/n8n-monitor) | DevOps / 云 / 部署 | ClawHub #204 | 1/4 | 社区 / 个人 | — | 0.424 | — | ClawHub:smitti7971/n8n-monitor |
-| #164 | [nextjs-app-router-patterns](https://skills.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns) | 代码生成与编辑 | Skills.sh #348 | 1/4 | 社区 / 个人 | — | 0.424 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns |
+| #163 | [nextjs-app-router-patterns](https://skills.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns) | 代码生成与编辑 | Skills.sh #347 | 1/4 | 社区 / 个人 | — | 0.425 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns |
+| #164 | [N8n Monitor](https://clawhub.ai/smitti7971/skills/n8n-monitor) | DevOps / 云 / 部署 | ClawHub #204 | 1/4 | 社区 / 个人 | — | 0.424 | — | ClawHub:smitti7971/n8n-monitor |
 | #165 | [Code Review](https://clawhub.ai/wpank/skills/code-review) | 代码审查与重构 | ClawHub #208 | 1/4 | 社区 / 个人 | — | 0.422 | — | ClawHub:wpank/code-review |
 | #166 | [谱认知增强插件](https://modelscope.cn/skills/xiaobingcode123/SpectralCognitionPlugin) | 架构 / 系统 / 数据库设计 | ModelScope #211 | 1/4 | 社区 / 个人 | 0 | 0.421 | — | ModelScope:xiaobingcode123/xiaobingcode123/SpectralCognitionPlugin |
 | #167 | [airtable](https://clawhub.ai/byungkyu/skills/airtable) | DevOps / 云 / 部署 | ClawHub #456 | 1/4 | 社区 / 个人 | — | 0.421 | — | ClawHub:byungkyu/airtable |
 | #168 | [Docker](https://clawhub.ai/ivangdavila/skills/docker) | DevOps / 云 / 部署 | ClawHub #263 | 1/4 | 社区 / 个人 | — | 0.420 | — | ClawHub:ivangdavila/docker |
-| #169 | [react](https://skills.sh/vercel-react-kit.surge.sh/react) | 代码生成与编辑 | Skills.sh #359 | 1/4 | 社区 / 个人 | — | 0.417 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react |
-| #170 | [nextjs](https://skills.sh/vercel-react-kit.surge.sh/nextjs) | 代码生成与编辑 | Skills.sh #360 | 1/4 | 社区 / 个人 | — | 0.416 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs |
-| #171 | [request-refactor-plan](https://skills.sh/mattpocock/skills/request-refactor-plan) | 代码审查与重构 | Skills.sh #361 | 1/4 | 社区 / 个人 | — | 0.416 | — | mattpocock/skills |
-| #172 | [Muse](https://clawhub.ai/alexander-morris/skills/muse) | 架构 / 系统 / 数据库设计 | ClawHub #221 | 1/4 | 社区 / 个人 | — | 0.415 | — | ClawHub:alexander-morris/muse |
-| #173 | [Todoist](https://clawhub.ai/byungkyu/skills/todoist-api) | DevOps / 云 / 部署 | ClawHub #466 | 1/4 | 社区 / 个人 | — | 0.415 | — | ClawHub:byungkyu/todoist-api |
-| #174 | [vercel-composition-patterns](https://skills.sh/vercel-react-kit.surge.sh/vercel-composition-patterns) | 代码生成与编辑 | Skills.sh #366 | 1/4 | 社区 / 个人 | — | 0.413 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vercel-composition-patterns |
-| #175 | [alibabacloud-dataworks-infra-manage](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-dataworks-infra-manage) | DevOps / 云 / 部署 | ModelScope #256 | 1/4 | 官方组织 | 0 | 0.412 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/dide/alibabacloud-dataworks-infra-manage |
-| #176 | [svelte](https://skills.sh/vercel-react-kit.surge.sh/svelte) | 代码生成与编辑 | Skills.sh #367 | 1/4 | 社区 / 个人 | — | 0.412 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/svelte |
-| #177 | [vue](https://skills.sh/vercel-react-kit.surge.sh/vue) | 代码生成与编辑 | Skills.sh #368 | 1/4 | 社区 / 个人 | — | 0.411 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vue |
-| #178 | [angular](https://skills.sh/vercel-react-kit.surge.sh/angular) | 代码生成与编辑 | Skills.sh #369 | 1/4 | 社区 / 个人 | — | 0.411 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/angular |
+| #169 | [nextjs](https://skills.sh/vercel-react-kit.surge.sh/nextjs) | 代码生成与编辑 | Skills.sh #357 | 1/4 | 社区 / 个人 | — | 0.418 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs |
+| #170 | [react](https://skills.sh/vercel-react-kit.surge.sh/react) | 代码生成与编辑 | Skills.sh #359 | 1/4 | 社区 / 个人 | — | 0.417 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react |
+| #171 | [Muse](https://clawhub.ai/alexander-morris/skills/muse) | 架构 / 系统 / 数据库设计 | ClawHub #221 | 1/4 | 社区 / 个人 | — | 0.415 | — | ClawHub:alexander-morris/muse |
+| #172 | [Todoist](https://clawhub.ai/byungkyu/skills/todoist-api) | DevOps / 云 / 部署 | ClawHub #466 | 1/4 | 社区 / 个人 | — | 0.415 | — | ClawHub:byungkyu/todoist-api |
+| #173 | [vercel-composition-patterns](https://skills.sh/vercel-react-kit.surge.sh/vercel-composition-patterns) | 代码生成与编辑 | Skills.sh #364 | 1/4 | 社区 / 个人 | — | 0.414 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vercel-composition-patterns |
+| #174 | [request-refactor-plan](https://skills.sh/mattpocock/skills/request-refactor-plan) | 代码审查与重构 | Skills.sh #365 | 1/4 | 社区 / 个人 | — | 0.413 | — | mattpocock/skills |
+| #175 | [svelte](https://skills.sh/vercel-react-kit.surge.sh/svelte) | 代码生成与编辑 | Skills.sh #366 | 1/4 | 社区 / 个人 | — | 0.413 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/svelte |
+| #176 | [alibabacloud-dataworks-infra-manage](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-dataworks-infra-manage) | DevOps / 云 / 部署 | ModelScope #256 | 1/4 | 官方组织 | 0 | 0.412 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/dide/alibabacloud-dataworks-infra-manage |
+| #177 | [vue](https://skills.sh/vercel-react-kit.surge.sh/vue) | 代码生成与编辑 | Skills.sh #367 | 1/4 | 社区 / 个人 | — | 0.412 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vue |
+| #178 | [angular](https://skills.sh/vercel-react-kit.surge.sh/angular) | 代码生成与编辑 | Skills.sh #368 | 1/4 | 社区 / 个人 | — | 0.411 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/angular |
 | #179 | [software-factory](https://modelscope.cn/skills/Aubin2025/software-factory) | 代码生成与编辑 | ModelScope #149 | 1/4 | 社区 / 个人 | 0 | 0.409 | — | cchenbin042/software-factory |
 | #180 | [alibabacloud-cadt-deploy-on-aliyun](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-cadt-deploy-on-aliyun) | DevOps / 云 / 部署 | ModelScope #279 | 1/4 | 官方组织 | 0 | 0.409 | — | aliyun/alibabacloud-aiops-skills/skills/migrationom/bpstudio/alibabacloud-cadt-deploy-on-aliyun |
 | #181 | [nextjs-server-components](https://skills.sh/vercel-react-kit.surge.sh/nextjs-server-components) | 代码生成与编辑 | Skills.sh #372 | 1/4 | 社区 / 个人 | — | 0.409 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-server-components |
-| #182 | [react-19-patterns](https://skills.sh/vercel-react-kit.surge.sh/react-19-patterns) | 代码生成与编辑 | Skills.sh #374 | 1/4 | 社区 / 个人 | — | 0.408 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-19-patterns |
-| #183 | [nextjs-server-actions](https://skills.sh/vercel-react-kit.surge.sh/nextjs-server-actions) | 代码生成与编辑 | Skills.sh #375 | 1/4 | 社区 / 个人 | — | 0.407 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-server-actions |
-| #184 | [react-hooks-guide](https://skills.sh/vercel-react-kit.surge.sh/react-hooks-guide) | 代码生成与编辑 | Skills.sh #376 | 1/4 | 社区 / 个人 | — | 0.406 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-hooks-guide |
-| #185 | [react-performance-optimization](https://skills.sh/vercel-react-kit.surge.sh/react-performance-optimization) | 代码生成与编辑 | Skills.sh #377 | 1/4 | 社区 / 个人 | — | 0.406 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-performance-optimization |
-| #186 | [react-suspense-streaming](https://skills.sh/vercel-react-kit.surge.sh/react-suspense-streaming) | 代码生成与编辑 | Skills.sh #378 | 1/4 | 社区 / 个人 | — | 0.405 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-suspense-streaming |
-| #187 | [alibabacloud-loongcollector-ops](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-loongcollector-ops) | DevOps / 云 / 部署 | ModelScope #361 | 1/4 | 官方组织 | 0 | 0.405 | — | aliyun/alibabacloud-aiops-skills/skills/storage/sls/alibabacloud-loongcollector-ops |
-| #188 | [nextjs-middleware-auth](https://skills.sh/vercel-react-kit.surge.sh/nextjs-middleware-auth) | 代码生成与编辑 | Skills.sh #379 | 1/4 | 社区 / 个人 | — | 0.405 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-middleware-auth |
-| #189 | [nextjs-caching-revalidation](https://skills.sh/vercel-react-kit.surge.sh/nextjs-caching-revalidation) | 代码生成与编辑 | Skills.sh #380 | 1/4 | 社区 / 个人 | — | 0.404 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-caching-revalidation |
+| #182 | [react-19-patterns](https://skills.sh/vercel-react-kit.surge.sh/react-19-patterns) | 代码生成与编辑 | Skills.sh #373 | 1/4 | 社区 / 个人 | — | 0.408 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-19-patterns |
+| #183 | [nextjs-server-actions](https://skills.sh/vercel-react-kit.surge.sh/nextjs-server-actions) | 代码生成与编辑 | Skills.sh #374 | 1/4 | 社区 / 个人 | — | 0.408 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-server-actions |
+| #184 | [react-hooks-guide](https://skills.sh/vercel-react-kit.surge.sh/react-hooks-guide) | 代码生成与编辑 | Skills.sh #375 | 1/4 | 社区 / 个人 | — | 0.407 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-hooks-guide |
+| #185 | [react-performance-optimization](https://skills.sh/vercel-react-kit.surge.sh/react-performance-optimization) | 代码生成与编辑 | Skills.sh #376 | 1/4 | 社区 / 个人 | — | 0.407 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-performance-optimization |
+| #186 | [react-suspense-streaming](https://skills.sh/vercel-react-kit.surge.sh/react-suspense-streaming) | 代码生成与编辑 | Skills.sh #377 | 1/4 | 社区 / 个人 | — | 0.406 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/react-suspense-streaming |
+| #187 | [nextjs-middleware-auth](https://skills.sh/vercel-react-kit.surge.sh/nextjs-middleware-auth) | 代码生成与编辑 | Skills.sh #378 | 1/4 | 社区 / 个人 | — | 0.405 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-middleware-auth |
+| #188 | [alibabacloud-loongcollector-ops](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-loongcollector-ops) | DevOps / 云 / 部署 | ModelScope #361 | 1/4 | 官方组织 | 0 | 0.405 | — | aliyun/alibabacloud-aiops-skills/skills/storage/sls/alibabacloud-loongcollector-ops |
+| #189 | [nextjs-caching-revalidation](https://skills.sh/vercel-react-kit.surge.sh/nextjs-caching-revalidation) | 代码生成与编辑 | Skills.sh #379 | 1/4 | 社区 / 个人 | — | 0.405 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-caching-revalidation |
 | #190 | [arco-design](https://modelscope.cn/skills/@arco-design/arco-design) | 代码生成与编辑 | ModelScope #239 | 1/4 | 社区 / 个人 | 10 | 0.403 | — | arco-design/arco-design-skill/skills/arco-design |
 | #191 | [alibabacloud-opc-deploy](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-opc-deploy) | DevOps / 云 / 部署 | ModelScope #369 | 1/4 | 官方组织 | 0 | 0.396 | — | aliyun/alibabacloud-aiops-skills/skills/computing/ecs/alibabacloud-opc-deploy |
 | #192 | [e2e-reviewer](https://modelscope.cn/skills/@dididy/e2e-reviewer) | 调试与测试 | ModelScope #451 | 1/4 | 社区 / 个人 | 0 | 0.395 | — | dididy/e2e-skills/skills/e2e-reviewer |
-| #193 | [vercel-deployment-config](https://skills.sh/vercel-react-kit.surge.sh/vercel-deployment-config) | 代码生成与编辑 | Skills.sh #398 | 1/4 | 社区 / 个人 | — | 0.393 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vercel-deployment-config |
-| #194 | [diffsynth-integrator](https://modelscope.cn/skills/DiffSynth-Studio/diffsynth-integrator) | 调试与测试 | ModelScope #386 | 1/4 | 社区 / 个人 | 0 | 0.392 | — | ModelScope:mibei0804/DiffSynth-Studio/diffsynth-integrator |
-| #195 | [nextjs-route-handlers](https://skills.sh/vercel-react-kit.surge.sh/nextjs-route-handlers) | 代码生成与编辑 | Skills.sh #399 | 1/4 | 社区 / 个人 | — | 0.392 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-route-handlers |
+| #193 | [vercel-deployment-config](https://skills.sh/vercel-react-kit.surge.sh/vercel-deployment-config) | 代码生成与编辑 | Skills.sh #397 | 1/4 | 社区 / 个人 | — | 0.393 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/vercel-deployment-config |
+| #194 | [nextjs-route-handlers](https://skills.sh/vercel-react-kit.surge.sh/nextjs-route-handlers) | 代码生成与编辑 | Skills.sh #398 | 1/4 | 社区 / 个人 | — | 0.393 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/nextjs-route-handlers |
+| #195 | [diffsynth-integrator](https://modelscope.cn/skills/DiffSynth-Studio/diffsynth-integrator) | 调试与测试 | ModelScope #386 | 1/4 | 社区 / 个人 | 0 | 0.392 | — | ModelScope:mibei0804/DiffSynth-Studio/diffsynth-integrator |
 | #196 | [docs-svelte](https://modelscope.cn/skills/@imgly/docs-svelte) | 代码生成与编辑 | ModelScope #335 | 1/4 | 社区 / 个人 | 5 | 0.390 | — | imgly/agent-skills/plugins/cesdk/skills/docs-svelte |
 | #197 | [Vercel Platform](https://clawhub.ai/thesethrose/skills/vercel) | DevOps / 云 / 部署 | ClawHub #268 | 1/4 | 社区 / 个人 | — | 0.390 | — | ClawHub:thesethrose/vercel |
 | #198 | [docs-react](https://modelscope.cn/skills/@imgly/docs-react) | 代码生成与编辑 | ModelScope #337 | 1/4 | 社区 / 个人 | 5 | 0.389 | — | imgly/agent-skills/plugins/cesdk/skills/docs-react |
@@ -236,8 +236,8 @@
 | #209 | [nanogpt](https://modelscope.cn/skills/OpenScientificSkills/nanogpt) | 架构 / 系统 / 数据库设计 | ModelScope #317 | 1/4 | 社区 / 个人 | 0 | 0.368 | — | Orchestra-Research/AI-Research-SKILLs |
 | #210 | [腾讯云 CloudBase · Tencent CloudBase](https://clawhub.ai/binggg/skills/cloudbase) | DevOps / 云 / 部署 | ClawHub #499 | 1/4 | 社区 / 个人 | — | 0.364 | — | ClawHub:binggg/cloudbase |
 | #211 | [Git Workflows](https://clawhub.ai/gitgoodordietrying/skills/git-workflows) | 调试与测试 | ClawHub #317 | 1/4 | 社区 / 个人 | — | 0.363 | — | ClawHub:gitgoodordietrying/git-workflows |
-| #212 | [claude-api](https://skills.sh/claude-agent-kit.surge.sh/claude-api) | 其他软件 | Skills.sh #449 | 1/4 | 社区 / 个人 | — | 0.361 | — | Skills.sh:claude-agent-kit.surge.sh/claude-agent-kit.surge.sh/claude-api |
-| #213 | [moe-training](https://modelscope.cn/skills/OpenScientificSkills/moe-training) | 架构 / 系统 / 数据库设计 | ModelScope #331 | 1/4 | 社区 / 个人 | 0 | 0.360 | — | davila7/claude-code-templates |
+| #212 | [moe-training](https://modelscope.cn/skills/OpenScientificSkills/moe-training) | 架构 / 系统 / 数据库设计 | ModelScope #331 | 1/4 | 社区 / 个人 | 0 | 0.360 | — | davila7/claude-code-templates |
+| #213 | [claude-api](https://skills.sh/claude-agent-kit.surge.sh/claude-api) | 其他软件 | Skills.sh #450 | 1/4 | 社区 / 个人 | — | 0.360 | — | Skills.sh:claude-agent-kit.surge.sh/claude-agent-kit.surge.sh/claude-api |
 | #214 | [alibabacloud-emas-apm-query](https://modelscope.cn/skills/@aliyun/alibabacloud-emas-apm-query) | DevOps / 云 / 部署 | ModelScope #338 | 1/4 | 官方组织 | 64 | 0.356 | — | aliyun/alibabacloud-aiops-skills/skills/entcmc/emas/alibabacloud-emas-apm-query |
 | #215 | [Agentic Coding](https://clawhub.ai/ivangdavila/skills/agentic-coding) | 代码生成与编辑 | ClawHub #336 | 1/4 | 社区 / 个人 | — | 0.353 | — | ClawHub:ivangdavila/agentic-coding |
 | #216 | [Writing Plans](https://clawhub.ai/zlc000190/skills/writing-plans) | 代码生成与编辑 | ClawHub #342 | 1/4 | 社区 / 个人 | — | 0.350 | — | ClawHub:zlc000190/writing-plans |
@@ -247,36 +247,35 @@
 | #220 | [alibabacloud-flink-workspace-ops](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-flink-workspace-ops) | DevOps / 云 / 部署 | ModelScope #394 | 1/4 | 官方组织 | 0 | 0.338 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/sc/alibabacloud-flink-workspace-ops |
 | #221 | [alibabacloud-yike-storyboard](https://modelscope.cn/skills/@aliyun/alibabacloud-yike-storyboard) | DevOps / 云 / 部署 | ModelScope #384 | 1/4 | 官方组织 | 0 | 0.331 | — | aliyun/alibabacloud-aiops-skills/skills/mediaservices/yike/alibabacloud-yike-storyboard |
 | #222 | [element-plus-vue3](https://modelscope.cn/skills/@majiayu000/element-plus-vue3) | 代码生成与编辑 | ModelScope #291 | 1/4 | 社区 / 个人 | 124 | 0.331 | — | majiayu000/claude-skill-registry/skills/data/element-plus-vue3 |
-| #223 | [safe-refactor](https://skills.sh/juliusbrussee/caveman/safe-refactor) | 代码审查与重构 | Skills.sh #500 | 1/4 | 社区 / 个人 | — | 0.330 | — | juliusbrussee/caveman |
-| #224 | [Web Development](https://clawhub.ai/ivangdavila/skills/web) | 代码生成与编辑 | ClawHub #404 | 1/4 | 社区 / 个人 | — | 0.317 | — | ClawHub:ivangdavila/web |
-| #225 | [alibabacloud-pai-eas-service-deploy](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-pai-eas-service-deploy) | DevOps / 云 / 部署 | ModelScope #443 | 1/4 | 官方组织 | 0 | 0.317 | — | aliyun/alibabacloud-aiops-skills/skills/aiml/learn/alibabacloud-pai-eas-service-deploy |
-| #226 | [代码质量评估](https://modelscope.cn/skills/gis233/code-quality-evaluator) | 代码审查与重构 | ModelScope #319 | 1/4 | 社区 / 个人 | 0 | 0.316 | — | Johnny-zbb/code-quality-evaluator |
-| #227 | [Github Cli](https://clawhub.ai/tag-assistant/skills/github-cli) | DevOps / 云 / 部署 | ClawHub #411 | 1/4 | 社区 / 个人 | — | 0.313 | — | ClawHub:tag-assistant/github-cli |
-| #228 | [Systematic Debugging](https://clawhub.ai/runesleo/skills/runesleo-systematic-debugging) | 其他软件 | ClawHub #412 | 1/4 | 社区 / 个人 | — | 0.313 | — | ClawHub:runesleo/runesleo-systematic-debugging |
-| #229 | [alibabacloud-yunxiao-flow-analysis](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-yunxiao-flow-analysis) | DevOps / 云 / 部署 | ModelScope #452 | 1/4 | 官方组织 | 0 | 0.312 | — | aliyun/alibabacloud-aiops-skills/skills/developertools/rdc/alibabacloud-yunxiao-flow-analysis |
-| #230 | [alibabacloud-data-agent-skill](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-data-agent-skill) | DevOps / 云 / 部署 | ModelScope #446 | 1/4 | 官方组织 | 0 | 0.311 | — | aliyun/alibabacloud-aiops-skills/skills/database/dms/alibabacloud-data-agent-skill |
-| #231 | [API Development](https://clawhub.ai/gitgoodordietrying/skills/api-dev) | 调试与测试 | ClawHub #420 | 1/4 | 社区 / 个人 | — | 0.308 | — | ClawHub:gitgoodordietrying/api-dev |
-| #232 | [Claude Code Integration](https://clawhub.ai/hw10181913/skills/claude-code) | 代码生成与编辑 | ClawHub #428 | 1/4 | 社区 / 个人 | — | 0.304 | — | ClawHub:hw10181913/claude-code |
-| #233 | [alibabacloud-cli-guidance](https://modelscope.cn/skills/@aliyun/alibabacloud-cli-guidance) | DevOps / 云 / 部署 | ModelScope #436 | 1/4 | 官方组织 | 0 | 0.304 | — | aliyun/alibabacloud-aiops-skills/skills/developertools/solutions/alibabacloud-cli-guidance |
-| #234 | [project-indexer](https://modelscope.cn/skills/@majiayu000/project-indexer) | 代码生成与编辑 | ModelScope #344 | 1/4 | 社区 / 个人 | 123 | 0.302 | — | majiayu000/claude-skill-registry/skills/data/project-indexer |
-| #235 | [Nextjs Expert](https://clawhub.ai/jgarrison929/skills/nextjs-expert) | 架构 / 系统 / 数据库设计 | ClawHub #434 | 1/4 | 社区 / 个人 | — | 0.301 | — | ClawHub:jgarrison929/nextjs-expert |
-| #236 | [DevOps](https://clawhub.ai/ivangdavila/skills/devops) | DevOps / 云 / 部署 | ClawHub #489 | 1/4 | 社区 / 个人 | — | 0.299 | — | ClawHub:ivangdavila/devops |
-| #237 | [miniapp-develop](https://modelscope.cn/skills/@majiayu000/miniapp-develop) | 代码生成与编辑 | ModelScope #351 | 1/4 | 社区 / 个人 | 0 | 0.299 | — | majiayu000/claude-skill-registry/skills/data/miniapp-develop |
-| #238 | [novel-generator 是一个中文爽文小说生成技能。用户只需提供一句话方向（如"写个都市重生爽文"），AI 代理即可自动完善提示词、规划大纲、逐章创作并输出为独立 Markdown 文件。 核心特性： 智能提示词生成：从一句话方向自动补全世界观、人设、冲突、爽点设计 分章节创作：每章 2000-3000 字，层层递进，章章有爽点 记忆系统：通过 .learnings/ 记录角色、地点、情节、世界观，确保故事前后一致 情节图解：关键战斗、人物关系、势力分布自动生成 Mermaid 图 失败记录：穿帮、矛盾、崩塌等问题自动记录，持续优化 多题材支持：都市、修仙、玄幻、重生、系统流、末世、科幻、游戏 兼容 Claude Code、Cursor、OpenAI Codex、GitHub Copilot 等所有支持 Agent Skills 的工具。](https://clawhub.ai/ityhg/skills/novel-generator) | 代码生成与编辑 | ClawHub #443 | 1/4 | 社区 / 个人 | — | 0.296 | — | ClawHub:ityhg/novel-generator |
-| #239 | [天枢多Agent协作开发框架之Skills](https://modelscope.cn/skills/jiel521125/TianShu-Multi-Framework) | 代码生成与编辑 | ModelScope #360 | 1/4 | 社区 / 个人 | 0 | 0.294 | — | ModelScope:jiel521125/jiel521125/TianShu-Multi-Framework |
-| #240 | [skill-qa-engineer](https://modelscope.cn/skills/@chujun/skill-qa-engineer) | 调试与测试 | ModelScope #363 | 1/4 | 社区 / 个人 | 0 | 0.292 | — | chujun/gitbackupconfig/ai/my-skills/skill-qa-engineer |
-| #241 | [Cron &amp; Scheduling](https://clawhub.ai/gitgoodordietrying/skills/cron-scheduling) | 其他软件 | ClawHub #454 | 1/4 | 社区 / 个人 | — | 0.290 | — | ClawHub:gitgoodordietrying/cron-scheduling |
-| #242 | [alibabacloud-emr-starrocks-assistant](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-emr-starrocks-assistant) | DevOps / 云 / 部署 | ModelScope #490 | 1/4 | 官方组织 | 0 | 0.288 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/emapreduce/alibabacloud-emr-starrocks-assistant |
-| #243 | [releaseguard](https://modelscope.cn/skills/lasscy/ReleaseGuard) | 代码生成与编辑 | ModelScope #465 | 1/4 | 社区 / 个人 | 0 | 0.285 | — | nanxixihemin/ReleaseGuard |
-| #244 | [alibabacloud-sysom-diagnosis](https://modelscope.cn/skills/@aliyun/alibabacloud-sysom-diagnosis) | DevOps / 云 / 部署 | ModelScope #476 | 1/4 | 官方组织 | 64 | 0.283 | — | aliyun/alibabacloud-aiops-skills/skills/computing/alinux/alibabacloud-sysom-diagnosis |
-| #245 | [cangjie-dev](https://modelscope.cn/skills/@chenchaotao666/cangjie-dev) | 代码生成与编辑 | ModelScope #381 | 1/4 | 社区 / 个人 | 8 | 0.282 | — | chenchaotao666/cangjie-dev-skill/skills/cangjie-dev |
-| #246 | [Python Executor](https://clawhub.ai/okaris/skills/python-executor) | 代码生成与编辑 | ClawHub #482 | 1/4 | 社区 / 个人 | — | 0.275 | — | ClawHub:okaris/python-executor |
-| #247 | [hyperf](https://modelscope.cn/skills/@fanqingxuan/hyperf) | 代码生成与编辑 | ModelScope #398 | 1/4 | 社区 / 个人 | 15 | 0.274 | — | fanqingxuan/awesome-skills/skills/hyperf |
-| #248 | [wan-game-assets](https://modelscope.cn/skills/benben2paopao/wan-game-assets) | DevOps / 云 / 部署 | ModelScope #420 | 1/4 | 社区 / 个人 | 0 | 0.262 | — | ModelScope:benben2paopao/benben2paopao/wan-game-assets |
-| #249 | [openrouter](https://modelscope.cn/skills/@bbssppllvv/openrouter) | 代码生成与编辑 | ModelScope #434 | 1/4 | 社区 / 个人 | 1 | 0.255 | — | bbssppllvv/essential-skills/openrouter |
-| #250 | [vue-router](https://modelscope.cn/skills/@hairyf/vue-router) | 代码生成与编辑 | ModelScope #441 | 1/4 | 社区 / 个人 | 5 | 0.251 | — | hairyf/skills/skills/vue-router |
-| #251 | [h5-forge](https://modelscope.cn/skills/lbypldq/h5-forge) | 代码生成与编辑 | ModelScope #447 | 1/4 | 社区 / 个人 | 0 | 0.248 | — | lbyxunxunnini/h5-forge |
-| #252 | [uniapp-frontend](https://modelscope.cn/skills/@enze00/uniapp-frontend-skills) | 代码生成与编辑 | ModelScope #450 | 1/4 | 社区 / 个人 | 8 | 0.247 | — | enze00/uniapp-frontend-skills |
-| #253 | [backend-interview-coach](https://modelscope.cn/skills/zppiio/java-interview-coach) | 代码生成与编辑 | ModelScope #484 | 1/4 | 社区 / 个人 | 0 | 0.229 | — | admin1zhagn/java-interview-coach |
+| #223 | [Web Development](https://clawhub.ai/ivangdavila/skills/web) | 代码生成与编辑 | ClawHub #404 | 1/4 | 社区 / 个人 | — | 0.317 | — | ClawHub:ivangdavila/web |
+| #224 | [alibabacloud-pai-eas-service-deploy](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-pai-eas-service-deploy) | DevOps / 云 / 部署 | ModelScope #443 | 1/4 | 官方组织 | 0 | 0.317 | — | aliyun/alibabacloud-aiops-skills/skills/aiml/learn/alibabacloud-pai-eas-service-deploy |
+| #225 | [代码质量评估](https://modelscope.cn/skills/gis233/code-quality-evaluator) | 代码审查与重构 | ModelScope #319 | 1/4 | 社区 / 个人 | 0 | 0.316 | — | Johnny-zbb/code-quality-evaluator |
+| #226 | [Github Cli](https://clawhub.ai/tag-assistant/skills/github-cli) | DevOps / 云 / 部署 | ClawHub #411 | 1/4 | 社区 / 个人 | — | 0.313 | — | ClawHub:tag-assistant/github-cli |
+| #227 | [Systematic Debugging](https://clawhub.ai/runesleo/skills/runesleo-systematic-debugging) | 其他软件 | ClawHub #412 | 1/4 | 社区 / 个人 | — | 0.313 | — | ClawHub:runesleo/runesleo-systematic-debugging |
+| #228 | [alibabacloud-yunxiao-flow-analysis](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-yunxiao-flow-analysis) | DevOps / 云 / 部署 | ModelScope #452 | 1/4 | 官方组织 | 0 | 0.312 | — | aliyun/alibabacloud-aiops-skills/skills/developertools/rdc/alibabacloud-yunxiao-flow-analysis |
+| #229 | [alibabacloud-data-agent-skill](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-data-agent-skill) | DevOps / 云 / 部署 | ModelScope #446 | 1/4 | 官方组织 | 0 | 0.311 | — | aliyun/alibabacloud-aiops-skills/skills/database/dms/alibabacloud-data-agent-skill |
+| #230 | [API Development](https://clawhub.ai/gitgoodordietrying/skills/api-dev) | 调试与测试 | ClawHub #420 | 1/4 | 社区 / 个人 | — | 0.308 | — | ClawHub:gitgoodordietrying/api-dev |
+| #231 | [Claude Code Integration](https://clawhub.ai/hw10181913/skills/claude-code) | 代码生成与编辑 | ClawHub #428 | 1/4 | 社区 / 个人 | — | 0.304 | — | ClawHub:hw10181913/claude-code |
+| #232 | [alibabacloud-cli-guidance](https://modelscope.cn/skills/@aliyun/alibabacloud-cli-guidance) | DevOps / 云 / 部署 | ModelScope #436 | 1/4 | 官方组织 | 0 | 0.304 | — | aliyun/alibabacloud-aiops-skills/skills/developertools/solutions/alibabacloud-cli-guidance |
+| #233 | [project-indexer](https://modelscope.cn/skills/@majiayu000/project-indexer) | 代码生成与编辑 | ModelScope #344 | 1/4 | 社区 / 个人 | 123 | 0.302 | — | majiayu000/claude-skill-registry/skills/data/project-indexer |
+| #234 | [Nextjs Expert](https://clawhub.ai/jgarrison929/skills/nextjs-expert) | 架构 / 系统 / 数据库设计 | ClawHub #434 | 1/4 | 社区 / 个人 | — | 0.301 | — | ClawHub:jgarrison929/nextjs-expert |
+| #235 | [DevOps](https://clawhub.ai/ivangdavila/skills/devops) | DevOps / 云 / 部署 | ClawHub #489 | 1/4 | 社区 / 个人 | — | 0.299 | — | ClawHub:ivangdavila/devops |
+| #236 | [miniapp-develop](https://modelscope.cn/skills/@majiayu000/miniapp-develop) | 代码生成与编辑 | ModelScope #351 | 1/4 | 社区 / 个人 | 0 | 0.299 | — | majiayu000/claude-skill-registry/skills/data/miniapp-develop |
+| #237 | [novel-generator 是一个中文爽文小说生成技能。用户只需提供一句话方向（如"写个都市重生爽文"），AI 代理即可自动完善提示词、规划大纲、逐章创作并输出为独立 Markdown 文件。 核心特性： 智能提示词生成：从一句话方向自动补全世界观、人设、冲突、爽点设计 分章节创作：每章 2000-3000 字，层层递进，章章有爽点 记忆系统：通过 .learnings/ 记录角色、地点、情节、世界观，确保故事前后一致 情节图解：关键战斗、人物关系、势力分布自动生成 Mermaid 图 失败记录：穿帮、矛盾、崩塌等问题自动记录，持续优化 多题材支持：都市、修仙、玄幻、重生、系统流、末世、科幻、游戏 兼容 Claude Code、Cursor、OpenAI Codex、GitHub Copilot 等所有支持 Agent Skills 的工具。](https://clawhub.ai/ityhg/skills/novel-generator) | 代码生成与编辑 | ClawHub #443 | 1/4 | 社区 / 个人 | — | 0.296 | — | ClawHub:ityhg/novel-generator |
+| #238 | [天枢多Agent协作开发框架之Skills](https://modelscope.cn/skills/jiel521125/TianShu-Multi-Framework) | 代码生成与编辑 | ModelScope #360 | 1/4 | 社区 / 个人 | 0 | 0.294 | — | ModelScope:jiel521125/jiel521125/TianShu-Multi-Framework |
+| #239 | [skill-qa-engineer](https://modelscope.cn/skills/@chujun/skill-qa-engineer) | 调试与测试 | ModelScope #363 | 1/4 | 社区 / 个人 | 0 | 0.292 | — | chujun/gitbackupconfig/ai/my-skills/skill-qa-engineer |
+| #240 | [Cron &amp; Scheduling](https://clawhub.ai/gitgoodordietrying/skills/cron-scheduling) | 其他软件 | ClawHub #454 | 1/4 | 社区 / 个人 | — | 0.290 | — | ClawHub:gitgoodordietrying/cron-scheduling |
+| #241 | [alibabacloud-emr-starrocks-assistant](https://modelscope.cn/skills/alibabacloud-skills/alibabacloud-emr-starrocks-assistant) | DevOps / 云 / 部署 | ModelScope #490 | 1/4 | 官方组织 | 0 | 0.288 | — | aliyun/alibabacloud-aiops-skills/skills/analyticscomputing/emapreduce/alibabacloud-emr-starrocks-assistant |
+| #242 | [releaseguard](https://modelscope.cn/skills/lasscy/ReleaseGuard) | 代码生成与编辑 | ModelScope #465 | 1/4 | 社区 / 个人 | 0 | 0.285 | — | nanxixihemin/ReleaseGuard |
+| #243 | [alibabacloud-sysom-diagnosis](https://modelscope.cn/skills/@aliyun/alibabacloud-sysom-diagnosis) | DevOps / 云 / 部署 | ModelScope #476 | 1/4 | 官方组织 | 64 | 0.283 | — | aliyun/alibabacloud-aiops-skills/skills/computing/alinux/alibabacloud-sysom-diagnosis |
+| #244 | [cangjie-dev](https://modelscope.cn/skills/@chenchaotao666/cangjie-dev) | 代码生成与编辑 | ModelScope #381 | 1/4 | 社区 / 个人 | 8 | 0.282 | — | chenchaotao666/cangjie-dev-skill/skills/cangjie-dev |
+| #245 | [Python Executor](https://clawhub.ai/okaris/skills/python-executor) | 代码生成与编辑 | ClawHub #482 | 1/4 | 社区 / 个人 | — | 0.275 | — | ClawHub:okaris/python-executor |
+| #246 | [hyperf](https://modelscope.cn/skills/@fanqingxuan/hyperf) | 代码生成与编辑 | ModelScope #398 | 1/4 | 社区 / 个人 | 15 | 0.274 | — | fanqingxuan/awesome-skills/skills/hyperf |
+| #247 | [wan-game-assets](https://modelscope.cn/skills/benben2paopao/wan-game-assets) | DevOps / 云 / 部署 | ModelScope #420 | 1/4 | 社区 / 个人 | 0 | 0.262 | — | ModelScope:benben2paopao/benben2paopao/wan-game-assets |
+| #248 | [openrouter](https://modelscope.cn/skills/@bbssppllvv/openrouter) | 代码生成与编辑 | ModelScope #434 | 1/4 | 社区 / 个人 | 1 | 0.255 | — | bbssppllvv/essential-skills/openrouter |
+| #249 | [vue-router](https://modelscope.cn/skills/@hairyf/vue-router) | 代码生成与编辑 | ModelScope #441 | 1/4 | 社区 / 个人 | 5 | 0.251 | — | hairyf/skills/skills/vue-router |
+| #250 | [h5-forge](https://modelscope.cn/skills/lbypldq/h5-forge) | 代码生成与编辑 | ModelScope #447 | 1/4 | 社区 / 个人 | 0 | 0.248 | — | lbyxunxunnini/h5-forge |
+| #251 | [uniapp-frontend](https://modelscope.cn/skills/@enze00/uniapp-frontend-skills) | 代码生成与编辑 | ModelScope #450 | 1/4 | 社区 / 个人 | 8 | 0.247 | — | enze00/uniapp-frontend-skills |
+| #252 | [backend-interview-coach](https://modelscope.cn/skills/zppiio/java-interview-coach) | 代码生成与编辑 | ModelScope #484 | 1/4 | 社区 / 个人 | 0 | 0.229 | — | admin1zhagn/java-interview-coach |
 
 > 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-500 的条目不强行计算排名。

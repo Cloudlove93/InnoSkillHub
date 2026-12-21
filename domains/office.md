@@ -96,7 +96,7 @@
 | #67 | [Pdf Extract](https://clawhub.ai/xejrax/skills/pdf-extract) | PDF / OCR | ClawHub #239、SkillHub #405 | 2/4 | 社区 / 个人 | — | 0.619 | — | ClawHub:xejrax/pdf-extract |
 | #68 | [lark-markdown](https://skills.sh/open.feishu.cn/lark-markdown) | 文档 / Word | Skills.sh #59 | 1/4 | 社区 / 个人 | — | 0.618 | — | Skills.sh:open.feishu.cn/open.feishu.cn/lark-markdown |
 | #69 | [lark-minutes](https://skills.sh/open.feishu.cn/lark-minutes) | 邮件 / 日历 / 会议 | Skills.sh #60 | 1/4 | 社区 / 个人 | — | 0.617 | — | Skills.sh:open.feishu.cn/open.feishu.cn/lark-minutes |
-| #70 | [lark-vc](https://skills.sh/open.feishu.cn/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #61 | 1/4 | 社区 / 个人 | — | 0.616 | — | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc |
+| #70 | [lark-vc](https://skills.sh/open.feishu.cn/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #62 | 1/4 | 社区 / 个人 | — | 0.616 | — | Skills.sh:open.feishu.cn/open.feishu.cn/lark-vc |
 | #71 | [slide-maker](https://skillhub.cn/skills/slides-maker) | 演示 / PPT | SkillHub #160 | 1/4 | 社区 / 个人 | — | 0.615 | — | SkillHub:user_f486c577/slides-maker |
 | #72 | [pptx](https://skillhub.cn/skills/pptx) | 演示 / PPT | SkillHub #164 | 1/4 | 社区 / 个人 | — | 0.613 | — | SkillHub:user_c0d57d10/pptx |
 | #73 | [PPT全局美化](https://skillhub.cn/skills/ppt-win32com-editor) | 演示 / PPT | SkillHub #174 | 1/4 | 社区 / 个人 | — | 0.607 | — | SkillHub:user_bd21c5dc/ppt-win32com-editor |
@@ -140,8 +140,8 @@
 | #111 | [lark-wiki](https://skills.sh/larksuite/cli/lark-wiki) | 文档 / Word | Skills.sh #177 | 1/4 | 社区 / 个人 | — | 0.538 | — | larksuite/cli |
 | #112 | [pptx-generator](https://modelscope.cn/skills/@MiniMax-AI/pptx-generator) | 演示 / PPT | ModelScope #31 | 1/4 | 官方组织 | 4.4k | 0.537 | — | MiniMax-AI/skills/skills/pptx-generator |
 | #113 | [imap-smtp-email](https://clawhub.ai/gzlicanyi/skills/imap-smtp-email) | 邮件 / 日历 / 会议 | ClawHub #50 | 1/4 | 社区 / 个人 | — | 0.537 | — | ClawHub:gzlicanyi/imap-smtp-email |
-| #114 | [lark-whiteboard](https://skills.sh/larksuite/cli/lark-whiteboard) | 演示 / PPT | Skills.sh #179 | 1/4 | 社区 / 个人 | — | 0.537 | — | larksuite/cli |
-| #115 | [mailchimp](https://clawhub.ai/byungkyu/skills/mailchimp) | 邮件 / 日历 / 会议 | ClawHub #236 | 1/4 | 社区 / 个人 | — | 0.537 | — | ClawHub:byungkyu/mailchimp |
+| #114 | [mailchimp](https://clawhub.ai/byungkyu/skills/mailchimp) | 邮件 / 日历 / 会议 | ClawHub #236 | 1/4 | 社区 / 个人 | — | 0.537 | — | ClawHub:byungkyu/mailchimp |
+| #115 | [lark-whiteboard](https://skills.sh/larksuite/cli/lark-whiteboard) | 演示 / PPT | Skills.sh #180 | 1/4 | 社区 / 个人 | — | 0.537 | — | larksuite/cli |
 | #116 | [lark-task](https://skills.sh/larksuite/cli/lark-task) | 项目 / 知识库 / 文件管理 | Skills.sh #181 | 1/4 | 社区 / 个人 | — | 0.536 | — | larksuite/cli |
 | #117 | [产品经理综合技能（PM Master）](https://skillhub.cn/skills/pmaster) | 文档 / Word | SkillHub #304 | 1/4 | 社区 / 个人 | — | 0.536 | — | SkillHub:user_dec48685/pmaster |
 | #118 | [百度新闻页文章列表采集](https://skillhub.cn/skills/bd-news) | 表格 / Excel | SkillHub #370 | 1/4 | 认证发布者 | — | 0.535 | — | SkillHub:aidata/bd-news |
@@ -158,8 +158,8 @@
 | #129 | [Monday.com](https://clawhub.ai/byungkyu/skills/monday) | 邮件 / 日历 / 会议 | ClawHub #262 | 1/4 | 社区 / 个人 | — | 0.523 | — | ClawHub:byungkyu/monday |
 | #130 | [lark-minutes](https://skills.sh/larksuite/cli/lark-minutes) | 邮件 / 日历 / 会议 | Skills.sh #202 | 1/4 | 社区 / 个人 | — | 0.522 | — | larksuite/cli |
 | #131 | [公文格式校验 GB/T9704 合规体检](https://skillhub.cn/skills/gongwen-check) | 文档 / Word | SkillHub #329 | 1/4 | 社区 / 个人 | — | 0.522 | — | SkillHub:user_8170ea13/gongwen-check |
-| #132 | [lark-vc](https://skills.sh/larksuite/cli/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #203 | 1/4 | 社区 / 个人 | — | 0.522 | — | larksuite/cli |
-| #133 | [google-sheets](https://clawhub.ai/byungkyu/skills/google-sheets) | 表格 / Excel | ClawHub #265 | 1/4 | 社区 / 个人 | — | 0.521 | — | ClawHub:byungkyu/google-sheets |
+| #132 | [google-sheets](https://clawhub.ai/byungkyu/skills/google-sheets) | 表格 / Excel | ClawHub #265 | 1/4 | 社区 / 个人 | — | 0.521 | — | ClawHub:byungkyu/google-sheets |
+| #133 | [lark-vc](https://skills.sh/larksuite/cli/lark-vc) | 邮件 / 日历 / 会议 | Skills.sh #204 | 1/4 | 社区 / 个人 | — | 0.521 | — | larksuite/cli |
 | #134 | [minimax-xlsx](https://modelscope.cn/skills/@MiniMax-AI/minimax-xlsx) | 表格 / Excel | ModelScope #51 | 1/4 | 官方组织 | 4.4k | 0.519 | — | MiniMax-AI/skills/skills/minimax-xlsx |
 | #135 | [google-drive](https://clawhub.ai/byungkyu/skills/google-drive) | 项目 / 知识库 / 文件管理 | ClawHub #269 | 1/4 | 社区 / 个人 | — | 0.519 | — | ClawHub:byungkyu/google-drive |
 | #136 | [Himalaya](https://clawhub.ai/lamelas/skills/himalaya) | 邮件 / 日历 / 会议 | ClawHub #48 | 1/4 | 社区 / 个人 | — | 0.517 | — | ClawHub:lamelas/himalaya |
@@ -192,7 +192,7 @@
 | #163 | [本地私人知识库智能问答](https://modelscope.cn/skills/ylyhf2026/Knowledge_Base_Intelligent_QA) | 项目 / 知识库 / 文件管理 | ModelScope #132 | 1/4 | 社区 / 个人 | 0 | 0.481 | — | ModelScope:ylyhf2026/ylyhf2026/Knowledge_Base_Intelligent_QA |
 | #164 | [PPT Generator](https://skillhub.cn/skills/pptx-generator) | 演示 / PPT | SkillHub #473 | 1/4 | 认证发布者 | — | 0.481 | — | SkillHub:indiv-bingo/pptx-generator |
 | #165 | [dashiai-ppt](https://modelscope.cn/skills/xiaolv/dashiai-ppt) | 演示 / PPT | ModelScope #56 | 1/4 | 社区 / 个人 | 0 | 0.478 | — | chuspeeism/dashiAI-ppt-skill/skills/dashiai-ppt |
-| #166 | [倪海厦中医经方辩证Skill](https://skillhub.cn/skills/nihaixia-pro) | 项目 / 知识库 / 文件管理 | SkillHub #420 | 1/4 | 社区 / 个人 | — | 0.474 | — | SkillHub:user_ff4d9420/nihaixia-pro |
+| #166 | [倪海厦中医经方辩证Skill](https://skillhub.cn/skills/nihaixia-pro) | 项目 / 知识库 / 文件管理 | SkillHub #421 | 1/4 | 社区 / 个人 | — | 0.473 | — | SkillHub:user_ff4d9420/nihaixia-pro |
 | #167 | [外发密盾：办公Agent本地文件外发检查](https://modelscope.cn/skills/a18976231571/local-doc-guardian2) | PDF / OCR | ModelScope #152 | 1/4 | 社区 / 个人 | 0 | 0.472 | — | ModelScope:a18976231571/a18976231571/local-doc-guardian2 |
 | #168 | [图片转可编辑PPT](https://skillhub.cn/skills/image-to-editable-pptx) | 演示 / PPT | SkillHub #427 | 1/4 | 社区 / 个人 | — | 0.470 | — | SkillHub:user_84b8c7d7/image-to-editable-pptx |
 | #169 | [lark-vc-agent](https://skills.sh/larksuite/cli/lark-vc-agent) | 邮件 / 日历 / 会议 | Skills.sh #286 | 1/4 | 社区 / 个人 | — | 0.469 | — | larksuite/cli |
@@ -209,9 +209,9 @@
 | #180 | [Calendar](https://clawhub.ai/ndcccccc/skills/calendar) | 邮件 / 日历 / 会议 | ClawHub #148 | 1/4 | 社区 / 个人 | — | 0.456 | — | ClawHub:ndcccccc/calendar |
 | #181 | [外发密盾：本地文档敏感信息检查与脱敏](https://modelscope.cn/skills/a18976231571/local-doc-guardian) | PDF / OCR | ModelScope #126 | 1/4 | 社区 / 个人 | 0 | 0.453 | — | ModelScope:a18976231571/a18976231571/local-doc-guardian |
 | #182 | [knowledge-wiki](https://modelscope.cn/skills/tianchangxin/knowledge-wiki) | 文档 / Word | ModelScope #173 | 1/4 | 社区 / 个人 | 0 | 0.451 | — | ModelScope:tianchangxin/tianchangxin/knowledge-wiki |
-| #183 | [PDF与图片文字提取专家](https://skillhub.cn/skills/pdf-ocr-md) | PDF / OCR | SkillHub #466 | 1/4 | 社区 / 个人 | — | 0.449 | — | SkillHub:user_779b44c7/pdf-ocr-md |
+| #183 | [PDF与图片文字提取专家](https://skillhub.cn/skills/pdf-ocr-md) | PDF / OCR | SkillHub #465 | 1/4 | 社区 / 个人 | — | 0.450 | — | SkillHub:user_779b44c7/pdf-ocr-md |
 | #184 | [lark-note](https://skills.sh/larksuite/cli/lark-note) | 办公自动化与套件集成 | Skills.sh #315 | 1/4 | 社区 / 个人 | — | 0.448 | — | larksuite/cli |
-| #185 | [表格处理神器](https://skillhub.cn/skills/excel-data-wizard) | 表格 / Excel | SkillHub #490 | 1/4 | 社区 / 个人 | — | 0.437 | — | SkillHub:user_176cb31c/excel-data-wizard |
+| #185 | [表格处理神器](https://skillhub.cn/skills/excel-data-wizard) | 表格 / Excel | SkillHub #489 | 1/4 | 社区 / 个人 | — | 0.437 | — | SkillHub:user_176cb31c/excel-data-wizard |
 | #186 | [LocalRAG：本地知识库与文档专家套件](https://modelscope.cn/skills/oranhsds/local-rag-offline) | 文档 / Word | ModelScope #219 | 1/4 | 社区 / 个人 | 0 | 0.435 | — | ModelScope:oranhsds/oranhsds/local-rag-offline |
 | #187 | [腾讯文档 TENCENT DOCS](https://clawhub.ai/liyang58/skills/tencent-docs) | 文档 / Word | ClawHub #190 | 1/4 | 社区 / 个人 | — | 0.432 | — | ClawHub:liyang58/tencent-docs |
 | #188 | [aut-sci-ppt](https://modelscope.cn/skills/OpenScientificSkills/aut-sci-ppt) | 演示 / PPT | ModelScope #201 | 1/4 | 社区 / 个人 | 0 | 0.431 | — | franklee16/academic-research-skills |
@@ -243,8 +243,8 @@
 | #214 | [wps-office](https://modelscope.cn/skills/@lc2panda/wps-office) | 文档 / Word | ModelScope #245 | 1/4 | 社区 / 个人 | 54 | 0.370 | — | lc2panda/wps-mcp/skills/wps-office |
 | #215 | [Google Workspace (No Cloud Console)](https://clawhub.ai/dru-ca/skills/google-workspace-mcp) | 邮件 / 日历 / 会议 | ClawHub #314 | 1/4 | 社区 / 个人 | — | 0.364 | — | ClawHub:dru-ca/google-workspace-mcp |
 | #216 | [Email](https://clawhub.ai/porteden/skills/email-gmail-outlook) | 邮件 / 日历 / 会议 | ClawHub #458 | 1/4 | 社区 / 个人 | — | 0.362 | — | ClawHub:porteden/email-gmail-outlook |
-| #217 | [cold-email](https://skills.sh/coreyhaines31/marketingskills/cold-email) | 邮件 / 日历 / 会议 | Skills.sh #462 | 1/4 | 社区 / 个人 | — | 0.353 | — | coreyhaines31/marketingskills |
-| #218 | [Pdf Generator](https://clawhub.ai/ivangdavila/skills/pdf-generator) | PDF / OCR | ClawHub #340 | 1/4 | 社区 / 个人 | — | 0.351 | — | ClawHub:ivangdavila/pdf-generator |
+| #217 | [Pdf Generator](https://clawhub.ai/ivangdavila/skills/pdf-generator) | PDF / OCR | ClawHub #340 | 1/4 | 社区 / 个人 | — | 0.351 | — | ClawHub:ivangdavila/pdf-generator |
+| #218 | [cold-email](https://skills.sh/coreyhaines31/marketingskills/cold-email) | 邮件 / 日历 / 会议 | Skills.sh #468 | 1/4 | 社区 / 个人 | — | 0.349 | — | coreyhaines31/marketingskills |
 | #219 | [test11111](https://modelscope.cn/skills/wtfllm/test11111) | 演示 / PPT | ModelScope #273 | 1/4 | 社区 / 个人 | 0 | 0.341 | — | ModelScope:wtfllm/wtfllm/test11111 |
 | #220 | [gov-document](https://modelscope.cn/skills/llxxxxxxxx/gov-document) | 文档 / Word | ModelScope #350 | 1/4 | 社区 / 个人 | 0 | 0.340 | — | ModelScope:llxxxxxxxx/llxxxxxxxx/gov-document |
 | #221 | [Word / Docx](https://modelscope.cn/skills/@leoyeai/word-docx) | 文档 / Word | ModelScope #284 | 1/4 | 社区 / 个人 | 0 | 0.335 | — | leoyeai/openclaw-master-skills/skills/word-docx |

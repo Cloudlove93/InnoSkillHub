@@ -37,7 +37,7 @@
 | **SkillHub** | 500 | 平台原生下载量 Top-500 |
 | **ModelScope** | 500 | 公开目录扫描后按下载量计算（非官方下载榜） |
 | **Skills.sh** | 500 | 公开 all-time 安装量 |
-| **GitHub** | 157 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
+| **GitHub** | 158 | 仓库 star + 机构权威 + 更新 + 技能覆盖（仓库级） |
 
 数据：[`catalog/platform-leaderboards.json`](../catalog/platform-leaderboards.json) · 交互视图：[在线排行榜](https://cloudlove93.github.io/InnoSkillHub/search/?view=platform)。
 
@@ -108,7 +108,7 @@
 | 4 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 科研 | 86.7k | 官方组织 | 0.926 |
 | 5 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 研发 / 软件 | 83.7k | 官方组织 | 0.905 |
 | 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 创意与媒体 | 166.3k | 机构维护者 | 0.899 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.3k | 社区 / 个人 | 0.892 |
+| 7 | [morluto/rea](https://github.com/morluto/rea) | 研发 / 软件 | 506.4k | 社区 / 个人 | 0.892 |
 | 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 研发 / 软件 | 123.5k | 机构维护者 | 0.891 |
 | 9 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 创意与媒体 | 113k | 机构维护者 | 0.887 |
 | 10 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 创意与媒体 | 111.4k | 机构维护者 | 0.887 |

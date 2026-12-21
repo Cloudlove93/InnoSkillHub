@@ -99,7 +99,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #73 | [Deep skill finder](https://skillhub.cn/skills/deep-skill-finder) | Skill 发现 / 创建 / 记忆 | SkillHub #207 | 1/4 | 社区 / 个人 | — | 0.588 | — | SkillHub:user_a92b64bc/deep-skill-finder |
 | #74 | [微信数据助手 公众号 / 视频号 / 搜一搜内容采集、公众号粉丝收录、热门文章抓取、行业关键词筛选、多公众号同步监控、内容数据批量导出、私域意向用户标记](https://skillhub.cn/skills/wechat) | 浏览器 / 搜索 | SkillHub #214 | 1/4 | 社区 / 个人 | — | 0.584 | — | SkillHub:user_2a9d366c/wechat |
 | #75 | [Find Skill](https://skillhub.cn/skills/findskill) | 浏览器 / 搜索 | SkillHub #215 | 1/4 | 社区 / 个人 | — | 0.584 | — | SkillHub:clawhub_hgta23/findskill |
-| #76 | [多引擎全网搜索｜联网搜索·AI搜索·深度调研](https://skillhub.cn/skills/multi-search-engine) | 浏览器 / 搜索 | SkillHub #284 | 1/4 | 认证发布者 | — | 0.581 | — | SkillHub:zhshenlan/multi-search-engine |
+| #76 | [多引擎全网搜索｜联网搜索·AI搜索·深度调研](https://skillhub.cn/skills/multi-search-engine) | 浏览器 / 搜索 | SkillHub #283 | 1/4 | 认证发布者 | — | 0.582 | — | SkillHub:zhshenlan/multi-search-engine |
 | #77 | [浏览器自动化](https://skillhub.cn/skills/zy9305151) | 浏览器 / 搜索 | SkillHub #223 | 1/4 | 社区 / 个人 | — | 0.579 | — | SkillHub:indiv-ayan/zy9305151 |
 | #78 | [Playwright 网页自动化工具](https://skillhub.cn/skills/playwright-web-test) | 自动化 / 连接器 / 工作流 | SkillHub #226 | 1/4 | 社区 / 个人 | — | 0.577 | — | SkillHub:clawhub_carpedx/playwright-web-test |
 | #79 | [Weibo Microblogging CLI](https://skillhub.cn/skills/weibo) | 浏览器 / 搜索 | SkillHub #232 | 1/4 | 社区 / 个人 | — | 0.574 | — | SkillHub:clawhub_oscraters/weibo |
@@ -107,7 +107,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #81 | [opentwitter](https://clawhub.ai/infra403/skills/opentwitter-mcp) | 浏览器 / 搜索 | ClawHub #163 | 1/4 | 社区 / 个人 | — | 0.568 | — | ClawHub:infra403/opentwitter-mcp |
 | #82 | [微博搜索采集](https://skillhub.cn/skills/wb-search) | 浏览器 / 搜索 | SkillHub #309 | 1/4 | 认证发布者 | — | 0.568 | — | SkillHub:aidata/wb-search |
 | #83 | [Qmd](https://clawhub.ai/steipete/skills/qmd) | 浏览器 / 搜索 | ClawHub #85 | 1/4 | 社区 / 个人 | — | 0.564 | — | ClawHub:steipete/qmd |
-| #84 | [微博热搜榜采集工具](https://skillhub.cn/skills/wb-hot) | 浏览器 / 搜索 | SkillHub #317 | 1/4 | 认证发布者 | — | 0.564 | — | SkillHub:aidata/wb-hot |
+| #84 | [微博热搜榜采集工具](https://skillhub.cn/skills/wb-hot) | 浏览器 / 搜索 | SkillHub #317 | 1/4 | 认证发布者 | — | 0.563 | — | SkillHub:aidata/wb-hot |
 | #85 | [neural-memory](https://clawhub.ai/nhadaututtheky/skills/neural-memory) | Skill 发现 / 创建 / 记忆 | ClawHub #212 | 1/4 | 社区 / 个人 | — | 0.561 | — | ClawHub:nhadaututtheky/neural-memory |
 | #86 | [微信读书官方Skills](https://skillhub.cn/skills/weread-skills-official) | 浏览器 / 搜索 | SkillHub #265 | 1/4 | 社区 / 个人 | — | 0.556 | — | SkillHub:user_0b9d349a/weread-skills-official |
 | #87 | [Multi Search Engine](https://clawhub.ai/gpyangyoujun/skills/multi-search-engine) | 浏览器 / 搜索 | ClawHub #10 | 1/4 | 社区 / 个人 | — | 0.554 | — | ClawHub:gpyangyoujun/multi-search-engine |
@@ -134,14 +134,14 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #108 | [Mcporter](https://clawhub.ai/steipete/skills/mcporter) | 自动化 / 连接器 / 工作流 | ClawHub #37 | 1/4 | 社区 / 个人 | — | 0.528 | — | ClawHub:steipete/mcporter |
 | #109 | [懂车帝互动数采集](https://skillhub.cn/skills/dcd-stats) | 浏览器 / 搜索 | SkillHub #384 | 1/4 | 认证发布者 | — | 0.527 | — | SkillHub:aidata/dcd-stats |
 | #110 | [微信聊天记录读取与分析](https://skillhub.cn/skills/wechat-cli) | 通讯 / 消息 / 电话 | SkillHub #321 | 1/4 | 社区 / 个人 | — | 0.526 | — | SkillHub:user_514405d2/wechat-cli |
-| #111 | [懂车帝文章/视频/车友圈评论采集](https://skillhub.cn/skills/dcd-comments) | 浏览器 / 搜索 | SkillHub #387 | 1/4 | 认证发布者 | — | 0.526 | — | SkillHub:aidata/dcd-comments |
-| #112 | [Tavily Search](https://skillhub.cn/skills/tavily-search) | 浏览器 / 搜索 | SkillHub #322 | 1/4 | 社区 / 个人 | — | 0.526 | — | SkillHub:clawhub_paudyyin/tavily-search |
+| #111 | [Tavily Search](https://skillhub.cn/skills/tavily-search) | 浏览器 / 搜索 | SkillHub #322 | 1/4 | 社区 / 个人 | — | 0.526 | — | SkillHub:clawhub_paudyyin/tavily-search |
+| #112 | [懂车帝文章/视频/车友圈评论采集](https://skillhub.cn/skills/dcd-comments) | 浏览器 / 搜索 | SkillHub #387 | 1/4 | 认证发布者 | — | 0.526 | — | SkillHub:aidata/dcd-comments |
 | #113 | [Elite Longterm Memory](https://clawhub.ai/nextfrontierbuilds/skills/elite-longterm-memory) | Skill 发现 / 创建 / 记忆 | ClawHub #38 | 1/4 | 社区 / 个人 | — | 0.526 | — | ClawHub:nextfrontierbuilds/elite-longterm-memory |
 | #114 | [小红薯热榜查询工具](https://skillhub.cn/skills/xiaohs-hot) | 其他智能体工具 | SkillHub #388 | 1/4 | 认证发布者 | — | 0.525 | — | SkillHub:aidata/xiaohs-hot |
 | #115 | [公众号历史发文采集](https://skillhub.cn/skills/wx-account-article) | 浏览器 / 搜索 | SkillHub #389 | 1/4 | 认证发布者 | — | 0.525 | — | SkillHub:aidata/wx-account-article |
 | #116 | [Desktop Control](https://clawhub.ai/matagul/skills/desktop-control) | 自动化 / 连接器 / 工作流 | ClawHub #40 | 1/4 | 社区 / 个人 | — | 0.524 | — | ClawHub:matagul/desktop-control |
 | #117 | [视频号作品列表采集工具](https://skillhub.cn/skills/wx-audio-list) | 浏览器 / 搜索 | SkillHub #392 | 1/4 | 认证发布者 | — | 0.523 | — | SkillHub:aidata/wx-audio-list |
-| #118 | [知乎专栏文章列表采集](https://skillhub.cn/skills/zh-articles) | 浏览器 / 搜索 | SkillHub #393 | 1/4 | 认证发布者 | — | 0.523 | — | SkillHub:aidata/zh-articles |
+| #118 | [知乎专栏文章列表采集](https://skillhub.cn/skills/zh-articles) | 浏览器 / 搜索 | SkillHub #394 | 1/4 | 认证发布者 | — | 0.522 | — | SkillHub:aidata/zh-articles |
 | #119 | [AnySearch MCP](https://clawhub.ai/anysearch-ai/skills/anysearch-mcp) | 浏览器 / 搜索 | ClawHub #84 | 1/4 | 社区 / 个人 | — | 0.521 | — | ClawHub:anysearch-ai/anysearch-mcp |
 | #120 | [知乎用户信息获取工具](https://skillhub.cn/skills/zh-profile) | 浏览器 / 搜索 | SkillHub #396 | 1/4 | 认证发布者 | — | 0.521 | — | SkillHub:aidata/zh-profile |
 | #121 | [self_improving_agent](https://skillhub.cn/skills/selfimproving) | Skill 发现 / 创建 / 记忆 | SkillHub #331 | 1/4 | 社区 / 个人 | — | 0.521 | — | SkillHub:clawhub_richardan01/selfimproving |
@@ -160,9 +160,9 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #134 | [知乎回答列表采集](https://skillhub.cn/skills/zh-answer) | 浏览器 / 搜索 | SkillHub #414 | 1/4 | 认证发布者 | — | 0.512 | — | SkillHub:aidata/zh-answer |
 | #135 | [Playwright MCP](https://clawhub.ai/spiceman161/skills/playwright-mcp) | 自动化 / 连接器 / 工作流 | ClawHub #58 | 1/4 | 社区 / 个人 | — | 0.511 | — | ClawHub:spiceman161/playwright-mcp |
 | #136 | [Session-logs](https://clawhub.ai/guogang1024/skills/session-logs) | 浏览器 / 搜索 | ClawHub #59 | 1/4 | 社区 / 个人 | — | 0.510 | — | ClawHub:guogang1024/session-logs |
-| #137 | [Evolver](https://clawhub.ai/autogame-17/skills/capability-evolver) | Skill 发现 / 创建 / 记忆 | ClawHub #77 | 1/4 | 社区 / 个人 | — | 0.509 | — | ClawHub:autogame-17/capability-evolver |
-| #138 | [Blogwatcher](https://clawhub.ai/steipete/skills/blogwatcher) | 自动化 / 连接器 / 工作流 | ClawHub #61 | 1/4 | 社区 / 个人 | — | 0.508 | — | ClawHub:steipete/blogwatcher |
-| #139 | [微博数据引擎｜热搜榜·关键词搜索·微博评论](https://skillhub.cn/skills/weibo-engine) | 浏览器 / 搜索 | SkillHub #422 | 1/4 | 认证发布者 | — | 0.508 | — | SkillHub:guaikei/weibo-engine |
+| #137 | [微博数据引擎｜热搜榜·关键词搜索·微博评论](https://skillhub.cn/skills/weibo-engine) | 浏览器 / 搜索 | SkillHub #419 | 1/4 | 认证发布者 | — | 0.509 | — | SkillHub:guaikei/weibo-engine |
+| #138 | [Evolver](https://clawhub.ai/autogame-17/skills/capability-evolver) | Skill 发现 / 创建 / 记忆 | ClawHub #77 | 1/4 | 社区 / 个人 | — | 0.509 | — | ClawHub:autogame-17/capability-evolver |
+| #139 | [Blogwatcher](https://clawhub.ai/steipete/skills/blogwatcher) | 自动化 / 连接器 / 工作流 | ClawHub #61 | 1/4 | 社区 / 个人 | — | 0.508 | — | ClawHub:steipete/blogwatcher |
 | #140 | [Clawdbot Documentation Expert](https://clawhub.ai/nicholasspisak/skills/clawddocs) | 浏览器 / 搜索 | ClawHub #63 | 1/4 | 社区 / 个人 | — | 0.507 | — | ClawHub:nicholasspisak/clawddocs |
 | #141 | [ByteRover](https://clawhub.ai/byteroverinc/skills/byterover) | Skill 发现 / 创建 / 记忆 | ClawHub #69 | 1/4 | 社区 / 个人 | — | 0.503 | — | ClawHub:byteroverinc/byterover |
 | #142 | [using-superpowers](https://modelscope.cn/skills/@obra/using-superpowers) | Skill 发现 / 创建 / 记忆 | ModelScope #138、Skills.sh #301 | 2/4 | 社区 / 个人 | 87.1k | 0.502 | — | obra/superpowers/skills/using-superpowers |
@@ -188,8 +188,8 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #162 | [Exa Web Search (Free)](https://clawhub.ai/whiteknight07/skills/exa-web-search-free) | 浏览器 / 搜索 | ClawHub #113 | 1/4 | 社区 / 个人 | — | 0.477 | — | ClawHub:whiteknight07/exa-web-search-free |
 | #163 | [ModelScope 平台交互技能](https://modelscope.cn/skills/modelscope/ms-hub) | 自动化 / 连接器 / 工作流 | ModelScope #153 | 1/4 | 官方组织 | 0 | 0.475 | — | modelscope/modelscope-skills/skills/ms-hub |
 | #164 | [Browserbase Persist with captcha](https://clawhub.ai/jamesfincher/skills/browserbase) | 浏览器 / 搜索 | ClawHub #117 | 1/4 | 社区 / 个人 | — | 0.474 | — | ClawHub:jamesfincher/browserbase |
-| #165 | [Ontology（专业版）](https://skillhub.cn/skills/ontology) | Skill 发现 / 创建 / 记忆 | SkillHub #419 | 1/4 | 社区 / 个人 | — | 0.474 | — | SkillHub:user_87f6522b/ontology |
-| #166 | [Proactivity (Proactive Agent)](https://clawhub.ai/ivangdavila/skills/proactivity) | Skill 发现 / 创建 / 记忆 | ClawHub #118 | 1/4 | 社区 / 个人 | — | 0.474 | — | ClawHub:ivangdavila/proactivity |
+| #165 | [Proactivity (Proactive Agent)](https://clawhub.ai/ivangdavila/skills/proactivity) | Skill 发现 / 创建 / 记忆 | ClawHub #118 | 1/4 | 社区 / 个人 | — | 0.474 | — | ClawHub:ivangdavila/proactivity |
+| #166 | [Ontology（专业版）](https://skillhub.cn/skills/ontology) | Skill 发现 / 创建 / 记忆 | SkillHub #420 | 1/4 | 社区 / 个人 | — | 0.474 | — | SkillHub:user_87f6522b/ontology |
 | #167 | [Spotify Player](https://clawhub.ai/steipete/skills/spotify-player) | 浏览器 / 搜索 | ClawHub #123 | 1/4 | 社区 / 个人 | — | 0.470 | — | ClawHub:steipete/spotify-player |
 | #168 | [今日头条实时热榜采集工具](https://skillhub.cn/skills/tt-hot) | 浏览器 / 搜索 | SkillHub #493 | 1/4 | 认证发布者 | — | 0.470 | — | SkillHub:aidata/tt-hot |
 | #169 | [懂车帝实时热榜采集工具](https://skillhub.cn/skills/dcd-hot) | 浏览器 / 搜索 | SkillHub #496 | 1/4 | 认证发布者 | — | 0.469 | — | SkillHub:aidata/dcd-hot |
@@ -219,31 +219,31 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #193 | [Proactive Agent Skill](https://clawhub.ai/fangkelvin/skills/proactive-agent-skill) | Skill 发现 / 创建 / 记忆 | ClawHub #207 | 1/4 | 社区 / 个人 | — | 0.423 | — | ClawHub:fangkelvin/proactive-agent-skill |
 | #194 | [Cron Mastery](https://clawhub.ai/i-mw/skills/cron-mastery) | 自动化 / 连接器 / 工作流 | ClawHub #209 | 1/4 | 社区 / 个人 | — | 0.422 | — | ClawHub:i-mw/cron-mastery |
 | #195 | [Agent Browser](https://clawhub.ai/bodietron/skills/openclaw-agent-browser) | 浏览器 / 搜索 | ClawHub #215 | 1/4 | 社区 / 个人 | — | 0.419 | — | ClawHub:bodietron/openclaw-agent-browser |
-| #196 | [anti-detect-browser](https://skills.sh/antibrow/anti-detect-browser-skills/anti-detect-browser) | 浏览器 / 搜索 | Skills.sh #357 | 1/4 | 社区 / 个人 | — | 0.418 | — | antibrow/anti-detect-browser-skills |
+| #196 | [anti-detect-browser](https://skills.sh/antibrow/anti-detect-browser-skills/anti-detect-browser) | 浏览器 / 搜索 | Skills.sh #358 | 1/4 | 社区 / 个人 | — | 0.418 | — | antibrow/anti-detect-browser-skills |
 | #197 | [google-search](https://clawhub.ai/mxfeinberg/skills/google-search) | 浏览器 / 搜索 | ClawHub #220 | 1/4 | 社区 / 个人 | — | 0.416 | — | ClawHub:mxfeinberg/google-search |
-| #198 | [find-skills](https://skills.sh/vercel-react-kit.surge.sh/find-skills) | Skill 发现 / 创建 / 记忆 | Skills.sh #364 | 1/4 | 社区 / 个人 | — | 0.414 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/find-skills |
+| #198 | [find-skills](https://skills.sh/vercel-react-kit.surge.sh/find-skills) | Skill 发现 / 创建 / 记忆 | Skills.sh #363 | 1/4 | 社区 / 个人 | — | 0.414 | — | Skills.sh:vercel-react-kit.surge.sh/vercel-react-kit.surge.sh/find-skills |
 | #199 | [Financial Search Engine](https://clawhub.ai/financial-ai-analyst/skills/mx-finance-search) | 浏览器 / 搜索 | ClawHub #226 | 1/4 | 社区 / 个人 | — | 0.413 | — | ClawHub:financial-ai-analyst/mx-finance-search |
 | #200 | [Self Reflection](https://clawhub.ai/hopyky/skills/self-reflection) | Skill 发现 / 创建 / 记忆 | ClawHub #229 | 1/4 | 社区 / 个人 | — | 0.411 | — | ClawHub:hopyky/self-reflection |
 | #201 | [brave-api-search](https://clawhub.ai/broedkrummen/skills/brave-api-search) | 浏览器 / 搜索 | ClawHub #387 | 1/4 | 社区 / 个人 | — | 0.410 | — | ClawHub:broedkrummen/brave-api-search |
 | #202 | [Web Search by Desearch](https://clawhub.ai/okradze/skills/desearch-web-search) | 浏览器 / 搜索 | ClawHub #232 | 1/4 | 社区 / 个人 | — | 0.409 | — | ClawHub:okradze/desearch-web-search |
 | #203 | [moltbook-interact](https://clawhub.ai/lunarcmd/skills/moltbook-interact) | 自动化 / 连接器 / 工作流 | ClawHub #234 | 1/4 | 社区 / 个人 | — | 0.408 | — | ClawHub:lunarcmd/moltbook-interact |
 | #204 | [Self-Improving Proactive Agent](https://clawhub.ai/yueyanc/skills/self-improving-proactive-agent) | Skill 发现 / 创建 / 记忆 | ClawHub #247 | 1/4 | 社区 / 个人 | — | 0.401 | — | ClawHub:yueyanc/self-improving-proactive-agent |
-| #205 | [mcp-builder](https://skills.sh/anthropics/skills/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #482 | 1/4 | 官方组织 | — | 0.400 | — | anthropics/skills |
-| #206 | [News Aggregator](https://clawhub.ai/httencn/skills/news-aggregator) | 浏览器 / 搜索 | ClawHub #250 | 1/4 | 社区 / 个人 | — | 0.399 | — | ClawHub:httencn/news-aggregator |
-| #207 | [Computer Use](https://clawhub.ai/ram-raghav-s/skills/computer-use) | 自动化 / 连接器 / 工作流 | ClawHub #252 | 1/4 | 社区 / 个人 | — | 0.398 | — | ClawHub:ram-raghav-s/computer-use |
-| #208 | [Things Mac](https://clawhub.ai/steipete/skills/things-mac) | 浏览器 / 搜索 | ClawHub #257 | 1/4 | 社区 / 个人 | — | 0.396 | — | ClawHub:steipete/things-mac |
-| #209 | [File Manager](https://clawhub.ai/russellfei/skills/file-manager) | 自动化 / 连接器 / 工作流 | ClawHub #260 | 1/4 | 社区 / 个人 | — | 0.394 | — | ClawHub:russellfei/file-manager |
+| #205 | [News Aggregator](https://clawhub.ai/httencn/skills/news-aggregator) | 浏览器 / 搜索 | ClawHub #250 | 1/4 | 社区 / 个人 | — | 0.399 | — | ClawHub:httencn/news-aggregator |
+| #206 | [Computer Use](https://clawhub.ai/ram-raghav-s/skills/computer-use) | 自动化 / 连接器 / 工作流 | ClawHub #252 | 1/4 | 社区 / 个人 | — | 0.398 | — | ClawHub:ram-raghav-s/computer-use |
+| #207 | [Things Mac](https://clawhub.ai/steipete/skills/things-mac) | 浏览器 / 搜索 | ClawHub #257 | 1/4 | 社区 / 个人 | — | 0.396 | — | ClawHub:steipete/things-mac |
+| #208 | [File Manager](https://clawhub.ai/russellfei/skills/file-manager) | 自动化 / 连接器 / 工作流 | ClawHub #260 | 1/4 | 社区 / 个人 | — | 0.394 | — | ClawHub:russellfei/file-manager |
+| #209 | [mcp-builder](https://skills.sh/anthropics/skills/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #493 | 1/4 | 官方组织 | — | 0.393 | — | anthropics/skills |
 | #210 | [Memory Tiering](https://clawhub.ai/sarielwang93/skills/memory-tiering) | Skill 发现 / 创建 / 记忆 | ClawHub #264 | 1/4 | 社区 / 个人 | — | 0.392 | — | ClawHub:sarielwang93/memory-tiering |
-| #211 | [agent-browser](https://skills.sh/magentosh/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #402 | 1/4 | 社区 / 个人 | — | 0.390 | — | magentosh/superpowers |
-| #212 | [agent-browser](https://skills.sh/qu-skills/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #405 | 1/4 | 社区 / 个人 | — | 0.388 | — | qu-skills/superpowers |
+| #211 | [agent-browser](https://skills.sh/magentosh/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #403 | 1/4 | 社区 / 个人 | — | 0.390 | — | magentosh/superpowers |
+| #212 | [agent-browser](https://skills.sh/qu-skills/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #406 | 1/4 | 社区 / 个人 | — | 0.388 | — | qu-skills/superpowers |
 | #213 | [LinkedIn](https://clawhub.ai/biostartechnology/skills/linkedin) | 自动化 / 连接器 / 工作流 | ClawHub #273 | 1/4 | 社区 / 个人 | — | 0.387 | — | ClawHub:biostartechnology/linkedin |
 | #214 | [Tavily Web Search Skill for OpenClaw 🦀](https://clawhub.ai/goktugcy/skills/tavily-web-search-for-openclaw) | 浏览器 / 搜索 | ClawHub #274 | 1/4 | 社区 / 个人 | — | 0.386 | — | ClawHub:goktugcy/tavily-web-search-for-openclaw |
-| #215 | [mcp-builder](https://skills.sh/mcp-server-pro.surge.sh/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #411 | 1/4 | 社区 / 个人 | — | 0.384 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-builder |
+| #215 | [mcp-builder](https://skills.sh/mcp-server-pro.surge.sh/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #411 | 1/4 | 社区 / 个人 | — | 0.385 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-builder |
 | #216 | [Capability Evolver](https://clawhub.ai/kennyzir/skills/capability-evolver-pro) | Skill 发现 / 创建 / 记忆 | ClawHub #277 | 1/4 | 社区 / 个人 | — | 0.384 | — | ClawHub:kennyzir/capability-evolver-pro |
 | #217 | [heartflow](https://modelscope.cn/skills/markcell/claude-heartflow-skill) | 浏览器 / 搜索 | ModelScope #196 | 1/4 | 社区 / 个人 | 0 | 0.383 | — | yun520-1/claude-heartflow-skill |
-| #218 | [Skill Finder (Find ClawHub skills + Search Skills.sh)](https://clawhub.ai/ivangdavila/skills/skill-finder) | Skill 发现 / 创建 / 记忆 | ClawHub #280 | 1/4 | 社区 / 个人 | — | 0.383 | — | ClawHub:ivangdavila/skill-finder |
-| #219 | [agent-browser](https://skills.sh/beltsh/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #414 | 1/4 | 社区 / 个人 | — | 0.383 | — | beltsh/superpowers |
-| #220 | [agent-browser](https://skills.sh/skills-shell/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #417 | 1/4 | 社区 / 个人 | — | 0.381 | — | skills-shell/superpowers |
+| #218 | [agent-browser](https://skills.sh/beltsh/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #414 | 1/4 | 社区 / 个人 | — | 0.383 | — | beltsh/superpowers |
+| #219 | [Skill Finder (Find ClawHub skills + Search Skills.sh)](https://clawhub.ai/ivangdavila/skills/skill-finder) | Skill 发现 / 创建 / 记忆 | ClawHub #280 | 1/4 | 社区 / 个人 | — | 0.383 | — | ClawHub:ivangdavila/skill-finder |
+| #220 | [agent-browser](https://skills.sh/skills-shell/superpowers/agent-browser) | 浏览器 / 搜索 | Skills.sh #418 | 1/4 | 社区 / 个人 | — | 0.380 | — | skills-shell/superpowers |
 | #221 | [crawl4ai-skill](https://modelscope.cn/skills/@lancelin111/crawl4ai-skill) | 浏览器 / 搜索 | ModelScope #202 | 1/4 | 社区 / 个人 | 2 | 0.379 | — | lancelin111/crawl4ai-skill/skills/crawl4ai-skill |
 | #222 | [multi-account-isolation](https://skills.sh/antibrow/anti-detect-browser-skills/multi-account-isolation) | 浏览器 / 搜索 | Skills.sh #419 | 1/4 | 社区 / 个人 | — | 0.379 | — | antibrow/anti-detect-browser-skills |
 | #223 | [browser-mcp-agent](https://skills.sh/antibrow/anti-detect-browser-skills/browser-mcp-agent) | 浏览器 / 搜索 | Skills.sh #420 | 1/4 | 社区 / 个人 | — | 0.379 | — | antibrow/anti-detect-browser-skills |
@@ -252,10 +252,10 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #226 | [Find](https://clawhub.ai/ivangdavila/skills/find) | 浏览器 / 搜索 | ClawHub #292 | 1/4 | 社区 / 个人 | — | 0.376 | — | ClawHub:ivangdavila/find |
 | #227 | [Windows UI Automation](https://clawhub.ai/wwb-daniel/skills/windows-ui-automation) | 自动化 / 连接器 / 工作流 | ClawHub #294 | 1/4 | 社区 / 个人 | — | 0.375 | — | ClawHub:wwb-daniel/windows-ui-automation |
 | #228 | [Antigravity Image Generator](https://clawhub.ai/ipedrax/skills/antigravity-image-gen) | 自动化 / 连接器 / 工作流 | ClawHub #297 | 1/4 | 社区 / 个人 | — | 0.373 | — | ClawHub:ipedrax/antigravity-image-gen |
-| #229 | [Web Scraping](https://clawhub.ai/zhangqixin9527/skills/web-scraping) | 自动化 / 连接器 / 工作流 | ClawHub #301 | 1/4 | 社区 / 个人 | — | 0.371 | — | ClawHub:zhangqixin9527/web-scraping |
-| #230 | [browser-fingerprint-audit](https://skills.sh/liarjsdev/liarjs-skills/browser-fingerprint-audit) | 浏览器 / 搜索 | Skills.sh #435 | 1/4 | 社区 / 个人 | — | 0.369 | — | liarjsdev/liarjs-skills |
-| #231 | [local-personal-style-writer](https://modelscope.cn/skills/ruyuehao/local-style-writer) | 其他智能体工具 | ModelScope #261 | 1/4 | 社区 / 个人 | 0 | 0.367 | — | ruyuehao/local-personal-style-writer |
-| #232 | [mcp-apps-builder](https://skills.sh/mcp-server-pro.surge.sh/mcp-apps-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #439 | 1/4 | 社区 / 个人 | — | 0.367 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-apps-builder |
+| #229 | [mcp-apps-builder](https://skills.sh/mcp-server-pro.surge.sh/mcp-apps-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #431 | 1/4 | 社区 / 个人 | — | 0.371 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-apps-builder |
+| #230 | [Web Scraping](https://clawhub.ai/zhangqixin9527/skills/web-scraping) | 自动化 / 连接器 / 工作流 | ClawHub #301 | 1/4 | 社区 / 个人 | — | 0.371 | — | ClawHub:zhangqixin9527/web-scraping |
+| #231 | [browser-fingerprint-audit](https://skills.sh/liarjsdev/liarjs-skills/browser-fingerprint-audit) | 浏览器 / 搜索 | Skills.sh #436 | 1/4 | 社区 / 个人 | — | 0.368 | — | liarjsdev/liarjs-skills |
+| #232 | [local-personal-style-writer](https://modelscope.cn/skills/ruyuehao/local-style-writer) | 其他智能体工具 | ModelScope #261 | 1/4 | 社区 / 个人 | 0 | 0.367 | — | ruyuehao/local-personal-style-writer |
 | #233 | [topic-monitor](https://clawhub.ai/robbyczgw-cla/skills/topic-monitor) | 浏览器 / 搜索 | ClawHub #418 | 1/4 | 社区 / 个人 | — | 0.366 | — | ClawHub:robbyczgw-cla/topic-monitor |
 | #234 | [My goal is to support the community and continue creating more useful tools. If these automations prove to be very helpful to you, or if you see value in what I'm sharing, any donation, no matter how small, is welcome and will allow me to dedicate more time and resources to building new templates and contributing more solutions. https://donate.stripe.com/bJe6oGaaQ9JC1jf15gdwc01 Thank you for your interest, and I hope you find them very useful.](https://clawhub.ai/carlosfmtz/skills/social-content) | 自动化 / 连接器 / 工作流 | ClawHub #313 | 1/4 | 社区 / 个人 | — | 0.365 | — | ClawHub:carlosfmtz/social-content |
 | #235 | [Desktop Control (Windows)](https://clawhub.ai/lexylent/skills/desktop-control-win) | 自动化 / 连接器 / 工作流 | ClawHub #316 | 1/4 | 社区 / 个人 | — | 0.363 | — | ClawHub:lexylent/desktop-control-win |
@@ -267,7 +267,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #241 | [Agent Browser Core](https://clawhub.ai/codedao12/skills/agent-browser-core) | 浏览器 / 搜索 | ClawHub #333 | 1/4 | 社区 / 个人 | — | 0.355 | — | ClawHub:codedao12/agent-browser-core |
 | #242 | [Cognitive Memory](https://clawhub.ai/icemilo414/skills/cognitive-memory) | Skill 发现 / 创建 / 记忆 | ClawHub #338 | 1/4 | 社区 / 个人 | — | 0.352 | — | ClawHub:icemilo414/cognitive-memory |
 | #243 | [Agent Browser](https://clawhub.ai/fhbillwer/skills/ws-agent-browser) | 浏览器 / 搜索 | ClawHub #341 | 1/4 | 社区 / 个人 | — | 0.350 | — | ClawHub:fhbillwer/ws-agent-browser |
-| #244 | [runway-gen3-workflow](https://skills.sh/ai-video-gen-kit.surge.sh/runway-gen3-workflow) | 自动化 / 连接器 / 工作流 | Skills.sh #468 | 1/4 | 社区 / 个人 | — | 0.349 | — | Skills.sh:ai-video-gen-kit.surge.sh/ai-video-gen-kit.surge.sh/runway-gen3-workflow |
+| #244 | [runway-gen3-workflow](https://skills.sh/ai-video-gen-kit.surge.sh/runway-gen3-workflow) | 自动化 / 连接器 / 工作流 | Skills.sh #467 | 1/4 | 社区 / 个人 | — | 0.350 | — | Skills.sh:ai-video-gen-kit.surge.sh/ai-video-gen-kit.surge.sh/runway-gen3-workflow |
 | #245 | [practical-course-producer](https://modelscope.cn/skills/Tashanworld/practical-course-producer) | 自动化 / 连接器 / 工作流 | ModelScope #305 | 1/4 | 社区 / 个人 | 0 | 0.349 | — | TashanGKD/tashan-research-skills |
 | #246 | [clawsec-suite](https://clawhub.ai/davida-ps/skills/clawsec-suite) | 自动化 / 连接器 / 工作流 | ClawHub #376 | 1/4 | 社区 / 个人 | — | 0.348 | — | ClawHub:davida-ps/clawsec-suite |
 | #247 | [Upload-Post](https://clawhub.ai/victorcavero14/skills/upload-post) | 通讯 / 消息 / 电话 | ClawHub #457 | 1/4 | 社区 / 个人 | — | 0.346 | — | ClawHub:victorcavero14/upload-post |
@@ -276,8 +276,8 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #250 | [Skill Creator](https://clawhub.ai/yixinli867/skills/skill-creator-2) | Skill 发现 / 创建 / 记忆 | ClawHub #364 | 1/4 | 社区 / 个人 | — | 0.338 | — | ClawHub:yixinli867/skill-creator-2 |
 | #251 | [Clawflows](https://clawhub.ai/cluka-399/skills/clawflows) | 自动化 / 连接器 / 工作流 | ClawHub #365 | 1/4 | 社区 / 个人 | — | 0.338 | — | ClawHub:cluka-399/clawflows |
 | #252 | [Postiz is a tool to schedule social media and chat posts to 28+ channels X, LinkedIn, LinkedIn Page, Reddit, Instagram, Facebook Page, Threads, YouTube, Google My Business, TikTok, Pinterest, Dribbble, Discord, Slack, Kick, Twitch, Mastodon, Bluesky, Lemmy, Farcaster, Telegram, Nostr, VK, Medium, Dev.to, Hashnode, WordPress, ListMonk](https://clawhub.ai/nevo-david/skills/postiz) | 通讯 / 消息 / 电话 | ClawHub #367 | 1/4 | 社区 / 个人 | — | 0.337 | — | ClawHub:nevo-david/postiz |
-| #253 | [Cursor CLI Agent](https://clawhub.ai/swiftlysingh/skills/cursor-agent) | 自动化 / 连接器 / 工作流 | ClawHub #368 | 1/4 | 社区 / 个人 | — | 0.336 | — | ClawHub:swiftlysingh/cursor-agent |
-| #254 | [mcp-server](https://skills.sh/mcp-server-pro.surge.sh/mcp-server) | 自动化 / 连接器 / 工作流 | Skills.sh #491 | 1/4 | 社区 / 个人 | — | 0.335 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-server |
+| #253 | [mcp-server](https://skills.sh/mcp-server-pro.surge.sh/mcp-server) | 自动化 / 连接器 / 工作流 | Skills.sh #490 | 1/4 | 社区 / 个人 | — | 0.336 | — | Skills.sh:mcp-server-pro.surge.sh/mcp-server-pro.surge.sh/mcp-server |
+| #254 | [Cursor CLI Agent](https://clawhub.ai/swiftlysingh/skills/cursor-agent) | 自动化 / 连接器 / 工作流 | ClawHub #368 | 1/4 | 社区 / 个人 | — | 0.336 | — | ClawHub:swiftlysingh/cursor-agent |
 | #255 | [Ssh Essentials](https://clawhub.ai/arnarsson/skills/ssh-essentials) | 自动化 / 连接器 / 工作流 | ClawHub #369 | 1/4 | 社区 / 个人 | — | 0.335 | — | ClawHub:arnarsson/ssh-essentials |
 | #256 | [Linux GUI Control](https://clawhub.ai/dreamtraveler13/skills/guicountrol) | 浏览器 / 搜索 | ClawHub #383 | 1/4 | 社区 / 个人 | — | 0.328 | — | ClawHub:dreamtraveler13/guicountrol |
 | #257 | [google-search](https://clawhub.ai/fetcher-sh/skills/google-search) | 浏览器 / 搜索 | ClawHub #481 | 1/4 | 社区 / 个人 | — | 0.324 | — | ClawHub:fetcher-sh/google-search |

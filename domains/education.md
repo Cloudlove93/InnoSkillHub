@@ -80,7 +80,7 @@
 | #15 | [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | 课件 / PPT | SkillHub #363 | 1/4 | 社区 / 个人 | — | 0.504 | — | SkillHub:user_738c00b9/ai-courseware-maker |
 | #16 | [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | 课件 / PPT | SkillHub #433 | 1/4 | 认证发布者 | — | 0.502 | — | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |
 | #17 | [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | 家校沟通与教务 | ClawHub #134 | 1/4 | 社区 / 个人 | — | 0.491 | — | ClawHub:ivangdavila/productivity |
-| #18 | [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | 辅导与答疑 | SkillHub #394 | 1/4 | 社区 / 个人 | — | 0.487 | — | SkillHub:user_863b76c8/learning-feynman |
+| #18 | [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | 辅导与答疑 | SkillHub #393 | 1/4 | 社区 / 个人 | — | 0.488 | — | SkillHub:user_863b76c8/learning-feynman |
 | #19 | [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | 辅导与答疑 | ModelScope #146 | 1/4 | 社区 / 个人 | 0 | 0.482 | — | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
 | #20 | [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | 教研与教育科研 | ModelScope #295 | 1/4 | 社区 / 个人 | 0 | 0.477 | — | newdeme/monograph-writing |
 | #21 | [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | 辅导与答疑 | ModelScope #309 | 1/4 | 社区 / 个人 | 0 | 0.470 | — | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
