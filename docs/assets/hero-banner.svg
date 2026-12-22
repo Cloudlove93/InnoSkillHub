@@ -41,5 +41,5 @@
 <rect x="900" y="184" width="250" height="44" rx="13" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="206" r="5" fill="#fde68a"/>
 <text x="934" y="211" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">已发布源码</text>
-<text x="1132" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">105 个候选</text>
+<text x="1132" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">110 个候选</text>
 </svg>

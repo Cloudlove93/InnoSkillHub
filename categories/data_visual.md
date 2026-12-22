@@ -9,16 +9,16 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.957 |
-| [mermaid-diagrams](../skills/open-source/education/data_visual/mermaid-diagrams/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.942 |
-| [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.927 |
-| [cloud-monitoring-chart-generation](../skills/open-source/education/data_visual/cloud-monitoring-chart-generation/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.916 |
-| [excel-xlsx](../skills/open-source/education/data_visual/excel-xlsx/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.877 |
-| [statistical-analysis](../skills/open-source/education/data_visual/statistical-analysis/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.730 |
-| [chart-to-message-mapper](../skills/open-source/education/data_visual/chart-to-message-mapper/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
-| [chart-type-selection](../skills/open-source/education/data_visual/chart-type-selection/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
-| [waterfall-and-bridge-charts](../skills/open-source/education/data_visual/waterfall-and-bridge-charts/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
-| [excel](../skills/open-source/education/data_visual/excel/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.593 |
+| [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.837 |
+| [xlsx](../skills/open-source/education/data_visual/xlsx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.816 |
+| [mermaid-diagrams](../skills/open-source/education/data_visual/mermaid-diagrams/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.814 |
+| [cloud-monitoring-chart-generation](../skills/open-source/education/data_visual/cloud-monitoring-chart-generation/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.797 |
+| [excel-xlsx](../skills/open-source/education/data_visual/excel-xlsx/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.754 |
+| [statistical-analysis](../skills/open-source/education/data_visual/statistical-analysis/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.677 |
+| [chart-to-message-mapper](../skills/open-source/education/data_visual/chart-to-message-mapper/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.581 |
+| [chart-type-selection](../skills/open-source/education/data_visual/chart-type-selection/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.581 |
+| [waterfall-and-bridge-charts](../skills/open-source/education/data_visual/waterfall-and-bridge-charts/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.581 |
+| [excel](../skills/open-source/education/data_visual/excel/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.497 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

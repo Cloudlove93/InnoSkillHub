@@ -94,7 +94,7 @@
 | #67 | [租赁电子合同回传Skill](https://modelscope.cn/skills/AntGroup/alipay-rental-econtract-attach) | 法律 / 合同 / 诉讼 | ModelScope #242 | 1/4 | 社区 / 个人 | 0 | 0.357 | – | ModelScope:dongl1111/AntGroup/alipay-rental-econtract-attach |
 | #68 | [Stock Info Explorer](https://clawhub.ai/kys42/skills/stock-info-explorer) | 股票 / 量化 / 金融数据 | ClawHub #330 | 1/4 | 社区 / 个人 | — | 0.356 | – | ClawHub:kys42/stock-info-explorer |
 | #69 | [Tushare Pro](https://clawhub.ai/manifoldor/skills/tushare) | 股票 / 量化 / 金融数据 | ClawHub #380 | 1/4 | 社区 / 个人 | — | 0.330 | – | ClawHub:manifoldor/tushare |
-| #70 | [pricing](https://skills.sh/coreyhaines31/marketingskills/pricing) | 其他金融与法务 | Skills.sh #495 | 1/4 | 社区 / 个人 | — | 0.328 | – | coreyhaines31/marketingskills |
+| #70 | [pricing](https://skills.sh/coreyhaines31/marketingskills/pricing) | 其他金融与法务 | Skills.sh #495 | 1/4 | 社区 / 个人 | 14.3k | 0.328 | – | coreyhaines31/marketingskills |
 | #71 | [热门题材挖掘](https://modelscope.cn/skills/gdfed7/xjx-hot-theme-miner) | 股票 / 量化 / 金融数据 | ModelScope #303 | 1/4 | 社区 / 个人 | 0 | 0.324 | – | ModelScope:gdfed7/gdfed7/xjx-hot-theme-miner |
 | #72 | [akshare-stock](https://clawhub.ai/sunshine-del-ux/skills/new-akshare-stock) | 股票 / 量化 / 金融数据 | ClawHub #390 | 1/4 | 社区 / 个人 | — | 0.324 | – | ClawHub:sunshine-del-ux/new-akshare-stock |
 | #73 | [eastmoney skills](https://clawhub.ai/qqk000/skills/eastmoney-stock-simulator) | 股票 / 量化 / 金融数据 | ClawHub #398 | 1/4 | 社区 / 个人 | — | 0.320 | – | ClawHub:qqk000/eastmoney-stock-simulator |

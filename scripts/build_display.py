@@ -721,6 +721,65 @@ def write_visual_assets(published: dict, observed: dict, global_board: dict, tax
     _write_svg("favicon.svg", "\n".join(favicon), 64, 64, "InnoSkillHub")
 
 
+def sync_static_doc_counts(pub_count: int, *, verified_file: int = 0) -> None:
+    """Keep the hand-written usage/license docs in sync with catalog counts.
+
+    Only the open-source/third-class counts are rewritten; class 1 and class 2
+    remain explicit zeros and must not be overwritten by a generic regex.
+    """
+    usage = ROOT / "docs/usage.md"
+    if usage.is_file():
+        text = usage.read_text(encoding="utf-8")
+        text = re.sub(r"high_quality_candidate（\d+ 条）", f"high_quality_candidate（{pub_count} 条）", text)
+        text = re.sub(r"(第三类 开源溯源\*\*：当前 )\d+( 条)", rf"\g<1>{pub_count}\g<2>", text)
+        usage.write_text(text, encoding="utf-8")
+    policy = ROOT / "docs/license-policy.md"
+    if policy.is_file():
+        text = policy.read_text(encoding="utf-8")
+        text = re.sub(r"当前 \d+ 条教育候选", f"当前 {pub_count} 条教育候选", text)
+        text = re.sub(r"当前 \d+ 条为 `verified_file`", f"当前 {verified_file} 条为 `verified_file`", text)
+        policy.write_text(text, encoding="utf-8")
+
+
+def render_skills_index(published: list[dict]) -> str:
+    classes = class_counts(published)
+    return "\n".join([
+        "# Skills 目录",
+        "",
+        "三类版权/授权内容严格分开，统一使用 `<class>/<domain>/<subcategory>/<slug>/`：",
+        "",
+        f"- `inno-spark-only/`：第一类，只展示场景，不公开源码，标注“注册 InnoSpark 使用”（当前 {classes.get('inno-spark-only', 0)}）。",
+        f"- `commercial-apply/`：第二类，场景 + 源码，标注“商用需申请”（当前 {classes.get('commercial-apply', 0)}）。",
+        f"- `open-source/`：第三类，场景 + 源码 + 来源/许可，标注“按原许可证使用”（当前 {classes.get('open-source', 0)} 条教育候选）。",
+        "",
+        "具体模板和许可边界见 `docs/templates/`、`docs/license-policy.md`。",
+        "",
+    ])
+
+
+def render_open_source_readme(published: list[dict]) -> str:
+    open_count = class_counts(published).get("open-source", 0)
+    frontmatter = sum(1 for item in published if item.get("license_status") == "frontmatter_declared")
+    return "\n".join([
+        "# 第三类：开源溯源",
+        "",
+        "- **展示**：使用场景 + 源码 + 原仓库/路径/commit/作者/许可证",
+        "- **标注**：**按原许可证使用**",
+        f"- **当前数量**：{open_count} 条 `high_quality_candidate`（全部为教育候选；其中 {frontmatter} 条为 `frontmatter_declared`）",
+        "",
+        "目录规范：`skills/open-source/<domain>/<subcategory>/<slug>/`，例如教育课件位于 `skills/open-source/education/courseware/<slug>/`。每个条目包含：",
+        "",
+        "- `README.md`：使用场景、来源、许可证与门禁；",
+        "- `provenance.json`：原仓库/来源、路径、固定版本、作者、许可证证据；",
+        "- `source/`：仅在许可证允许再分发时公开的源码；",
+        "- `licenses/`：原 LICENSE/NOTICE，或明确说明仅有 frontmatter 声明的 `README.md`（不伪造 LICENSE）。",
+        "",
+        "只有通过 spec / license / security / static 四门禁、`archived=false` 且许可允许再分发的条目才放在本目录。观察池与待核验条目分别在 `catalog/observed.json` 和 `docs/compatibility.md`。",
+        "模板：[`docs/templates/open-source.md`](../../docs/templates/open-source.md) · 规则：[`docs/license-policy.md`](../../docs/license-policy.md)",
+        "",
+    ])
+
+
 def render_readme(published: dict, observed: dict, global_board: dict, taxonomy: dict, config: dict, metrics: dict, compatibility: dict, history: dict | None = None, github_board: dict | None = None, platform_boards: dict | None = None) -> str:
     pub_items = sorted_published(published.get("items") or [])
     obs_items = observed.get("items") or []
@@ -1143,13 +1202,13 @@ def render_skill(item: dict) -> str:
     lines = [
         f"# {name}",
         "",
-        "**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  ",
-        f"**领域**：{md(item.get('domain_label') or '教育')} / {md(item.get('subcategory_label') or item.get('primary_category_label') or '')}  ",
-        f"**收录类别**：{meta.get('label', item.get('class'))} · **{meta.get('badge', '')}**  ",
-        f"**受众**：{md('/'.join(item.get('audience') or ['unknown']))}  ",
-        f"**输出格式**：{md(', '.join(item.get('output_format') or ['other']))} · **可编辑性**：{md(item.get('editability') or 'unknown')}  ",
-        f"**许可**：{md(license_status_pill(item))}  ",
-        f"**规范**：{md(item.get('spec_status') or 'unknown')} · **安全**：{md(item.get('security_status') or 'unknown')} · **静态质量**：{md(item.get('static_quality_status') or 'unknown')}  ",
+        "**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）<br>",
+        f"**领域**：{md(item.get('domain_label') or '教育')} / {md(item.get('subcategory_label') or item.get('primary_category_label') or '')}<br>",
+        f"**收录类别**：{meta.get('label', item.get('class'))} · **{meta.get('badge', '')}**<br>",
+        f"**受众**：{md('/'.join(item.get('audience') or ['unknown']))}<br>",
+        f"**输出格式**：{md(', '.join(item.get('output_format') or ['other']))} · **可编辑性**：{md(item.get('editability') or 'unknown')}<br>",
+        f"**许可**：{md(license_status_pill(item))}<br>",
+        f"**规范**：{md(item.get('spec_status') or 'unknown')} · **安全**：{md(item.get('security_status') or 'unknown')} · **静态质量**：{md(item.get('static_quality_status') or 'unknown')}<br>",
         f"**候选排序信号**：`{ranking.get('signal_score', item.get('published_signal_score', 0)):.3f}`（不是质量分）",
         "",
         "## 使用场景",
@@ -1324,6 +1383,8 @@ def render_ranking(config: dict, global_board: dict, published: dict, observed: 
     lines.extend([
         "",
         "计算规则：缺失分量不参与，按剩余权重归一化。`repo_stars` 与平台 `skill_installs/downloads` 分列，不混用。",
+        "",
+        "优先级与教师专项：P0/P1/P2 继承 taxonomy 的主类默认优先级，实际数量受四门禁供给与主类保底约束，不为了配额删除 P2 类别。未带 `also_general` 的条目标为教师/教育专项；通用工具仍可保留，但在教育交付物分量中明显降权。",
         "",
         "## 当前全平台总榜 Top 15",
         "",
@@ -1686,11 +1747,13 @@ def search_published_projection(item: dict) -> dict:
         "domain", "domain_label", "subcategory", "subcategory_label", "primary_category", "primary_category_label",
         "audience", "subject", "grade", "output_format", "editability", "tags", "scene", "description",
         "source_platform", "platform_id", "repo", "repo_path", "commit", "source_url", "author",
-        "source_tier", "authority", "repo_stars", "repo_stars_scope", "freshness_days", "freshness_limit_days",
+        "source_tier", "authority", "priority", "teacher_specific", "repo_stars", "repo_stars_scope",
+        "freshness_days", "freshness_limit_days",
         "license", "license_status", "license_basis", "license_note", "spec_status", "security_status",
         "static_quality_status", "gates", "platform_metrics", "skill_downloads", "skill_installs",
         "crawl_rank", "path", "has_source", "collected_at", "published_signal_score",
         "published_signal_components", "published_weights_used", "ranking",
+        "observed_id", "history", "trend", "rank_change", "global_rank", "is_new", "domain_trend",
     )
     return {k: item.get(k) for k in keys if k in item}
 
@@ -1763,9 +1826,9 @@ def search_projection(published: dict, observed: dict, global_board: dict, taxon
         p: {
             "label": PLATFORM_LABELS.get(p, p),
             "count": int((boards.get(p) or {}).get("count") or 0),
-            "metric": (boards.get(p) or {}).get("metric") or (
-                "仓库 star / 权威 / 更新 / 技能覆盖" if p == "github" else f"平台原生 {platform_label}"
-            ),
+            "metric": (boards.get(p) or {}).get("metric")
+            or ((metrics.get("platforms") or {}).get(p) or {}).get("metric")
+            or ("仓库 star / 权威 / 更新 / 技能覆盖" if p == "github" else f"平台原生 {platform_label}"),
         }
         for p in PLATFORM_ORDER
     }
@@ -2015,7 +2078,7 @@ def main() -> int:
             {k: item.get(k) for k in (
                 "id", "display_name", "slug", "class", "candidate_status", "domain", "domain_label",
                 "subcategory", "subcategory_label", "primary_category",
-                "source_tier", "authority", "repo", "repo_path", "commit", "source_url",
+                "source_tier", "authority", "priority", "teacher_specific", "repo", "repo_path", "commit", "source_url",
                 "license", "license_status", "repo_stars", "freshness_days", "platform_metrics",
                 "published_signal_score", "published_signal_components", "published_weights_used",
                 "ranking", "path", "has_source",
@@ -2027,6 +2090,12 @@ def main() -> int:
     # Render human-readable pages.
     write_visual_assets(published, observed, global_board, taxonomy, history, github_board, platform_boards)
     write_text(ROOT / "README.md", render_readme(published, observed, global_board, taxonomy, config, metrics, compatibility, history, github_board, platform_boards))
+    write_text(SKILLS / "README.md", render_skills_index(pub_items))
+    write_text(SKILLS / "open-source" / "README.md", render_open_source_readme(pub_items))
+    sync_static_doc_counts(
+        len(pub_items),
+        verified_file=sum(1 for item in pub_items if item.get("license_status") == "verified_file"),
+    )
     domain_lines = [f"# {len(domain_order)} 个领域", ""]
     group_labels = {d: (g.get("label") or g.get("id")) for g in (taxonomy.get("groups") or []) for d in (g.get("domains") or [])}
     for d in domain_order:

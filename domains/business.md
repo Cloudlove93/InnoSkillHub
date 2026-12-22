@@ -131,7 +131,7 @@
 | #103 | [Copywriting](https://clawhub.ai/jk-0001/skills/copywriting) | 营销 / 增长 / 社媒 | ClawHub #138 | 1/4 | 社区 / 个人 | — | 0.462 | – | ClawHub:jk-0001/copywriting |
 | #104 | [gzh-explosive-content-detector](https://skillhub.cn/skills/gzh-explosive-content-detector) | 营销 / 增长 / 社媒 | SkillHub #445 | 1/4 | 社区 / 个人 | — | 0.460 | – | SkillHub:user_6f986b9e/gzh-explosive-content-detector |
 | #105 | [Filesystem Management](https://clawhub.ai/gtrusler/skills/clawdbot-filesystem) | 运营 / 人事 / 行政 | ClawHub #156 | 1/4 | 社区 / 个人 | — | 0.451 | – | ClawHub:gtrusler/clawdbot-filesystem |
-| #106 | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | 营销 / 增长 / 社媒 | Skills.sh #314 | 1/4 | 社区 / 个人 | — | 0.449 | – | coreyhaines31/marketingskills |
+| #106 | [seo-audit](https://skills.sh/coreyhaines31/marketingskills/seo-audit) | 营销 / 增长 / 社媒 | Skills.sh #314 | 1/4 | 社区 / 个人 | 14.3k | 0.449 | – | coreyhaines31/marketingskills |
 | #107 | [YouTube 数据助手 频道 / 视频 / 评论 / 搜索全量采集、油管博主粉丝批量抓取、海外评论客户筛选、热门榜单追踪、多频道同步监控、跨境线索导出、爆款视频内容拆解](https://skillhub.cn/skills/youtube-maxhub) | 营销 / 增长 / 社媒 | SkillHub #468 | 1/4 | 社区 / 个人 | — | 0.448 | – | SkillHub:user_2a9d366c/youtube-maxhub |
 | #108 | [SEO (Site Audit + Content Writer + Competitor Analysis)](https://clawhub.ai/ivangdavila/skills/seo) | 营销 / 增长 / 社媒 | ClawHub #217 | 1/4 | 社区 / 个人 | — | 0.443 | ▲1 | ClawHub:ivangdavila/seo |
 | #109 | [Instagram 数据助手 帖子 / 用户 / 评论 / 搜索数据采集、博主粉丝批量提取、评论意向客户筛选、海外创作者监测、定时自动爬取、线索归档、批量导出用户数据、竞品主页内容抓取](https://skillhub.cn/skills/ins) | 销售 / CRM | SkillHub #480 | 1/4 | 社区 / 个人 | — | 0.442 | ▼1 | SkillHub:user_2a9d366c/ins |
@@ -139,26 +139,26 @@
 | #111 | [小红书数据助手 笔记 / 博主 / 商品 / 搜索全量采集、笔记评论线索抓取、同城种草客户提取、爆款笔记拆解、达人粉丝批量收录、多账号监控、线索分层导出、竞品种草店铺监测](https://skillhub.cn/skills/maxhub-xhs) | 营销 / 增长 / 社媒 | SkillHub #489 | 1/4 | 社区 / 个人 | — | 0.437 | – | SkillHub:user_2a9d366c/maxhub-xhs |
 | #112 | [爆款视频拆解·短视频复刻](https://modelscope.cn/skills/beatra01/viral-video-teardown-remake) | 营销 / 增长 / 社媒 | ModelScope #329 | 1/4 | 社区 / 个人 | 0 | 0.430 | – | ModelScope:beatra01/beatra01/viral-video-teardown-remake |
 | #113 | [Marketing Skills](https://clawhub.ai/jchopard69/skills/marketing-skills) | 营销 / 增长 / 社媒 | ClawHub #195 | 1/4 | 社区 / 个人 | — | 0.429 | – | ClawHub:jchopard69/marketing-skills |
-| #114 | [marketing-psychology](https://skills.sh/coreyhaines31/marketingskills/marketing-psychology) | 营销 / 增长 / 社媒 | Skills.sh #353 | 1/4 | 社区 / 个人 | — | 0.421 | – | coreyhaines31/marketingskills |
-| #115 | [ai-seo](https://skills.sh/coreyhaines31/marketingskills/ai-seo) | 营销 / 增长 / 社媒 | Skills.sh #362 | 1/4 | 社区 / 个人 | — | 0.415 | – | coreyhaines31/marketingskills |
-| #116 | [programmatic-seo](https://skills.sh/coreyhaines31/marketingskills/programmatic-seo) | 营销 / 增长 / 社媒 | Skills.sh #375 | 1/4 | 社区 / 个人 | — | 0.406 | – | coreyhaines31/marketingskills |
-| #117 | [marketing-ideas](https://skills.sh/coreyhaines31/marketingskills/marketing-ideas) | 营销 / 增长 / 社媒 | Skills.sh #381 | 1/4 | 社区 / 个人 | — | 0.402 | – | coreyhaines31/marketingskills |
+| #114 | [marketing-psychology](https://skills.sh/coreyhaines31/marketingskills/marketing-psychology) | 营销 / 增长 / 社媒 | Skills.sh #353 | 1/4 | 社区 / 个人 | 14.3k | 0.421 | – | coreyhaines31/marketingskills |
+| #115 | [ai-seo](https://skills.sh/coreyhaines31/marketingskills/ai-seo) | 营销 / 增长 / 社媒 | Skills.sh #362 | 1/4 | 社区 / 个人 | 14.3k | 0.415 | – | coreyhaines31/marketingskills |
+| #116 | [programmatic-seo](https://skills.sh/coreyhaines31/marketingskills/programmatic-seo) | 营销 / 增长 / 社媒 | Skills.sh #375 | 1/4 | 社区 / 个人 | 14.3k | 0.406 | – | coreyhaines31/marketingskills |
+| #117 | [marketing-ideas](https://skills.sh/coreyhaines31/marketingskills/marketing-ideas) | 营销 / 增长 / 社媒 | Skills.sh #381 | 1/4 | 社区 / 个人 | 14.3k | 0.402 | – | coreyhaines31/marketingskills |
 | #118 | [sales-funnel-blueprint](https://skills.sh/autonnel/autonnel-skills/sales-funnel-blueprint) | 销售 / CRM | Skills.sh #392 | 1/4 | 社区 / 个人 | — | 0.394 | – | autonnel/autonnel-skills |
 | #119 | [Translate](https://clawhub.ai/ivangdavila/skills/translate) | 营销 / 增长 / 社媒 | ClawHub #328 | 1/4 | 社区 / 个人 | — | 0.384 | – | ClawHub:ivangdavila/translate |
 | #120 | [Larry](https://clawhub.ai/olliewazza/skills/larry) | 营销 / 增长 / 社媒 | ClawHub #278 | 1/4 | 社区 / 个人 | — | 0.384 | – | ClawHub:olliewazza/larry |
-| #121 | [minimalist-product-ad-generator](https://modelscope.cn/skills/@MiniMax-AI/minimalist-product-ad-generator) | 营销 / 增长 / 社媒 | ModelScope #372 | 1/4 | 官方组织 | 775 | 0.373 | – | MiniMax-AI/MiniMax-H3/skills/minimalist-product-ad-generator |
+| #121 | [minimalist-product-ad-generator](https://modelscope.cn/skills/@MiniMax-AI/minimalist-product-ad-generator) | 营销 / 增长 / 社媒 | ModelScope #372 | 1/4 | 官方组织 | 782 | 0.373 | – | MiniMax-AI/MiniMax-H3/skills/minimalist-product-ad-generator |
 | #122 | [OpenLX 美团酒店运营助手](https://modelscope.cn/skills/openlx/openlx-meituan-hotel-ops) | 运营 / 人事 / 行政 | ModelScope #497 | 1/4 | 社区 / 个人 | 0 | 0.371 | – | openlxcn/openlx-meituan-hotel-ops/skills/openlx-meituan-hotel-ops |
-| #123 | [sales-enablement](https://skills.sh/coreyhaines31/marketingskills/sales-enablement) | 销售 / CRM | Skills.sh #430 | 1/4 | 社区 / 个人 | — | 0.371 | – | coreyhaines31/marketingskills |
-| #124 | [lead-magnets](https://skills.sh/coreyhaines31/marketingskills/lead-magnets) | 销售 / CRM | Skills.sh #441 | 1/4 | 社区 / 个人 | — | 0.363 | – | coreyhaines31/marketingskills |
+| #123 | [sales-enablement](https://skills.sh/coreyhaines31/marketingskills/sales-enablement) | 销售 / CRM | Skills.sh #430 | 1/4 | 社区 / 个人 | 14.3k | 0.371 | – | coreyhaines31/marketingskills |
+| #124 | [lead-magnets](https://skills.sh/coreyhaines31/marketingskills/lead-magnets) | 销售 / CRM | Skills.sh #441 | 1/4 | 社区 / 个人 | 14.3k | 0.363 | – | coreyhaines31/marketingskills |
 | #125 | [标书分析技能](https://modelscope.cn/skills/luckyblade/bid-analysis-skill) | 招投标 / 采购 / 商机 | ModelScope #234 | 1/4 | 社区 / 个人 | 0 | 0.362 | – | aidevsource/Bid-Analysis-Skill |
 | #126 | [Social Media Scheduler](https://clawhub.ai/1kalin/skills/social-media-scheduler) | 营销 / 增长 / 社媒 | ClawHub #320 | 1/4 | 社区 / 个人 | — | 0.361 | – | ClawHub:1kalin/social-media-scheduler |
-| #127 | [product-marketing](https://skills.sh/coreyhaines31/marketingskills/product-marketing) | 营销 / 增长 / 社媒 | Skills.sh #464 | 1/4 | 社区 / 个人 | — | 0.347 | – | coreyhaines31/marketingskills |
+| #127 | [product-marketing](https://skills.sh/coreyhaines31/marketingskills/product-marketing) | 营销 / 增长 / 社媒 | Skills.sh #464 | 1/4 | 社区 / 个人 | 14.3k | 0.347 | – | coreyhaines31/marketingskills |
 | #128 | [Database Operations](https://clawhub.ai/jgarrison929/skills/database-operations) | 运营 / 人事 / 行政 | ClawHub #349 | 1/4 | 社区 / 个人 | — | 0.346 | – | ClawHub:jgarrison929/database-operations |
 | #129 | [Tencent Cloud Lighthouse](https://clawhub.ai/lhanyun/skills/tencentcloud-lighthouse-skill) | 运营 / 人事 / 行政 | ClawHub #353 | 1/4 | 社区 / 个人 | — | 0.344 | – | ClawHub:lhanyun/tencentcloud-lighthouse-skill |
 | #130 | [Content Writer 自媒体内容生成器](https://clawhub.ai/alexandrali1989-cell/skills/content-writer) | 营销 / 增长 / 社媒 | ClawHub #357 | 1/4 | 社区 / 个人 | — | 0.342 | – | ClawHub:alexandrali1989-cell/content-writer |
-| #131 | [community-marketing](https://skills.sh/coreyhaines31/marketingskills/community-marketing) | 营销 / 增长 / 社媒 | Skills.sh #474 | 1/4 | 社区 / 个人 | — | 0.341 | ▲1 | coreyhaines31/marketingskills |
+| #131 | [community-marketing](https://skills.sh/coreyhaines31/marketingskills/community-marketing) | 营销 / 增长 / 社媒 | Skills.sh #474 | 1/4 | 社区 / 个人 | 14.3k | 0.341 | ▲1 | coreyhaines31/marketingskills |
 | #132 | [RealTrace 社媒电商洞察](https://modelscope.cn/skills/realtrace/RealTrace) | 其他商业 | ModelScope #359 | 1/4 | 社区 / 个人 | 0 | 0.340 | ▼1 | ModelScope:realtrace/realtrace/RealTrace |
-| #133 | [ads](https://skills.sh/coreyhaines31/marketingskills/ads) | 其他商业 | Skills.sh #492 | 1/4 | 社区 / 个人 | — | 0.330 | – | coreyhaines31/marketingskills |
+| #133 | [ads](https://skills.sh/coreyhaines31/marketingskills/ads) | 其他商业 | Skills.sh #492 | 1/4 | 社区 / 个人 | 14.3k | 0.330 | – | coreyhaines31/marketingskills |
 | #134 | [Business Writing](https://clawhub.ai/teamolab/skills/business-writing) | 其他商业 | ClawHub #381 | 1/4 | 社区 / 个人 | — | 0.329 | – | ClawHub:teamolab/business-writing |
 | #135 | [SEO Intelligence &amp; Competitor Analysis Pro](https://clawhub.ai/qqyule/skills/seo-competitor-analysis) | 营销 / 增长 / 社媒 | ClawHub #401 | 1/4 | 社区 / 个人 | — | 0.318 | – | ClawHub:qqyule/seo-competitor-analysis |
 | #136 | [工业领域招投标技术方案智能审查](https://modelscope.cn/skills/MrGxx123/bid-compliance-reviewer) | 招投标 / 采购 / 商机 | ModelScope #327 | 1/4 | 社区 / 个人 | 0 | 0.312 | – | ModelScope:MrGxx123/MrGxx123/bid-compliance-reviewer |

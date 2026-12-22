@@ -68,7 +68,7 @@
 | #39 | [智能小Q-数据分析](https://modelscope.cn/skills/wbxiejackson/quickbi-smartq-chat) | 数据分析与指标 | ModelScope #238 | 1/4 | 社区 / 个人 | 0 | 0.363 | – | ModelScope:wbxiejackson/wbxiejackson/quickbi-smartq-chat |
 | #40 | [long-context](https://modelscope.cn/skills/OpenScientificSkills/long-context) | LLM / 提示词 / 智能体框架 | ModelScope #333 | 1/4 | 社区 / 个人 | 0 | 0.359 | – | davila7/claude-code-templates |
 | #41 | [nnsight-remote-interpretability](https://modelscope.cn/skills/OpenScientificSkills/nnsight-remote-interpretability) | 机器学习与模型训练 | ModelScope #338 | 1/4 | 社区 / 个人 | 0 | 0.356 | – | Orchestra-Research/AI-Research-SKILLs |
-| #42 | [analytics](https://skills.sh/coreyhaines31/marketingskills/analytics) | 数据分析与指标 | Skills.sh #486 | 1/4 | 社区 / 个人 | — | 0.334 | – | coreyhaines31/marketingskills |
+| #42 | [analytics](https://skills.sh/coreyhaines31/marketingskills/analytics) | 数据分析与指标 | Skills.sh #486 | 1/4 | 社区 / 个人 | 14.3k | 0.334 | – | coreyhaines31/marketingskills |
 | #43 | [AI PC Doctor](https://modelscope.cn/skills/llmlearningX/ai-pc-doctor) | 评测 / Benchmark | ModelScope #392 | 1/4 | 社区 / 个人 | 0 | 0.332 | – | llmlearning-x/ai-pc-skill/skills/ai-pc-doctor |
 | #44 | [OpenVINO在AI PC上加速YOLO26](https://modelscope.cn/skills/yoyowz/openvino-yolo-aipc) | 评测 / Benchmark | ModelScope #297 | 1/4 | 社区 / 个人 | 0 | 0.328 | – | ModelScope:yoyowz/yoyowz/openvino-yolo-aipc |
 | #45 | [AI Agent Helper](https://clawhub.ai/katrina-jpg/skills/ai-agent-helper) | LLM / 提示词 / 智能体框架 | ClawHub #388 | 1/4 | 社区 / 个人 | — | 0.325 | – | ClawHub:katrina-jpg/ai-agent-helper |

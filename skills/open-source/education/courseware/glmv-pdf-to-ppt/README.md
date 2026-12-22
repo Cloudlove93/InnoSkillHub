@@ -1,13 +1,13 @@
 # glmv-pdf-to-ppt
 
-**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  
-**领域**：教育 / 课件 / PPT  
-**收录类别**：第三类：开源溯源 · **按原许可证使用**  
-**受众**：both  
-**输出格式**：md, html · **可编辑性**：unknown  
-**许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）  
-**规范**：standard · **安全**：pass_with_caveat · **静态质量**：pass  
-**候选排序信号**：`0.570`（不是质量分）
+**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）<br>
+**领域**：教育 / 课件 / PPT<br>
+**收录类别**：第三类：开源溯源 · **按原许可证使用**<br>
+**受众**：both<br>
+**输出格式**：md, html · **可编辑性**：unknown<br>
+**许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）<br>
+**规范**：standard · **安全**：pass_with_caveat · **静态质量**：pass<br>
+**候选排序信号**：`0.535`（不是质量分）
 
 ## 使用场景
 
@@ -36,17 +36,17 @@ Convert a PDF (research paper, report, or any document) into a polished multi-sl
 | authority | community |
 | repo stars（仓库级） | 482 |
 | 更新天数 / 窗口 | 250 / 365 |
-| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "@zai-org/glmv-pdf-to-ppt", "downloads": 1080, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 321, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}] |
+| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "@zai-org/glmv-pdf-to-ppt", "downloads": 1080, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 321, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "@zai-org/glmv-pdf-to-ppt", "downloads": 1080, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 321, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| gate_strength | 0.900 | 0.25 |
+| gate_strength | 0.900 | 0.20 |
 | source_authority | 0.500 | 0.20 |
-| freshness | 0.315 | 0.20 |
-| skill_popularity | 0.433 | 0.15 |
-| repo_signal | 0.537 | 0.10 |
-| education_deliverable | 0.630 | 0.10 |
+| freshness | 0.315 | 0.10 |
+| skill_popularity | 0.433 | 0.10 |
+| repo_signal | 0.537 | 0.15 |
+| education_deliverable | 0.400 | 0.25 |
 
 > 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
 
@@ -54,4 +54,4 @@ Convert a PDF (research paper, report, or any document) into a polished multi-sl
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-22T03:39:55.343459+00:00`。第三方内容版权归原作者，按原许可证使用。

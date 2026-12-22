@@ -23,15 +23,15 @@
     }
   },
   "published_candidate_board": {
-    "name": "education_candidate_signal_v2",
-    "scope": "仅 29+ 个已过门槛的 high_quality_candidate；教育候选榜，不影响全平台总榜。",
+    "name": "education_candidate_signal_v3",
+    "scope": "所有已过 spec / license / security / static 四门禁的 high_quality_candidate；教师/教育交付物优先，不影响全平台总榜。",
     "weights": {
-      "gate_strength": 0.25,
+      "gate_strength": 0.2,
       "source_authority": 0.2,
-      "freshness": 0.2,
-      "skill_popularity": 0.15,
-      "repo_signal": 0.1,
-      "education_deliverable": 0.1
+      "freshness": 0.1,
+      "skill_popularity": 0.1,
+      "repo_signal": 0.15,
+      "education_deliverable": 0.25
     },
     "missing_component_policy": "按剩余权重归一化。",
     "definitions": {
@@ -40,7 +40,9 @@
       "freshness": "1 - 更新天数 / 新鲜度窗口；T1 或窄领域可按 365 天；稳定窗口默认 180 天。",
       "skill_popularity": "平台 Skill 安装/下载量 log10(1+v)/7；缺失时跳过。",
       "repo_signal": "仓库级 star log10(1+stars)/5；只代表仓库，不等于单 Skill 热度。",
-      "education_deliverable": "仅教育候选使用的交付物匹配：核心教育类、教师受众、课件可编辑性；also_general 略降权。"
+      "education_deliverable": "仅教育候选使用的交付物匹配：核心教育类、教师受众、课件可编辑性；also_general 明显降权。",
+      "priority": "P0/P1/P2 继承 taxonomy 主类默认优先级；实际数量受四门禁供给与主类保底约束，不强制删减 P2 类别。",
+      "teacher_specific": "未带 also_general 标签，表示教育/教师专项；带 also_general 的通用工具仍可保留，但不占教师专项主排序优势。"
     }
   },
   "domain_balance": {

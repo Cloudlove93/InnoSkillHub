@@ -26,7 +26,7 @@
 
 | 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |
 |---:|---|---|---|---:|---|---:|---:|---|---|
-| #1 | [frontend-design](https://modelscope.cn/skills/@anthropics/frontend-design) | 视觉 / UI 设计 | ModelScope #8、Skills.sh #14 | 2/4 | 官方组织 | 0 | 0.797 | – | anthropics/claude-code/plugins/frontend-design/skills/frontend-design |
+| #1 | [frontend-design](https://modelscope.cn/skills/@anthropics/frontend-design) | 视觉 / UI 设计 | ModelScope #8、Skills.sh #14 | 2/4 | 官方组织 | 92.8k | 0.797 | – | anthropics/claude-code/plugins/frontend-design/skills/frontend-design |
 | #2 | [remotion-best-practices](https://skills.sh/remotion-dev/skills/remotion-best-practices) | 视频 / 音频 / 动画 | Skills.sh #25、ModelScope #72 | 2/4 | 官方组织 | 2.1k | 0.772 | – | remotion-dev/skills/skills/remotion |
 | #3 | [Humanizer](https://clawhub.ai/biostartechnology/skills/humanizer) | 文案 / 写作 / 润色 | ClawHub #12、SkillHub #65 | 2/4 | 社区 / 个人 | — | 0.769 | – | ClawHub:biostartechnology/humanizer |
 | #4 | [视频短视频图片音乐音频配音口播数字人全能创作](https://skillhub.cn/skills/beatra) | 视频 / 音频 / 动画 | SkillHub #5 | 1/4 | 认证发布者 | — | 0.754 | – | SkillHub:beatra-ai/beatra |
@@ -77,29 +77,29 @@
 | #49 | [图标与AI Logo设计·品牌标识](https://skillhub.cn/skills/ai-logo-maker) | 视觉 / UI 设计 | SkillHub #137 | 1/4 | 社区 / 个人 | — | 0.630 | – | SkillHub:user_87b8e34f/ai-logo-maker |
 | #50 | [音乐](https://skillhub.cn/skills/beatra-ai-music-creator) | 视频 / 音频 / 动画 | SkillHub #200 | 1/4 | 认证发布者 | — | 0.627 | – | SkillHub:beatra-ai/beatra-ai-music-creator |
 | #51 | [hyperframes-animation](https://skills.sh/heygen-com/hyperframes/hyperframes-animation) | 视频 / 音频 / 动画 | Skills.sh #52 | 1/4 | 社区 / 个人 | — | 0.622 | – | heygen-com/hyperframes |
-| #52 | [remotion-render](https://skills.sh/remotion-dev/skills/remotion-render) | 视频 / 音频 / 动画 | Skills.sh #140 | 1/4 | 官方组织 | — | 0.622 | – | remotion-dev/skills |
-| #53 | [remotion-create](https://skills.sh/remotion-dev/skills/remotion-create) | 视频 / 音频 / 动画 | Skills.sh #141 | 1/4 | 官方组织 | — | 0.622 | ▲1 | remotion-dev/skills |
-| #54 | [remotion-captions](https://skills.sh/remotion-dev/skills/remotion-captions) | 视频 / 音频 / 动画 | Skills.sh #142 | 1/4 | 官方组织 | — | 0.621 | ▲1 | remotion-dev/skills |
+| #52 | [remotion-render](https://skills.sh/remotion-dev/skills/remotion-render) | 视频 / 音频 / 动画 | Skills.sh #140 | 1/4 | 官方组织 | 2.1k | 0.622 | – | remotion-dev/skills |
+| #53 | [remotion-create](https://skills.sh/remotion-dev/skills/remotion-create) | 视频 / 音频 / 动画 | Skills.sh #141 | 1/4 | 官方组织 | 2.1k | 0.622 | ▲1 | remotion-dev/skills |
+| #54 | [remotion-captions](https://skills.sh/remotion-dev/skills/remotion-captions) | 视频 / 音频 / 动画 | Skills.sh #142 | 1/4 | 官方组织 | 2.1k | 0.621 | ▲1 | remotion-dev/skills |
 | #55 | [GPT Image 2.5 生图器](https://skillhub.cn/skills/gpt-image-2-5-studio) | 图像生成与编辑 | SkillHub #211 | 1/4 | 认证发布者 | — | 0.621 | ▼2 | SkillHub:zhaopintong/gpt-image-2-5-studio |
 | #56 | [ai-image-generation](https://skills.sh/magentosh/superpowers/ai-image-generation) | 图像生成与编辑 | Skills.sh #55 | 1/4 | 社区 / 个人 | — | 0.620 | – | magentosh/superpowers |
-| #57 | [remotion-markup](https://skills.sh/remotion-dev/skills/remotion-markup) | 视频 / 音频 / 动画 | Skills.sh #143 | 1/4 | 官方组织 | — | 0.620 | ▲1 | remotion-dev/skills |
+| #57 | [remotion-markup](https://skills.sh/remotion-dev/skills/remotion-markup) | 视频 / 音频 / 动画 | Skills.sh #143 | 1/4 | 官方组织 | 2.1k | 0.620 | ▲1 | remotion-dev/skills |
 | #58 | [ai-video-generation](https://skills.sh/magentosh/superpowers/ai-video-generation) | 视频 / 音频 / 动画 | Skills.sh #56 | 1/4 | 社区 / 个人 | — | 0.620 | ▼1 | magentosh/superpowers |
 | #59 | [ai-avatar-video](https://skills.sh/magentosh/superpowers/ai-avatar-video) | 视频 / 音频 / 动画 | Skills.sh #57 | 1/4 | 社区 / 个人 | — | 0.619 | – | magentosh/superpowers |
 | #60 | [WorkBuddy使用指南](https://skillhub.cn/skills/workbuddy-guide) | 视觉 / UI 设计 | SkillHub #156 | 1/4 | 社区 / 个人 | — | 0.618 | – | SkillHub:indiv-gaiying/workbuddy-guide |
 | #61 | [ai-avatar-video](https://skills.sh/qu-skills/superpowers/ai-avatar-video) | 视频 / 音频 / 动画 | Skills.sh #60 | 1/4 | 社区 / 个人 | — | 0.617 | – | qu-skills/superpowers |
-| #62 | [remotion-interactivity](https://skills.sh/remotion-dev/skills/remotion-interactivity) | 视频 / 音频 / 动画 | Skills.sh #150 | 1/4 | 官方组织 | — | 0.616 | – | remotion-dev/skills |
+| #62 | [remotion-interactivity](https://skills.sh/remotion-dev/skills/remotion-interactivity) | 视频 / 音频 / 动画 | Skills.sh #150 | 1/4 | 官方组织 | 2.1k | 0.616 | – | remotion-dev/skills |
 | #63 | [ai-video-generation](https://skills.sh/qu-skills/superpowers/ai-video-generation) | 视频 / 音频 / 动画 | Skills.sh #63 | 1/4 | 社区 / 个人 | — | 0.615 | ▲2 | qu-skills/superpowers |
-| #64 | [remotion-docs](https://skills.sh/remotion-dev/skills/remotion-docs) | 视频 / 音频 / 动画 | Skills.sh #151 | 1/4 | 官方组织 | — | 0.615 | – | remotion-dev/skills |
+| #64 | [remotion-docs](https://skills.sh/remotion-dev/skills/remotion-docs) | 视频 / 音频 / 动画 | Skills.sh #151 | 1/4 | 官方组织 | 2.1k | 0.615 | – | remotion-dev/skills |
 | #65 | [baoyu-cover-image](https://modelscope.cn/skills/@jimliu/baoyu-cover-image) | 其他创意 | ModelScope #133、ClawHub #479 | 2/4 | 社区 / 个人 | 0 | 0.615 | ▼2 | jimliu/baoyu-skills/skills/baoyu-cover-image |
 | #66 | [ai-image-generation](https://skills.sh/qu-skills/superpowers/ai-image-generation) | 图像生成与编辑 | Skills.sh #64 | 1/4 | 社区 / 个人 | — | 0.615 | ▲1 | qu-skills/superpowers |
-| #67 | [remotion-saas](https://skills.sh/remotion-dev/skills/remotion-saas) | 视频 / 音频 / 动画 | Skills.sh #152 | 1/4 | 官方组织 | — | 0.615 | ▼1 | remotion-dev/skills |
-| #68 | [remotion-upgrade](https://skills.sh/remotion-dev/skills/remotion-upgrade) | 视频 / 音频 / 动画 | Skills.sh #153 | 1/4 | 官方组织 | — | 0.614 | – | remotion-dev/skills |
-| #69 | [remotion-multimedia](https://skills.sh/remotion-dev/skills/remotion-multimedia) | 视频 / 音频 / 动画 | Skills.sh #154 | 1/4 | 官方组织 | — | 0.613 | – | remotion-dev/skills |
+| #67 | [remotion-saas](https://skills.sh/remotion-dev/skills/remotion-saas) | 视频 / 音频 / 动画 | Skills.sh #152 | 1/4 | 官方组织 | 2.1k | 0.615 | ▼1 | remotion-dev/skills |
+| #68 | [remotion-upgrade](https://skills.sh/remotion-dev/skills/remotion-upgrade) | 视频 / 音频 / 动画 | Skills.sh #153 | 1/4 | 官方组织 | 2.1k | 0.614 | – | remotion-dev/skills |
+| #69 | [remotion-multimedia](https://skills.sh/remotion-dev/skills/remotion-multimedia) | 视频 / 音频 / 动画 | Skills.sh #154 | 1/4 | 官方组织 | 2.1k | 0.613 | – | remotion-dev/skills |
 | #70 | [ai-video-generation](https://skills.sh/beltsh/superpowers/ai-video-generation) | 视频 / 音频 / 动画 | Skills.sh #67 | 1/4 | 社区 / 个人 | — | 0.613 | – | beltsh/superpowers |
-| #71 | [remotion-maps](https://skills.sh/remotion-dev/skills/remotion-maps) | 视频 / 音频 / 动画 | Skills.sh #155 | 1/4 | 官方组织 | — | 0.612 | ▲1 | remotion-dev/skills |
+| #71 | [remotion-maps](https://skills.sh/remotion-dev/skills/remotion-maps) | 视频 / 音频 / 动画 | Skills.sh #155 | 1/4 | 官方组织 | 2.1k | 0.612 | ▲1 | remotion-dev/skills |
 | #72 | [ai-image-generation](https://skills.sh/beltsh/superpowers/ai-image-generation) | 图像生成与编辑 | Skills.sh #68 | 1/4 | 社区 / 个人 | — | 0.612 | ▼1 | beltsh/superpowers |
 | #73 | [ai-avatar-video](https://skills.sh/beltsh/superpowers/ai-avatar-video) | 视频 / 音频 / 动画 | Skills.sh #69 | 1/4 | 社区 / 个人 | — | 0.612 | – | beltsh/superpowers |
-| #74 | [remotion-studio](https://skills.sh/remotion-dev/skills/remotion-studio) | 视频 / 音频 / 动画 | Skills.sh #157 | 1/4 | 官方组织 | — | 0.611 | – | remotion-dev/skills |
+| #74 | [remotion-studio](https://skills.sh/remotion-dev/skills/remotion-studio) | 视频 / 音频 / 动画 | Skills.sh #157 | 1/4 | 官方组织 | 2.1k | 0.611 | – | remotion-dev/skills |
 | #75 | [summarize](https://modelscope.cn/skills/@steipete/summarize) | 视频 / 音频 / 动画 | ModelScope #50 | 1/4 | 社区 / 个人 | 0 | 0.610 | – | ModelScope:steipete/@steipete/summarize |
 | #76 | [ai-image-generation](https://skills.sh/skills-shell/superpowers/ai-image-generation) | 图像生成与编辑 | Skills.sh #71 | 1/4 | 社区 / 个人 | — | 0.610 | – | skills-shell/superpowers |
 | #77 | [ai-video-generation](https://skills.sh/skills-shell/superpowers/ai-video-generation) | 视频 / 音频 / 动画 | Skills.sh #73 | 1/4 | 社区 / 个人 | — | 0.609 | – | skills-shell/superpowers |
@@ -130,7 +130,7 @@
 | #102 | [班服文化衫设计-万维易源](https://skillhub.cn/skills/tshirt-design-showapi) | 视觉 / UI 设计 | SkillHub #283 | 1/4 | 认证发布者 | — | 0.582 | – | SkillHub:showapi/tshirt-design-showapi |
 | #103 | [ai-image-generation](https://skills.sh/bankai-skills/superpowers/ai-image-generation) | 图像生成与编辑 | Skills.sh #115 | 1/4 | 社区 / 个人 | — | 0.580 | – | bankai-skills/superpowers |
 | #104 | [ai-video-generation](https://skills.sh/bankai-skills/superpowers/ai-video-generation) | 视频 / 音频 / 动画 | Skills.sh #116 | 1/4 | 社区 / 个人 | — | 0.579 | ▲1 | bankai-skills/superpowers |
-| #105 | [h3-prompt-writing](https://modelscope.cn/skills/@MiniMax-AI/h3-prompt-writing) | 视频 / 音频 / 动画 | ModelScope #26、ModelScope #391 | 1/4 | 官方组织 | 775 | 0.579 | ▼1 | MiniMax-AI/MiniMax-H3/skills/h3-prompt-writing |
+| #105 | [h3-prompt-writing](https://modelscope.cn/skills/@MiniMax-AI/h3-prompt-writing) | 视频 / 音频 / 动画 | ModelScope #26、ModelScope #391 | 1/4 | 官方组织 | 782 | 0.579 | ▼1 | MiniMax-AI/MiniMax-H3/skills/h3-prompt-writing |
 | #106 | [ai-avatar-video](https://skills.sh/bankai-skills/superpowers/ai-avatar-video) | 视频 / 音频 / 动画 | Skills.sh #117 | 1/4 | 社区 / 个人 | — | 0.579 | – | bankai-skills/superpowers |
 | #107 | [海报设计skill](https://skillhub.cn/skills/poster) | 视觉 / UI 设计 | SkillHub #230 | 1/4 | 社区 / 个人 | — | 0.575 | – | SkillHub:user_865e3592/poster |
 | #108 | [slideshow](https://skills.sh/heygen-com/hyperframes/slideshow) | 视频 / 音频 / 动画 | Skills.sh #123 | 1/4 | 社区 / 个人 | — | 0.575 | – | heygen-com/hyperframes |
@@ -148,7 +148,7 @@
 | #120 | [product-launch-video](https://skills.sh/heygen-com/hyperframes/product-launch-video) | 视频 / 音频 / 动画 | Skills.sh #162 | 1/4 | 社区 / 个人 | — | 0.548 | – | heygen-com/hyperframes |
 | #121 | [ui-ux-pro-max](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | 视觉 / UI 设计 | Skills.sh #164 | 1/4 | 社区 / 个人 | — | 0.546 | – | nextlevelbuilder/ui-ux-pro-max-skill |
 | #122 | [去水印](https://skillhub.cn/skills/nologo-open-api) | 视频 / 音频 / 动画 | SkillHub #288 | 1/4 | 社区 / 个人 | — | 0.544 | ▲1 | SkillHub:user_bfa2fd91/nologo-open-api |
-| #123 | [3d-animation-short-generator](https://modelscope.cn/skills/@MiniMax-AI/3d-animation-short-generator) | 视频 / 音频 / 动画 | ModelScope #67 | 1/4 | 官方组织 | 775 | 0.544 | ▼1 | MiniMax-AI/MiniMax-H3/skills/3d-animation-short-generator |
+| #123 | [3d-animation-short-generator](https://modelscope.cn/skills/@MiniMax-AI/3d-animation-short-generator) | 视频 / 音频 / 动画 | ModelScope #67 | 1/4 | 官方组织 | 782 | 0.544 | ▼1 | MiniMax-AI/MiniMax-H3/skills/3d-animation-short-generator |
 | #124 | [Hyperframes](https://skillhub.cn/skills/hyperframes) | 视频 / 音频 / 动画 | SkillHub #290 | 1/4 | 社区 / 个人 | — | 0.543 | ▲1 | SkillHub:clawhub_root/hyperframes |
 | #125 | [faceless-explainer](https://skills.sh/heygen-com/hyperframes/faceless-explainer) | 视频 / 音频 / 动画 | Skills.sh #170 | 1/4 | 社区 / 个人 | — | 0.543 | ▼1 | heygen-com/hyperframes |
 | #126 | [AI照片唱歌视频](https://skillhub.cn/skills/photo-singing-video) | 视频 / 音频 / 动画 | SkillHub #292 | 1/4 | 社区 / 个人 | — | 0.542 | – | SkillHub:user_87b8e34f/photo-singing-video |
@@ -158,7 +158,7 @@
 | #130 | [好看视频视频列表采集](https://skillhub.cn/skills/bd-video-search) | 视频 / 音频 / 动画 | SkillHub #368 | 1/4 | 认证发布者 | — | 0.536 | ▼1 | SkillHub:aidata/bd-video-search |
 | #131 | [motion-graphics](https://skills.sh/heygen-com/hyperframes/motion-graphics) | 视频 / 音频 / 动画 | Skills.sh #183 | 1/4 | 社区 / 个人 | — | 0.535 | – | heygen-com/hyperframes |
 | #132 | [reverse-any-video](https://skills.sh/heygen-com/hyperframes/reverse-any-video) | 视频 / 音频 / 动画 | Skills.sh #192 | 1/4 | 社区 / 个人 | — | 0.529 | – | heygen-com/hyperframes |
-| #133 | [remotion-license](https://skills.sh/remotion-dev/skills/remotion-license) | 视频 / 音频 / 动画 | Skills.sh #285 | 1/4 | 官方组织 | — | 0.528 | – | remotion-dev/skills |
+| #133 | [remotion-license](https://skills.sh/remotion-dev/skills/remotion-license) | 视频 / 音频 / 动画 | Skills.sh #285 | 1/4 | 官方组织 | 2.1k | 0.528 | – | remotion-dev/skills |
 | #134 | [style-sampling](https://skills.sh/heygen-com/hyperframes/style-sampling) | 视频 / 音频 / 动画 | Skills.sh #194 | 1/4 | 社区 / 个人 | — | 0.528 | – | heygen-com/hyperframes |
 | #135 | [tl_video_downloader](https://skillhub.cn/skills/yt-dlp-downloader) | 视频 / 音频 / 动画 | SkillHub #325 | 1/4 | 社区 / 个人 | — | 0.524 | – | SkillHub:clawhub_roykingw/yt-dlp-downloader |
 | #136 | [小红薯视频口播文案提取工具](https://skillhub.cn/skills/xiaohs-caption) | 文案 / 写作 / 润色 | SkillHub #393 | 1/4 | 认证发布者 | — | 0.523 | – | SkillHub:aidata/xiaohs-caption |
@@ -200,7 +200,7 @@
 | #172 | [image-outpainting](https://skills.sh/prime-skills/runcomfy-agent-skills/image-outpainting) | 其他创意 | Skills.sh #261 | 1/4 | 社区 / 个人 | — | 0.485 | ▼1 | prime-skills/runcomfy-agent-skills |
 | #173 | [video-outpainting](https://skills.sh/prime-skills/runcomfy-agent-skills/video-outpainting) | 其他创意 | Skills.sh #263 | 1/4 | 社区 / 个人 | — | 0.484 | ▼1 | prime-skills/runcomfy-agent-skills |
 | #174 | [review-animations](https://skills.sh/emilkowalski/skills/review-animations) | 其他创意 | Skills.sh #264 | 1/4 | 社区 / 个人 | — | 0.483 | ▲1 | emilkowalski/skills |
-| #175 | [remotion-elements](https://skills.sh/remotion-dev/skills/remotion-elements) | 视频 / 音频 / 动画 | Skills.sh #348 | 1/4 | 官方组织 | — | 0.483 | ▼1 | remotion-dev/skills |
+| #175 | [remotion-elements](https://skills.sh/remotion-dev/skills/remotion-elements) | 视频 / 音频 / 动画 | Skills.sh #348 | 1/4 | 官方组织 | 2.1k | 0.483 | ▼1 | remotion-dev/skills |
 | #176 | [stitch-design-taste](https://skills.sh/leonxlnx/taste-skill/stitch-design-taste) | 视觉 / UI 设计 | Skills.sh #269 | 1/4 | 社区 / 个人 | — | 0.480 | – | leonxlnx/taste-skill |
 | #177 | [ai-music](https://skills.sh/prime-skills/runcomfy-agent-skills/ai-music) | 视频 / 音频 / 动画 | Skills.sh #270 | 1/4 | 社区 / 个人 | — | 0.479 | – | prime-skills/runcomfy-agent-skills |
 | #178 | [HTML视频合成路由入口](https://skillhub.cn/skills/hyperframes) | 视频 / 音频 / 动画 | SkillHub #477 | 1/4 | 认证发布者 | — | 0.479 | – | SkillHub:org-b6kzcl68/hyperframes |
@@ -226,7 +226,7 @@
 | #198 | [chinese-novelist](https://modelscope.cn/skills/@echoleesong/chinese-novelist) | 文案 / 写作 / 润色 | ModelScope #77 | 1/4 | 社区 / 个人 | 0 | 0.451 | – | echoleesong/claude-skills-plugin/skills/chinese-novelist |
 | #199 | [图片转prompt](https://modelscope.cn/skills/fluentlc/image-to-prompt-skill) | 其他创意 | ModelScope #78 | 1/4 | 社区 / 个人 | 0 | 0.450 | ▲1 | fluentlc/shiny-skills/image-to-prompt-skill |
 | #200 | [中文去AI味](https://skillhub.cn/skills/humanizer-zh) | 文案 / 写作 / 润色 | SkillHub #466 | 1/4 | 社区 / 个人 | — | 0.449 | ▼1 | SkillHub:user_05fa8b39/humanizer-zh |
-| #201 | [music-video-subtitle-generator](https://modelscope.cn/skills/@MiniMax-AI/mv-subtitle-skill-confirmed) | 视频 / 音频 / 动画 | ModelScope #235 | 1/4 | 官方组织 | 781 | 0.447 | – | MiniMax-AI/MiniMax-H3/skills/mv-subtitle-skill-confirmed |
+| #201 | [music-video-subtitle-generator](https://modelscope.cn/skills/@MiniMax-AI/mv-subtitle-skill-confirmed) | 视频 / 音频 / 动画 | ModelScope #235 | 1/4 | 官方组织 | 782 | 0.447 | – | MiniMax-AI/MiniMax-H3/skills/mv-subtitle-skill-confirmed |
 | #202 | [视频短视频图片音乐音频配音口播数字人全能创作](https://modelscope.cn/skills/beatra01/beatra) | 视频 / 音频 / 动画 | ModelScope #296 | 1/4 | 社区 / 个人 | 0 | 0.447 | – | ModelScope:beatra01/beatra01/beatra |
 | #203 | [漫剧镜头生成·AI漫剧制作](https://skillhub.cn/skills/ai-comic-drama-shot-maker) | 视频 / 音频 / 动画 | SkillHub #471 | 1/4 | 社区 / 个人 | — | 0.447 | – | SkillHub:user_87b8e34f/ai-comic-drama-shot-maker |
 | #204 | [即梦-文生图 CLI 技能，让你的智能体通过 即梦 CLI 生成图片](https://skillhub.cn/skills/jimeng-cli-text2image) | 图像生成与编辑 | SkillHub #476 | 1/4 | 社区 / 个人 | — | 0.444 | – | SkillHub:user_c1d16043/jimeng-cli-text2image |
@@ -241,7 +241,7 @@
 | #213 | [wechat-draft-writer](https://modelscope.cn/skills/anruowang/wechat-draft-writer) | 文案 / 写作 / 润色 | ModelScope #151 | 1/4 | 社区 / 个人 | 0 | 0.408 | – | ModelScope:anruowang/anruowang/wechat-draft-writer |
 | #214 | [huashu-design](https://modelscope.cn/skills/silencezhang/huashu-design) | 视觉 / UI 设计 | ModelScope #160 | 1/4 | 社区 / 个人 | 0 | 0.403 | – | alchaincyf/huashu-design |
 | #215 | [Design-Experience-Analysis](https://modelscope.cn/skills/WenjiaWang/design-experience-analysis) | 视觉 / UI 设计 | ModelScope #352 | 1/4 | 社区 / 个人 | 0 | 0.402 | – | ModelScope:WenjiaWang/WenjiaWang/design-experience-analysis |
-| #216 | [brand-promo-video-generator](https://modelscope.cn/skills/@MiniMax-AI/brand-promo-video-generator) | 视频 / 音频 / 动画 | ModelScope #325 | 1/4 | 官方组织 | 775 | 0.399 | – | MiniMax-AI/MiniMax-H3/skills/brand-promo-video-generator |
+| #216 | [brand-promo-video-generator](https://modelscope.cn/skills/@MiniMax-AI/brand-promo-video-generator) | 视频 / 音频 / 动画 | ModelScope #325 | 1/4 | 官方组织 | 782 | 0.399 | – | MiniMax-AI/MiniMax-H3/skills/brand-promo-video-generator |
 | #217 | [UI/UX Design Guide](https://clawhub.ai/itsjustdri/skills/ui-ux-design) | 视觉 / UI 设计 | ClawHub #253 | 1/4 | 社区 / 个人 | — | 0.398 | – | ClawHub:itsjustdri/ui-ux-design |
 | #218 | [image-to-ui](https://skills.sh/uizze/uizze/image-to-ui) | 其他创意 | Skills.sh #387 | 1/4 | 社区 / 个人 | — | 0.398 | – | uizze/uizze |
 | #219 | [seedance-20](https://modelscope.cn/skills/@emily2040/seedance-2.0) | 视频 / 音频 / 动画 | ModelScope #324 | 1/4 | 社区 / 个人 | 0 | 0.396 | – | emily2040/seedance-2.0 |
@@ -251,14 +251,14 @@
 | #223 | [ffmpeg-video-editor](https://clawhub.ai/mahmoudadelbghany/skills/ffmpeg-video-editor) | 视频 / 音频 / 动画 | ClawHub #271 | 1/4 | 社区 / 个人 | — | 0.388 | – | ClawHub:mahmoudadelbghany/ffmpeg-video-editor |
 | #224 | [novel-writer](https://modelscope.cn/skills/@js-mark/novel-writer) | 文案 / 写作 / 润色 | ModelScope #192 | 1/4 | 社区 / 个人 | 2 | 0.385 | – | js-mark/super-client-r/skills/novel-writer/skills/novel-writer |
 | #225 | [va-video-understand](https://modelscope.cn/skills/jianbing181/video_read_onnx_skill) | 媒体处理与转写 | ModelScope #475 | 1/4 | 社区 / 个人 | 0 | 0.382 | – | jianbingz/video_read_onnx_skill |
-| #226 | [handdrawn-live-video-generator](https://modelscope.cn/skills/@MiniMax-AI/handdrawn-live-video-generator) | 视频 / 音频 / 动画 | ModelScope #357 | 1/4 | 官方组织 | 775 | 0.381 | – | MiniMax-AI/MiniMax-H3/skills/handdrawn-live-video-generator |
+| #226 | [handdrawn-live-video-generator](https://modelscope.cn/skills/@MiniMax-AI/handdrawn-live-video-generator) | 视频 / 音频 / 动画 | ModelScope #357 | 1/4 | 官方组织 | 782 | 0.381 | – | MiniMax-AI/MiniMax-H3/skills/handdrawn-live-video-generator |
 | #227 | [Video Transcript Downloader](https://clawhub.ai/steipete/skills/video-transcript-downloader) | 视频 / 音频 / 动画 | ClawHub #284 | 1/4 | 社区 / 个人 | — | 0.380 | – | ClawHub:steipete/video-transcript-downloader |
 | #228 | [视频生成·AI视频与图生视频工作室](https://modelscope.cn/skills/beatra01/beatra-ai-video-studio) | 视频 / 音频 / 动画 | ModelScope #395 | 1/4 | 社区 / 个人 | 0 | 0.378 | – | ModelScope:beatra01/beatra01/beatra-ai-video-studio |
 | #229 | [分镜生成器](https://modelscope.cn/skills/beatra01/ai-storyboard-generator) | 视频 / 音频 / 动画 | ModelScope #396 | 1/4 | 社区 / 个人 | 0 | 0.377 | – | ModelScope:beatra01/beatra01/ai-storyboard-generator |
 | #230 | [海报设计工作室](https://modelscope.cn/skills/beatra01/poster-design-studio) | 视觉 / UI 设计 | ModelScope #398 | 1/4 | 社区 / 个人 | 0 | 0.376 | – | ModelScope:beatra01/beatra01/poster-design-studio |
 | #231 | [spine-animation](https://modelscope.cn/skills/@genielabsopensource/spine-animation-ai) | 视频 / 音频 / 动画 | ModelScope #316 | 1/4 | 社区 / 个人 | 25 | 0.373 | – | genielabsopensource/spine-animation-ai |
 | #232 | [Frontend Design](https://clawhub.ai/ivangdavila/skills/frontend) | 视觉 / UI 设计 | ClawHub #300 | 1/4 | 社区 / 个人 | — | 0.372 | – | ClawHub:ivangdavila/frontend |
-| #233 | [paper-collage-explainer-generator](https://modelscope.cn/skills/@MiniMax-AI/paper-collage-explainer-generator) | 视频 / 音频 / 动画 | ModelScope #379 | 1/4 | 官方组织 | 781 | 0.370 | – | MiniMax-AI/MiniMax-H3/skills/paper-collage-explainer-generator |
+| #233 | [paper-collage-explainer-generator](https://modelscope.cn/skills/@MiniMax-AI/paper-collage-explainer-generator) | 视频 / 音频 / 动画 | ModelScope #379 | 1/4 | 官方组织 | 782 | 0.370 | – | MiniMax-AI/MiniMax-H3/skills/paper-collage-explainer-generator |
 | #234 | [AI音乐生成与写歌](https://modelscope.cn/skills/beatra01/beatra-ai-music-creator) | 视频 / 音频 / 动画 | ModelScope #439 | 1/4 | 社区 / 个人 | 0 | 0.369 | – | ModelScope:beatra01/beatra01/beatra-ai-music-creator |
 | #235 | [ui-ux-pro-max](https://modelscope.cn/skills/@diegosouzapw/ui-ux-pro-max-lukebaze) | 视觉 / UI 设计 | ModelScope #305 | 1/4 | 社区 / 个人 | 6 | 0.368 | – | diegosouzapw/awesome-omni-skill/skills/development/ui-ux-pro-max-lukebaze |
 | #236 | [local-image-generation](https://modelscope.cn/skills/@juan-oy/local-image-gen-aipc) | 图像生成与编辑 | ModelScope #224 | 1/4 | 社区 / 个人 | 0 | 0.367 | – | ModelScope:jakexiao/@juan-oy/local-image-gen-aipc |
@@ -267,7 +267,7 @@
 | #239 | [video-editing-skills](https://modelscope.cn/skills/@liangali/video-editing-skills) | 视频 / 音频 / 动画 | ModelScope #228 | 1/4 | 社区 / 个人 | 16 | 0.365 | – | liangali/video-editing-skills |
 | #240 | [hyperframes-media](https://skills.sh/heygen-com/hyperframes/hyperframes-media) | 视频 / 音频 / 动画 | Skills.sh #446 | 1/4 | 社区 / 个人 | — | 0.360 | – | heygen-com/hyperframes |
 | #241 | [音乐生成工作室](https://modelscope.cn/skills/beatra01/music-generation-studio) | 视频 / 音频 / 动画 | ModelScope #459 | 1/4 | 社区 / 个人 | 0 | 0.358 | – | ModelScope:beatra01/beatra01/music-generation-studio |
-| #242 | [novel-generator](https://modelscope.cn/skills/@majiayu000/novel-generator) | 文案 / 写作 / 润色 | ModelScope #241 | 1/4 | 社区 / 个人 | 0 | 0.358 | – | majiayu000/claude-skill-registry/skills/data/novel-generator |
+| #242 | [novel-generator](https://modelscope.cn/skills/@majiayu000/novel-generator) | 文案 / 写作 / 润色 | ModelScope #241 | 1/4 | 社区 / 个人 | 127 | 0.358 | – | majiayu000/claude-skill-registry/skills/data/novel-generator |
 | #243 | [glm-image-gen](https://modelscope.cn/skills/@zai-org/glm-image-gen) | 视觉 / UI 设计 | ModelScope #249 | 1/4 | 社区 / 个人 | 142 | 0.354 | – | zai-org/GLM-skills/skills/glm-image-gen |
 | #244 | [Wonda](https://clawhub.ai/degausai/skills/wonda) | 视频 / 音频 / 动画 | ClawHub #337 | 1/4 | 社区 / 个人 | — | 0.353 | – | ClawHub:degausai/wonda |
 | #245 | [小说推文视频生成](https://modelscope.cn/skills/beatra01/novel-promo-video-maker) | 视频 / 音频 / 动画 | ModelScope #479 | 1/4 | 社区 / 个人 | 0 | 0.351 | – | ModelScope:beatra01/beatra01/novel-promo-video-maker |
@@ -279,8 +279,8 @@
 | #251 | [AI Image Generation](https://clawhub.ai/ivangdavila/skills/image-generation) | 图像生成与编辑 | ClawHub #356 | 1/4 | 社区 / 个人 | — | 0.342 | – | ClawHub:ivangdavila/image-generation |
 | #252 | [remotion-render](https://skills.sh/qu-skills/superpowers/remotion-render) | 视频 / 音频 / 动画 | Skills.sh #475 | 1/4 | 社区 / 个人 | — | 0.341 | – | qu-skills/superpowers |
 | #253 | [remotion-render](https://skills.sh/beltsh/superpowers/remotion-render) | 视频 / 音频 / 动画 | Skills.sh #481 | 1/4 | 社区 / 个人 | — | 0.337 | ▲2 | beltsh/superpowers |
-| #254 | [video](https://skills.sh/coreyhaines31/marketingskills/video) | 其他创意 | Skills.sh #483 | 1/4 | 社区 / 个人 | — | 0.336 | ▼1 | coreyhaines31/marketingskills |
-| #255 | [image](https://skills.sh/coreyhaines31/marketingskills/image) | 其他创意 | Skills.sh #485 | 1/4 | 社区 / 个人 | — | 0.335 | ▼1 | coreyhaines31/marketingskills |
+| #254 | [video](https://skills.sh/coreyhaines31/marketingskills/video) | 其他创意 | Skills.sh #483 | 1/4 | 社区 / 个人 | 14.3k | 0.336 | ▼1 | coreyhaines31/marketingskills |
+| #255 | [image](https://skills.sh/coreyhaines31/marketingskills/image) | 其他创意 | Skills.sh #485 | 1/4 | 社区 / 个人 | 14.3k | 0.335 | ▼1 | coreyhaines31/marketingskills |
 | #256 | [DeskClaw 电商视频全能版 1.3.1](https://modelscope.cn/skills/cartman/ecomm-video-allinone-v131) | 视频 / 音频 / 动画 | ModelScope #287 | 1/4 | 社区 / 个人 | 0 | 0.333 | – | Cartmanfku/ecomm-video-allinone |
 | #257 | [remotion-render](https://skills.sh/skills-shell/superpowers/remotion-render) | 视频 / 音频 / 动画 | Skills.sh #488 | 1/4 | 社区 / 个人 | — | 0.333 | – | skills-shell/superpowers |
 | #258 | [中文字幕技术规范 - 视频翻译](https://modelscope.cn/skills/zzzzzsm/SubtitleTech-Video) | 视频 / 音频 / 动画 | ModelScope #346 | 1/4 | 社区 / 个人 | 0 | 0.331 | – | ModelScope:zzzzzsm/zzzzzsm/SubtitleTech-Video |
@@ -296,7 +296,7 @@
 | #268 | [Image Editing](https://clawhub.ai/ivangdavila/skills/image-edit) | 图像生成与编辑 | ClawHub #433 | 1/4 | 社区 / 个人 | — | 0.301 | – | ClawHub:ivangdavila/image-edit |
 | #269 | [Canvas Design](https://clawhub.ai/sohamganatra/skills/canvas-design-2) | 视觉 / UI 设计 | ClawHub #437 | 1/4 | 社区 / 个人 | — | 0.299 | – | ClawHub:sohamganatra/canvas-design-2 |
 | #270 | [抖音脚本与抖音文案制作](https://modelscope.cn/skills/beatra01/douyin-video-script-maker) | 视频 / 音频 / 动画 | ModelScope #482 | 1/4 | 社区 / 个人 | 0 | 0.291 | – | ModelScope:beatra01/beatra01/douyin-video-script-maker |
-| #271 | [storyboard-creator](https://modelscope.cn/skills/@majiayu000/storyboard-creator) | 视频 / 音频 / 动画 | ModelScope #374 | 1/4 | 社区 / 个人 | 0 | 0.286 | – | majiayu000/claude-skill-registry/skills/data/storyboard-creator |
+| #271 | [storyboard-creator](https://modelscope.cn/skills/@majiayu000/storyboard-creator) | 视频 / 音频 / 动画 | ModelScope #374 | 1/4 | 社区 / 个人 | 127 | 0.286 | – | majiayu000/claude-skill-registry/skills/data/storyboard-creator |
 | #272 | [comfyui-character-gen](https://modelscope.cn/skills/@mckruz/comfyui-character-gen) | 视频 / 音频 / 动画 | ModelScope #376 | 1/4 | 社区 / 个人 | 21 | 0.285 | – | mckruz/comfyui-expert/skills/comfyui-character-gen |
 | #273 | [Frontend Design Pro — 专业前端设计规范](https://clawhub.ai/antonia-sz/skills/frontend-design-pro) | 视觉 / UI 设计 | ClawHub #476 | 1/4 | 社区 / 个人 | — | 0.279 | – | ClawHub:antonia-sz/frontend-design-pro |
 | #274 | [Qwen Image](https://clawhub.ai/robin797860/skills/qwen-image) | 图像生成与编辑 | ClawHub #484 | 1/4 | 社区 / 个人 | — | 0.274 | – | ClawHub:robin797860/qwen-image |

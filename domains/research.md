@@ -40,7 +40,7 @@
 | #9 | [专利初稿助手](https://skillhub.cn/skills/patent-drafting-cn) | 科研项目、专利与成果管理 | SkillHub #111 | 1/4 | 社区 / 个人 | — | 0.644 | – | SkillHub:user_9c63fdb4/patent-drafting-cn |
 | #10 | [全球12亿文献知识库（8千万中文期刊可下载）](https://skillhub.cn/skills/global-biblio-base) | 文献检索与综述 | SkillHub #133 | 1/4 | 社区 / 个人 | — | 0.632 | – | SkillHub:user_814dbe54/global-biblio-base |
 | #11 | [专利答复助手](https://skillhub.cn/skills/patent-oa-response-cn) | 科研项目、专利与成果管理 | SkillHub #140 | 1/4 | 社区 / 个人 | — | 0.628 | – | SkillHub:user_9c63fdb4/patent-oa-response-cn |
-| #12 | [research](https://skills.sh/mattpocock/skills/research) | 科研项目、专利与成果管理 | Skills.sh #80 | 1/4 | 社区 / 个人 | — | 0.605 | – | mattpocock/skills |
+| #12 | [research](https://skills.sh/mattpocock/skills/research) | 科研项目、专利与成果管理 | Skills.sh #80 | 1/4 | 社区 / 个人 | 5.9k | 0.605 | – | mattpocock/skills |
 | #13 | [专利查新](https://skillhub.cn/skills/patent-novelty-i) | 科研项目、专利与成果管理 | SkillHub #223 | 1/4 | 社区 / 个人 | — | 0.579 | – | SkillHub:user_947372bf/patent-novelty-i |
 | #14 | [知嘟嘟专利查新](https://skillhub.cn/skills/zhidudu-patent-novelty) | 科研项目、专利与成果管理 | SkillHub #237 | 1/4 | 社区 / 个人 | — | 0.571 | – | SkillHub:user_f5211259/zhidudu-patent-novelty |
 | #15 | [论文写作全流程助手](https://skillhub.cn/skills/thesis-writing-companion) | 科研写作与投稿 | SkillHub #305 | 1/4 | 认证发布者 | — | 0.570 | – | SkillHub:laoxi/thesis-writing-companion |

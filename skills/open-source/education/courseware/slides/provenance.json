@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-21T18:58:03.490296+00:00",
-  "run_id": "edu-20261221-v02-top500-published-r3",
+  "collected_at": "2026-12-22T03:39:55.343459+00:00",
+  "run_id": "edu-20261222-v02-published-r5",
   "source_link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/435d25c34b0667df8b62fd31f18866adf9fd948a/.claude/skills/slides"
 }

@@ -1,13 +1,13 @@
 # ppt-generation
 
-**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  
-**领域**：教育 / 课件 / PPT  
-**收录类别**：第三类：开源溯源 · **按原许可证使用**  
-**受众**：both  
-**输出格式**：pptx, image · **可编辑性**：unknown  
-**许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
-**规范**：standard · **安全**：pass · **静态质量**：pass  
-**候选排序信号**：`0.894`（不是质量分）
+**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）<br>
+**领域**：教育 / 课件 / PPT<br>
+**收录类别**：第三类：开源溯源 · **按原许可证使用**<br>
+**受众**：both<br>
+**输出格式**：pptx, image · **可编辑性**：unknown<br>
+**许可**：MIT（已保留独立 LICENSE/COPYING 文件）<br>
+**规范**：standard · **安全**：pass · **静态质量**：pass<br>
+**候选排序信号**：`0.830`（不是质量分）
 
 ## 使用场景
 
@@ -41,12 +41,12 @@ Use this skill when the user requests to generate, create, or make presentations
 
 | 候选信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| gate_strength | 1.000 | 0.25 |
+| gate_strength | 1.000 | 0.20 |
 | source_authority | 1.000 | 0.20 |
-| freshness | 1.000 | 0.20 |
-| skill_popularity | 0.446 | 0.15 |
-| repo_signal | 0.988 | 0.10 |
-| education_deliverable | 0.780 | 0.10 |
+| freshness | 1.000 | 0.10 |
+| skill_popularity | 0.446 | 0.10 |
+| repo_signal | 0.988 | 0.15 |
+| education_deliverable | 0.550 | 0.25 |
 
 > 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
 
@@ -54,4 +54,4 @@ Use this skill when the user requests to generate, create, or make presentations
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-22T03:39:55.343459+00:00`。第三方内容版权归原作者，按原许可证使用。

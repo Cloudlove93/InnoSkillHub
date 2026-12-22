@@ -9,15 +9,15 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.947 |
-| [systematic-literature-review](../skills/open-source/education/research_teaching/systematic-literature-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.928 |
-| [scientific-thinking-literature-review](../skills/open-source/education/research_teaching/scientific-thinking-literature-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.900 |
-| [bgpt-paper-search](../skills/open-source/education/research_teaching/bgpt-paper-search/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.895 |
-| [alphaxiv](../skills/open-source/education/research_teaching/alphaxiv/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.884 |
-| [nature-citation](../skills/open-source/education/research_teaching/nature-citation/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.861 |
-| [canvas-peer-review-manager](../skills/open-source/education/research_teaching/canvas-peer-review-manager/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.798 |
-| [paper-lookup](../skills/open-source/education/research_teaching/paper-lookup/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.730 |
-| [arxiv-preflight](../skills/open-source/education/research_teaching/arxiv-preflight/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.719 |
+| [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.823 |
+| [systematic-literature-review](../skills/open-source/education/research_teaching/systematic-literature-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.815 |
+| [scientific-thinking-literature-review](../skills/open-source/education/research_teaching/scientific-thinking-literature-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.783 |
+| [bgpt-paper-search](../skills/open-source/education/research_teaching/bgpt-paper-search/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.776 |
+| [alphaxiv](../skills/open-source/education/research_teaching/alphaxiv/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.761 |
+| [nature-citation](../skills/open-source/education/research_teaching/nature-citation/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.751 |
+| [canvas-peer-review-manager](../skills/open-source/education/research_teaching/canvas-peer-review-manager/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.743 |
+| [paper-lookup](../skills/open-source/education/research_teaching/paper-lookup/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.677 |
+| [arxiv-preflight](../skills/open-source/education/research_teaching/arxiv-preflight/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.652 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

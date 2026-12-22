@@ -30,7 +30,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #3 | [ontology](https://clawhub.ai/oswalpalash/skills/ontology) | Skill 发现 / 创建 / 记忆 | ClawHub #5、SkillHub #97、ModelScope #107 | 3/4 | 社区 / 个人 | 0 | 0.818 | – | ClawHub:oswalpalash/ontology |
 | #4 | [Proactive Agent](https://clawhub.ai/halthelobster/skills/proactive-agent) | Skill 发现 / 创建 / 记忆 | ClawHub #8、SkillHub #43、ModelScope #276 | 3/4 | 社区 / 个人 | 9 | 0.808 | – | halthelobster/proactive-agent |
 | #5 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | Skill 发现 / 创建 / 记忆 | Skills.sh #1、ModelScope #18 | 2/4 | 官方组织 | 10.4k | 0.806 | – | vercel-labs/skills/skills/find-skills |
-| #6 | [skill-creator](https://modelscope.cn/skills/@anthropics/skill-creator) | Skill 发现 / 创建 / 记忆 | ModelScope #6、Skills.sh #212 | 2/4 | 官方组织 | 0 | 0.775 | – | anthropics/claude-plugins-official/plugins/skill-creator/skills/skill-creator |
+| #6 | [skill-creator](https://modelscope.cn/skills/@anthropics/skill-creator) | Skill 发现 / 创建 / 记忆 | ModelScope #6、Skills.sh #212 | 2/4 | 官方组织 | 92.8k | 0.775 | – | anthropics/claude-plugins-official/plugins/skill-creator/skills/skill-creator |
 | #7 | [Skill Creator](https://clawhub.ai/chindden/skills/skill-creator) | Skill 发现 / 创建 / 记忆 | ClawHub #19、SkillHub #49 | 2/4 | 社区 / 个人 | — | 0.768 | – | ClawHub:chindden/skill-creator |
 | #8 | [Auto-Updater Skill](https://clawhub.ai/maximeprades/skills/auto-updater) | 自动化 / 连接器 / 工作流 | ClawHub #21、SkillHub #121 | 2/4 | 社区 / 个人 | — | 0.755 | – | ClawHub:maximeprades/auto-updater |
 | #9 | [技能发现·Find Skills](https://skillhub.cn/skills/find-skills) | Skill 发现 / 创建 / 记忆 | SkillHub #8 | 1/4 | 认证发布者 | — | 0.751 | – | SkillHub:indiv-guipi/find-skills |
@@ -118,7 +118,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #91 | [Evolver](https://clawhub.ai/autogame-17/skills/evolver) | Skill 发现 / 创建 / 记忆 | ClawHub #27 | 1/4 | 社区 / 个人 | — | 0.547 | – | ClawHub:autogame-17/evolver |
 | #92 | [蒲公英博主搜索采集](https://skillhub.cn/skills/pgy-blogger-search) | 浏览器 / 搜索 | SkillHub #351 | 1/4 | 认证发布者 | — | 0.545 | – | SkillHub:aidata/pgy-blogger-search |
 | #93 | [蒲公英热门笔记采集](https://skillhub.cn/skills/pgy-note-search) | 浏览器 / 搜索 | SkillHub #355 | 1/4 | 认证发布者 | — | 0.543 | – | SkillHub:aidata/pgy-note-search |
-| #94 | [chrome-devtools](https://modelscope.cn/skills/@github/chrome-devtools) | 自动化 / 连接器 / 工作流 | ModelScope #254 | 1/4 | 官方组织 | 0 | 0.541 | – | github/awesome-copilot/skills/chrome-devtools |
+| #94 | [chrome-devtools](https://modelscope.cn/skills/@github/chrome-devtools) | 自动化 / 连接器 / 工作流 | ModelScope #254 | 1/4 | 官方组织 | 25.8k | 0.541 | – | github/awesome-copilot/skills/chrome-devtools |
 | #95 | [搜狐文章评论采集](https://skillhub.cn/skills/sohu-comments) | 浏览器 / 搜索 | SkillHub #362 | 1/4 | 认证发布者 | — | 0.539 | – | SkillHub:aidata/sohu-comments |
 | #96 | [Find Skills](https://skillhub.cn/skills/find-skills-3) | Skill 发现 / 创建 / 记忆 | SkillHub #299 | 1/4 | 社区 / 个人 | — | 0.538 | – | SkillHub:clawhub_ruimin922/find-skills-3 |
 | #97 | [搜狐文章详情采集](https://skillhub.cn/skills/sohu-detail) | 浏览器 / 搜索 | SkillHub #369 | 1/4 | 认证发布者 | — | 0.535 | – | SkillHub:aidata/sohu-detail |
@@ -207,7 +207,7 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | #180 | [wind-mcp-skill](https://skills.sh/wind-alice/alicemarket/wind-mcp-skill) | 自动化 / 连接器 / 工作流 | Skills.sh #316 | 1/4 | 社区 / 个人 | — | 0.448 | ▲2 | wind-alice/alicemarket |
 | #181 | [youtube-full](https://clawhub.ai/therohitdas/skills/youtube-full) | 浏览器 / 搜索 | ClawHub #297 | 1/4 | 社区 / 个人 | — | 0.447 | – | ClawHub:therohitdas/youtube-full |
 | #182 | [AI Web Automation](https://clawhub.ai/arthasking123/skills/ai-web-automation) | 自动化 / 连接器 / 工作流 | ClawHub #171 | 1/4 | 社区 / 个人 | — | 0.443 | ▲1 | ClawHub:arthasking123/ai-web-automation |
-| #183 | [mcp-builder](https://skills.sh/anthropics/skills/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #409 | 1/4 | 官方组织 | — | 0.443 | ▲1 | anthropics/skills |
+| #183 | [mcp-builder](https://skills.sh/anthropics/skills/mcp-builder) | 自动化 / 连接器 / 工作流 | Skills.sh #409 | 1/4 | 官方组织 | 92.8k | 0.443 | ▲1 | anthropics/skills |
 | #184 | [仓颉蒸馏长红版](https://skillhub.cn/skills/cangjie-distill-changhong) | Skill 发现 / 创建 / 记忆 | SkillHub #481 | 1/4 | 社区 / 个人 | — | 0.442 | ▲1 | SkillHub:user_d2ca4632/cangjie-distill-changhong |
 | #185 | [Resume Assistant](https://clawhub.ai/wscats/skills/resume-assistant) | 其他智能体工具 | ClawHub #177 | 1/4 | 社区 / 个人 | — | 0.439 | ▲1 | ClawHub:wscats/resume-assistant |
 | #186 | [Weiyun Skills](https://clawhub.ai/wscats/skills/weiyun-skills) | 自动化 / 连接器 / 工作流 | ClawHub #182 | 1/4 | 社区 / 个人 | — | 0.437 | ▲1 | ClawHub:wscats/weiyun-skills |

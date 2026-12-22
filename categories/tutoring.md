@@ -2,29 +2,30 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**16** 条
+- 已发布 `high_quality_candidate`：**17** 条
 - 教育观察池：**33** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [feynman-learning](../skills/open-source/education/tutoring/feynman-learning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.916 |
-| [pbl-tutor](../skills/open-source/education/tutoring/pbl-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.910 |
-| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.859 |
-| [ai-tutor](../skills/open-source/education/tutoring/ai-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.803 |
-| [bloom-tutor](../skills/open-source/education/tutoring/bloom-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.790 |
-| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor-c92d4c6d/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.709 |
-| [ai-socratic-tutor](../skills/open-source/education/tutoring/ai-socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.696 |
-| [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
-| [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
-| [tutor](../skills/open-source/education/tutoring/tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.693 |
+| [feynman-learning](../skills/open-source/education/tutoring/feynman-learning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.892 |
+| [pbl-tutor](../skills/open-source/education/tutoring/pbl-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.878 |
+| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.838 |
+| [ai-tutor](../skills/open-source/education/tutoring/ai-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.756 |
+| [bloom-tutor](../skills/open-source/education/tutoring/bloom-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.747 |
+| [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |
+| [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |
+| [tutor](../skills/open-source/education/tutoring/tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |
 | [concept-based-inquiry-designer](../skills/open-source/education/tutoring/concept-based-inquiry-designer/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
-| [gaokao-liberal-arts-tutor](../skills/open-source/education/tutoring/gaokao-liberal-arts-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.588 |
-| [gaokao-science-tutor](../skills/open-source/education/tutoring/gaokao-science-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.588 |
-| [gaokao-chinese-tutor](../skills/open-source/education/tutoring/gaokao-chinese-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
-| [gaokao-english-tutor](../skills/open-source/education/tutoring/gaokao-english-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
-| [gaokao-general-tech-tutor](../skills/open-source/education/tutoring/gaokao-general-tech-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.582 |
+| [ai-socratic-tutor](../skills/open-source/education/tutoring/ai-socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.668 |
+| [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor-c92d4c6d/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.666 |
+| [gaokao-liberal-arts-tutor](../skills/open-source/education/tutoring/gaokao-liberal-arts-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.653 |
+| [gaokao-science-tutor](../skills/open-source/education/tutoring/gaokao-science-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.653 |
+| [concept-map](../skills/open-source/education/tutoring/concept-map/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.647 |
+| [gaokao-chinese-tutor](../skills/open-source/education/tutoring/gaokao-chinese-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.639 |
+| [gaokao-english-tutor](../skills/open-source/education/tutoring/gaokao-english-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.639 |
+| [gaokao-general-tech-tutor](../skills/open-source/education/tutoring/gaokao-general-tech-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.639 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

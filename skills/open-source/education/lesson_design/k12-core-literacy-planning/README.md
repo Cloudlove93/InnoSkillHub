@@ -1,13 +1,13 @@
 # k12-core-literacy-planning
 
-**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）  
-**领域**：教育 / 教案与教学设计  
-**收录类别**：第三类：开源溯源 · **按原许可证使用**  
-**受众**：teacher  
-**输出格式**：other · **可编辑性**：unknown  
-**许可**：MIT（已保留独立 LICENSE/COPYING 文件）  
-**规范**：standard · **安全**：pass · **静态质量**：pass  
-**候选排序信号**：`0.916`（不是质量分）
+**状态**：`high_quality_candidate`（抓取/筛选候选；不是质量评分、不是 Bench、不是 verified/recommended）<br>
+**领域**：教育 / 教案与教学设计<br>
+**收录类别**：第三类：开源溯源 · **按原许可证使用**<br>
+**受众**：teacher<br>
+**输出格式**：other · **可编辑性**：unknown<br>
+**许可**：MIT（已保留独立 LICENSE/COPYING 文件）<br>
+**规范**：standard · **安全**：pass · **静态质量**：pass<br>
+**候选排序信号**：`0.892`（不是质量分）
 
 ## 使用场景
 
@@ -41,11 +41,11 @@ Chinese K-12 core-literacy course design for a single OpenMAIC classroom. Use wh
 
 | 候选信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
-| gate_strength | 1.000 | 0.29 |
-| source_authority | 0.750 | 0.24 |
-| freshness | 1.000 | 0.24 |
-| repo_signal | 0.937 | 0.12 |
-| education_deliverable | 0.850 | 0.12 |
+| gate_strength | 1.000 | 0.22 |
+| source_authority | 0.750 | 0.22 |
+| freshness | 1.000 | 0.11 |
+| repo_signal | 0.937 | 0.17 |
+| education_deliverable | 0.850 | 0.28 |
 
 > 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
 
@@ -53,4 +53,4 @@ Chinese K-12 core-literacy course design for a single OpenMAIC classroom. Use wh
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-21T18:58:03.490296+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-22T03:39:55.343459+00:00`。第三方内容版权归原作者，按原许可证使用。

@@ -9,18 +9,18 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [gpu-document-processing](../skills/open-source/education/document/gpu-document-processing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.947 |
-| [docx](../skills/open-source/education/document/docx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.927 |
-| [azure-ai-document-intelligence-dotnet](../skills/open-source/education/document/azure-ai-document-intelligence-dotnet/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.924 |
-| [azure-ai-translation-document-py](../skills/open-source/education/document/azure-ai-translation-document-py/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.924 |
-| [pdf](../skills/open-source/education/document/pdf/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.904 |
-| [nutrient-document-processing](../skills/open-source/education/document/nutrient-document-processing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.900 |
-| [lark-markdown](../skills/open-source/education/document/lark-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.881 |
-| [obsidian-markdown](../skills/open-source/education/document/obsidian-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.881 |
-| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.745 |
-| [zip](../skills/open-source/education/document/zip/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.698 |
-| [build-tutoring-handout](../skills/open-source/education/document/build-tutoring-handout/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
-| [lecture-to-hw](../skills/open-source/education/document/lecture-to-hw/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.642 |
+| [gpu-document-processing](../skills/open-source/education/document/gpu-document-processing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.823 |
+| [docx](../skills/open-source/education/document/docx/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.816 |
+| [pdf](../skills/open-source/education/document/pdf/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.811 |
+| [azure-ai-document-intelligence-dotnet](../skills/open-source/education/document/azure-ai-document-intelligence-dotnet/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.790 |
+| [azure-ai-translation-document-py](../skills/open-source/education/document/azure-ai-translation-document-py/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.790 |
+| [nutrient-document-processing](../skills/open-source/education/document/nutrient-document-processing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.783 |
+| [lark-markdown](../skills/open-source/education/document/lark-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.773 |
+| [obsidian-markdown](../skills/open-source/education/document/obsidian-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.769 |
+| [lecture-to-hw](../skills/open-source/education/document/lecture-to-hw/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.661 |
+| [build-tutoring-handout](../skills/open-source/education/document/build-tutoring-handout/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.655 |
+| [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.618 |
+| [zip](../skills/open-source/education/document/zip/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.560 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

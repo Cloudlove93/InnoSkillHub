@@ -9,11 +9,11 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [xiaozhi-teach-renewal-report](../skills/open-source/education/communication_admin/xiaozhi-teach-renewal-report/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.730 |
-| [xiaozhi-teach-parent-communication](../skills/open-source/education/communication_admin/xiaozhi-teach-parent-communication/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.672 |
-| [xiaozhi-teach-solo-dashboard](../skills/open-source/education/communication_admin/xiaozhi-teach-solo-dashboard/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.669 |
-| [ai-hive-practical-school-notices](../skills/open-source/education/communication_admin/ai-hive-practical-school-notices/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.635 |
-| [ai-hive-role-homeroom-teacher](../skills/open-source/education/communication_admin/ai-hive-role-homeroom-teacher/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.635 |
+| [xiaozhi-teach-renewal-report](../skills/open-source/education/communication_admin/xiaozhi-teach-renewal-report/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.720 |
+| [xiaozhi-teach-parent-communication](../skills/open-source/education/communication_admin/xiaozhi-teach-parent-communication/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.679 |
+| [xiaozhi-teach-solo-dashboard](../skills/open-source/education/communication_admin/xiaozhi-teach-solo-dashboard/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.677 |
+| [ai-hive-practical-school-notices](../skills/open-source/education/communication_admin/ai-hive-practical-school-notices/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.644 |
+| [ai-hive-role-homeroom-teacher](../skills/open-source/education/communication_admin/ai-hive-role-homeroom-teacher/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.644 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 

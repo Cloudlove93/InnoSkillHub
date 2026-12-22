@@ -90,11 +90,11 @@
     /* layout */
     .layout {
       display: grid; grid-template-columns: 238px minmax(0, 1fr); gap: 16px;
-      align-items: start; min-height: 0;
+      align-items: stretch; min-height: 0;
     }
     .sidebar-shell {
-      position: sticky; top: 72px; align-self: start; min-width: 0; height: auto;
-      max-height: calc(100vh - 88px);
+      position: relative; align-self: stretch; min-width: 0; height: auto;
+      max-height: none;
     }
     .sidebar-shell::after {
       content: ""; position: absolute; left: 0; right: 8px; bottom: 0; height: 26px;
@@ -104,7 +104,7 @@
     }
     .sidebar-shell.is-scrollable::after { opacity: 1; }
     .sidebar {
-      min-width: 0; display: flex; flex-direction: column; gap: 11px;
+      position: sticky; top: 72px; min-width: 0; display: flex; flex-direction: column; gap: 11px;
       max-height: calc(100vh - 88px); overflow-y: auto; overscroll-behavior: contain;
       padding: 0 2px 2px 0; scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent;
     }
@@ -428,7 +428,7 @@
       .layout { grid-template-columns: 1fr; }
       .sidebar-shell { position: static; max-height: none; height: auto; }
       .sidebar-shell::after { display: none; }
-      .sidebar { max-height: none; overflow: visible; padding-right: 0; }
+      .sidebar { position: static; max-height: none; overflow: visible; padding-right: 0; }
       .main-panel { overflow: hidden; }
       .domain-list { max-height: 260px; overflow: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
       .domain-group-label { grid-column: 1 / -1; }
@@ -865,17 +865,24 @@
     };
   }
   function trendDirection(info) {
+    if (info.isNew || info.trend === "new") return "new";
     const present = (info.series || []).filter(entry => entry && entry.present && entry[info.field] != null);
-    if (present.length < 2) return "flat";
-    const first = Number(present[0][info.field]);
-    const last = Number(present[present.length - 1][info.field]);
-    if (last < first) return "up";
-    if (last > first) return "down";
-    return "flat";
+    if (present.length >= 2) {
+      const first = Number(present[0][info.field]);
+      const last = Number(present[present.length - 1][info.field]);
+      if (last < first) return "up";
+      if (last > first) return "down";
+      return "flat";
+    }
+    if (info.change != null) {
+      const n = Number(info.change);
+      return n > 0 ? "up" : n < 0 ? "down" : "flat";
+    }
+    return "none";
   }
   function deltaInfo(change, isNew) {
     if (isNew) return { cls: "new", text: "NEW", title: "本次新上榜" };
-    if (change == null) return { cls: "none", text: "—", title: "暂无上一快照" };
+    if (change == null) return { cls: "none", text: "首期", title: "暂无上一快照（首期）" };
     const n = Number(change);
     if (n > 0) return { cls: "up", text: "↑ " + n, title: "较上一快照上升 " + n + " 位" };
     if (n < 0) return { cls: "down", text: "↓ " + Math.abs(n), title: "较上一快照下降 " + Math.abs(n) + " 位" };
@@ -1110,7 +1117,7 @@
   }
   function sortOptionsForView() {
     const v = viewKey();
-    if (v === "published") return [["default", "候选信号（默认）"], ["signal", "候选信号"], ["fresh", "最近更新"], ["stars", "仓库 star"], ["authority", "来源权威"], ["name", "名称"], ["license", "许可状态"]];
+    if (v === "published") return [["default", "候选信号（默认）"], ["signal", "候选信号"], ["priority", "优先级 P0/P1/P2"], ["fresh", "最近更新"], ["stars", "仓库 star"], ["authority", "来源权威"], ["name", "名称"], ["license", "许可状态"]];
     if (v === "github") return [["default", "GitHub 信号（默认）"], ["stars", "仓库 star"], ["authority", "来源权威"], ["fresh", "最近更新"], ["skills", "技能数量"], ["name", "仓库名"]];
     if (v === "platform") return [["default", "平台名次（默认）"], ["metric", "平台热度"], ["global", "全平台名次"], ["stars", "仓库 star"], ["authority", "来源权威"], ["fresh", "最近更新"], ["name", "名称"]];
     if (v === "domain") return [["default", "分榜名次（默认）"], ["signal", "信号分"], ["coverage", "跨平台数量"], ["stars", "仓库 star"], ["authority", "来源权威"], ["fresh", "最近更新"], ["name", "名称"]];
@@ -1302,6 +1309,7 @@
     if (key === "global") return item.global_rank ?? 9999;
     if (key === "skills") return item.sampled_skill_count ?? item.skill_count ?? 0;
     if (key === "license") return String(item.license_status || "");
+    if (key === "priority") return String(item.priority || "P9");
     if (key === "name") return itemName(item);
     return itemRank(item, view);
   }
@@ -1344,6 +1352,13 @@
     name.textContent = item.display_name || item.repo || "skill";
     cell.appendChild(name);
     if (item.published_candidate_id && view !== "published") cell.appendChild(el("span", "skill-tag", "已发布源码"));
+    if (view === "published") {
+      const bits = [];
+      if (item.priority) bits.push(String(item.priority));
+      bits.push(item.teacher_specific === false ? "通用" : "教师专项");
+      cell.appendChild(el("span", "skill-tag", bits.join(" · ")));
+      if (item.security_status === "pass_with_caveat") cell.appendChild(el("span", "skill-tag", "安全部分扫描"));
+    }
     let sub = "";
     if (view === "github") sub = "★ " + starsText(item.stars) + " · " + (item.owner || "");
     else if (view === "published") sub = [item.repo, item.author].filter(Boolean).join(" · ");
@@ -1400,7 +1415,7 @@
     table.setAttribute("aria-label", VIEW_LABELS[view] + "排行榜");
     const colgroup = document.createElement("colgroup");
     let cols;
-    if (view === "published") cols = ["col-rank", "col-skill", "col-domain", "col-license", "col-gates", "col-source", "col-score", "col-open"];
+    if (view === "published") cols = ["col-rank", "col-skill", "col-domain", "col-license", "col-gates", "col-source", "col-trend", "col-score", "col-open"];
     else if (view === "github") cols = ["col-rank", "col-skill", "col-domain", "col-metric", "col-authority", "col-skills", "col-update", "col-score", "col-open"];
     else if (view === "platform") cols = ["col-rank", "col-skill", "col-domain", "col-metric", "col-authority", "col-score", "col-trend", "col-open"];
     else cols = ["col-rank", "col-skill", "col-domain", "col-platforms", "col-authority", "col-score", "col-trend", "col-open"];
@@ -1415,6 +1430,7 @@
       trHead.appendChild(makeTh("许可", "license", "c-license"));
       trHead.appendChild(makeTh("门禁", "", "c-gates"));
       trHead.appendChild(makeTh("来源", "", "c-source"));
+      trHead.appendChild(makeTh("趋势", "", "c-trend", false, "较上一快照：↑ 名次上升 · ↓ 名次下降 · 持平 不变；首期表示暂无历史"));
       trHead.appendChild(makeTh("候选信号", "signal", "c-score right", true));
       trHead.appendChild(makeTh("", "", "c-open"));
     } else if (view === "github") {
@@ -1483,6 +1499,7 @@
         const std = el("td", "c-source"); const src = el("div", "source-cell");
         src.appendChild(el("b", "", String(item.source_tier || "unknown").split("_")[0]));
         src.appendChild(el("span", "", String(item.authority || "community"))); std.appendChild(src); tr.appendChild(std);
+        const trTd = el("td", "c-trend"); trTd.appendChild(trendCell(item, view)); tr.appendChild(trTd);
         const scoreTd = el("td", "c-score"); scoreTd.appendChild(scoreCell(item.published_signal_score, "候选")); tr.appendChild(scoreTd);
       } else if (view === "github") {
         const mtd = el("td", "c-metric"); mtd.appendChild(buildPlatformMetricCell(item)); tr.appendChild(mtd);
@@ -1960,7 +1977,7 @@
     const info = trendInfo(item, view);
     const direction = trendDirection(info);
     const delta = deltaInfo(info.change, info.isNew || info.trend === "new");
-    let period = { cls: "none", text: "—", title: "暂无历史快照" };
+    let period = { cls: "none", text: present.length ? "首期" : "暂无历史", title: "当前只有一期快照" };
     if (firstVal != null && lastVal != null && present.length >= 2) {
       const diff = firstVal - lastVal;
       if (diff > 0) period = { cls: "up", text: "↑ " + diff, title: `近 ${present.length} 次快照上升 ${diff} 位` };

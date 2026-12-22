@@ -37,7 +37,7 @@
 | #7 | [Nano Pdf](https://clawhub.ai/steipete/skills/nano-pdf) | PDF / OCR | ClawHub #14、SkillHub #262 | 2/4 | 社区 / 个人 | — | 0.740 | – | ClawHub:steipete/nano-pdf |
 | #8 | [pdf](https://modelscope.cn/skills/@anthropics/pdf) | PDF / OCR | ModelScope #33、Skills.sh #328、ModelScope 搜索#5 | 2/4 | 官方组织 | 92.8k | 0.739 | – | anthropics/skills/skills/pdf |
 | #9 | [腾讯文档在线协作自动化](https://skillhub.cn/skills/tencent-docs) | 文档 / Word | SkillHub #25 | 1/4 | 认证发布者 | — | 0.737 | – | SkillHub:org-b6kzcl68/tencent-docs |
-| #10 | [xlsx](https://modelscope.cn/skills/@anthropics/xlsx) | 表格 / Excel | ModelScope #37、Skills.sh #341 | 2/4 | 官方组织 | 0 | 0.734 | – | anthropics/skills/skills/xlsx |
+| #10 | [xlsx](https://modelscope.cn/skills/@anthropics/xlsx) | 表格 / Excel | ModelScope #37、Skills.sh #341 | 2/4 | 官方组织 | 92.8k | 0.734 | – | anthropics/skills/skills/xlsx |
 | #11 | [Markdown Converter](https://clawhub.ai/steipete/skills/markdown-converter) | 文档 / Word | ClawHub #51、SkillHub #170 | 2/4 | 社区 / 个人 | — | 0.730 | – | ClawHub:steipete/markdown-converter |
 | #12 | [Notion](https://clawhub.ai/steipete/skills/notion) | 项目 / 知识库 / 文件管理 | ClawHub #18、SkillHub #333 | 2/4 | 社区 / 个人 | — | 0.729 | – | ClawHub:steipete/notion |
 | #13 | [秘书材料星公文写作-妙笔skill](https://skillhub.cn/skills/gongwen-writting-2) | 文档 / Word | SkillHub #36 | 1/4 | 认证发布者 | — | 0.729 | – | SkillHub:tec-wins/gongwen-writting-2 |
@@ -117,7 +117,7 @@
 | #87 | [wps](https://skillhub.cn/skills/wps) | 文档 / Word | SkillHub #286 | 1/4 | 认证发布者 | — | 0.580 | – | SkillHub:user_7368e5a9/wps |
 | #88 | [Excel大师-增长飞轮AI](https://skillhub.cn/skills/excel) | 表格 / Excel | SkillHub #289 | 1/4 | 认证发布者 | — | 0.579 | – | SkillHub:kunlungrowth/excel |
 | #89 | [Trello](https://clawhub.ai/steipete/skills/trello) | 项目 / 知识库 / 文件管理 | ClawHub #65 | 1/4 | 社区 / 个人 | — | 0.576 | – | ClawHub:steipete/trello |
-| #90 | [pptx](https://modelscope.cn/skills/lichaoyang1998/pptx) | 演示 / PPT | ModelScope #93、Skills.sh #317 | 2/4 | 官方组织 | 0 | 0.569 | – | anthropics/skills/skills/pptx |
+| #90 | [pptx](https://modelscope.cn/skills/lichaoyang1998/pptx) | 演示 / PPT | ModelScope #93、Skills.sh #317 | 2/4 | 官方组织 | 92.8k | 0.569 | – | anthropics/skills/skills/pptx |
 | #91 | [深知晓办公助手](https://modelscope.cn/skills/Dknowc/dknowc-office-assistant-modelscope) | 文档 / Word | ModelScope #130 | 1/4 | 社区 / 个人 | 0 | 0.566 | – | ModelScope:Dknowc/Dknowc/dknowc-office-assistant-modelscope |
 | #92 | [微博评论采集](https://skillhub.cn/skills/wb-comments) | 表格 / Excel | SkillHub #317 | 1/4 | 认证发布者 | — | 0.563 | – | SkillHub:aidata/wb-comments |
 | #93 | [深知可信PPT](https://modelscope.cn/skills/Dknowc/dknowc-ppt-assistant-modelscope) | 演示 / PPT | ModelScope #134 | 1/4 | 社区 / 个人 | 0 | 0.562 | – | dylanzhangzx/dknowc-ppt-assistant |
@@ -182,7 +182,7 @@
 | #152 | [AgentMail](https://clawhub.ai/adboio/skills/agentmail) | 邮件 / 日历 / 会议 | ClawHub #82 | 1/4 | 社区 / 个人 | — | 0.495 | – | ClawHub:adboio/agentmail |
 | #153 | [lark-meeting](https://skills.sh/open.feishu.cn/lark-meeting) | 邮件 / 日历 / 会议 | Skills.sh #245 | 1/4 | 社区 / 个人 | — | 0.495 | – | Skills.sh:open.feishu.cn/open.feishu.cn/lark-meeting |
 | #154 | [pptx-skill](https://modelscope.cn/skills/OpenScientificSkills/pptx-skill) | 演示 / PPT | ModelScope #92 | 1/4 | 社区 / 个人 | 0 | 0.493 | – | aipoch/medical-research-skills |
-| #155 | [webapp-testing](https://skills.sh/anthropics/skills/webapp-testing) | 演示 / PPT | Skills.sh #335 | 1/4 | 官方组织 | — | 0.492 | – | anthropics/skills |
+| #155 | [webapp-testing](https://skills.sh/anthropics/skills/webapp-testing) | 演示 / PPT | Skills.sh #335 | 1/4 | 官方组织 | 92.8k | 0.492 | – | anthropics/skills |
 | #156 | [公文写作](https://skillhub.cn/skills/ydxc0511) | 文档 / Word | SkillHub #385 | 1/4 | 社区 / 个人 | — | 0.492 | ▲1 | SkillHub:user_0a48355b/ydxc0511 |
 | #157 | [本地会议纪要智能提取](https://modelscope.cn/skills/gsym236998/local-meeting-minutes) | 邮件 / 日历 / 会议 | ModelScope #83 | 1/4 | 社区 / 个人 | 0 | 0.489 | ▼1 | yigenfeng0707-netizen/local-meeting-minutes |
 | #158 | [description: 将用户讲稿一键生成乔布斯风极简科技感竖屏HTML演示稿。当用户需要生成PPT、演示文稿、Slides、幻灯片，或要求科技风/极简风/乔布斯风格的演示时触发此技能。输出为单个可直接运行的HTML文件。](https://clawhub.ai/wwlyzzyorg/skills/ppt-generator) | 演示 / PPT | ClawHub #93 | 1/4 | 社区 / 个人 | — | 0.488 | – | ClawHub:wwlyzzyorg/ppt-generator |
@@ -203,7 +203,7 @@
 | #173 | [Google Calendar](https://clawhub.ai/byungkyu/skills/google-calendar-api) | 邮件 / 日历 / 会议 | ClawHub #373 | 1/4 | 社区 / 个人 | — | 0.463 | – | ClawHub:byungkyu/google-calendar-api |
 | #174 | [个人知识库智能管家 — 基于本地 RAG 的私有知识问答系统](https://modelscope.cn/skills/jeffky/knowledge-base-agent) | 文档 / Word | ModelScope #62 | 1/4 | 社区 / 个人 | 0 | 0.462 | – | ModelScope:jeffky/jeffky/knowledge-base-agent |
 | #175 | [html-slide](https://modelscope.cn/skills/OpenScientificSkills/html-slide) | 演示 / PPT | ModelScope #146 | 1/4 | 社区 / 个人 | 0 | 0.462 | – | WEN-JY/academic-research-skills |
-| #176 | [docx](https://modelscope.cn/skills/@k-dense-ai/docx) | 文档 / Word | ModelScope #63 | 1/4 | 社区 / 个人 | 0 | 0.462 | – | k-dense-ai/claude-scientific-skills/scientific-skills/docx |
+| #176 | [docx](https://modelscope.cn/skills/@k-dense-ai/docx) | 文档 / Word | ModelScope #63 | 1/4 | 社区 / 个人 | 15.4k | 0.462 | – | k-dense-ai/claude-scientific-skills/scientific-skills/docx |
 | #177 | [Excel](https://skillhub.cn/skills/ws-excel) | 表格 / Excel | SkillHub #443 | 1/4 | 社区 / 个人 | — | 0.461 | – | SkillHub:clawhub_fhbillwer/ws-excel |
 | #178 | [Office Document Specialist Suite](https://clawhub.ai/robert-janssen/skills/office-document-specialist-suite) | 文档 / Word | ClawHub #140 | 1/4 | 社区 / 个人 | — | 0.460 | – | ClawHub:robert-janssen/office-document-specialist-suite |
 | #179 | [党政机关公文生成](https://modelscope.cn/skills/@NanjingHJLP/party-government-document-generator) | 文档 / Word | ModelScope #65 | 1/4 | 社区 / 个人 | 0 | 0.459 | – | NanjingHJLP/hjlp-skills/skills/party-government-document-generator |
@@ -222,7 +222,7 @@
 | #192 | [dashi-ppt](https://modelscope.cn/skills/jorzenma/dashi-ppt) | 演示 / PPT | ModelScope #171 | 1/4 | 社区 / 个人 | 0 | 0.421 | – | ModelScope:jorzenma/jorzenma/dashi-ppt |
 | #193 | [Office](https://clawhub.ai/ivangdavila/skills/office) | 文档 / Word | ClawHub #213 | 1/4 | 社区 / 个人 | — | 0.420 | – | ClawHub:ivangdavila/office |
 | #194 | [instrument-data-to-allotrope](https://modelscope.cn/skills/OpenScientificSkills/instrument-data-to-allotrope) | 表格 / Excel | ModelScope #226 | 1/4 | 社区 / 个人 | 0 | 0.417 | – | jialeyang0104/codex-science |
-| #195 | [obsidian-vault](https://skills.sh/mattpocock/skills/obsidian-vault) | 项目 / 知识库 / 文件管理 | Skills.sh #365 | 1/4 | 社区 / 个人 | — | 0.413 | – | mattpocock/skills |
+| #195 | [obsidian-vault](https://skills.sh/mattpocock/skills/obsidian-vault) | 项目 / 知识库 / 文件管理 | Skills.sh #365 | 1/4 | 社区 / 个人 | 5.9k | 0.413 | – | mattpocock/skills |
 | #196 | [Automatically logs into email accounts (Gmail, Outlook, QQ Mail, etc.) and generates daily email summaries. Use when the user wants to get a summary of their emails, check important messages, or create daily email digests.](https://clawhub.ai/10e9928a/skills/email-daily-summary) | 邮件 / 日历 / 会议 | ClawHub #228 | 1/4 | 社区 / 个人 | — | 0.412 | – | ClawHub:10e9928a/email-daily-summary |
 | #197 | [ppt-generator](https://modelscope.cn/skills/@anbeime/ppt-generator) | 演示 / PPT | ModelScope #371 | 1/4 | 社区 / 个人 | 85 | 0.407 | – | anbeime/skill/skills/ppt-generator/ppt-generator |
 | #198 | [official-document-writing](https://modelscope.cn/skills/@kagurananaga/official-document-writing-skill) | 文档 / Word | ModelScope #157 | 1/4 | 社区 / 个人 | 20 | 0.405 | – | kagurananaga/official-document-writing-skill |
@@ -235,7 +235,7 @@
 | #205 | [Google Calendar (via gcalcli)](https://clawhub.ai/lstpsche/skills/gcalcli-calendar) | 邮件 / 日历 / 会议 | ClawHub #254 | 1/4 | 社区 / 个人 | — | 0.397 | – | ClawHub:lstpsche/gcalcli-calendar |
 | #206 | [📄 Feishu Doc Manager \| 飞书文档管理器](https://clawhub.ai/shuai-daidai/skills/feishu-doc-manager) | 文档 / Word | ClawHub #261 | 1/4 | 社区 / 个人 | — | 0.393 | ▲1 | ClawHub:shuai-daidai/feishu-doc-manager |
 | #207 | [Markdown](https://clawhub.ai/ivangdavila/skills/markdown) | 文档 / Word | ClawHub #321 | 1/4 | 社区 / 个人 | — | 0.388 | ▲1 | ClawHub:ivangdavila/markdown |
-| #208 | [cold-email](https://skills.sh/coreyhaines31/marketingskills/cold-email) | 邮件 / 日历 / 会议 | Skills.sh #405 | 1/4 | 社区 / 个人 | — | 0.386 | ▲1 | coreyhaines31/marketingskills |
+| #208 | [cold-email](https://skills.sh/coreyhaines31/marketingskills/cold-email) | 邮件 / 日历 / 会议 | Skills.sh #405 | 1/4 | 社区 / 个人 | 14.3k | 0.386 | ▲1 | coreyhaines31/marketingskills |
 | #209 | [local-doc-desensitize](https://modelscope.cn/skills/vcbbrdd/local-doc-desensitize) | 文档 / Word | ModelScope #288 | 1/4 | 社区 / 个人 | 0 | 0.381 | ▲1 | ModelScope:vcbbrdd/vcbbrdd/local-doc-desensitize |
 | #210 | [excel](https://modelscope.cn/skills/overmind1980/excel) | 表格 / Excel | ModelScope #487 | 1/4 | 社区 / 个人 | 0 | 0.376 | ▲1 | overmind1980/office_file_skill/skills/excel |
 | #211 | [virtual-product-positioning](https://modelscope.cn/skills/just2512/virtual-product-positioning) | 项目 / 知识库 / 文件管理 | ModelScope #356 | 1/4 | 社区 / 个人 | 0 | 0.376 | ▲1 | just2512/virtual-product-positioning |
@@ -262,7 +262,7 @@
 | #232 | [PaddleOCR Document Parsing](https://clawhub.ai/bobholamovic/skills/paddleocr-doc-parsing) | 文档 / Word | ClawHub #397 | 1/4 | 社区 / 个人 | — | 0.321 | ▲2 | ClawHub:bobholamovic/paddleocr-doc-parsing |
 | #233 | [PPT Generator](https://clawhub.ai/tobewin/skills/pptx-generator) | 演示 / PPT | ClawHub #407 | 1/4 | 社区 / 个人 | — | 0.320 | – | ClawHub:tobewin/pptx-generator |
 | #234 | [AI Meeting Notes w/ Action Items + To-Do List Tracker](https://clawhub.ai/jeffjhunter/skills/ai-meeting-notes) | 邮件 / 日历 / 会议 | ClawHub #399 | 1/4 | 社区 / 个人 | — | 0.320 | ▲1 | ClawHub:jeffjhunter/ai-meeting-notes |
-| #235 | [excel](https://modelscope.cn/skills/@duclm1x1/excel) | 表格 / Excel | ModelScope #313 | 1/4 | 社区 / 个人 | 0 | 0.319 | ▲1 | duclm1x1/dive-ai/skills_library/pdf_documents/excel |
+| #235 | [excel](https://modelscope.cn/skills/@duclm1x1/excel) | 表格 / Excel | ModelScope #313 | 1/4 | 社区 / 个人 | 1 | 0.319 | ▲1 | duclm1x1/dive-ai/skills_library/pdf_documents/excel |
 | #236 | [智能图表](https://modelscope.cn/skills/neuhanli/smart-charts) | 表格 / Excel | ModelScope #436 | 1/4 | 社区 / 个人 | 0 | 0.317 | ▲1 | ModelScope:neuhanli/neuhanli/smart-charts |
 | #237 | [PPT Master](https://clawhub.ai/lzfxxx/skills/ppt-master) | 演示 / PPT | ClawHub #405 | 1/4 | 社区 / 个人 | — | 0.316 | ▲1 | ClawHub:lzfxxx/ppt-master |
 | #238 | [glmv-pdf-to-ppt](https://modelscope.cn/skills/@zai-org/glmv-pdf-to-ppt) | 演示 / PPT | ModelScope #321 | 1/4 | 社区 / 个人 | 142 | 0.315 | ▲1 | zai-org/GLM-skills/skills/glmv-pdf-to-ppt |
@@ -282,9 +282,9 @@
 | #252 | [gzh-design](https://modelscope.cn/skills/Joy19997/gzh-design-skill) | 文档 / Word | ModelScope #486 | 1/4 | 社区 / 个人 | 0 | 0.270 | ▲1 | isjiamu/gzh-design-skill |
 | #253 | [私人知识库智能问答系统](https://modelscope.cn/skills/changyze/personal-knowledge-base-qa) | 项目 / 知识库 / 文件管理 | ModelScope #462 | 1/4 | 社区 / 个人 | 0 | 0.259 | ▲1 | snyqs/personal-knowledge-base-qa |
 | #254 | [office-docs](https://modelscope.cn/skills/@hhx465453939/office-docs) | 演示 / PPT | ModelScope #470 | 1/4 | 社区 / 个人 | 6 | 0.236 | ▲1 | hhx465453939/claude_skill_pool/skills.codex/office-docs |
-| #255 | [pptx](https://modelscope.cn/skills/@k-dense-ai/pptx) | 演示 / PPT | ModelScope #480 | 1/4 | 社区 / 个人 | 0 | 0.231 | ▲1 | k-dense-ai/claude-scientific-skills/scientific-skills/pptx |
+| #255 | [pptx](https://modelscope.cn/skills/@k-dense-ai/pptx) | 演示 / PPT | ModelScope #480 | 1/4 | 社区 / 个人 | 15.4k | 0.231 | ▲1 | k-dense-ai/claude-scientific-skills/scientific-skills/pptx |
 | #256 | [AI quiz maker (Clipform)](https://clawhub.ai/andy-cb-smith/skills/clipform-ai-quiz-maker) | 邮件 / 日历 / 会议 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:andy-cb-smith/clipform-ai-quiz-maker |
-| #257 | [excel](https://modelscope.cn/skills/@majiayu000/excel-danstrem2-clawdbot-skill-maste) | 表格 / Excel | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/excel-danstrem2-clawdbot-skill-maste |
+| #257 | [excel](https://modelscope.cn/skills/@majiayu000/excel-danstrem2-clawdbot-skill-maste) | 表格 / Excel | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 127 | — | — | majiayu000/claude-skill-registry/skills/data/excel-danstrem2-clawdbot-skill-maste |
 | #258 | [Meeting Notes Assistant](https://skillhub.cn/skills/meeting-notes-assistant) | 邮件 / 日历 / 会议 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_cffec473/meeting-notes-assistant |
 | #259 | [pdf](https://modelscope.cn/skills/@diegosouzapw/pdf-majiayu000) | PDF / OCR | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 6 | — | — | diegosouzapw/awesome-omni-skill/skills/development/pdf-majiayu000 |
 | #260 | [pdf](https://modelscope.cn/skills/@jst-well-dan/document-skills-pdf) | PDF / OCR | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 7 | — | — | jst-well-dan/skill-box/productivity/document-skills-pdf |

@@ -65,18 +65,20 @@
 
 ## 5. 已发布教育候选榜
 
-范围：105 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
+范围：110 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|
-| gate_strength | 25% | spec/license/security/static 四门禁；全过 1.0（SkillSpector partial 0.9）。 |
+| gate_strength | 20% | spec/license/security/static 四门禁；全过 1.0（SkillSpector partial 0.9）。 |
 | source_authority | 20% | official_org / benchmark_author / known_maintainer / community 等来源权威。 |
-| freshness | 20% | 1 - 更新天数 / 新鲜度窗口；T1 或窄领域可按 365 天；稳定窗口默认 180 天。 |
-| skill_popularity | 15% | 平台 Skill 安装/下载量 log10(1+v)/7；缺失时跳过。 |
-| repo_signal | 10% | 仓库级 star log10(1+stars)/5；只代表仓库，不等于单 Skill 热度。 |
-| education_deliverable | 10% | 仅教育候选使用的交付物匹配：核心教育类、教师受众、课件可编辑性；also_general 略降权。 |
+| freshness | 10% | 1 - 更新天数 / 新鲜度窗口；T1 或窄领域可按 365 天；稳定窗口默认 180 天。 |
+| skill_popularity | 10% | 平台 Skill 安装/下载量 log10(1+v)/7；缺失时跳过。 |
+| repo_signal | 15% | 仓库级 star log10(1+stars)/5；只代表仓库，不等于单 Skill 热度。 |
+| education_deliverable | 25% | 仅教育候选使用的交付物匹配：核心教育类、教师受众、课件可编辑性；also_general 明显降权。 |
 
 计算规则：缺失分量不参与，按剩余权重归一化。`repo_stars` 与平台 `skill_installs/downloads` 分列，不混用。
+
+优先级与教师专项：P0/P1/P2 继承 taxonomy 的主类默认优先级，实际数量受四门禁供给与主类保底约束，不为了配额删除 P2 类别。未带 `also_general` 的条目标为教师/教育专项；通用工具仍可保留，但在教育交付物分量中明显降权。
 
 ## 当前全平台总榜 Top 15
 
@@ -117,16 +119,16 @@
 
 | # | Skill | 主类 | 许可状态 | 候选信号 |
 |---:|---|---|---|---:|
-| 1 | [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.957 |
-| 2 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.952 |
-| 3 | [arxiv-search](../skills/open-source/education/research_teaching/arxiv-search/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
-| 4 | [gpu-document-processing](../skills/open-source/education/document/gpu-document-processing/README.md) | 文档与讲义 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.947 |
-| 5 | [mermaid-diagrams](../skills/open-source/education/data_visual/mermaid-diagrams/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.942 |
-| 6 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.937 |
-| 7 | [systematic-literature-review](../skills/open-source/education/research_teaching/systematic-literature-review/README.md) | 教研与教育科研 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| 8 | [pptx-generator](../skills/open-source/education/courseware/pptx-generator/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| 9 | [slide-making-skill](../skills/open-source/education/courseware/slide-making-skill/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.928 |
-| 10 | [docx](../skills/open-source/education/document/docx/README.md) | 文档与讲义 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.927 |
+| 1 | [pptx-import](../skills/open-source/education/courseware/pptx-import/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.906 |
+| 2 | [feynman-learning](../skills/open-source/education/tutoring/feynman-learning/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.892 |
+| 3 | [k12-core-literacy-planning](../skills/open-source/education/lesson_design/k12-core-literacy-planning/README.md) | 教案与教学设计 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.892 |
+| 4 | [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.883 |
+| 5 | [pbl-tutor](../skills/open-source/education/tutoring/pbl-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.878 |
+| 6 | [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | 教案与教学设计 | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.861 |
+| 7 | [slide-decks](../skills/open-source/education/courseware/slide-decks/README.md) | 课件 / PPT | MIT（已保留独立 LICENSE/COPYING 文件） | 0.844 |
+| 8 | [pptx](../skills/open-source/education/courseware/pptx/README.md) | 课件 / PPT | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | 0.838 |
+| 9 | [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | 辅导与答疑 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.838 |
+| 10 | [chart-visualization](../skills/open-source/education/data_visual/chart-visualization/README.md) | 成绩 / 学情数据与图表 | MIT（已保留独立 LICENSE/COPYING 文件） | 0.837 |
 
 ## 数据口径
 

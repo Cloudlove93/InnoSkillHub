@@ -1,0 +1,47 @@
+{
+  "display_name": "cohort-analyst",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "YujxZJCN/teaching-skills",
+  "repo_path": "cohort-analyst",
+  "commit": "4aea4999c5694768b8ba5d565bfdc5a09e41fe9a",
+  "source_url": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/cohort-analyst",
+  "author": "YujxZJCN",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "06e11c5b2ae6114fb0afded186893614f2ee40f61867685a1d39420583a683e9",
+  "source_files": 7,
+  "source_bytes": 47664,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T03:39:55.343459+00:00",
+  "run_id": "edu-20261222-v02-published-r5",
+  "source_link": "https://github.com/YujxZJCN/teaching-skills/tree/4aea4999c5694768b8ba5d565bfdc5a09e41fe9a/cohort-analyst"
+}

@@ -2,16 +2,17 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**5** 条
+- 已发布 `high_quality_candidate`：**6** 条
 - 教育观察池：**13** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.923 |
-| [k12-core-literacy-planning](../skills/open-source/education/lesson_design/k12-core-literacy-planning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.916 |
-| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.894 |
+| [k12-core-literacy-planning](../skills/open-source/education/lesson_design/k12-core-literacy-planning/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.892 |
+| [k12-lesson-prep](../skills/open-source/education/lesson_design/k12-lesson-prep/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.883 |
+| [k12-check-for-understanding](../skills/open-source/education/lesson_design/k12-check-for-understanding/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.861 |
+| [cohort-analyst](../skills/open-source/education/lesson_design/cohort-analyst/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
 | [grill-with-curriculum](../skills/open-source/education/lesson_design/grill-with-curriculum/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 | [improve-lesson-architecture](../skills/open-source/education/lesson_design/improve-lesson-architecture/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 

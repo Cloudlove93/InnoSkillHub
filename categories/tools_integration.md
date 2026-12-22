@@ -9,16 +9,16 @@
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
-| [canvas-accessibility-auditor](../skills/open-source/education/tools_integration/canvas-accessibility-auditor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.798 |
-| [canvas-course-builder](../skills/open-source/education/tools_integration/canvas-course-builder/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.798 |
-| [canvas-discussion-facilitator](../skills/open-source/education/tools_integration/canvas-discussion-facilitator/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.798 |
-| [moodle-accessibility](../skills/open-source/education/tools_integration/moodle-accessibility/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.753 |
-| [moodle-amd-javascript](../skills/open-source/education/tools_integration/moodle-amd-javascript/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.753 |
-| [moodle-backup-restore](../skills/open-source/education/tools_integration/moodle-backup-restore/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.753 |
-| [moodle-behat-testing](../skills/open-source/education/tools_integration/moodle-behat-testing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.753 |
-| [moodle-plugins-and-themes](../skills/open-source/education/tools_integration/moodle-plugins-and-themes/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.696 |
-| [canvas](../skills/open-source/education/tools_integration/canvas/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.635 |
-| [google-classroom](../skills/open-source/education/tools_integration/google-classroom/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.635 |
+| [canvas-accessibility-auditor](../skills/open-source/education/tools_integration/canvas-accessibility-auditor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.743 |
+| [canvas-course-builder](../skills/open-source/education/tools_integration/canvas-course-builder/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.743 |
+| [canvas-discussion-facilitator](../skills/open-source/education/tools_integration/canvas-discussion-facilitator/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.743 |
+| [moodle-accessibility](../skills/open-source/education/tools_integration/moodle-accessibility/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.703 |
+| [moodle-amd-javascript](../skills/open-source/education/tools_integration/moodle-amd-javascript/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.703 |
+| [moodle-backup-restore](../skills/open-source/education/tools_integration/moodle-backup-restore/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.703 |
+| [moodle-behat-testing](../skills/open-source/education/tools_integration/moodle-behat-testing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.703 |
+| [moodle-plugins-and-themes](../skills/open-source/education/tools_integration/moodle-plugins-and-themes/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.668 |
+| [canvas](../skills/open-source/education/tools_integration/canvas/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.632 |
+| [google-classroom](../skills/open-source/education/tools_integration/google-classroom/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.632 |
 
 ## 观察池中的同子类条目（未门禁，不发布源码）
 
