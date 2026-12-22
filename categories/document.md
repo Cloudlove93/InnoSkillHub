@@ -2,7 +2,7 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**12** 条
+- 已发布 `high_quality_candidate`：**13** 条
 - 教育观察池：**1** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
@@ -17,6 +17,7 @@
 | [nutrient-document-processing](../skills/open-source/education/document/nutrient-document-processing/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.783 |
 | [lark-markdown](../skills/open-source/education/document/lark-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.773 |
 | [obsidian-markdown](../skills/open-source/education/document/obsidian-markdown/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.769 |
+| [chuti-strategy-case-gen](../skills/open-source/education/document/chuti-strategy-case-gen/README.md) | MIT-0（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.714 |
 | [lecture-to-hw](../skills/open-source/education/document/lecture-to-hw/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.661 |
 | [build-tutoring-handout](../skills/open-source/education/document/build-tutoring-handout/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.655 |
 | [extract-slide-text](../skills/open-source/education/document/extract-slide-text/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.618 |

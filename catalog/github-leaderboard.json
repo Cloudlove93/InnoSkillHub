@@ -2,7 +2,7 @@
   "schema_version": 1,
   "site": "InnoSkillHub",
   "run_id": "edu-20261222-v02-daily",
-  "generated_at": "2026-12-22T03:43:07.585924+00:00",
+  "generated_at": "2026-12-22T05:33:56.930424+00:00",
   "as_of": "2026-12-22T02:47:19.534876+00:00",
   "note": "GitHub 热榜按仓库 star、机构权威、更新活跃度和技能覆盖综合排序；star 是仓库级信号，不是单 Skill 热度，也不替代源码门禁。",
   "scope": {

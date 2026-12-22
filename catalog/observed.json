@@ -2,7 +2,7 @@
   "schema_version": 2,
   "site": "InnoSkillHub",
   "run_id": "edu-20261222-v02-daily",
-  "generated_at": "2026-12-22T03:43:07.585924+00:00",
+  "generated_at": "2026-12-22T05:33:56.930424+00:00",
   "as_of": "2026-12-22T02:47:19.534876+00:00",
   "note": "观察池只包含平台元数据/来源链接，不等于 high_quality_candidate；未跑源码门禁，has_source 始终为 false。",
   "counts": {
@@ -311238,8 +311238,8 @@
       "license_status": "unknown",
       "gate_status": "not_evaluated",
       "has_source": false,
-      "published_candidate_id": null,
-      "published_path": null,
+      "published_candidate_id": "open-source:registry:skillhub:user_c113f555/chuti-zujuan",
+      "published_path": "skills/open-source/education/assessment/chuti-zujuan",
       "platform_entries": [
         {
           "platform": "skillhub",
@@ -314065,8 +314065,8 @@
       "license_status": "unknown",
       "gate_status": "not_evaluated",
       "has_source": false,
-      "published_candidate_id": null,
-      "published_path": null,
+      "published_candidate_id": "open-source:registry:skillhub:user_638acef9/curriculum-standard",
+      "published_path": "skills/open-source/education/lesson_design/curriculum-standard",
       "platform_entries": [
         {
           "platform": "skillhub",

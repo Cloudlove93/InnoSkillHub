@@ -1,0 +1,47 @@
+{
+  "display_name": "coursecoach",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "grading",
+  "primary_category": "grading",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "Alamoooooooo/alamo-skills",
+  "repo_path": "packages/coursecoach/coursecoach",
+  "commit": "2fc61aa93e90b63afdec9b72713cba9ee6b1eff3",
+  "source_url": "https://github.com/Alamoooooooo/alamo-skills/tree/2fc61aa93e90b63afdec9b72713cba9ee6b1eff3/packages/coursecoach/coursecoach",
+  "author": "Alamoooooooo",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "17ad9158992964e4d0689916015d623469e29b450778c5fbcb22e33db0814abf",
+  "source_files": 28,
+  "source_bytes": 352221,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://github.com/Alamoooooooo/alamo-skills/tree/2fc61aa93e90b63afdec9b72713cba9ee6b1eff3/packages/coursecoach/coursecoach"
+}

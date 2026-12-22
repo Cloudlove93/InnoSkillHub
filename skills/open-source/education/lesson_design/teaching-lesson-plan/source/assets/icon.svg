@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="课堂教学教案">
+  <!-- 浅色圆角背景 -->
+  <rect x="36" y="36" width="440" height="440" rx="112" fill="#EAF1FF"/>
+  <!-- 开放式书本：左页 -->
+  <path d="M256 176 C 214 148, 150 142, 112 160 L 100 360 C 142 342, 208 350, 256 376 Z"
+        fill="#FFFFFF" stroke="#2563EB" stroke-width="22" stroke-linejoin="round"/>
+  <!-- 开放式书本：右页 -->
+  <path d="M256 176 C 298 148, 362 142, 400 160 L 412 360 C 370 342, 304 350, 256 376 Z"
+        fill="#FFFFFF" stroke="#2563EB" stroke-width="22" stroke-linejoin="round"/>
+  <!-- 书脊 -->
+  <path d="M256 176 L 256 376" fill="none" stroke="#2563EB" stroke-width="22" stroke-linecap="round"/>
+  <!-- 极简书页纹理线（单色点缀） -->
+  <path d="M150 200 L 226 196" stroke="#93C5FD" stroke-width="12" stroke-linecap="round"/>
+  <path d="M286 196 L 362 200" stroke="#93C5FD" stroke-width="12" stroke-linecap="round"/>
+  <path d="M150 236 L 226 232" stroke="#93C5FD" stroke-width="12" stroke-linecap="round"/>
+  <path d="M286 232 L 362 236" stroke="#93C5FD" stroke-width="12" stroke-linecap="round"/>
+</svg>

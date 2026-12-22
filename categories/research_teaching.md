@@ -2,7 +2,7 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**9** 条
+- 已发布 `high_quality_candidate`：**10** 条
 - 教育观察池：**3** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
@@ -16,6 +16,7 @@
 | [alphaxiv](../skills/open-source/education/research_teaching/alphaxiv/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.761 |
 | [nature-citation](../skills/open-source/education/research_teaching/nature-citation/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.751 |
 | [canvas-peer-review-manager](../skills/open-source/education/research_teaching/canvas-peer-review-manager/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.743 |
+| [peer-review](../skills/open-source/education/research_teaching/peer-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.688 |
 | [paper-lookup](../skills/open-source/education/research_teaching/paper-lookup/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.677 |
 | [arxiv-preflight](../skills/open-source/education/research_teaching/arxiv-preflight/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.652 |
 

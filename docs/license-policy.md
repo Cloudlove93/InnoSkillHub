@@ -16,7 +16,7 @@ InnoSkillHub 是一个公开目录，不拥有第三方 Skill 的版权，也不
 |---|---|---|---|---|
 | 第一类 `inno-spark-only` | **注册 InnoSpark 使用** | 只用场景、对象、格式、入口 | 不公开 | 我方或合作方明确授权，仅在 InnoSpark 内提供；当前 0 条 |
 | 第二类 `commercial-apply` | **商用需申请** | 场景 + 源码/下载包 | 仅权利允许再分发时公开 | 我方/合作方拥有再分发权；当前 0 条 |
-| 第三类 `open-source` | **按原许可证使用** | 场景 + 源码 + 来源/许可 | 许可证允许再分发时公开 | 四门禁通过、来源/commit/许可可追溯；当前 110 条教育候选 |
+| 第三类 `open-source` | **按原许可证使用** | 场景 + 源码 + 来源/许可 | 许可证允许再分发时公开 | 四门禁通过、来源/commit/许可可追溯；当前 128 条教育候选 |
 
 **不能做的事：**
 
@@ -31,7 +31,7 @@ InnoSkillHub 是一个公开目录，不拥有第三方 Skill 的版权，也不
 
 ### `verified_file`
 
-在 Skill 包或上游仓库中找到独立的 `LICENSE` / `LICENCE` / `COPYING` 文件，并复制到 `licenses/package/` 或 `licenses/upstream/`；原 `NOTICE` 若存在也一并保留。当前 104 条为 `verified_file`。
+在 Skill 包或上游仓库中找到独立的 `LICENSE` / `LICENCE` / `COPYING` 文件，并复制到 `licenses/package/` 或 `licenses/upstream/`；原 `NOTICE` 若存在也一并保留。当前 116 条为 `verified_file`。
 
 ### `frontmatter_declared`（frontmatter-only）
 
@@ -49,7 +49,7 @@ InnoSkillHub 是一个公开目录，不拥有第三方 Skill 的版权，也不
 
 ## 4. 观察池与候选的区别
 
-- `catalog/observed.json` 的 1991 个观察身份（4 平台 Top-500 + 教育定向 100）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
+- `catalog/observed.json` 的 1990 个观察身份（4 平台 Top-500 + 教育定向 100）**未跑源码门禁**，`has_source=false`、`gate_status=not_evaluated`，只展示名称/描述摘要/榜单指标/来源链接。
 - `license_hints` 只是平台提示，不等于许可确认；不得据此复制源码。
 - 只有 `catalog/index.json` 中的 `high_quality_candidate` 才经过四门禁并有公开源码。
 

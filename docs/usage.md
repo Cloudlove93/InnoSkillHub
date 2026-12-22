@@ -5,9 +5,9 @@ InnoSkillHub 是面向 **12 个领域** 的 Skill 公开发现目录：包含 4 
 ## 目录结构
 
 ```text
-catalog/index.json                  # 已过四门禁的 high_quality_candidate（110 条）
-catalog/observed.json               # 观察池：4×Top-500 + 教育定向 100，1991 个身份（无源码）
-catalog/global-leaderboard.json     # 全平台总榜（2000 条原始行 → 1901 个严格身份，含历史趋势）
+catalog/index.json                  # 已过四门禁的 high_quality_candidate（128 条）
+catalog/observed.json               # 观察池：4×Top-500 + 教育定向 100，1990 个身份（无源码）
+catalog/global-leaderboard.json     # 全平台总榜（2000 条原始行 → 1902 个严格身份，含历史趋势）
 catalog/platform-leaderboards.json  # ClawHub / SkillHub / ModelScope / Skills.sh / GitHub 分平台榜
 catalog/github-leaderboard.json     # GitHub 热榜（仓库 star + 机构权威 + 更新 + 技能覆盖）
 catalog/domain-leaderboards.json    # 12 个领域 + unsorted 的领域分榜（domain_rank）
@@ -64,7 +64,7 @@ scripts/validate_catalog.py         # 发布前 fail-closed 校验
 
 ### 全平台总榜
 
-数据为 4 平台 Top-500（2000 条原始行）按严格身份聚合的 1901 个身份。
+数据为 4 平台 Top-500（2000 条原始行）按严格身份聚合的 1902 个身份。
 
 | 分量 | 权重 | 说明 |
 |---|---:|---|
@@ -96,7 +96,7 @@ ClawHub / SkillHub / ModelScope / Skills.sh 各自保留原生 Top-500 名次；
 
 - **第一类 InnoSpark 专属**：当前 0 条。使用 `docs/templates/inno-spark-only.md`，不创建 `source/`，标注“注册 InnoSpark 使用”。
 - **第二类 授权商用**：当前 0 条。使用 `docs/templates/commercial-apply.md`，标注“商用需申请”，仅在拥有再分发权时放源码；第三方 MIT/Apache/BSD 不能单方面改成商用限制。
-- **第三类 开源溯源**：当前 110 条。使用 `docs/templates/open-source.md`，保留 `provenance.json`、`licenses/`、原仓库/路径/commit、作者和来源 URL；四门禁通过且许可允许再分发时公开源码。`frontmatter_declared` 必须明确标注“仅 frontmatter 声明，无独立 LICENSE 文件”。
+- **第三类 开源溯源**：当前 128 条。使用 `docs/templates/open-source.md`，保留 `provenance.json`、`licenses/`、原仓库/路径/commit、作者和来源 URL；四门禁通过且许可允许再分发时公开源码。`frontmatter_declared` 必须明确标注“仅 frontmatter 声明，无独立 LICENSE 文件”。
 
 ## 自动更新
 

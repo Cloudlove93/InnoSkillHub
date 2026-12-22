@@ -1,0 +1,47 @@
+{
+  "display_name": "office-academic-skill",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "courseware",
+  "primary_category": "courseware",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "zLanqing/codex-claude-academic-skills",
+  "repo_path": "office-academic-skill",
+  "commit": "7ed6377f0efb6a38951b48ef03b19d996e454b1f",
+  "source_url": "https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/office-academic-skill",
+  "author": "zLanqing",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "a58ab554952ee7d5b905d7b231516a84d25d04e187229821ab9bb100eedf5db7",
+  "source_files": 123,
+  "source_bytes": 2421751,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass_with_caveat",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f/office-academic-skill"
+}

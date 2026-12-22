@@ -2,7 +2,7 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**6** 条
+- 已发布 `high_quality_candidate`：**7** 条
 - 教育观察池：**11** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
@@ -13,6 +13,7 @@
 | [student-mentor](../skills/open-source/education/grading/student-mentor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
 | [submission-auditor](../skills/open-source/education/grading/submission-auditor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
 | [ta-coordinator](../skills/open-source/education/grading/ta-coordinator/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
+| [coursecoach](../skills/open-source/education/grading/coursecoach/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.663 |
 | [assignment-grading](../skills/open-source/education/grading/assignment-grading/README.md) | Apache-2.0（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.629 |
 | [homework-grader](../skills/open-source/education/grading/homework-grader/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.598 |
 

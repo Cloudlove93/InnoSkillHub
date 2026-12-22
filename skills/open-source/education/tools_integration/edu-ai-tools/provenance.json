@@ -1,0 +1,52 @@
+{
+  "display_name": "edu-ai-tools",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tools_integration",
+  "primary_category": "tools_integration",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "EtherealMingo/university-teacher-skills",
+  "repo_path": "skills/education-skills/edu-ai-tools",
+  "commit": "7770729dae8226637355e78e2d0f5a10c2e52c49",
+  "source_url": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/education-skills/edu-ai-tools",
+  "author": "EtherealMingo",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/upstream/skills/education-skills/edu-ai-tools/LICENSE",
+      "source": "upstream",
+      "upstream_path": "skills/education-skills/edu-ai-tools/LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "56fb95dc2aca8bd350600839826aeb8f6549a9eba0e3ab7adedb0c09504eb995",
+  "source_files": 4,
+  "source_bytes": 16937,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/education-skills/edu-ai-tools"
+}

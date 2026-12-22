@@ -1,8 +1,8 @@
 {
   "run_id": "edu-20261222-v02-daily",
-  "candidate_run_id": "edu-20261222-v02-published-r5",
+  "candidate_run_id": "edu-20261222-v02-published-r9",
   "github_run_id": "edu-20261222-v02-daily",
-  "generated_at": "2026-12-22T03:43:07.585924+00:00",
+  "generated_at": "2026-12-22T05:33:56.930424+00:00",
   "finished_at": "2026-12-22T02:47:19.534876+00:00",
   "platforms": {
     "clawhub": {
@@ -60,89 +60,60 @@
       "tools_integration": 10
     }
   },
-  "selected": 60,
-  "packages": 56,
-  "static_attempts": 34,
-  "static_passes": 12,
-  "high_quality_candidates": 110,
-  "unsorted": 312,
-  "rejected": 2353,
-  "errors": 32,
-  "blockers": 2,
+  "selected": 0,
+  "packages": 0,
+  "static_attempts": 0,
+  "static_passes": 0,
+  "high_quality_candidates": 128,
+  "unsorted": 7,
+  "rejected": 66,
+  "errors": 0,
+  "blockers": 0,
   "category_counts": {
-    "courseware": 25,
-    "lesson_design": 6,
-    "assessment": 10,
-    "grading": 6,
-    "tutoring": 17,
-    "document": 12,
-    "data_visual": 10,
-    "communication_admin": 5,
-    "research_teaching": 9,
-    "tools_integration": 10
+    "courseware": 28,
+    "lesson_design": 10,
+    "assessment": 13,
+    "grading": 7,
+    "tutoring": 18,
+    "document": 13,
+    "data_visual": 12,
+    "communication_admin": 6,
+    "research_teaching": 10,
+    "tools_integration": 11
   },
   "priority_counts": {
-    "P0": 41,
-    "P1": 45,
-    "P2": 24
+    "P0": 51,
+    "P1": 50,
+    "P2": 27
   },
   "tiers": {
     "T1_official_benchmark": 20,
     "T2_verified_registry": 2,
-    "T3_high_star_repo": 49,
-    "T4_long_tail": 39
+    "T3_high_star_repo": 51,
+    "T4_long_tail": 55
   },
   "authority": {
     "official_org": 20,
-    "community": 67,
-    "known_maintainer": 21,
+    "community": 83,
+    "known_maintainer": 23,
     "curated_registry": 2
   },
   "freshness_bands": {
-    "0-30": 61,
-    "31-120": 25,
-    "181-365": 16,
+    "0-30": 68,
+    "31-120": 35,
+    "181-365": 17,
     "121-180": 8
   },
   "repo_stars_bands": {
-    "1000+": 40,
+    "1000+": 42,
     "100-999": 30,
-    "unknown": 5,
-    "20-99": 21,
-    "<20": 14
+    "unknown": 12,
+    "20-99": 29,
+    "<20": 15
   },
-  "gates": {
-    "spec_valid": {
-      "pass_rate": 0.8571,
-      "attempted": 56,
-      "passed": 48,
-      "failed": 8,
-      "unknown": 0
-    },
-    "license_clear": {
-      "pass_rate": 0.6964,
-      "attempted": 56,
-      "passed": 39,
-      "failed": 17,
-      "unknown": 0
-    },
-    "security_pass": {
-      "pass_rate": 0.3529,
-      "attempted": 34,
-      "passed": 12,
-      "failed": 18,
-      "unknown": 4
-    },
-    "static_quality_pass": {
-      "pass_rate": 0.9412,
-      "attempted": 34,
-      "passed": 32,
-      "failed": 0,
-      "unknown": 2
-    }
-  },
-  "unsorted_rate": 0.1124,
-  "duplicate_rate": 0.0265,
+  "gates": {},
+  "unsorted_rate": 0.0348,
+  "duplicate_rate": 0.0588,
   "source_discovery": {
     "query_count": 25,
     "discovered_repos": 377,
@@ -173,16 +144,16 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261222-v02-published-r5",
-    "identities": 110,
+    "source_run_id": "edu-20261222-v02-published-r9",
+    "identities": 128,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
       "inno-spark-only": 0,
       "commercial-apply": 0,
-      "open-source": 110
+      "open-source": 128
     },
     "domain_counts": {
-      "education": 110,
+      "education": 128,
       "research": 0,
       "office": 0,
       "software": 0,
@@ -196,47 +167,53 @@
       "lifestyle": 0
     },
     "category_counts": {
-      "courseware": 25,
-      "lesson_design": 6,
-      "assessment": 10,
-      "grading": 6,
-      "tutoring": 17,
-      "document": 12,
-      "data_visual": 10,
-      "communication_admin": 5,
-      "research_teaching": 9,
-      "tools_integration": 10
+      "courseware": 28,
+      "lesson_design": 10,
+      "assessment": 13,
+      "grading": 7,
+      "tutoring": 18,
+      "document": 13,
+      "data_visual": 12,
+      "communication_admin": 6,
+      "research_teaching": 10,
+      "tools_integration": 11
     },
     "education_subcategory_counts": {
-      "courseware": 25,
-      "lesson_design": 6,
-      "assessment": 10,
-      "grading": 6,
-      "tutoring": 17,
-      "document": 12,
-      "data_visual": 10,
-      "communication_admin": 5,
-      "research_teaching": 9,
-      "tools_integration": 10
+      "courseware": 28,
+      "lesson_design": 10,
+      "assessment": 13,
+      "grading": 7,
+      "tutoring": 18,
+      "document": 13,
+      "data_visual": 12,
+      "communication_admin": 6,
+      "research_teaching": 10,
+      "tools_integration": 11
     },
     "license_status_counts": {
-      "verified_file": 104,
-      "frontmatter_declared": 6
+      "verified_file": 116,
+      "frontmatter_declared": 12
     },
     "priority_counts": {
-      "P0": 41,
-      "P1": 45,
-      "P2": 24
+      "P0": 51,
+      "P1": 50,
+      "P2": 27
     },
-    "teacher_specific_count": 63,
-    "also_general_count": 47,
+    "teacher_specific_count": 79,
+    "also_general_count": 49,
     "frontmatter_only": [
       "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication",
       "open-source:registry:skillhub:org-ln4nqpas/pptx-generator",
       "open-source:registry:skillhub:user_87f6522b/excel-xlsx",
-      "open-source:github:overmind1980/office_file_skill:skills/excel",
       "open-source:registry:clawhub:qizhitang/xiaozhi-teach-renewal-report",
-      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-solo-dashboard"
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-solo-dashboard",
+      "open-source:github:overmind1980/office_file_skill:skills/excel",
+      "open-source:registry:skillhub:user_c113f555/chuti-zujuan",
+      "open-source:registry:skillhub:user_638acef9/curriculum-standard",
+      "open-source:registry:skillhub:u_441b0ae9/lesson-plan",
+      "open-source:registry:skillhub:user_1ad64560/teaching-lesson-plan",
+      "open-source:registry:clawhub:abill6688/chuti-strategy-case-gen",
+      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan"
     ]
   },
   "observed_pool": {

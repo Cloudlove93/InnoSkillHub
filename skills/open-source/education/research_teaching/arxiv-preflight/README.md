@@ -36,7 +36,7 @@ Run a submission-readiness preflight on a manuscript before arXiv upload. Use wh
 | authority | known_maintainer |
 | repo stars（仓库级） | 2165 |
 | 更新天数 / 窗口 | 31 / 120 |
-| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/arxiv-preflight", "downloads": 949, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 375, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "OpenScientificSkills/arxiv-preflight", "downloads": 949, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 375, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}] |
+| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/arxiv-preflight", "downloads": 949, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 375, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "OpenScientificSkills/arxiv-preflight", "downloads": 949, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 375, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "OpenScientificSkills/arxiv-preflight", "downloads": 949, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 375, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -54,4 +54,4 @@ Run a submission-readiness preflight on a manuscript before arXiv upload. Use wh
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-22T03:39:55.343459+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-22T05:33:44.280359+00:00`。第三方内容版权归原作者，按原许可证使用。

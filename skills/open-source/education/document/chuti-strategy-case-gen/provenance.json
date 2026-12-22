@@ -1,0 +1,42 @@
+{
+  "display_name": "chuti-strategy-case-gen",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "document",
+  "primary_category": "document",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "clawhub",
+  "repo": null,
+  "repo_path": null,
+  "commit": "1.1.0",
+  "source_url": "https://clawhub.ai/abill6688/skills/chuti-strategy-case-gen",
+  "author": "abill6688",
+  "license": [
+    "MIT-0"
+  ],
+  "license_status": "frontmatter_declared",
+  "license_basis": "Declared in SKILL.md frontmatter (MIT-0); no standalone LICENSE file was provided upstream.",
+  "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
+  "license_files": [
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "7d7ccdf569a8bd871d42abe72ea0087366741450a23dd61f32c29643e00170b1",
+  "source_files": 6,
+  "source_bytes": 58026,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://clawhub.ai/abill6688/skills/chuti-strategy-case-gen"
+}

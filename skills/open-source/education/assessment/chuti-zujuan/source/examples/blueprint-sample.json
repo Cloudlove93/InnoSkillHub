@@ -1,0 +1,37 @@
+{
+  "title": "八年级数学 二次根式 单元诊断测验",
+  "total_score": 50,
+  "purpose": "diagnostic",
+  "duration_min": 30,
+  "knowledge_points": [
+    {
+      "name": "二次根式的概念与有意义条件",
+      "cells": [
+        {"type": "选择题", "count": 3, "difficulty": "基础", "score_each": 3},
+        {"type": "填空题", "count": 1, "difficulty": "基础", "score_each": 4}
+      ]
+    },
+    {
+      "name": "二次根式的性质与化简",
+      "cells": [
+        {"type": "选择题", "count": 2, "difficulty": "基础", "score_each": 3},
+        {"type": "填空题", "count": 1, "difficulty": "中档", "score_each": 4}
+      ]
+    },
+    {
+      "name": "二次根式的乘除",
+      "cells": [
+        {"type": "选择题", "count": 2, "difficulty": "基础", "score_each": 3},
+        {"type": "解答题", "count": 1, "difficulty": "中档", "score_each": 7}
+      ]
+    },
+    {
+      "name": "二次根式的加减与混合运算",
+      "cells": [
+        {"type": "选择题", "count": 1, "difficulty": "基础", "score_each": 3},
+        {"type": "填空题", "count": 1, "difficulty": "基础", "score_each": 4},
+        {"type": "解答题", "count": 1, "difficulty": "较难", "score_each": 7}
+      ]
+    }
+  ]
+}

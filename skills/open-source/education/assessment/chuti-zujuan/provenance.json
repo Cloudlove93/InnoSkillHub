@@ -1,0 +1,42 @@
+{
+  "display_name": "chuti-zujuan",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "skillhub",
+  "repo": null,
+  "repo_path": null,
+  "commit": "1.2.1",
+  "source_url": "https://skillhub.cn/skills/chuti-zujuan",
+  "author": "user_c113f555",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "frontmatter_declared",
+  "license_basis": "Declared in SKILL.md frontmatter (MIT); no standalone LICENSE file was provided upstream.",
+  "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
+  "license_files": [
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "64292f9510966bf886ea44ed50acd122186104b3ebcbdc1ffd62eda35980dffe",
+  "source_files": 12,
+  "source_bytes": 78021,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://skillhub.cn/skills/chuti-zujuan"
+}

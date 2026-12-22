@@ -65,7 +65,7 @@
 
 ## 5. 已发布教育候选榜
 
-范围：110 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
+范围：128 个通过 spec / license / security / static 四门禁、且许可允许再分发的 `high_quality_candidate`。该榜不参与全平台总榜。
 
 | 分量 | 权重 | 含义 |
 |---|---:|---|

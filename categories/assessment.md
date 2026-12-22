@@ -2,18 +2,21 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**10** 条
+- 已发布 `high_quality_candidate`：**13** 条
 - 教育观察池：**10** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
 | Skill | 许可 | 门禁 | 候选信号 |
 |---|---|---|---:|
+| [chuti-zujuan](../skills/open-source/education/assessment/chuti-zujuan/README.md) | MIT（frontmatter-only，无独立 LICENSE 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.801 |
 | [exam-audit](../skills/open-source/education/assessment/exam-audit/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.770 |
 | [exam-help](../skills/open-source/education/assessment/exam-help/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.770 |
 | [exam-review](../skills/open-source/education/assessment/exam-review/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.770 |
 | [exam-cram](../skills/open-source/education/assessment/exam-cram/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.748 |
 | [exam-study-guide](../skills/open-source/education/assessment/exam-study-guide/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.748 |
+| [assessment-architect](../skills/open-source/education/assessment/assessment-architect/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.732 |
+| [exam-pipeline](../skills/open-source/education/assessment/exam-pipeline/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.692 |
 | [ai-resilient-assignment-redesign](../skills/open-source/education/assessment/ai-resilient-assignment-redesign/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 | [assessment-first-design](../skills/open-source/education/assessment/assessment-first-design/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.678 |
 | [open-book-exam-pack](../skills/open-source/education/assessment/open-book-exam-pack/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.671 |

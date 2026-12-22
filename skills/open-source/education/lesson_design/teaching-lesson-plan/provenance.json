@@ -1,0 +1,42 @@
+{
+  "display_name": "teaching-lesson-plan",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "skillhub",
+  "repo": null,
+  "repo_path": null,
+  "commit": "1.1.0",
+  "source_url": "https://skillhub.cn/skills/teaching-lesson-plan",
+  "author": "user_1ad64560",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "frontmatter_declared",
+  "license_basis": "Declared in SKILL.md frontmatter (MIT); no standalone LICENSE file was provided upstream.",
+  "license_note": "MIT/frontmatter declaration is permissive but frontmatter-only; no LICENSE text was fabricated. Keep author attribution and source link.",
+  "license_files": [
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "8f5ffa37cdb7f6bb0ce580eba64261cdadda07c9c7e1955e8f513b5c9cbd7569",
+  "source_files": 9,
+  "source_bytes": 30541,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://skillhub.cn/skills/teaching-lesson-plan"
+}

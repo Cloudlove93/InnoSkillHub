@@ -7,7 +7,7 @@
 **输出格式**：pptx, image · **可编辑性**：unknown<br>
 **许可**：MIT（已保留独立 LICENSE/COPYING 文件）<br>
 **规范**：standard · **安全**：pass · **静态质量**：pass<br>
-**候选排序信号**：`0.830`（不是质量分）
+**候选排序信号**：`0.833`（不是质量分）
 
 ## 使用场景
 
@@ -36,7 +36,7 @@ Use this skill when the user requests to generate, create, or make presentations
 | authority | official_org |
 | repo stars（仓库级） | 86674 |
 | 更新天数 / 窗口 | 0 / 365 |
-| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/ppt-generation", "downloads": 1327, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 250, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}] |
+| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/ppt-generation", "downloads": 1327, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 250, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T09:30:31.951530+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T10:45:28.250861+00:00"}] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -44,7 +44,7 @@ Use this skill when the user requests to generate, create, or make presentations
 | gate_strength | 1.000 | 0.20 |
 | source_authority | 1.000 | 0.20 |
 | freshness | 1.000 | 0.10 |
-| skill_popularity | 0.446 | 0.10 |
+| skill_popularity | 0.477 | 0.10 |
 | repo_signal | 0.988 | 0.15 |
 | education_deliverable | 0.550 | 0.25 |
 
@@ -54,4 +54,4 @@ Use this skill when the user requests to generate, create, or make presentations
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-22T03:39:55.343459+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-22T05:33:44.280359+00:00`。第三方内容版权归原作者，按原许可证使用。

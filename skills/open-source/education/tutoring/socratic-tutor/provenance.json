@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-22T03:39:55.343459+00:00",
-  "run_id": "edu-20261222-v02-published-r5",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
   "source_link": "https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor"
 }

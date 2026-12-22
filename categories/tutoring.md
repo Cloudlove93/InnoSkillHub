@@ -2,7 +2,7 @@
 
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
-- 已发布 `high_quality_candidate`：**17** 条
+- 已发布 `high_quality_candidate`：**18** 条
 - 教育观察池：**33** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
@@ -14,6 +14,7 @@
 | [socratic-tutor](../skills/open-source/education/tutoring/socratic-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.838 |
 | [ai-tutor](../skills/open-source/education/tutoring/ai-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.756 |
 | [bloom-tutor](../skills/open-source/education/tutoring/bloom-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.747 |
+| [socratic-questioner](../skills/open-source/education/tutoring/socratic-questioner/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.712 |
 | [math-tutor](../skills/open-source/education/tutoring/math-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |
 | [programming-tutor](../skills/open-source/education/tutoring/programming-tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |
 | [tutor](../skills/open-source/education/tutoring/tutor/README.md) | MIT（已保留独立 LICENSE/COPYING 文件） | spec_valid:pass / license_clear:pass / security_pass:pass / static_quality_pass:pass | 0.694 |

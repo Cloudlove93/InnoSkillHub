@@ -2,7 +2,7 @@
 
 - **展示**：使用场景 + 源码 + 原仓库/路径/commit/作者/许可证
 - **标注**：**按原许可证使用**
-- **当前数量**：110 条 `high_quality_candidate`（全部为教育候选；其中 6 条为 `frontmatter_declared`）
+- **当前数量**：128 条 `high_quality_candidate`（全部为教育候选；其中 12 条为 `frontmatter_declared`）
 
 目录规范：`skills/open-source/<domain>/<subcategory>/<slug>/`，例如教育课件位于 `skills/open-source/education/courseware/<slug>/`。每个条目包含：
 

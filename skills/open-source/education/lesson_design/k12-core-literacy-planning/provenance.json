@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-22T03:39:55.343459+00:00",
-  "run_id": "edu-20261222-v02-published-r5",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
   "source_link": "https://github.com/THU-MAIC/OpenMAIC/tree/b6d39ddda5c6888b2d2371d67177e7c6bbf2eed9/skills/agent-runtime/k12-core-literacy-planning"
 }

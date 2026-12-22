@@ -1,0 +1,47 @@
+{
+  "display_name": "socratic-questioner",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tutoring",
+  "primary_category": "tutoring",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "clawhub",
+  "repo": null,
+  "repo_path": null,
+  "commit": "0.1.0",
+  "source_url": "https://clawhub.ai/elephantjohn/skills/socratic-questioner",
+  "author": "elephantjohn",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "0d1c4c02fa2344058d800da291b46e132b13d18650036b9307ce448b411e490f",
+  "source_files": 6,
+  "source_bytes": 23053,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
+  "source_link": "https://clawhub.ai/elephantjohn/skills/socratic-questioner"
+}

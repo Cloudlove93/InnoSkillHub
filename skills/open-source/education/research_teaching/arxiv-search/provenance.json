@@ -46,7 +46,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-22T03:39:55.343459+00:00",
-  "run_id": "edu-20261222-v02-published-r5",
+  "collected_at": "2026-12-22T05:33:44.280359+00:00",
+  "run_id": "edu-20261222-v02-published-r9",
   "source_link": "https://github.com/langchain-ai/deepagents/tree/d5ae2aafbc8b510e24d42aa60e2699277101cc1f/libs/code/examples/skills/arxiv-search"
 }
