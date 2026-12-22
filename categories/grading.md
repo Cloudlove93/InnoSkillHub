@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**5** 条
-- 教育观察池：**9** 条（未门禁，只有元数据）
+- 教育观察池：**11** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -20,13 +20,15 @@
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
 | [K12智能老师](https://skillhub.cn/skills/k12-smart-teacher) | SkillHub #216 | 1/4 | SkillHub:user_6d79eef2/k12-smart-teacher |
-| [calculus-intelligent-grading](https://clawhub.ai/daigxok/skills/calculus-intelligent-grading) | ClawHub 搜索#4 | 1/4 | ClawHub:daigxok/calculus-intelligent-grading |
-| [U-AutoClaw Teacher Grading Pipeline / 教师批改流水线](https://clawhub.ai/addogiavara-tech/skills/u-autoclaw-teacher-grading-pipeline) | ClawHub 搜索#6 | 1/4 | ClawHub:addogiavara-tech/u-autoclaw-teacher-grading-pipeline |
-| [作业批改](https://modelscope.cn/skills/christinzhou/homework-grader) | ModelScope 搜索#2 | 1/4 | ModelScope:christinzhou/christinzhou/homework-grader |
-| [学情全科诊断与精准干预引擎](https://skillhub.cn/skills/edu-diagnostic-doctor) | SkillHub 搜索#4 | 1/4 | SkillHub:user_734b3090/edu-diagnostic-doctor |
-| [学情管理助手](https://skillhub.cn/skills/homework-grading) | SkillHub 搜索#8 | 1/4 | SkillHub:user_4a9a955a/homework-grading |
-| [学情诊断三步流水线](https://skillhub.cn/skills/exam-diagnosis-pipeline) | SkillHub 搜索#7 | 1/4 | SkillHub:user_f6eb3123/exam-diagnosis-pipeline |
-| [手写作业批改](https://modelscope.cn/skills/nuhabvty/homework-grader) | ModelScope 搜索#1 | 1/4 | ModelScope:nuhabvty/nuhabvty/homework-grader |
-| [智能批改作业](https://clawhub.ai/kingsunzhang2026-oss/skills/auto-grading) | ClawHub 搜索#5 | 1/4 | ClawHub:kingsunzhang2026-oss/auto-grading |
+| [assignment-grading](https://modelscope.cn/skills/jefsky/assignment-grading) | ModelScope 搜索#3 | 1/4 | Jefsky/qwenpaw-skills/assignment-grading |
+| [edu-homework-grader](https://skillhub.cn/skills/edu-homework-grader) | SkillHub 搜索#5 | 1/4 | SkillHub:user_e9af5021/edu-homework-grader |
+| [grading](https://modelscope.cn/skills/@majiayu000/grading) | ModelScope 搜索#1 | 1/4 | majiayu000/claude-skill-registry/skills/data/grading |
+| [homework-grading-workflow](https://modelscope.cn/skills/@majiayu000/homework-grading-workflow) | ModelScope 搜索#5 | 1/4 | majiayu000/claude-skill-registry/skills/data/homework-grading-workflow |
+| [WPS 作业自动批改](https://skillhub.cn/skills/wps-homework-grader) | SkillHub 搜索#2 | 1/4 | SkillHub:user_9a3f494d/wps-homework-grader |
+| [中小学作业智能批改](https://skillhub.cn/skills/k12-homework-grader) | SkillHub 搜索#4 | 1/4 | SkillHub:indiv-yuxianlaowei/k12-homework-grader |
+| [作业作文批改与期末错题寒假补弱大师-增长飞轮AI](https://skillhub.cn/skills/kunlun-edu-homework-grader) | SkillHub 搜索#1 | 1/4 | SkillHub:kunlungrowth/kunlun-edu-homework-grader |
+| [多模态作业批改](https://skillhub.cn/skills/multimodal-homework-grader) | SkillHub 搜索#3 | 1/4 | SkillHub:user_16e0b496/multimodal-homework-grader |
+| [班级错因分析](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-math-error-analyzer) | ClawHub 搜索#2 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-math-error-analyzer |
+| [雨课堂批改指令生成器](https://modelscope.cn/skills/christinzhou/yuketang-grading-prompt) | ModelScope 搜索#8 | 1/4 | ModelScope:christinzhou/christinzhou/yuketang-grading-prompt |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

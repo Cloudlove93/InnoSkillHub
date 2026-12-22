@@ -6,24 +6,25 @@
 
 > 这是**领域分榜**：同一领域内使用统一的跨平台信号排序（`domain_rank`）。观察池只展示来源元数据；已发布源码候选单独列出。
 
-- 观察池：**106** 条（全平台总榜命中 49 条）
+- 观察池：**98** 条（全平台总榜命中 49 条）
 - 已发布源码候选：**105** 条
 - 子类：10 个
+- 历史趋势：2 个每日快照；上一期新上榜 **0**、上升 **12**、下降 **36**
 
 ## 子类
 
 | 子类 | 观察池 | 全平台总榜 | 已发布候选 |
 |---|---:|---:|---:|
-| [课件 / PPT](../categories/courseware.md) | 9 | 8 | 25 |
-| [教案与教学设计](../categories/lesson_design.md) | 14 | 4 | 5 |
-| [出题 / 作业 / 测评](../categories/assessment.md) | 8 | 1 | 8 |
-| [批改与反馈](../categories/grading.md) | 9 | 1 | 5 |
-| [辅导与答疑](../categories/tutoring.md) | 39 | 28 | 16 |
-| [文档与讲义](../categories/document.md) | 3 | 0 | 12 |
-| [成绩 / 学情数据与图表](../categories/data_visual.md) | 2 | 2 | 10 |
-| [家校沟通与教务](../categories/communication_admin.md) | 14 | 3 | 5 |
+| [课件 / PPT](../categories/courseware.md) | 11 | 8 | 25 |
+| [教案与教学设计](../categories/lesson_design.md) | 13 | 4 | 5 |
+| [出题 / 作业 / 测评](../categories/assessment.md) | 10 | 1 | 8 |
+| [批改与反馈](../categories/grading.md) | 11 | 1 | 5 |
+| [辅导与答疑](../categories/tutoring.md) | 33 | 28 | 16 |
+| [文档与讲义](../categories/document.md) | 1 | 0 | 12 |
+| [成绩 / 学情数据与图表](../categories/data_visual.md) | 3 | 2 | 10 |
+| [家校沟通与教务](../categories/communication_admin.md) | 5 | 3 | 5 |
 | [教研与教育科研](../categories/research_teaching.md) | 3 | 2 | 9 |
-| [教学工具与平台集成](../categories/tools_integration.md) | 5 | 0 | 10 |
+| [教学工具与平台集成](../categories/tools_integration.md) | 8 | 0 | 10 |
 
 ## 已发布源码候选
 
@@ -139,111 +140,103 @@
 
 | 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |
 |---:|---|---|---|---:|---|---:|---:|---|---|
-| #1 | [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | 家校沟通与教务 | SkillHub #168 | 1/4 | 认证发布者 | — | 0.645 | — | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
-| #2 | [teach](https://skills.sh/mattpocock/skills/teach) | 辅导与答疑 | Skills.sh #27 | 1/4 | 社区 / 个人 | — | 0.638 | — | mattpocock/skills |
-| #3 | [教师个性化备课助手](https://skillhub.cn/skills/teacher-prep-skill) | 教案与教学设计 | SkillHub #222 | 1/4 | 认证发布者 | — | 0.615 | — | SkillHub:org-3plub05j/teacher-prep-skill |
-| #4 | [会议纪要＋简报一体化](https://skillhub.cn/skills/meeting-and-brief) | 家校沟通与教务 | SkillHub #175 | 1/4 | 社区 / 个人 | — | 0.606 | — | SkillHub:user_2c48060d/meeting-and-brief |
-| #5 | [microsoft-excel](https://clawhub.ai/byungkyu/skills/microsoft-excel) | 成绩 / 学情数据与图表 | ClawHub #121 | 1/4 | 社区 / 个人 | — | 0.602 | — | ClawHub:byungkyu/microsoft-excel |
-| #6 | [课程配音工作室](https://skillhub.cn/skills/course-narration-studio) | 课件 / PPT | SkillHub #253 | 1/4 | 认证发布者 | — | 0.598 | — | SkillHub:beatra-ai/course-narration-studio |
-| #7 | [K12智能老师](https://skillhub.cn/skills/k12-smart-teacher) | 批改与反馈 | SkillHub #216 | 1/4 | 社区 / 个人 | — | 0.583 | — | SkillHub:user_6d79eef2/k12-smart-teacher |
-| #8 | [第四代交互式课件](https://skillhub.cn/skills/interactive-courseware-builder) | 课件 / PPT | SkillHub #218 | 1/4 | 社区 / 个人 | — | 0.582 | — | SkillHub:user_2761353a/interactive-courseware-builder |
-| #9 | [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | 课件 / PPT | SkillHub #247 | 1/4 | 社区 / 个人 | — | 0.566 | — | SkillHub:user_738c00b9/micro-lesson-maker |
-| #10 | [workbuddy-guide](https://skillhub.cn/skills/workbuddy-guide) | 教案与教学设计 | SkillHub #272 | 1/4 | 社区 / 个人 | — | 0.553 | — | SkillHub:user_814dbe54/workbuddy-guide |
-| #11 | [课件配音](https://skillhub.cn/skills/slide-narration-studio) | 课件 / PPT | SkillHub #274 | 1/4 | 社区 / 个人 | — | 0.552 | — | SkillHub:user_738c00b9/slide-narration-studio |
-| #12 | [数字人讲课·教学视频与讲课视频](https://skillhub.cn/skills/lecture-video-maker) | 课件 / PPT | SkillHub #307 | 1/4 | 社区 / 个人 | — | 0.534 | — | SkillHub:user_738c00b9/lecture-video-maker |
-| #13 | [备课方案-万维易源](https://skillhub.cn/skills/lesson-plan-image-showapi) | 教案与教学设计 | SkillHub #405 | 1/4 | 认证发布者 | — | 0.517 | — | SkillHub:showapi/lesson-plan-image-showapi |
-| #14 | [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | 课件 / PPT | SkillHub #363 | 1/4 | 社区 / 个人 | — | 0.504 | — | SkillHub:user_738c00b9/ai-courseware-maker |
-| #15 | [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | 辅导与答疑 | ModelScope #71 | 1/4 | 社区 / 个人 | 0 | 0.503 | — | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
-| #16 | [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | 课件 / PPT | SkillHub #433 | 1/4 | 认证发布者 | — | 0.502 | — | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |
-| #17 | [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | 家校沟通与教务 | ClawHub #134 | 1/4 | 社区 / 个人 | — | 0.491 | — | ClawHub:ivangdavila/productivity |
-| #18 | [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | 辅导与答疑 | SkillHub #393 | 1/4 | 社区 / 个人 | — | 0.488 | — | SkillHub:user_863b76c8/learning-feynman |
-| #19 | [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | 辅导与答疑 | ModelScope #147 | 1/4 | 社区 / 个人 | 0 | 0.482 | — | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
-| #20 | [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | 教研与教育科研 | ModelScope #295 | 1/4 | 社区 / 个人 | 0 | 0.478 | — | newdeme/monograph-writing |
-| #21 | [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | 辅导与答疑 | ModelScope #310 | 1/4 | 社区 / 个人 | 0 | 0.470 | — | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
-| #22 | [教师备课助手](https://skillhub.cn/skills/teacher-lesson-planner) | 教案与教学设计 | SkillHub #494 | 1/4 | 认证发布者 | — | 0.470 | — | SkillHub:douease/teacher-lesson-planner |
-| #23 | [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | 辅导与答疑 | ModelScope #148 | 1/4 | 社区 / 个人 | 0 | 0.460 | — | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |
-| #24 | [sci-ppt](https://modelscope.cn/skills/OpenScientificSkills/sci-ppt) | 课件 / PPT | ModelScope #181 | 1/4 | 社区 / 个人 | 0 | 0.442 | — | ShZhao27208/Aut_Sci_Write |
-| #25 | [装修风格选择与搭配指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-fengge-dapei-zhinan) | 辅导与答疑 | ModelScope #402 | 1/4 | 社区 / 个人 | 0 | 0.421 | — | zx029w/zhuangxiu-skills/zhuangxiu-fengge-dapei-zhinan |
-| #26 | [橱柜定制避坑指南](https://modelscope.cn/skills/zx029zx/chugui-dingzhi-bikeng-zhinan) | 辅导与答疑 | ModelScope #405 | 1/4 | 社区 / 个人 | 0 | 0.419 | — | zx029w/zhuangxiu-skills/chugui-dingzhi-bikeng-zhinan |
-| #27 | [装修五金选购指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-wujin-xuangou-zhinan) | 辅导与答疑 | ModelScope #409 | 1/4 | 社区 / 个人 | 0 | 0.417 | — | zx029w/zhuangxiu-skills/zhuangxiu-wujin-xuangou-zhinan |
-| #28 | [复式·跃层·LOFT装修指南](https://modelscope.cn/skills/zx029zx/fushi-yuelou-loft-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #411 | 1/4 | 社区 / 个人 | 0 | 0.416 | — | zx029w/zhuangxiu-skills/fushi-yuelou-loft-zhuangxiu-zhinan |
-| #29 | [精装修改造避坑指南](https://modelscope.cn/skills/zx029zx/jingzhuangxiu-gaizao-bikeng-zhinan) | 辅导与答疑 | ModelScope #412 | 1/4 | 社区 / 个人 | 0 | 0.415 | — | zx029w/zhuangxiu-skills/jingzhuangxiu-gaizao-bikeng-zhinan |
-| #30 | [AI通识课V7(Workbuddy)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v7-workbuddy) | 辅导与答疑 | ModelScope #267 | 1/4 | 社区 / 个人 | 0 | 0.415 | — | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v7-workbuddy |
-| #31 | [装修采光技巧](https://modelscope.cn/skills/zx029zx/zhuangxiu-caiguang-jiqiao) | 辅导与答疑 | ModelScope #413 | 1/4 | 社区 / 个人 | 0 | 0.415 | — | zx029w/zhuangxiu-skills/zhuangxiu-caiguang-jiqiao |
-| #32 | [灯光照明避坑指南](https://modelscope.cn/skills/zx029zx/dengguang-zhaoming-bikeng-zhinan) | 辅导与答疑 | ModelScope #415 | 1/4 | 社区 / 个人 | 0 | 0.414 | — | zx029w/zhuangxiu-skills/dengguang-zhaoming-bikeng-zhinan |
-| #33 | [装修验收指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-yanshou-zhinan) | 辅导与答疑 | ModelScope #416 | 1/4 | 社区 / 个人 | 0 | 0.413 | — | zx029w/zhuangxiu-skills/zhuangxiu-yanshou-zhinan |
-| #34 | [门窗封窗避坑指南](https://modelscope.cn/skills/zx029zx/menchuang-fengchuang-bikeng-zhinan) | 辅导与答疑 | ModelScope #418 | 1/4 | 社区 / 个人 | 0 | 0.412 | — | zx029w/zhuangxiu-skills/menchuang-fengchuang-bikeng-zhinan |
-| #35 | [飘窗窗户装修指南](https://modelscope.cn/skills/zx029zx/piaochuang-chuanghu-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #420 | 1/4 | 社区 / 个人 | 0 | 0.411 | — | zx029w/zhuangxiu-skills/piaochuang-chuanghu-zhuangxiu-zhinan |
-| #36 | [墙面施工避坑指南](https://modelscope.cn/skills/zx029zx/qiangmian-shigong-bikeng-zhinan) | 辅导与答疑 | ModelScope #421 | 1/4 | 社区 / 个人 | 0 | 0.411 | — | zx029w/zhuangxiu-skills/qiangmian-shigong-bikeng-zhinan |
-| #37 | [小户型装修避坑指南](https://modelscope.cn/skills/zx029zx/xiaohuxing-zhuangxiu-bikeng-zhinan) | 辅导与答疑 | ModelScope #422 | 1/4 | 社区 / 个人 | 0 | 0.410 | — | zx029w/zhuangxiu-skills/xiaohuxing-zhuangxiu-bikeng-zhinan |
-| #38 | [吊顶装修指南](https://modelscope.cn/skills/zx029zx/diaoding-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #427 | 1/4 | 社区 / 个人 | 0 | 0.408 | — | zx029w/zhuangxiu-skills/diaoding-zhuangxiu-zhinan |
-| #39 | [装修省钱指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-shengqian-zhinan) | 辅导与答疑 | ModelScope #428 | 1/4 | 社区 / 个人 | 0 | 0.407 | — | zx029w/zhuangxiu-skills/zhuangxiu-shengqian-zhinan |
-| #40 | [阳台避坑指南](https://modelscope.cn/skills/zx029zx/yangtai-bikeng-zhinan) | 辅导与答疑 | ModelScope #429 | 1/4 | 社区 / 个人 | 0 | 0.407 | — | zx029w/zhuangxiu-skills/yangtai-bikeng-zhinan |
-| #41 | [老人房装修指南](https://modelscope.cn/skills/zx029zx/laorenfang-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #430 | 1/4 | 社区 / 个人 | 0 | 0.406 | — | zx029w/zhuangxiu-skills/laorenfang-zhuangxiu-zhinan |
-| #42 | [瓷砖木地板选购指南](https://modelscope.cn/skills/zx029zx/cizhuan-mudiban-xuangou-zhinan) | 辅导与答疑 | ModelScope #432 | 1/4 | 社区 / 个人 | 0 | 0.405 | — | zx029w/zhuangxiu-skills/cizhuan-mudiban-xuangou-zhinan |
-| #43 | [Qwen-Image全类型提示词直出](https://modelscope.cn/skills/zuiqingfeng6/qwen-image-direct) | 出题 / 作业 / 测评 | ModelScope #433 | 1/4 | 社区 / 个人 | 0 | 0.405 | — | tangwenqing123/qwen-image-direct |
-| #44 | [装修设计技巧大全](https://modelscope.cn/skills/zx029zx/zhuangxiu-sheji-jiqiao-daquan) | 辅导与答疑 | ModelScope #476 | 1/4 | 社区 / 个人 | 0 | 0.382 | — | zx029w/zhuangxiu-skills/zhuangxiu-sheji-jiqiao-daquan |
-| #45 | [数学建模](https://modelscope.cn/skills/wenchy/math-modeling-skill) | 辅导与答疑 | ModelScope #260 | 1/4 | 社区 / 个人 | 0 | 0.355 | — | XiaoMaColtAI/math-modeling-skill |
-| #46 | [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | 教研与教育科研 | ModelScope #394 | 1/4 | 社区 / 个人 | 0 | 0.326 | — | voidful/academic-skills |
-| #47 | [Trading](https://clawhub.ai/ivangdavila/skills/trading) | 辅导与答疑 | ClawHub #431 | 1/4 | 社区 / 个人 | — | 0.302 | — | ClawHub:ivangdavila/trading |
-| #48 | [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | 成绩 / 学情数据与图表 | ModelScope #444 | 1/4 | 社区 / 个人 | 0 | 0.294 | — | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
-| #49 | [Clawdbot Security Check](https://clawhub.ai/thesethrose/skills/clawdbot-security-check) | 辅导与答疑 | ClawHub #468 | 1/4 | 社区 / 个人 | — | 0.283 | — | ClawHub:thesethrose/clawdbot-security-check |
-| #50 | [66天成为优秀班主任 · 跟 Estelle 学](https://clawhub.ai/maxliu1979/skills/5star-homeroomteacher-estelle) | 家校沟通与教务 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:maxliu1979/5star-homeroomteacher-estelle |
-| #51 | [batch-lesson-plan](https://clawhub.ai/yon-gjun/skills/batch-lesson-plan) | 教案与教学设计 | ClawHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:yon-gjun/batch-lesson-plan |
-| #52 | [calculus-intelligent-grading](https://clawhub.ai/daigxok/skills/calculus-intelligent-grading) | 批改与反馈 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:daigxok/calculus-intelligent-grading |
-| #53 | [Canvas LMS](https://clawhub.ai/pranavkarthik10/skills/canvas-lms) | 教学工具与平台集成 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:pranavkarthik10/canvas-lms |
-| #54 | [Canvas LMS IDP Auto Token Refresh](https://clawhub.ai/summers-tars/skills/canvas-lms-idp-auto-refresh) | 教学工具与平台集成 | ClawHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:summers-tars/canvas-lms-idp-auto-refresh |
-| #55 | [Canvas LMS Navigation](https://clawhub.ai/jjjhenriksen/skills/canvas-lms-navigation) | 教学工具与平台集成 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:jjjhenriksen/canvas-lms-navigation |
-| #56 | [Canvas LMS Student Skill](https://clawhub.ai/efan404/skills/canvas-lms-student) | 教学工具与平台集成 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:efan404/canvas-lms-student |
-| #57 | [curriculum-designer](https://modelscope.cn/skills/@diegosouzapw/curriculum-designer) | 教案与教学设计 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 4 | — | — | diegosouzapw/awesome-omni-skill/skills/design/curriculum-designer |
-| #58 | [hoseo-lms](https://clawhub.ai/acogkr/skills/hoseo-lms) | 教学工具与平台集成 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:acogkr/hoseo-lms |
-| #59 | [Jutiku_Quiz_Expert](https://modelscope.cn/skills/@majiayu000/jutiku-quiz-expert) | 出题 / 作业 / 测评 | ModelScope 搜索#7 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/jutiku-quiz-expert |
-| #60 | [Lesson Plan Architect](https://clawhub.ai/archlab-space/skills/lesson-plan-architect) | 教案与教学设计 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:archlab-space/lesson-plan-architect |
-| #61 | [Lesson Plan Eval](https://clawhub.ai/flyboat403/skills/lesson-plan-eval) | 教案与教学设计 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:flyboat403/lesson-plan-eval |
-| #62 | [Math Worksheets](https://clawhub.ai/trondw/skills/math-worksheets) | 出题 / 作业 / 测评 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:trondw/math-worksheets |
-| #63 | [python-tutor](https://clawhub.ai/ogiksuckie/skills/python-tutor) | 辅导与答疑 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:ogiksuckie/python-tutor |
-| #64 | [Sigma Prep Math Worksheets](https://clawhub.ai/enerdurovic/skills/sigma-prep-worksheets) | 出题 / 作业 / 测评 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:enerdurovic/sigma-prep-worksheets |
-| #65 | [socratic](https://modelscope.cn/skills/@corygabrielsen/socratic) | 辅导与答疑 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 0 | — | — | corygabrielsen/skills/socratic |
-| #66 | [socratic-ideation-tree](https://modelscope.cn/skills/@majiayu000/socratic-ideation-tree) | 辅导与答疑 | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/socratic-ideation-tree |
-| #67 | [socratic-reasoning](https://modelscope.cn/skills/@agentika-labs/socratic-reasoning) | 辅导与答疑 | ModelScope 搜索#4 | 1/4 | 社区 / 个人 | 3 | — | — | agentika-labs/agentika-plugin-marketplace/plugins/prompt-engineering/skills/socratic-reasoning |
-| #68 | [socratic-teaching](https://modelscope.cn/skills/@majiayu000/socratic-teaching) | 辅导与答疑 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/socratic-teaching |
-| #69 | [socratic-tutor](https://clawhub.ai/bortpro/skills/socratic-tutor) | 辅导与答疑 | ClawHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:bortpro/socratic-tutor |
-| #70 | [Tutor](https://clawhub.ai/ivangdavila/skills/tutor) | 辅导与答疑 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:ivangdavila/tutor |
-| #71 | [U-AutoClaw Teacher Grading Pipeline / 教师批改流水线](https://clawhub.ai/addogiavara-tech/skills/u-autoclaw-teacher-grading-pipeline) | 批改与反馈 | ClawHub 搜索#6 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:addogiavara-tech/u-autoclaw-teacher-grading-pipeline |
-| #72 | [Zhizhi Math Worksheets](https://clawhub.ai/linzi007/skills/zhizhi-math-worksheet) | 出题 / 作业 / 测评 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:linzi007/zhizhi-math-worksheet |
-| #73 | [zhongshan-lesson-plan](https://clawhub.ai/yon-gjun/skills/zhongshan-lesson-plan) | 教案与教学设计 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:yon-gjun/zhongshan-lesson-plan |
-| #74 | [作业批改](https://modelscope.cn/skills/christinzhou/homework-grader) | 批改与反馈 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:christinzhou/christinzhou/homework-grader |
-| #75 | [学情全科诊断与精准干预引擎](https://skillhub.cn/skills/edu-diagnostic-doctor) | 批改与反馈 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_734b3090/edu-diagnostic-doctor |
-| #76 | [学情分析助手](https://skillhub.cn/skills/z-learning-analytics) | 辅导与答疑 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_af163eaa/z-learning-analytics |
-| #77 | [学情管理助手](https://skillhub.cn/skills/homework-grading) | 批改与反馈 | SkillHub 搜索#8 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_4a9a955a/homework-grading |
-| #78 | [学情诊断三步流水线](https://skillhub.cn/skills/exam-diagnosis-pipeline) | 批改与反馈 | SkillHub 搜索#7 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_f6eb3123/exam-diagnosis-pipeline |
-| #79 | [学情诊断报告](https://skillhub.cn/skills/learning-diagnostic-report) | 出题 / 作业 / 测评 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_447e59de/learning-diagnostic-report |
-| #80 | [学生课程表](https://skillhub.cn/skills/class-schedule-202611070212) | 家校沟通与教务 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_4689f8e2/class-schedule-202611070212 |
-| #81 | [家长沟通助手](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-parent-communication) | 家校沟通与教务 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-parent-communication |
-| #82 | [手写作业批改](https://modelscope.cn/skills/nuhabvty/homework-grader) | 批改与反馈 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:nuhabvty/nuhabvty/homework-grader |
-| #83 | [教学提示阶梯设计](https://modelscope.cn/skills/nuhabvty/adaptive-hint-sequence-designer) | 辅导与答疑 | ModelScope 搜索#4 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:nuhabvty/nuhabvty/adaptive-hint-sequence-designer |
-| #84 | [教师高情商回复家长](https://clawhub.ai/dm-kevin/skills/parent-communication-assistant) | 家校沟通与教务 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:dm-kevin/parent-communication-assistant |
-| #85 | [教案生成器](https://skillhub.cn/skills/teaching-planning) | 教案与教学设计 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_8c79bf8b/teaching-planning |
-| #86 | [教案设计助手](https://skillhub.cn/skills/lesson-planning) | 教案与教学设计 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_8c79bf8b/lesson-planning |
-| #87 | [教案设计助手](https://clawhub.ai/sxq0607/skills/edu-lesson-plan) | 教案与教学设计 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:sxq0607/edu-lesson-plan |
-| #88 | [教案设计大师-增长飞轮AI](https://skillhub.cn/skills/kunlun-lessonplan) | 教案与教学设计 | SkillHub 搜索#1 | 1/4 | 认证发布者 | — | — | — | SkillHub:kunlungrowth/kunlun-lessonplan |
-| #89 | [教案评估](https://skillhub.cn/skills/lesson-plan-eval) | 教案与教学设计 | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_638acef9/lesson-plan-eval |
-| #90 | [数学讲义质检](https://skillhub.cn/skills/math-lecture-qc) | 文档与讲义 | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_b375a36c/math-lecture-qc |
-| #91 | [智能批改作业](https://clawhub.ai/kingsunzhang2026-oss/skills/auto-grading) | 批改与反馈 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:kingsunzhang2026-oss/auto-grading |
-| #92 | [校内教学与教研总台套件](https://clawhub.ai/qizhitang/skills/xiaozhi-suite-school-teaching) | 教研与教育科研 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-suite-school-teaching |
-| #93 | [概念测验 · 知识校验与萃取工作流](https://modelscope.cn/skills/greyAwA/concept-quiz-skill) | 出题 / 作业 / 测评 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:greyAwA/greyAwA/concept-quiz-skill |
-| #94 | [独立教师工作台](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-solo-dashboard) | 家校沟通与教务 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-solo-dashboard |
-| #95 | [美业人必备：团课排课助手 - 课表排得合理也坐得满](https://skillhub.cn/skills/flamingotech-beauty-class-schedule) | 家校沟通与教务 | SkillHub 搜索#3 | 1/4 | 认证发布者 | — | — | — | SkillHub:flamingotech/flamingotech-beauty-class-schedule |
-| #96 | [讲义排版](https://skillhub.cn/skills/train14-006) | 文档与讲义 | SkillHub 搜索#2 | 1/4 | 认证发布者 | — | — | — | SkillHub:org-a21diyhe/train14-006 |
-| #97 | [讲义错题专用排版](https://skillhub.cn/skills/beike) | 文档与讲义 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_4f61b06e/beike |
-| #98 | [词汇分级工具](https://modelscope.cn/skills/nuhabvty/vocabulary-tiering-tool) | 辅导与答疑 | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:nuhabvty/nuhabvty/vocabulary-tiering-tool |
-| #99 | [课件 PPT 生成](https://skillhub.cn/skills/pptx-generator) | 课件 / PPT | SkillHub 搜索#3 | 1/4 | 认证发布者 | — | — | — | SkillHub:org-ln4nqpas/pptx-generator |
-| #100 | [课表排课 skill](https://skillhub.cn/skills/course-scheduler) | 家校沟通与教务 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:indiv-skill/course-scheduler |
-| #101 | [课表订阅提醒⏰](https://skillhub.cn/skills/class-schedule-secretary) | 家校沟通与教务 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_8711233c/class-schedule-secretary |
-| #102 | [辅导员实用技能](https://skillhub.cn/skills/counselor-tools) | 家校沟通与教务 | SkillHub 搜索#2 | 1/4 | 认证发布者 | — | — | — | SkillHub:org-qg3ht1fx/counselor-tools |
-| #103 | [辅导员工作台](https://skillhub.cn/skills/counselor-station) | 家校沟通与教务 | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_6ff8a6ba/counselor-station |
-| #104 | [错题智能解析与专项辅导-万维易源](https://skillhub.cn/skills/showapi-error-question-intelligent-analysis) | 辅导与答疑 | SkillHub 搜索#1 | 1/4 | 认证发布者 | — | — | — | SkillHub:showapi/showapi-error-question-intelligent-analysis |
-| #105 | [阶段报告与续课助手](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-renewal-report) | 家校沟通与教务 | ClawHub 搜索#6 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-renewal-report |
-| #106 | [题库制作流水线](https://skillhub.cn/skills/quiz-bank-builder) | 出题 / 作业 / 测评 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_b5a543a8/quiz-bank-builder |
+| #1 | [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | 家校沟通与教务 | SkillHub #167 | 1/4 | 认证发布者 | — | 0.646 | – | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
+| #2 | [teach](https://skills.sh/mattpocock/skills/teach) | 辅导与答疑 | Skills.sh #27 | 1/4 | 社区 / 个人 | — | 0.638 | – | mattpocock/skills |
+| #3 | [教师个性化备课助手](https://skillhub.cn/skills/teacher-prep-skill) | 教案与教学设计 | SkillHub #222 | 1/4 | 认证发布者 | — | 0.615 | – | SkillHub:org-3plub05j/teacher-prep-skill |
+| #4 | [会议纪要＋简报一体化](https://skillhub.cn/skills/meeting-and-brief) | 家校沟通与教务 | SkillHub #175 | 1/4 | 社区 / 个人 | — | 0.606 | – | SkillHub:user_2c48060d/meeting-and-brief |
+| #5 | [microsoft-excel](https://clawhub.ai/byungkyu/skills/microsoft-excel) | 成绩 / 学情数据与图表 | ClawHub #121 | 1/4 | 社区 / 个人 | — | 0.601 | – | ClawHub:byungkyu/microsoft-excel |
+| #6 | [课程配音工作室](https://skillhub.cn/skills/course-narration-studio) | 课件 / PPT | SkillHub #254 | 1/4 | 认证发布者 | — | 0.597 | – | SkillHub:beatra-ai/course-narration-studio |
+| #7 | [K12智能老师](https://skillhub.cn/skills/k12-smart-teacher) | 批改与反馈 | SkillHub #216 | 1/4 | 社区 / 个人 | — | 0.583 | – | SkillHub:user_6d79eef2/k12-smart-teacher |
+| #8 | [第四代交互式课件](https://skillhub.cn/skills/interactive-courseware-builder) | 课件 / PPT | SkillHub #217 | 1/4 | 社区 / 个人 | — | 0.583 | – | SkillHub:user_2761353a/interactive-courseware-builder |
+| #9 | [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | 课件 / PPT | SkillHub #248 | 1/4 | 社区 / 个人 | — | 0.565 | – | SkillHub:user_738c00b9/micro-lesson-maker |
+| #10 | [workbuddy-guide](https://skillhub.cn/skills/workbuddy-guide) | 教案与教学设计 | SkillHub #273 | 1/4 | 社区 / 个人 | — | 0.552 | – | SkillHub:user_814dbe54/workbuddy-guide |
+| #11 | [课件配音](https://skillhub.cn/skills/slide-narration-studio) | 课件 / PPT | SkillHub #274 | 1/4 | 社区 / 个人 | — | 0.552 | – | SkillHub:user_738c00b9/slide-narration-studio |
+| #12 | [数字人讲课·教学视频与讲课视频](https://skillhub.cn/skills/lecture-video-maker) | 课件 / PPT | SkillHub #308 | 1/4 | 社区 / 个人 | — | 0.533 | – | SkillHub:user_738c00b9/lecture-video-maker |
+| #13 | [备课方案-万维易源](https://skillhub.cn/skills/lesson-plan-image-showapi) | 教案与教学设计 | SkillHub #400 | 1/4 | 认证发布者 | — | 0.519 | – | SkillHub:showapi/lesson-plan-image-showapi |
+| #14 | [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | 课件 / PPT | SkillHub #360 | 1/4 | 社区 / 个人 | — | 0.505 | – | SkillHub:user_738c00b9/ai-courseware-maker |
+| #15 | [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | 辅导与答疑 | ModelScope #71 | 1/4 | 社区 / 个人 | 0 | 0.503 | – | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
+| #16 | [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | 课件 / PPT | SkillHub #431 | 1/4 | 认证发布者 | — | 0.503 | – | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |
+| #17 | [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | 家校沟通与教务 | ClawHub #134 | 1/4 | 社区 / 个人 | — | 0.491 | – | ClawHub:ivangdavila/productivity |
+| #18 | [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | 辅导与答疑 | SkillHub #391 | 1/4 | 社区 / 个人 | — | 0.489 | – | SkillHub:user_863b76c8/learning-feynman |
+| #19 | [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | 辅导与答疑 | ModelScope #147 | 1/4 | 社区 / 个人 | 0 | 0.482 | – | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
+| #20 | [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | 教研与教育科研 | ModelScope #295 | 1/4 | 社区 / 个人 | 0 | 0.478 | – | newdeme/monograph-writing |
+| #21 | [教师备课助手](https://skillhub.cn/skills/teacher-lesson-planner) | 教案与教学设计 | SkillHub #493 | 1/4 | 认证发布者 | — | 0.470 | ▲1 | SkillHub:douease/teacher-lesson-planner |
+| #22 | [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | 辅导与答疑 | ModelScope #310 | 1/4 | 社区 / 个人 | 0 | 0.469 | ▼1 | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
+| #23 | [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | 辅导与答疑 | ModelScope #148 | 1/4 | 社区 / 个人 | 0 | 0.459 | – | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |
+| #24 | [sci-ppt](https://modelscope.cn/skills/OpenScientificSkills/sci-ppt) | 课件 / PPT | ModelScope #181 | 1/4 | 社区 / 个人 | 0 | 0.441 | – | ShZhao27208/Aut_Sci_Write |
+| #25 | [装修风格选择与搭配指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-fengge-dapei-zhinan) | 辅导与答疑 | ModelScope #402 | 1/4 | 社区 / 个人 | 0 | 0.420 | – | zx029w/zhuangxiu-skills/zhuangxiu-fengge-dapei-zhinan |
+| #26 | [橱柜定制避坑指南](https://modelscope.cn/skills/zx029zx/chugui-dingzhi-bikeng-zhinan) | 辅导与答疑 | ModelScope #405 | 1/4 | 社区 / 个人 | 0 | 0.419 | – | zx029w/zhuangxiu-skills/chugui-dingzhi-bikeng-zhinan |
+| #27 | [装修五金选购指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-wujin-xuangou-zhinan) | 辅导与答疑 | ModelScope #409 | 1/4 | 社区 / 个人 | 0 | 0.417 | – | zx029w/zhuangxiu-skills/zhuangxiu-wujin-xuangou-zhinan |
+| #28 | [复式·跃层·LOFT装修指南](https://modelscope.cn/skills/zx029zx/fushi-yuelou-loft-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #411 | 1/4 | 社区 / 个人 | 0 | 0.416 | – | zx029w/zhuangxiu-skills/fushi-yuelou-loft-zhuangxiu-zhinan |
+| #29 | [精装修改造避坑指南](https://modelscope.cn/skills/zx029zx/jingzhuangxiu-gaizao-bikeng-zhinan) | 辅导与答疑 | ModelScope #412 | 1/4 | 社区 / 个人 | 0 | 0.415 | – | zx029w/zhuangxiu-skills/jingzhuangxiu-gaizao-bikeng-zhinan |
+| #30 | [AI通识课V7(Workbuddy)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v7-workbuddy) | 辅导与答疑 | ModelScope #267 | 1/4 | 社区 / 个人 | 0 | 0.415 | – | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v7-workbuddy |
+| #31 | [装修采光技巧](https://modelscope.cn/skills/zx029zx/zhuangxiu-caiguang-jiqiao) | 辅导与答疑 | ModelScope #413 | 1/4 | 社区 / 个人 | 0 | 0.415 | – | zx029w/zhuangxiu-skills/zhuangxiu-caiguang-jiqiao |
+| #32 | [灯光照明避坑指南](https://modelscope.cn/skills/zx029zx/dengguang-zhaoming-bikeng-zhinan) | 辅导与答疑 | ModelScope #415 | 1/4 | 社区 / 个人 | 0 | 0.414 | – | zx029w/zhuangxiu-skills/dengguang-zhaoming-bikeng-zhinan |
+| #33 | [装修验收指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-yanshou-zhinan) | 辅导与答疑 | ModelScope #416 | 1/4 | 社区 / 个人 | 0 | 0.413 | – | zx029w/zhuangxiu-skills/zhuangxiu-yanshou-zhinan |
+| #34 | [门窗封窗避坑指南](https://modelscope.cn/skills/zx029zx/menchuang-fengchuang-bikeng-zhinan) | 辅导与答疑 | ModelScope #418 | 1/4 | 社区 / 个人 | 0 | 0.412 | – | zx029w/zhuangxiu-skills/menchuang-fengchuang-bikeng-zhinan |
+| #35 | [飘窗窗户装修指南](https://modelscope.cn/skills/zx029zx/piaochuang-chuanghu-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #420 | 1/4 | 社区 / 个人 | 0 | 0.411 | – | zx029w/zhuangxiu-skills/piaochuang-chuanghu-zhuangxiu-zhinan |
+| #36 | [墙面施工避坑指南](https://modelscope.cn/skills/zx029zx/qiangmian-shigong-bikeng-zhinan) | 辅导与答疑 | ModelScope #421 | 1/4 | 社区 / 个人 | 0 | 0.411 | – | zx029w/zhuangxiu-skills/qiangmian-shigong-bikeng-zhinan |
+| #37 | [小户型装修避坑指南](https://modelscope.cn/skills/zx029zx/xiaohuxing-zhuangxiu-bikeng-zhinan) | 辅导与答疑 | ModelScope #422 | 1/4 | 社区 / 个人 | 0 | 0.410 | – | zx029w/zhuangxiu-skills/xiaohuxing-zhuangxiu-bikeng-zhinan |
+| #38 | [吊顶装修指南](https://modelscope.cn/skills/zx029zx/diaoding-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #427 | 1/4 | 社区 / 个人 | 0 | 0.408 | – | zx029w/zhuangxiu-skills/diaoding-zhuangxiu-zhinan |
+| #39 | [装修省钱指南](https://modelscope.cn/skills/zx029zx/zhuangxiu-shengqian-zhinan) | 辅导与答疑 | ModelScope #428 | 1/4 | 社区 / 个人 | 0 | 0.407 | – | zx029w/zhuangxiu-skills/zhuangxiu-shengqian-zhinan |
+| #40 | [阳台避坑指南](https://modelscope.cn/skills/zx029zx/yangtai-bikeng-zhinan) | 辅导与答疑 | ModelScope #429 | 1/4 | 社区 / 个人 | 0 | 0.407 | – | zx029w/zhuangxiu-skills/yangtai-bikeng-zhinan |
+| #41 | [老人房装修指南](https://modelscope.cn/skills/zx029zx/laorenfang-zhuangxiu-zhinan) | 辅导与答疑 | ModelScope #430 | 1/4 | 社区 / 个人 | 0 | 0.406 | – | zx029w/zhuangxiu-skills/laorenfang-zhuangxiu-zhinan |
+| #42 | [瓷砖木地板选购指南](https://modelscope.cn/skills/zx029zx/cizhuan-mudiban-xuangou-zhinan) | 辅导与答疑 | ModelScope #432 | 1/4 | 社区 / 个人 | 0 | 0.405 | – | zx029w/zhuangxiu-skills/cizhuan-mudiban-xuangou-zhinan |
+| #43 | [Qwen-Image全类型提示词直出](https://modelscope.cn/skills/zuiqingfeng6/qwen-image-direct) | 出题 / 作业 / 测评 | ModelScope #433 | 1/4 | 社区 / 个人 | 0 | 0.405 | – | tangwenqing123/qwen-image-direct |
+| #44 | [装修设计技巧大全](https://modelscope.cn/skills/zx029zx/zhuangxiu-sheji-jiqiao-daquan) | 辅导与答疑 | ModelScope #476 | 1/4 | 社区 / 个人 | 0 | 0.382 | – | zx029w/zhuangxiu-skills/zhuangxiu-sheji-jiqiao-daquan |
+| #45 | [数学建模](https://modelscope.cn/skills/wenchy/math-modeling-skill) | 辅导与答疑 | ModelScope #260 | 1/4 | 社区 / 个人 | 0 | 0.355 | – | XiaoMaColtAI/math-modeling-skill |
+| #46 | [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | 教研与教育科研 | ModelScope #394 | 1/4 | 社区 / 个人 | 0 | 0.326 | – | voidful/academic-skills |
+| #47 | [Trading](https://clawhub.ai/ivangdavila/skills/trading) | 辅导与答疑 | ClawHub #432 | 1/4 | 社区 / 个人 | — | 0.302 | – | ClawHub:ivangdavila/trading |
+| #48 | [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | 成绩 / 学情数据与图表 | ModelScope #444 | 1/4 | 社区 / 个人 | 0 | 0.294 | – | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
+| #49 | [Clawdbot Security Check](https://clawhub.ai/thesethrose/skills/clawdbot-security-check) | 辅导与答疑 | ClawHub #469 | 1/4 | 社区 / 个人 | — | 0.282 | – | ClawHub:thesethrose/clawdbot-security-check |
+| #50 | [ACG-Rust 教学工具](https://skillhub.cn/skills/acg-rust-teacher) | 教学工具与平台集成 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:clawhub_eightroad/acg-rust-teacher |
+| #51 | [assignment-grading](https://modelscope.cn/skills/jefsky/assignment-grading) | 批改与反馈 | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 0 | — | — | Jefsky/qwenpaw-skills/assignment-grading |
+| #52 | [canvas-lms](https://modelscope.cn/skills/@duclm1x1/canvas-lms) | 教学工具与平台集成 | ModelScope 搜索#6 | 1/4 | 社区 / 个人 | 1 | — | — | duclm1x1/dive-ai/skills_library/cli_utilities/canvas-lms |
+| #53 | [child-support-worksheet](https://modelscope.cn/skills/@casemark/child-support-worksheet) | 出题 / 作业 / 测评 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 8 | — | — | casemark/skills/skills/legal/child-support-worksheet |
+| #54 | [CSP课件制作技能](https://clawhub.ai/ahao2001/skills/csp-course) | 课件 / PPT | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:ahao2001/csp-course |
+| #55 | [DeepTutor 轻量辅导台](https://clawhub.ai/shenxianxuexifa/skills/deeptutor-lite) | 辅导与答疑 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:shenxianxuexifa/deeptutor-lite |
+| #56 | [edu-homework-grader](https://skillhub.cn/skills/edu-homework-grader) | 批改与反馈 | SkillHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_e9af5021/edu-homework-grader |
+| #57 | [grading](https://modelscope.cn/skills/@majiayu000/grading) | 批改与反馈 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 0 | — | — | majiayu000/claude-skill-registry/skills/data/grading |
+| #58 | [homework-grading-workflow](https://modelscope.cn/skills/@majiayu000/homework-grading-workflow) | 批改与反馈 | ModelScope 搜索#5 | 1/4 | 社区 / 个人 | 0 | — | — | majiayu000/claude-skill-registry/skills/data/homework-grading-workflow |
+| #59 | [lesson-plan-generator](https://modelscope.cn/skills/@majiayu000/lesson-plan-generator) | 教案与教学设计 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/lesson-plan-generator |
+| #60 | [lms-admin](https://modelscope.cn/skills/@a5c-ai/lms-admin) | 教学工具与平台集成 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 459 | — | — | a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/business/human-resources/skills/lms-admin |
+| #61 | [lms-architecture](https://modelscope.cn/skills/@majiayu000/lms-architecture) | 教学工具与平台集成 | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/lms-architecture |
+| #62 | [lms-configuration-administration](https://modelscope.cn/skills/@a5c-ai/lms-configuration-administration) | 教学工具与平台集成 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 458 | — | — | a5c-ai/babysitter/plugins/babysitter/skills/babysit/process/specializations/domains/social-sciences-humanities/education/skills/lms-configuration-administration |
+| #63 | [lms-features](https://modelscope.cn/skills/@majiayu000/lms-features) | 教学工具与平台集成 | ModelScope 搜索#4 | 1/4 | 社区 / 个人 | 123 | — | — | majiayu000/claude-skill-registry/skills/data/lms-features |
+| #64 | [QuickClass作业转换器](https://clawhub.ai/makerguan/skills/quickclass-quiz-converter) | 出题 / 作业 / 测评 | ClawHub 搜索#6 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:makerguan/quickclass-quiz-converter |
+| #65 | [socratic](https://skillhub.cn/skills/socratic) | 辅导与答疑 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_acac4093/socratic |
+| #66 | [Socratic Tutor](https://skillhub.cn/skills/socratic-tutor) | 辅导与答疑 | SkillHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_d0deb03a/socratic-tutor |
+| #67 | [socratic-dialogue（苏格拉底式对话）](https://skillhub.cn/skills/socratic-dialogue) | 辅导与答疑 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_dfbdc5ab/socratic-dialogue |
+| #68 | [student life planner](https://clawhub.ai/ye1643977641-hash/skills/student-life-planner) | 家校沟通与教务 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:ye1643977641-hash/student-life-planner |
+| #69 | [tutor-lms](https://modelscope.cn/skills/@membranedev/tutor-lms) | 教学工具与平台集成 | ModelScope 搜索#2 | 1/4 | 社区 / 个人 | 17 | — | — | membranedev/application-skills/skills/tutor-lms |
+| #70 | [tutorial-docs](https://modelscope.cn/skills/@existential-birds/tutorial-docs) | 文档与讲义 | ModelScope 搜索#7 | 1/4 | 社区 / 个人 | 40 | — | — | existential-birds/beagle/plugins/beagle-docs/skills/tutorial-docs |
+| #71 | [WPS 作业自动批改](https://skillhub.cn/skills/wps-homework-grader) | 批改与反馈 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_9a3f494d/wps-homework-grader |
+| #72 | [中国财税考试专家团](https://modelscope.cn/skills/ZTCCloud/china-tax-exam-team) | 出题 / 作业 / 测评 | ModelScope 搜索#1 | 1/4 | 社区 / 个人 | 0 | — | — | Oxforce/china-tax-mcp/skills/china-tax-exam-team |
+| #73 | [中小学作业智能批改](https://skillhub.cn/skills/k12-homework-grader) | 批改与反馈 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:indiv-yuxianlaowei/k12-homework-grader |
+| #74 | [作业作文批改与期末错题寒假补弱大师-增长飞轮AI](https://skillhub.cn/skills/kunlun-edu-homework-grader) | 批改与反馈 | SkillHub 搜索#1 | 1/4 | 认证发布者 | — | — | — | SkillHub:kunlungrowth/kunlun-edu-homework-grader |
+| #75 | [出题组卷](https://skillhub.cn/skills/lls-timu) | 出题 / 作业 / 测评 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:indiv-lls/lls-timu |
+| #76 | [出题组卷](https://skillhub.cn/skills/education-6examgen-s12) | 出题 / 作业 / 测评 | SkillHub 搜索#5 | 1/4 | 认证发布者 | — | — | — | SkillHub:mengyingavatar/education-6examgen-s12 |
+| #77 | [出题组卷专家](https://skillhub.cn/skills/education-6examgen-s3) | 出题 / 作业 / 测评 | SkillHub 搜索#3 | 1/4 | 认证发布者 | — | — | — | SkillHub:mengyingavatar/education-6examgen-s3 |
+| #78 | [出题组卷助手｜细目表·难度分层·组卷](https://skillhub.cn/skills/chuti-zujuan) | 出题 / 作业 / 测评 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_c113f555/chuti-zujuan |
+| #79 | [双色球统计分析](https://skillhub.cn/skills/shuangseqiu) | 成绩 / 学情数据与图表 | SkillHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_b35a0bc0/shuangseqiu |
+| #80 | [地理教案设计](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-geography-lesson-planner) | 教案与教学设计 | ClawHub 搜索#5 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-geography-lesson-planner |
+| #81 | [多模态作业批改](https://skillhub.cn/skills/multimodal-homework-grader) | 批改与反馈 | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_16e0b496/multimodal-homework-grader |
+| #82 | [大冯老师的数智化教学](https://skillhub.cn/skills/fmg-szhjx) | 教学工具与平台集成 | SkillHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:indiv-dfteacher/fmg-szhjx |
+| #83 | [学情分析师](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-student-analyzer) | 出题 / 作业 / 测评 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-student-analyzer |
+| #84 | [家校沟通话术官](https://skillhub.cn/skills/parent-teacher-comm-coach) | 家校沟通与教务 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_9d354f5b/parent-teacher-comm-coach |
+| #85 | [引用守门人 · 专著参考文献生成与核查引擎](https://skillhub.cn/skills/citation-guard) | 教研与教育科研 | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_fa14b5bc/citation-guard |
+| #86 | [教学课件包生成技能](https://skillhub.cn/skills/courseware-generator) | 课件 / PPT | SkillHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_96b6f63e/courseware-generator |
+| #87 | [教案与多模态课件制作](https://modelscope.cn/skills/BainWu/ai-hive-proven-114-multimodal-lesson-plan) | 教案与教学设计 | ModelScope 搜索#4 | 1/4 | 社区 / 个人 | 0 | — | — | wubin1836/ai-hive-agent-skills/skills/ai-hive-proven-114-multimodal-lesson-plan |
+| #88 | [教案设计器](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-lesson-planner) | 教案与教学设计 | ClawHub 搜索#4 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-lesson-planner |
+| #89 | [教案评估](https://modelscope.cn/skills/flyboat403/lesson-plan-eval) | 教案与教学设计 | ModelScope 搜索#3 | 1/4 | 社区 / 个人 | 0 | — | — | flyboat403/lesson-plan-eval |
+| #90 | [数学教案设计](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-math-lesson-planner) | 教案与教学设计 | ClawHub 搜索#3 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-math-lesson-planner |
+| #91 | [智能出题与评测系统](https://skillhub.cn/skills/smart-question-generator) | 出题 / 作业 / 测评 | SkillHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_f37e97ba/smart-question-generator |
+| #92 | [物理教案设计](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-physics-lesson-planner) | 教案与教学设计 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-physics-lesson-planner |
+| #93 | [班级错因分析](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-math-error-analyzer) | 批改与反馈 | ClawHub 搜索#2 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-math-error-analyzer |
+| #94 | [职业教育课程标准编制](https://skillhub.cn/skills/curriculum-standard) | 教案与教学设计 | SkillHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_638acef9/curriculum-standard |
+| #95 | [苏格拉底式教学](https://skillhub.cn/skills/socratic-teaching) | 辅导与答疑 | SkillHub 搜索#8 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_20385d4b/socratic-teaching |
+| #96 | [英语教案设计](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-english-lesson-planner) | 教案与教学设计 | ClawHub 搜索#1 | 1/4 | 社区 / 个人 | — | — | — | ClawHub:qizhitang/xiaozhi-teach-english-lesson-planner |
+| #97 | [雨课堂批改指令生成器](https://modelscope.cn/skills/christinzhou/yuketang-grading-prompt) | 批改与反馈 | ModelScope 搜索#8 | 1/4 | 社区 / 个人 | 0 | — | — | ModelScope:christinzhou/christinzhou/yuketang-grading-prompt |
+| #98 | [高中数学html动画大师](https://skillhub.cn/skills/gzsxdhds) | 课件 / PPT | SkillHub 搜索#6 | 1/4 | 社区 / 个人 | — | — | — | SkillHub:user_b0ac8c86/gzsxdhds |
 
 > 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-500 的条目不强行计算排名。

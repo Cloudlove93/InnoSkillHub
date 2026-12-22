@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261221-v02-daily-6",
+  "run_id": "edu-20261222-v02-daily",
   "candidate_run_id": "edu-20261221-v02-top500-published-r3",
-  "github_run_id": "edu-20261221-v02-daily-6",
-  "generated_at": "2026-12-21T19:01:17.047740+00:00",
-  "finished_at": "2026-12-21T17:51:11.986755+00:00",
+  "github_run_id": "edu-20261222-v02-daily",
+  "generated_at": "2026-12-22T02:47:21.006145+00:00",
+  "finished_at": "2026-12-22T02:47:19.534876+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -31,7 +31,7 @@
       "coverage": 0.999844,
       "coverage_complete": false,
       "uncovered": 14,
-      "cache_used": false,
+      "cache_used": true,
       "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89645/89659, 99.98%); 14 unclassified rows not reachable via L1 filters"
     },
     "skills_sh": {
@@ -45,7 +45,7 @@
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 230,
+    "raw_search_rows": 198,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -145,25 +145,25 @@
   "duplicate_rate": 0.0106,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 350,
+    "discovered_repos": 377,
     "validation_attempts": 60,
-    "validated": 22,
-    "new_sources": 0,
+    "validated": 24,
+    "new_sources": 1,
     "needs_spec": 2,
-    "api_blocked": true,
+    "api_blocked": false,
     "cache_fallback_validated": 0
   },
   "snapshot_validation": {
     "status": "pass",
     "errors": 0,
-    "warnings": 1
+    "warnings": 0
   },
   "source_health": {
-    "total": 400,
-    "enabled": 346,
+    "total": 404,
+    "enabled": 341,
     "health": {
-      "active": 346,
-      "stale": 31,
+      "active": 341,
+      "stale": 40,
       "disabled": 23
     }
   },
@@ -221,59 +221,59 @@
     ]
   },
   "observed_pool": {
-    "identities": 1991,
+    "identities": 1990,
     "raw_rows": 2100,
     "platform_top_rows": 2000,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 1907,
-      "2": 77,
+      "1": 1908,
+      "2": 75,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
-      "education": 106,
-      "research": 80,
-      "office": 269,
-      "software": 242,
+      "education": 98,
+      "research": 78,
+      "office": 277,
+      "software": 244,
       "data_ai": 59,
       "creative": 281,
-      "business": 139,
-      "finance_legal": 81,
+      "business": 137,
+      "finance_legal": 82,
       "security": 37,
       "agent_tools": 295,
-      "engineering": 7,
+      "engineering": 5,
       "lifestyle": 32,
-      "unsorted": 363
+      "unsorted": 365
     },
-    "unsorted": 363,
-    "unsorted_rate": 0.1823,
+    "unsorted": 365,
+    "unsorted_rate": 0.1834,
     "authority_counts": {
-      "official_org": 167,
-      "verified_publisher": 210,
-      "community": 1614
+      "official_org": 168,
+      "verified_publisher": 213,
+      "community": 1609
     },
     "repo_star_band_counts": {
-      "1000+": 20,
+      "1000+": 21,
       "100-999": 30,
       "20-99": 11,
-      "<20": 457,
-      "unknown": 1473
+      "<20": 454,
+      "unknown": 1474
     },
     "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261221-v02-daily-6",
+    "run_id": "edu-20261222-v02-daily",
     "repositories": 191,
     "sampled_skills": 959,
     "domain_counts": {
-      "office": 32,
-      "software": 49,
-      "agent_tools": 13,
+      "office": 31,
+      "software": 50,
+      "agent_tools": 14,
       "research": 9,
-      "creative": 16,
+      "creative": 15,
       "security": 4,
       "data_ai": 9,
       "education": 51,
@@ -291,27 +291,27 @@
       "20-99": 18,
       "<20": 23
     },
-    "query_count": 56,
-    "discovered_repos": 255,
-    "new_sources": 0,
+    "query_count": 55,
+    "discovered_repos": 250,
+    "new_sources": 1,
     "api_blocked": false,
     "token_present": true
   },
   "global_leaderboard": {
     "raw_rows": 2000,
     "requested_per_platform": 500,
-    "identities": 1901,
+    "identities": 1902,
     "cross_platform_counts": {
-      "1": 1818,
-      "2": 76,
+      "1": 1820,
+      "2": 75,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
       "education": 49,
       "research": 71,
-      "office": 256,
-      "software": 242,
+      "office": 255,
+      "software": 243,
       "data_ai": 54,
       "creative": 281,
       "business": 137,
@@ -320,19 +320,19 @@
       "agent_tools": 294,
       "engineering": 5,
       "lifestyle": 32,
-      "unsorted": 362
+      "unsorted": 363
     },
     "authority_counts": {
       "official_org": 167,
       "verified_publisher": 201,
-      "community": 1533
+      "community": 1534
     },
     "repo_star_band_counts": {
       "1000+": 20,
       "100-999": 23,
       "20-99": 10,
       "<20": 438,
-      "unknown": 1410
+      "unknown": 1411
     },
     "weights": {
       "platform_coverage": 0.3,
@@ -344,22 +344,22 @@
     "is_quality_score": false
   },
   "history": {
-    "has_history": false,
-    "current_snapshot_id": "edu-20261221-v02-daily-6",
-    "previous_snapshot_id": null,
-    "snapshot_count": 1,
+    "has_history": true,
+    "current_snapshot_id": "edu-20261222-v02-daily",
+    "previous_snapshot_id": "edu-20261221-v02-top500-gate-3",
+    "snapshot_count": 2,
     "counts": {
-      "current_identities": 1901,
-      "previous_identities": null,
-      "new": null,
-      "removed": null,
-      "up": null,
-      "down": null,
-      "flat": null,
-      "no_history": 1901,
+      "current_identities": 1902,
+      "previous_identities": 1901,
+      "new": 3,
+      "removed": 2,
+      "up": 556,
+      "down": 914,
+      "flat": 429,
+      "no_history": 0,
       "coverage_up": 0,
-      "coverage_down": 0,
-      "coverage_flat": 0,
+      "coverage_down": 1,
+      "coverage_flat": 1898,
       "unmatched_current_items": 0
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"

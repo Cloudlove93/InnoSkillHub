@@ -121,19 +121,19 @@
         "教研",
         "教学技能"
       ],
-      "observed_count": 106,
+      "observed_count": 98,
       "global_leaderboard_count": 49,
       "subcategory_observed_counts": {
-        "courseware": 9,
-        "lesson_design": 14,
-        "assessment": 8,
-        "grading": 9,
-        "tutoring": 39,
-        "document": 3,
-        "data_visual": 2,
-        "communication_admin": 14,
+        "courseware": 11,
+        "lesson_design": 13,
+        "assessment": 10,
+        "grading": 11,
+        "tutoring": 33,
+        "document": 1,
+        "data_visual": 3,
+        "communication_admin": 5,
         "research_teaching": 3,
-        "tools_integration": 5
+        "tools_integration": 8
       }
     },
     "research": {
@@ -184,18 +184,18 @@
         "citation management skill",
         "academic research skill"
       ],
-      "observed_count": 80,
+      "observed_count": 78,
       "global_leaderboard_count": 71,
       "subcategory_observed_counts": {
-        "literature_review": 13,
-        "paper_reading": 5,
+        "literature_review": 11,
+        "paper_reading": 7,
         "experiment_design": 1,
         "scientific_writing": 15,
-        "citation_management": 15,
+        "citation_management": 12,
         "peer_review": 2,
         "research_data": 1,
         "research_projects": 27,
-        "other": 1
+        "other": 2
       }
     },
     "office": {
@@ -242,15 +242,15 @@
         "powerpoint skill",
         "document processing skill"
       ],
-      "observed_count": 269,
-      "global_leaderboard_count": 256,
+      "observed_count": 277,
+      "global_leaderboard_count": 255,
       "subcategory_observed_counts": {
-        "documents": 72,
-        "spreadsheets": 27,
-        "presentations": 46,
-        "pdf_ocr": 12,
-        "email_calendar_meetings": 54,
-        "project_admin": 38,
+        "documents": 74,
+        "spreadsheets": 25,
+        "presentations": 47,
+        "pdf_ocr": 13,
+        "email_calendar_meetings": 61,
+        "project_admin": 37,
         "office_automation": 18,
         "other": 2
       }
@@ -291,10 +291,10 @@
         "testing skill",
         "software engineering skill"
       ],
-      "observed_count": 242,
-      "global_leaderboard_count": 242,
+      "observed_count": 244,
+      "global_leaderboard_count": 243,
       "subcategory_observed_counts": {
-        "coding": 74,
+        "coding": 76,
         "debugging_testing": 13,
         "code_review": 9,
         "devops_cloud": 111,
@@ -437,15 +437,15 @@
         "tender bidding skill",
         "operations skill"
       ],
-      "observed_count": 139,
+      "observed_count": 137,
       "global_leaderboard_count": 137,
       "subcategory_observed_counts": {
         "marketing_growth": 50,
         "sales_crm": 11,
         "bidding_procurement": 46,
         "customer_support": 9,
-        "operations_hr": 14,
-        "other": 9
+        "operations_hr": 13,
+        "other": 8
       }
     },
     "finance_legal": {
@@ -480,11 +480,11 @@
         "accounting skill",
         "compliance evidence skill"
       ],
-      "observed_count": 81,
+      "observed_count": 82,
       "global_leaderboard_count": 81,
       "subcategory_observed_counts": {
         "markets_finance": 54,
-        "accounting_invoicing": 7,
+        "accounting_invoicing": 8,
         "legal_contracts": 15,
         "ip_seals_evidence": 2,
         "other": 3
@@ -567,9 +567,9 @@
       "observed_count": 295,
       "global_leaderboard_count": 294,
       "subcategory_observed_counts": {
-        "skill_meta": 62,
-        "browser_search": 160,
-        "automation_integration": 56,
+        "skill_meta": 63,
+        "browser_search": 158,
+        "automation_integration": 57,
         "communication": 11,
         "other": 6
       }
@@ -606,11 +606,11 @@
         "manufacturing skill",
         "industrial automation skill"
       ],
-      "observed_count": 7,
+      "observed_count": 5,
       "global_leaderboard_count": 5,
       "subcategory_observed_counts": {
-        "process_safety": 1,
-        "reliability_maintenance": 1,
+        "process_safety": 0,
+        "reliability_maintenance": 0,
         "product_quality": 3,
         "industrial_automation": 2,
         "other": 0

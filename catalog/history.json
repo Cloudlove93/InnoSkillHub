@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T19:01:17.047740+00:00",
-  "current_snapshot_id": "edu-20261221-v02-daily-6",
-  "current_as_of": "2026-12-21T17:39:03.328913+00:00",
-  "previous_snapshot_id": null,
-  "previous_day": null,
-  "has_history": false,
+  "generated_at": "2026-12-22T02:47:21.006145+00:00",
+  "current_snapshot_id": "edu-20261222-v02-daily",
+  "current_as_of": "2026-12-22T02:30:54.630043+00:00",
+  "previous_snapshot_id": "edu-20261221-v02-top500-gate-3",
+  "previous_day": "2026-12-21",
+  "has_history": true,
   "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
   "snapshots": [
     {
-      "id": "edu-20261221-v02-daily-6",
-      "run_id": "edu-20261221-v02-daily-6",
+      "id": "edu-20261221-v02-top500-gate-3",
+      "run_id": "edu-20261221-v02-top500-gate-3",
       "day": "2026-12-21",
       "as_of": "2026-12-21T17:39:03.328913+00:00",
       "platform_rows": 2000,
@@ -22,129 +22,164 @@
         "skills_sh": 500
       },
       "identities": 1901,
-      "is_current": true,
+      "is_current": false,
       "content_sha256": "1cadd235805fa1f8590a23ac0d45b31eb27a461fc8ba06ad9028761e16878ef4"
+    },
+    {
+      "id": "edu-20261222-v02-daily",
+      "run_id": "edu-20261222-v02-daily",
+      "day": "2026-12-22",
+      "as_of": "2026-12-22T02:30:54.630043+00:00",
+      "platform_rows": 2000,
+      "platform_row_counts": {
+        "clawhub": 500,
+        "skillhub": 500,
+        "modelscope": 500,
+        "skills_sh": 500
+      },
+      "identities": 1902,
+      "is_current": true,
+      "content_sha256": "69faa16acfe33ac67d1465369a243cb33f85ec4be8e5db8863ddb3915045dbae"
     }
   ],
   "counts": {
-    "current_identities": 1901,
-    "previous_identities": null,
-    "new": null,
-    "removed": null,
-    "up": null,
-    "down": null,
-    "flat": null,
-    "no_history": 1901,
+    "current_identities": 1902,
+    "previous_identities": 1901,
+    "new": 3,
+    "removed": 2,
+    "up": 556,
+    "down": 914,
+    "flat": 429,
+    "no_history": 0,
     "coverage_up": 0,
-    "coverage_down": 0,
-    "coverage_flat": 0,
+    "coverage_down": 1,
+    "coverage_flat": 1898,
     "unmatched_current_items": 0
   },
   "domain_counts": {
     "agent_tools": {
       "total": 294,
-      "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 294
+      "new": 1,
+      "up": 83,
+      "down": 133,
+      "flat": 77,
+      "no_history": 0
     },
     "security": {
       "total": 37,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 37
+      "up": 12,
+      "down": 16,
+      "flat": 9,
+      "no_history": 0
     },
     "lifestyle": {
       "total": 32,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 32
+      "up": 5,
+      "down": 18,
+      "flat": 9,
+      "no_history": 0
     },
     "software": {
-      "total": 242,
-      "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 242
+      "total": 243,
+      "new": 1,
+      "up": 73,
+      "down": 124,
+      "flat": 45,
+      "no_history": 0
     },
     "creative": {
       "total": 281,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 281
+      "up": 105,
+      "down": 122,
+      "flat": 54,
+      "no_history": 0
     },
     "business": {
       "total": 137,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 137
+      "up": 43,
+      "down": 62,
+      "flat": 32,
+      "no_history": 0
     },
     "office": {
-      "total": 256,
+      "total": 255,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 256
+      "up": 87,
+      "down": 100,
+      "flat": 68,
+      "no_history": 0
     },
     "finance_legal": {
       "total": 81,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 81
+      "up": 20,
+      "down": 40,
+      "flat": 21,
+      "no_history": 0
     },
     "data_ai": {
       "total": 54,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 54
+      "up": 10,
+      "down": 35,
+      "flat": 9,
+      "no_history": 0
     },
     "research": {
       "total": 71,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 71
+      "up": 14,
+      "down": 43,
+      "flat": 14,
+      "no_history": 0
     },
     "unsorted": {
-      "total": 362,
-      "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 362
+      "total": 363,
+      "new": 1,
+      "up": 91,
+      "down": 181,
+      "flat": 90,
+      "no_history": 0
     },
     "engineering": {
       "total": 5,
       "new": 0,
-      "up": 0,
-      "down": 0,
+      "up": 1,
+      "down": 4,
       "flat": 0,
-      "no_history": 5
+      "no_history": 0
     },
     "education": {
       "total": 49,
       "new": 0,
-      "up": 0,
-      "down": 0,
-      "flat": 0,
-      "no_history": 49
+      "up": 12,
+      "down": 36,
+      "flat": 1,
+      "no_history": 0
     }
   },
-  "removed": []
+  "removed": [
+    {
+      "display_name": "懂车帝实时热榜采集工具",
+      "domain": "agent_tools",
+      "domain_label": "智能体与工具",
+      "previous_rank": 1028,
+      "previous_score": 0.4685,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-21"
+    },
+    {
+      "display_name": "google-docs",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 1400,
+      "previous_score": 0.3961,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-21"
+    }
+  ]
 }

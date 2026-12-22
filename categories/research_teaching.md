@@ -25,6 +25,6 @@
 |---|---|---:|---|
 | [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | ModelScope #295 | 1/4 | newdeme/monograph-writing |
 | [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | ModelScope #394 | 1/4 | voidful/academic-skills |
-| [校内教学与教研总台套件](https://clawhub.ai/qizhitang/skills/xiaozhi-suite-school-teaching) | ClawHub 搜索#2 | 1/4 | ClawHub:qizhitang/xiaozhi-suite-school-teaching |
+| [引用守门人 · 专著参考文献生成与核查引擎](https://skillhub.cn/skills/citation-guard) | SkillHub 搜索#3 | 1/4 | SkillHub:user_fa14b5bc/citation-guard |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**5** 条
-- 教育观察池：**14** 条（未门禁，只有元数据）
+- 教育观察池：**5** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -19,19 +19,10 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | SkillHub #168 | 1/4 | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
+| [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | SkillHub #167 | 1/4 | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
 | [会议纪要＋简报一体化](https://skillhub.cn/skills/meeting-and-brief) | SkillHub #175 | 1/4 | SkillHub:user_2c48060d/meeting-and-brief |
 | [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | ClawHub #134 | 1/4 | ClawHub:ivangdavila/productivity |
-| [66天成为优秀班主任 · 跟 Estelle 学](https://clawhub.ai/maxliu1979/skills/5star-homeroomteacher-estelle) | ClawHub 搜索#4 | 1/4 | ClawHub:maxliu1979/5star-homeroomteacher-estelle |
-| [学生课程表](https://skillhub.cn/skills/class-schedule-202611070212) | SkillHub 搜索#1 | 1/4 | SkillHub:user_4689f8e2/class-schedule-202611070212 |
-| [家长沟通助手](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-parent-communication) | ClawHub 搜索#1 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-parent-communication |
-| [教师高情商回复家长](https://clawhub.ai/dm-kevin/skills/parent-communication-assistant) | ClawHub 搜索#2 | 1/4 | ClawHub:dm-kevin/parent-communication-assistant |
-| [独立教师工作台](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-solo-dashboard) | ClawHub 搜索#5 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-solo-dashboard |
-| [美业人必备：团课排课助手 - 课表排得合理也坐得满](https://skillhub.cn/skills/flamingotech-beauty-class-schedule) | SkillHub 搜索#3 | 1/4 | SkillHub:flamingotech/flamingotech-beauty-class-schedule |
-| [课表排课 skill](https://skillhub.cn/skills/course-scheduler) | SkillHub 搜索#4 | 1/4 | SkillHub:indiv-skill/course-scheduler |
-| [课表订阅提醒⏰](https://skillhub.cn/skills/class-schedule-secretary) | SkillHub 搜索#2 | 1/4 | SkillHub:user_8711233c/class-schedule-secretary |
-| [辅导员实用技能](https://skillhub.cn/skills/counselor-tools) | SkillHub 搜索#2 | 1/4 | SkillHub:org-qg3ht1fx/counselor-tools |
-| [辅导员工作台](https://skillhub.cn/skills/counselor-station) | SkillHub 搜索#3 | 1/4 | SkillHub:user_6ff8a6ba/counselor-station |
-| [阶段报告与续课助手](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-renewal-report) | ClawHub 搜索#6 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-renewal-report |
+| [student life planner](https://clawhub.ai/ye1643977641-hash/skills/student-life-planner) | ClawHub 搜索#1 | 1/4 | ClawHub:ye1643977641-hash/student-life-planner |
+| [家校沟通话术官](https://skillhub.cn/skills/parent-teacher-comm-coach) | SkillHub 搜索#1 | 1/4 | SkillHub:user_9d354f5b/parent-teacher-comm-coach |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

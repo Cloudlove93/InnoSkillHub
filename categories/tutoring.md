@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**16** 条
-- 教育观察池：**39** 条（未门禁，只有元数据）
+- 教育观察池：**33** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -32,7 +32,7 @@
 |---|---|---:|---|
 | [teach](https://skills.sh/mattpocock/skills/teach) | Skills.sh #27 | 1/4 | mattpocock/skills |
 | [ai-literacy-expert-v8](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8) | ModelScope #71 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8 |
-| [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | SkillHub #393 | 1/4 | SkillHub:user_863b76c8/learning-feynman |
+| [费曼·学习表达](https://skillhub.cn/skills/learning-feynman) | SkillHub #391 | 1/4 | SkillHub:user_863b76c8/learning-feynman |
 | [AI通识课V8.2(AIPC)](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8-2-aipc) | ModelScope #147 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8-2-aipc |
 | [家电避坑指南](https://modelscope.cn/skills/zx029zx/jiadian-bikeng-zhinan) | ModelScope #310 | 1/4 | zx029w/zhuangxiu-skills/jiadian-bikeng-zhinan |
 | [AI通识课资深专家V8.1_aipc](https://modelscope.cn/skills/Linix2026/ai-literacy-expert-v8.1.0-aipc) | ModelScope #148 | 1/4 | ModelScope:Linix2026/Linix2026/ai-literacy-expert-v8.1.0-aipc |
@@ -56,18 +56,12 @@
 | [瓷砖木地板选购指南](https://modelscope.cn/skills/zx029zx/cizhuan-mudiban-xuangou-zhinan) | ModelScope #432 | 1/4 | zx029w/zhuangxiu-skills/cizhuan-mudiban-xuangou-zhinan |
 | [装修设计技巧大全](https://modelscope.cn/skills/zx029zx/zhuangxiu-sheji-jiqiao-daquan) | ModelScope #476 | 1/4 | zx029w/zhuangxiu-skills/zhuangxiu-sheji-jiqiao-daquan |
 | [数学建模](https://modelscope.cn/skills/wenchy/math-modeling-skill) | ModelScope #260 | 1/4 | XiaoMaColtAI/math-modeling-skill |
-| [Trading](https://clawhub.ai/ivangdavila/skills/trading) | ClawHub #431 | 1/4 | ClawHub:ivangdavila/trading |
-| [Clawdbot Security Check](https://clawhub.ai/thesethrose/skills/clawdbot-security-check) | ClawHub #468 | 1/4 | ClawHub:thesethrose/clawdbot-security-check |
-| [python-tutor](https://clawhub.ai/ogiksuckie/skills/python-tutor) | ClawHub 搜索#4 | 1/4 | ClawHub:ogiksuckie/python-tutor |
-| [socratic](https://modelscope.cn/skills/@corygabrielsen/socratic) | ModelScope 搜索#1 | 1/4 | corygabrielsen/skills/socratic |
-| [socratic-ideation-tree](https://modelscope.cn/skills/@majiayu000/socratic-ideation-tree) | ModelScope 搜索#3 | 1/4 | majiayu000/claude-skill-registry/skills/data/socratic-ideation-tree |
-| [socratic-reasoning](https://modelscope.cn/skills/@agentika-labs/socratic-reasoning) | ModelScope 搜索#4 | 1/4 | agentika-labs/agentika-plugin-marketplace/plugins/prompt-engineering/skills/socratic-reasoning |
-| [socratic-teaching](https://modelscope.cn/skills/@majiayu000/socratic-teaching) | ModelScope 搜索#2 | 1/4 | majiayu000/claude-skill-registry/skills/data/socratic-teaching |
-| [socratic-tutor](https://clawhub.ai/bortpro/skills/socratic-tutor) | ClawHub 搜索#3 | 1/4 | ClawHub:bortpro/socratic-tutor |
-| [Tutor](https://clawhub.ai/ivangdavila/skills/tutor) | ClawHub 搜索#1 | 1/4 | ClawHub:ivangdavila/tutor |
-| [学情分析助手](https://skillhub.cn/skills/z-learning-analytics) | SkillHub 搜索#2 | 1/4 | SkillHub:user_af163eaa/z-learning-analytics |
-| [教学提示阶梯设计](https://modelscope.cn/skills/nuhabvty/adaptive-hint-sequence-designer) | ModelScope 搜索#4 | 1/4 | ModelScope:nuhabvty/nuhabvty/adaptive-hint-sequence-designer |
-| [词汇分级工具](https://modelscope.cn/skills/nuhabvty/vocabulary-tiering-tool) | ModelScope 搜索#3 | 1/4 | ModelScope:nuhabvty/nuhabvty/vocabulary-tiering-tool |
-| [错题智能解析与专项辅导-万维易源](https://skillhub.cn/skills/showapi-error-question-intelligent-analysis) | SkillHub 搜索#1 | 1/4 | SkillHub:showapi/showapi-error-question-intelligent-analysis |
+| [Trading](https://clawhub.ai/ivangdavila/skills/trading) | ClawHub #432 | 1/4 | ClawHub:ivangdavila/trading |
+| [Clawdbot Security Check](https://clawhub.ai/thesethrose/skills/clawdbot-security-check) | ClawHub #469 | 1/4 | ClawHub:thesethrose/clawdbot-security-check |
+| [DeepTutor 轻量辅导台](https://clawhub.ai/shenxianxuexifa/skills/deeptutor-lite) | ClawHub 搜索#1 | 1/4 | ClawHub:shenxianxuexifa/deeptutor-lite |
+| [socratic](https://skillhub.cn/skills/socratic) | SkillHub 搜索#1 | 1/4 | SkillHub:user_acac4093/socratic |
+| [Socratic Tutor](https://skillhub.cn/skills/socratic-tutor) | SkillHub 搜索#5 | 1/4 | SkillHub:user_d0deb03a/socratic-tutor |
+| [socratic-dialogue（苏格拉底式对话）](https://skillhub.cn/skills/socratic-dialogue) | SkillHub 搜索#2 | 1/4 | SkillHub:user_dfbdc5ab/socratic-dialogue |
+| [苏格拉底式教学](https://skillhub.cn/skills/socratic-teaching) | SkillHub 搜索#8 | 1/4 | SkillHub:user_20385d4b/socratic-teaching |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。
