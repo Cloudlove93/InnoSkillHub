@@ -25,7 +25,7 @@
 <rect x="340" y="208" width="152" height="28" rx="14" fill="#ffffff" opacity="0.09"/>
 <text x="416" y="227" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#d7eef1" text-anchor="middle" opacity="1.0">教育 10 主类</text>
 <rect x="500" y="208" width="132" height="28" rx="14" fill="#ffffff" opacity="0.09"/>
-<text x="566" y="227" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#d7eef1" text-anchor="middle" opacity="1.0">GitHub 191 仓库</text>
+<text x="566" y="227" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#d7eef1" text-anchor="middle" opacity="1.0">GitHub 208 仓库</text>
 <rect x="900" y="28" width="250" height="44" rx="13" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="50" r="5" fill="#5eead4"/>
 <text x="934" y="55" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">全平台总榜</text>
@@ -33,13 +33,13 @@
 <rect x="900" y="80" width="250" height="44" rx="13" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="102" r="5" fill="#93c5fd"/>
 <text x="934" y="107" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">观察池</text>
-<text x="1132" y="110" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">1990 个身份</text>
+<text x="1132" y="110" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">1992 个身份</text>
 <rect x="900" y="132" width="250" height="44" rx="13" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="154" r="5" fill="#bef264"/>
 <text x="934" y="159" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">GitHub 仓库</text>
-<text x="1132" y="162" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">191 个</text>
+<text x="1132" y="162" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">208 个</text>
 <rect x="900" y="184" width="250" height="44" rx="13" fill="#ffffff" opacity="0.09" stroke="#ffffff" stroke-opacity="0.14"/>
 <circle cx="920" cy="206" r="5" fill="#fde68a"/>
 <text x="934" y="211" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#b9d5df" text-anchor="start" opacity="1.0">已发布源码</text>
-<text x="1132" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">128 个候选</text>
+<text x="1132" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end" opacity="1.0">132 个候选</text>
 </svg>

@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**6** 条
-- 教育观察池：**5** 条（未门禁，只有元数据）
+- 教育观察池：**8** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -20,10 +20,13 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | SkillHub #167 | 1/4 | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
-| [会议纪要＋简报一体化](https://skillhub.cn/skills/meeting-and-brief) | SkillHub #175 | 1/4 | SkillHub:user_2c48060d/meeting-and-brief |
-| [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | ClawHub #134 | 1/4 | ClawHub:ivangdavila/productivity |
-| [student life planner](https://clawhub.ai/ye1643977641-hash/skills/student-life-planner) | ClawHub 搜索#1 | 1/4 | ClawHub:ye1643977641-hash/student-life-planner |
+| [手抄报线稿模板生成-万维易源](https://skillhub.cn/skills/handwritten-newspaper-template-generator-showapi) | SkillHub #170 | 1/4 | SkillHub:showapi/handwritten-newspaper-template-generator-showapi |
+| [会议纪要＋简报一体化](https://skillhub.cn/skills/meeting-and-brief) | SkillHub #177 | 1/4 | SkillHub:user_2c48060d/meeting-and-brief |
+| [Productivity](https://clawhub.ai/ivangdavila/skills/productivity) | ClawHub #135 | 1/4 | ClawHub:ivangdavila/productivity |
+| [家校沟通大师-增长飞轮AI](https://skillhub.cn/skills/edu-parent-meeting) | SkillHub 搜索#3 | 1/4 | SkillHub:kunlungrowth/edu-parent-meeting |
+| [家校沟通稿](https://skillhub.cn/skills/edu-parent-comm) | SkillHub 搜索#2 | 1/4 | SkillHub:kunlungrowth/edu-parent-comm |
+| [家校沟通话术助手](https://skillhub.cn/skills/kunlun-cn-edu-parent-comm) | SkillHub 搜索#4 | 1/4 | SkillHub:kunlungrowth/kunlun-cn-edu-parent-comm |
+| [家校沟通话术助手](https://skillhub.cn/skills/cn-edu-parent-comm) | SkillHub 搜索#5 | 1/4 | SkillHub:kunlungrowth/cn-edu-parent-comm |
 | [家校沟通话术官](https://skillhub.cn/skills/parent-teacher-comm-coach) | SkillHub 搜索#1 | 1/4 | SkillHub:user_9d354f5b/parent-teacher-comm-coach |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

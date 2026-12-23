@@ -33,7 +33,7 @@ Designs a lesson plan that a teacher can walk into class with, instead of a topi
 | authority | community |
 | repo stars（仓库级） | 未知 |
 | 更新天数 / 窗口 | 0 / None |
-| 平台下载/安装 | [{"platform": "skillhub", "platform_id": "lesson-plan", "downloads": 1303, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 0, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-19T10:05:03.869984+00:00"}] |
+| 平台下载/安装 | [{"platform": "skillhub", "platform_id": "lesson-plan", "downloads": 1303, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 0, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-19T10:05:03.869984+00:00"}, {"platform": "skillhub", "platform_id": "lesson-plan", "downloads": 1303, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 0, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-19T10:05:03.869984+00:00"}] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -50,4 +50,4 @@ Designs a lesson plan that a teacher can walk into class with, instead of a topi
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-22T05:33:44.280359+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-23T03:03:34.729084+00:00`。第三方内容版权归原作者，按原许可证使用。

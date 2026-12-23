@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-22T05:33:44.280359+00:00",
-  "run_id": "edu-20261222-v02-published-r9",
+  "collected_at": "2026-12-23T03:03:34.729084+00:00",
+  "run_id": "edu-20261223-v02-daily-published",
   "source_link": "https://github.com/EtherealMingo/university-teacher-skills/tree/7770729dae8226637355e78e2d0f5a10c2e52c49/skills/peer-review"
 }

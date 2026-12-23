@@ -2,7 +2,7 @@
 <rect width="1200" height="270" rx="22" fill="#0d1a2b"/>
 <text x="34" y="43" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#ffffff" text-anchor="start" opacity="1.0">历史趋势 · 真实每日快照</text>
 <text x="34" y="68" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#93a4b8" text-anchor="start" opacity="1.0">每个 UTC 日取最新完整快照 · 无历史点不画线</text>
-<text x="34" y="108" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#dbeafe" text-anchor="start" opacity="1.0">当前 1902 个身份 · 上一快照 1901 个</text>
+<text x="34" y="108" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#dbeafe" text-anchor="start" opacity="1.0">当前 1902 个身份 · 上一快照 1902 个</text>
 <text x="34" y="132" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">快照日期与身份数</text>
 <rect x="62" y="148" width="82" height="70" rx="10" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.1"/>
 <text x="103" y="173" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle" opacity="1.0">1901</text>
@@ -10,24 +10,27 @@
 <rect x="172" y="148" width="82" height="70" rx="10" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.1"/>
 <text x="213" y="173" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle" opacity="1.0">1902</text>
 <text x="213" y="193" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#8caebe" text-anchor="middle" opacity="1.0">12-22</text>
+<rect x="282" y="148" width="82" height="70" rx="10" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.1"/>
+<text x="323" y="173" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle" opacity="1.0">1902</text>
+<text x="323" y="193" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#8caebe" text-anchor="middle" opacity="1.0">12-23</text>
 <rect x="40" y="234" width="100" height="26" rx="13" fill="#0f766e" opacity="0.24"/>
-<text x="90" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="middle" opacity="1.0">NEW 3</text>
+<text x="90" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="middle" opacity="1.0">NEW 159</text>
 <rect x="152" y="234" width="98" height="26" rx="13" fill="#14532d" opacity="0.45"/>
-<text x="201" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#86efac" text-anchor="middle" opacity="1.0">UP 556</text>
+<text x="201" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#86efac" text-anchor="middle" opacity="1.0">UP 1172</text>
 <rect x="262" y="234" width="112" height="26" rx="13" fill="#7f1d1d" opacity="0.42"/>
-<text x="318" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#fca5a5" text-anchor="middle" opacity="1.0">DOWN 914</text>
+<text x="318" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#fca5a5" text-anchor="middle" opacity="1.0">DOWN 481</text>
 <rect x="386" y="234" width="120" height="26" rx="13" fill="#334155" opacity="0.6"/>
-<text x="446" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#cbd5e1" text-anchor="middle" opacity="1.0">REMOVED 2</text>
+<text x="446" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#cbd5e1" text-anchor="middle" opacity="1.0">REMOVED 159</text>
 <line x1="590" y1="92" x2="590" y2="258" stroke="#22344a"/>
 <text x="620" y="104" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#93a4b8" text-anchor="start" opacity="1.0">当前快照变动较大的条目</text>
-<text x="620" y="128" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">Lusor: Real iPhone &amp; Android Aut…</text>
+<text x="620" y="128" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">ab-testing</text>
 <text x="1138" y="128" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="end" opacity="1.0">NEW</text>
-<text x="620" y="155" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">每日自动更新调度</text>
+<text x="620" y="155" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">accessibility</text>
 <text x="1138" y="155" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="end" opacity="1.0">NEW</text>
-<text x="620" y="182" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">编程专家.Skill</text>
+<text x="620" y="182" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">adapt</text>
 <text x="1138" y="182" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="end" opacity="1.0">NEW</text>
-<text x="620" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">Tavily Search</text>
-<text x="1138" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#fca5a5" text-anchor="end" opacity="1.0">▼338</text>
-<text x="620" y="236" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">TikTok数据采集｜评论抓取·主页作品·搜视频·批量导出</text>
-<text x="1138" y="236" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#86efac" text-anchor="end" opacity="1.0">▲48</text>
+<text x="620" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">add-analytics-instrumentation</text>
+<text x="1138" y="209" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="end" opacity="1.0">NEW</text>
+<text x="620" y="236" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#e2e8f0" text-anchor="start" opacity="1.0">agentix-ceo</text>
+<text x="1138" y="236" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700" fill="#5eead4" text-anchor="end" opacity="1.0">NEW</text>
 </svg>

@@ -56,7 +56,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-22T05:33:44.280359+00:00",
-  "run_id": "edu-20261222-v02-published-r9",
+  "collected_at": "2026-12-23T03:03:34.729084+00:00",
+  "run_id": "edu-20261223-v02-daily-published",
   "source_link": "https://github.com/anthropics/k12-teacher-skills/tree/48a3b672c2a5ee785140c27695de97848a69fcf1/plugin/skills/k12-check-for-understanding"
 }

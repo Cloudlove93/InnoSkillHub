@@ -1,0 +1,52 @@
+{
+  "display_name": "curriculum-standard",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "ichangting/taotao-skills",
+  "repo_path": "skills/curriculum-standard",
+  "commit": "4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575",
+  "source_url": "https://github.com/ichangting/taotao-skills/tree/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/curriculum-standard",
+  "author": "ichangting",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/upstream/NOTICE",
+      "source": "upstream",
+      "upstream_path": "NOTICE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "f8cd98dec8f539d970c790682b51f3f093251cd1276a54cb29f7391e7f3caf7b",
+  "source_files": 2,
+  "source_bytes": 139344,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-23T03:03:34.729084+00:00",
+  "run_id": "edu-20261223-v02-daily-published",
+  "source_link": "https://github.com/ichangting/taotao-skills/tree/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/curriculum-standard"
+}

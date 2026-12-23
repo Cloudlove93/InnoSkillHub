@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T05:33:56.930424+00:00",
+  "generated_at": "2026-12-23T03:05:41.790228+00:00",
   "scope": "published_education_candidate_board",
   "is_quality_score": false,
   "note": "已发布教育候选榜：四门禁 + 候选信号排序；不参与全平台总榜。",
@@ -1022,6 +1022,32 @@
           "raw_rank": 69,
           "raw_rank_metric": "catalog_default_order",
           "listing_at": "2026-12-19T10:45:28.250861+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@bytedance/ppt-generation",
+          "downloads": 2166,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 69,
+          "raw_rank_metric": "catalog_default_order",
+          "listing_at": "2026-12-19T09:30:31.951530+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@bytedance/ppt-generation",
+          "downloads": 2166,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 69,
+          "raw_rank_metric": "catalog_default_order",
+          "listing_at": "2026-12-19T10:45:28.250861+00:00"
         }
       ],
       "published_signal_score": 0.8333,
@@ -1751,6 +1777,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-18T17:19:35.175622+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "chuti-zujuan",
+          "downloads": 13036,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 2,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-18T17:19:35.175622+00:00"
         }
       ],
       "published_signal_score": 0.8015,
@@ -1816,6 +1855,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "curriculum-standard",
+          "downloads": 10864,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 6,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-18T17:19:33.227722+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "curriculum-standard",
@@ -2220,6 +2272,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-19T10:05:03.869984+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "teaching-lesson-plan",
+          "downloads": 3417,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:03.869984+00:00"
         }
       ],
       "published_signal_score": 0.78,
@@ -2539,6 +2604,28 @@
           "raw_rank": 237,
           "raw_rank_metric": "Skills.sh lifetime installs via public API",
           "listing_at": "2026-12-21T17:39:00.569749+00:00"
+        },
+        {
+          "platform": "skills_sh",
+          "platform_id": "larksuite/cli/lark-markdown",
+          "downloads": null,
+          "installs": 431616.0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": [
+            6059,
+            5233,
+            5479,
+            6157,
+            5212,
+            5231,
+            7252,
+            5093
+          ],
+          "stars": null,
+          "raw_rank": 237,
+          "raw_rank_metric": "Skills.sh lifetime installs via public API",
+          "listing_at": "2026-12-21T17:39:00.569749+00:00"
         }
       ],
       "published_signal_score": 0.7735,
@@ -2608,6 +2695,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "lesson-plan",
+          "downloads": 1303,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:03.869984+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "lesson-plan",
@@ -2811,6 +2911,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "pptx-generator",
+          "downloads": 22169,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 1,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:08.917299+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "pptx-generator",
@@ -3141,6 +3254,69 @@
       "has_source": true
     },
     {
+      "id": "open-source:github:kewang0622/kaogong-skill:skills/kaogong",
+      "display_name": "kaogong",
+      "slug": "kaogong",
+      "class": "open-source",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
+      "primary_category": "assessment",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "priority": "P0",
+      "teacher_specific": true,
+      "repo": "KeWang0622/kaogong-skill",
+      "repo_path": "skills/kaogong",
+      "commit": "51c8ebef1a8c079bbc998b9be3bad4643ed91e78",
+      "source_url": "https://github.com/KeWang0622/kaogong-skill/tree/51c8ebef1a8c079bbc998b9be3bad4643ed91e78/skills/kaogong",
+      "license": [
+        "MIT"
+      ],
+      "license_status": "verified_file",
+      "repo_stars": 323,
+      "freshness_days": 12,
+      "platform_metrics": [],
+      "published_signal_score": 0.7606,
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9671,
+        "repo_signal": 0.5021,
+        "education_deliverable": 0.85
+      },
+      "published_weights_used": {
+        "gate_strength": 0.2222,
+        "source_authority": 0.2222,
+        "freshness": 0.1111,
+        "repo_signal": 0.1667,
+        "education_deliverable": 0.2778
+      },
+      "ranking": {
+        "signal_score": 0.7606,
+        "signal_components": {
+          "gate_strength": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9671,
+          "repo_signal": 0.5021,
+          "education_deliverable": 0.85
+        },
+        "weights_used": {
+          "gate_strength": 0.2222,
+          "source_authority": 0.2222,
+          "freshness": 0.1111,
+          "repo_signal": 0.1667,
+          "education_deliverable": 0.2778
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
+      },
+      "path": "skills/open-source/education/assessment/kaogong",
+      "has_source": true
+    },
+    {
       "id": "open-source:github:lynote-ai/ai-study-agent:skills/ai-tutor",
       "display_name": "ai-tutor",
       "slug": "ai-tutor",
@@ -3267,6 +3443,19 @@
           "raw_rank": 266,
           "raw_rank_metric": "downloads",
           "listing_at": "2026-12-21T17:36:49.183976+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "excel-xlsx",
+          "downloads": 212141,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": 266,
+          "raw_rank_metric": "downloads",
+          "listing_at": "2026-12-21T17:36:49.183976+00:00"
         }
       ],
       "published_signal_score": 0.7542,
@@ -3304,6 +3493,69 @@
         "is_quality_score": false
       },
       "path": "skills/open-source/education/data_visual/excel-xlsx",
+      "has_source": true
+    },
+    {
+      "id": "open-source:github:yudig12/ganeko-skills:skills/beta/quiz",
+      "display_name": "quiz",
+      "slug": "quiz",
+      "class": "open-source",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "assessment",
+      "subcategory_label": "出题 / 作业 / 测评",
+      "primary_category": "assessment",
+      "source_tier": "T3_high_star_repo",
+      "authority": "community",
+      "priority": "P0",
+      "teacher_specific": true,
+      "repo": "YudiG12/ganeko-skills",
+      "repo_path": "skills/beta/quiz",
+      "commit": "187e04032185620b23438ee88ec038e5d43add84",
+      "source_url": "https://github.com/YudiG12/ganeko-skills/tree/187e04032185620b23438ee88ec038e5d43add84/skills/beta/quiz",
+      "license": [
+        "MIT"
+      ],
+      "license_status": "verified_file",
+      "repo_stars": 230,
+      "freshness_days": 20,
+      "platform_metrics": [],
+      "published_signal_score": 0.7532,
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.9452,
+        "repo_signal": 0.4727,
+        "education_deliverable": 0.85
+      },
+      "published_weights_used": {
+        "gate_strength": 0.2222,
+        "source_authority": 0.2222,
+        "freshness": 0.1111,
+        "repo_signal": 0.1667,
+        "education_deliverable": 0.2778
+      },
+      "ranking": {
+        "signal_score": 0.7532,
+        "signal_components": {
+          "gate_strength": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.9452,
+          "repo_signal": 0.4727,
+          "education_deliverable": 0.85
+        },
+        "weights_used": {
+          "gate_strength": 0.2222,
+          "source_authority": 0.2222,
+          "freshness": 0.1111,
+          "repo_signal": 0.1667,
+          "education_deliverable": 0.2778
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
+      },
+      "path": "skills/open-source/education/assessment/quiz",
       "has_source": true
     },
     {
@@ -3395,6 +3647,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "course-scheduling-plan",
+          "downloads": 1296,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-20T05:30:02.109150+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "course-scheduling-plan",
@@ -4455,6 +4720,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-renewal-report",
+          "downloads": 2216,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
         }
       ],
       "published_signal_score": 0.72,
@@ -4532,6 +4810,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-19T10:05:04.281909+00:00"
+        },
+        {
+          "platform": "clawhub",
+          "platform_id": "chuti-strategy-case-gen",
+          "downloads": 94,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:04.281909+00:00"
         }
       ],
       "published_signal_score": 0.7136,
@@ -4597,6 +4888,19 @@
       "repo_stars": null,
       "freshness_days": 82,
       "platform_metrics": [
+        {
+          "platform": "clawhub",
+          "platform_id": "socratic-questioner",
+          "downloads": 467,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:07.064782+00:00"
+        },
         {
           "platform": "clawhub",
           "platform_id": "socratic-questioner",
@@ -5468,6 +5772,69 @@
       "has_source": true
     },
     {
+      "id": "open-source:github:ichangting/taotao-skills:skills/curriculum-standard",
+      "display_name": "curriculum-standard",
+      "slug": "curriculum-standard-d0a3d9b8",
+      "class": "open-source",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "lesson_design",
+      "subcategory_label": "教案与教学设计",
+      "primary_category": "lesson_design",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "priority": "P0",
+      "teacher_specific": true,
+      "repo": "ichangting/taotao-skills",
+      "repo_path": "skills/curriculum-standard",
+      "commit": "4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575",
+      "source_url": "https://github.com/ichangting/taotao-skills/tree/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/curriculum-standard",
+      "license": [
+        "MIT"
+      ],
+      "license_status": "verified_file",
+      "repo_stars": 33,
+      "freshness_days": 147,
+      "platform_metrics": [],
+      "published_signal_score": 0.6869,
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.5973,
+        "repo_signal": 0.3063,
+        "education_deliverable": 0.85
+      },
+      "published_weights_used": {
+        "gate_strength": 0.2222,
+        "source_authority": 0.2222,
+        "freshness": 0.1111,
+        "repo_signal": 0.1667,
+        "education_deliverable": 0.2778
+      },
+      "ranking": {
+        "signal_score": 0.6869,
+        "signal_components": {
+          "gate_strength": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.5973,
+          "repo_signal": 0.3063,
+          "education_deliverable": 0.85
+        },
+        "weights_used": {
+          "gate_strength": 0.2222,
+          "source_authority": 0.2222,
+          "freshness": 0.1111,
+          "repo_signal": 0.1667,
+          "education_deliverable": 0.2778
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
+      },
+      "path": "skills/open-source/education/lesson_design/curriculum-standard-d0a3d9b8",
+      "has_source": true
+    },
+    {
       "id": "open-source:github:dongfff/courseware-skills:skills/deck-template-retouch",
       "display_name": "deck-template-retouch",
       "slug": "deck-template-retouch",
@@ -5556,6 +5923,19 @@
       "repo_stars": null,
       "freshness_days": 15,
       "platform_metrics": [
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-parent-communication",
+          "downloads": 2518,
+          "installs": 7,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
         {
           "platform": "clawhub",
           "platform_id": "xiaozhi-teach-parent-communication",
@@ -6100,6 +6480,19 @@
       "repo_stars": null,
       "freshness_days": 15,
       "platform_metrics": [
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-solo-dashboard",
+          "downloads": 2489,
+          "installs": 5,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
         {
           "platform": "clawhub",
           "platform_id": "xiaozhi-teach-solo-dashboard",
@@ -7186,6 +7579,19 @@
           "raw_rank": 375,
           "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
           "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "OpenScientificSkills/arxiv-preflight",
+          "downloads": 949,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 375,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
         }
       ],
       "published_signal_score": 0.6518,
@@ -7847,6 +8253,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-22T02:31:32.689597+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "jefsky/assignment-grading",
+          "downloads": 13,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-22T02:31:32.689597+00:00"
         }
       ],
       "published_signal_score": 0.6286,
@@ -7951,6 +8370,69 @@
         "is_quality_score": false
       },
       "path": "skills/open-source/education/courseware/generate-ai-presentations",
+      "has_source": true
+    },
+    {
+      "id": "open-source:github:cooolink/ai-en-teacher:ielts-tutor",
+      "display_name": "ielts-tutor",
+      "slug": "ielts-tutor",
+      "class": "open-source",
+      "candidate_status": "high_quality_candidate",
+      "domain": "education",
+      "domain_label": "教育",
+      "subcategory": "tutoring",
+      "subcategory_label": "辅导与答疑",
+      "primary_category": "tutoring",
+      "source_tier": "T4_long_tail",
+      "authority": "community",
+      "priority": "P1",
+      "teacher_specific": true,
+      "repo": "cooolink/ai-en-teacher",
+      "repo_path": "ielts-tutor",
+      "commit": "07d1033b44c0d562fcd46e17907a4d552c14755c",
+      "source_url": "https://github.com/cooolink/ai-en-teacher/tree/07d1033b44c0d562fcd46e17907a4d552c14755c/ielts-tutor",
+      "license": [
+        "MIT"
+      ],
+      "license_status": "verified_file",
+      "repo_stars": 33,
+      "freshness_days": 323,
+      "platform_metrics": [],
+      "published_signal_score": 0.6194,
+      "published_signal_components": {
+        "gate_strength": 1.0,
+        "source_authority": 0.5,
+        "freshness": 0.1151,
+        "repo_signal": 0.3063,
+        "education_deliverable": 0.8
+      },
+      "published_weights_used": {
+        "gate_strength": 0.2222,
+        "source_authority": 0.2222,
+        "freshness": 0.1111,
+        "repo_signal": 0.1667,
+        "education_deliverable": 0.2778
+      },
+      "ranking": {
+        "signal_score": 0.6194,
+        "signal_components": {
+          "gate_strength": 1.0,
+          "source_authority": 0.5,
+          "freshness": 0.1151,
+          "repo_signal": 0.3063,
+          "education_deliverable": 0.8
+        },
+        "weights_used": {
+          "gate_strength": 0.2222,
+          "source_authority": 0.2222,
+          "freshness": 0.1111,
+          "repo_signal": 0.1667,
+          "education_deliverable": 0.2778
+        },
+        "scope": "published_education_candidate_board",
+        "is_quality_score": false
+      },
+      "path": "skills/open-source/education/tutoring/ielts-tutor",
       "has_source": true
     },
     {
@@ -8521,6 +9003,19 @@
           "raw_rank": 321,
           "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
           "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@zai-org/glmv-pdf-to-ppt",
+          "downloads": 1080,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 321,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
         }
       ],
       "published_signal_score": 0.5354,
@@ -8590,6 +9085,19 @@
       "repo_stars": 0,
       "freshness_days": 108,
       "platform_metrics": [
+        {
+          "platform": "modelscope",
+          "platform_id": "overmind1980/excel",
+          "downloads": 797,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 487,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
         {
           "platform": "modelscope",
           "platform_id": "overmind1980/excel",

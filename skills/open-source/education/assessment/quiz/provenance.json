@@ -1,0 +1,47 @@
+{
+  "display_name": "quiz",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "assessment",
+  "primary_category": "assessment",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "YudiG12/ganeko-skills",
+  "repo_path": "skills/beta/quiz",
+  "commit": "187e04032185620b23438ee88ec038e5d43add84",
+  "source_url": "https://github.com/YudiG12/ganeko-skills/tree/187e04032185620b23438ee88ec038e5d43add84/skills/beta/quiz",
+  "author": "YudiG12",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "84e52ce44f52d20e1098ea79c4fd0902549aff6a3da3c775e166821dc052d0ef",
+  "source_files": 3,
+  "source_bytes": 4087,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-23T03:03:34.729084+00:00",
+  "run_id": "edu-20261223-v02-daily-published",
+  "source_link": "https://github.com/YudiG12/ganeko-skills/tree/187e04032185620b23438ee88ec038e5d43add84/skills/beta/quiz"
+}

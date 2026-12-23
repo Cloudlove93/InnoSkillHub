@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**28** 条
-- 教育观察池：**11** 条（未门禁，只有元数据）
+- 教育观察池：**9** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -42,16 +42,14 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [课程配音工作室](https://skillhub.cn/skills/course-narration-studio) | SkillHub #254 | 1/4 | SkillHub:beatra-ai/course-narration-studio |
-| [第四代交互式课件](https://skillhub.cn/skills/interactive-courseware-builder) | SkillHub #217 | 1/4 | SkillHub:user_2761353a/interactive-courseware-builder |
-| [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | SkillHub #248 | 1/4 | SkillHub:user_738c00b9/micro-lesson-maker |
-| [课件配音](https://skillhub.cn/skills/slide-narration-studio) | SkillHub #274 | 1/4 | SkillHub:user_738c00b9/slide-narration-studio |
-| [数字人讲课·教学视频与讲课视频](https://skillhub.cn/skills/lecture-video-maker) | SkillHub #308 | 1/4 | SkillHub:user_738c00b9/lecture-video-maker |
-| [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | SkillHub #360 | 1/4 | SkillHub:user_738c00b9/ai-courseware-maker |
-| [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | SkillHub #431 | 1/4 | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |
-| [sci-ppt](https://modelscope.cn/skills/OpenScientificSkills/sci-ppt) | ModelScope #181 | 1/4 | ShZhao27208/Aut_Sci_Write |
-| [CSP课件制作技能](https://clawhub.ai/ahao2001/skills/csp-course) | ClawHub 搜索#4 | 1/4 | ClawHub:ahao2001/csp-course |
-| [教学课件包生成技能](https://skillhub.cn/skills/courseware-generator) | SkillHub 搜索#3 | 1/4 | SkillHub:user_96b6f63e/courseware-generator |
-| [高中数学html动画大师](https://skillhub.cn/skills/gzsxdhds) | SkillHub 搜索#6 | 1/4 | SkillHub:user_b0ac8c86/gzsxdhds |
+| [课程配音工作室](https://skillhub.cn/skills/course-narration-studio) | SkillHub #253 | 1/4 | SkillHub:beatra-ai/course-narration-studio |
+| [第四代交互式课件](https://skillhub.cn/skills/interactive-courseware-builder) | SkillHub #218 | 1/4 | SkillHub:user_2761353a/interactive-courseware-builder |
+| [微课制作](https://skillhub.cn/skills/micro-lesson-maker) | SkillHub #247 | 1/4 | SkillHub:user_738c00b9/micro-lesson-maker |
+| [课件配音](https://skillhub.cn/skills/slide-narration-studio) | SkillHub #275 | 1/4 | SkillHub:user_738c00b9/slide-narration-studio |
+| [数字人讲课·教学视频与讲课视频](https://skillhub.cn/skills/lecture-video-maker) | SkillHub #309 | 1/4 | SkillHub:user_738c00b9/lecture-video-maker |
+| [AI课件](https://skillhub.cn/skills/ai-courseware-maker) | SkillHub #357 | 1/4 | SkillHub:user_738c00b9/ai-courseware-maker |
+| [希沃白板助手](https://skillhub.cn/skills/seewo-easinote-assistant-skill) | SkillHub #432 | 1/4 | SkillHub:org-a1i1id84/seewo-easinote-assistant-skill |
+| [sci-ppt](https://modelscope.cn/skills/OpenScientificSkills/sci-ppt) | ModelScope #183 | 1/4 | ShZhao27208/Aut_Sci_Write |
+| [高校课件工场](https://modelscope.cn/skills/nuhabvty/deck-studio) | ModelScope 搜索#2 | 1/4 | ModelScope:nuhabvty/nuhabvty/deck-studio |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

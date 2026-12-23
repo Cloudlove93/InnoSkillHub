@@ -36,7 +36,7 @@
 | authority | curated_registry |
 | repo stars（仓库级） | 18453 |
 | 更新天数 / 窗口 | 0 / 180 |
-| 平台下载/安装 | [{"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}, {"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}, {"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}] |
+| 平台下载/安装 | [{"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}, {"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}, {"platform": "skills_sh", "platform_id": "larksuite/cli/lark-markdown", "downloads": null, "installs": 431616.0, "installs_yesterday": null, "install_change": null, "weekly_installs": [6059, 5233, 5479, 6157, 5212, 5231, 7252, 5093], "stars": null, "raw_rank": 237, "raw_rank_metric": "Skills.sh lifetime installs via public API", "listing_at": "2026-12-21T17:39:00.569749+00:00"}, {"platform": "skills_sh", "platform_id": "larksuite/c… |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -54,4 +54,4 @@
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-22T05:33:44.280359+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-23T03:03:34.729084+00:00`。第三方内容版权归原作者，按原许可证使用。

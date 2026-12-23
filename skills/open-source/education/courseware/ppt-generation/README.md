@@ -36,7 +36,7 @@ Use this skill when the user requests to generate, create, or make presentations
 | authority | official_org |
 | repo stars（仓库级） | 86674 |
 | 更新天数 / 窗口 | 0 / 365 |
-| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/ppt-generation", "downloads": 1327, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 250, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T09:30:31.951530+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T10:45:28.250861+00:00"}] |
+| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "OpenScientificSkills/ppt-generation", "downloads": 1327, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 250, "raw_rank_metric": "computed downloads descending from ModelScope public catalog", "listing_at": "2026-12-21T17:38:58.528950+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T09:30:31.951530+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, "raw_rank_metric": "catalog_default_order", "listing_at": "2026-12-19T10:45:28.250861+00:00"}, {"platform": "modelscope", "platform_id": "@bytedance/ppt-generation", "downloads": 2166, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": 69, … |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -54,4 +54,4 @@ Use this skill when the user requests to generate, create, or make presentations
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-22T05:33:44.280359+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-23T03:03:34.729084+00:00`。第三方内容版权归原作者，按原许可证使用。

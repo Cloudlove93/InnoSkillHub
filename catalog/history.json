@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T05:33:56.930424+00:00",
-  "current_snapshot_id": "edu-20261222-v02-daily",
-  "current_as_of": "2026-12-22T02:30:54.630043+00:00",
-  "previous_snapshot_id": "edu-20261221-v02-top500-gate-3",
-  "previous_day": "2026-12-21",
+  "generated_at": "2026-12-23T03:05:41.790228+00:00",
+  "current_snapshot_id": "edu-20261223-v02-daily",
+  "current_as_of": "2026-12-23T02:33:30.991174+00:00",
+  "previous_snapshot_id": "edu-20261222-v02-daily",
+  "previous_day": "2026-12-22",
   "has_history": true,
   "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
@@ -38,148 +38,1046 @@
         "skills_sh": 500
       },
       "identities": 1902,
-      "is_current": true,
+      "is_current": false,
       "content_sha256": "69faa16acfe33ac67d1465369a243cb33f85ec4be8e5db8863ddb3915045dbae"
+    },
+    {
+      "id": "edu-20261223-v02-daily",
+      "run_id": "edu-20261223-v02-daily",
+      "day": "2026-12-23",
+      "as_of": "2026-12-23T02:33:30.991174+00:00",
+      "platform_rows": 2000,
+      "platform_row_counts": {
+        "clawhub": 500,
+        "skillhub": 500,
+        "modelscope": 500,
+        "skills_sh": 500
+      },
+      "identities": 1902,
+      "is_current": true,
+      "content_sha256": "80d1ce03fe8caa34689015364b7ba42b34a04fa6190b5d4ae6ff260264c0456c"
     }
   ],
   "counts": {
     "current_identities": 1902,
-    "previous_identities": 1901,
-    "new": 3,
-    "removed": 2,
-    "up": 556,
-    "down": 914,
-    "flat": 429,
+    "previous_identities": 1902,
+    "new": 159,
+    "removed": 159,
+    "up": 1172,
+    "down": 481,
+    "flat": 90,
     "no_history": 0,
     "coverage_up": 0,
-    "coverage_down": 1,
-    "coverage_flat": 1898,
+    "coverage_down": 0,
+    "coverage_flat": 1743,
     "unmatched_current_items": 0
   },
   "domain_counts": {
     "agent_tools": {
-      "total": 294,
-      "new": 1,
-      "up": 83,
-      "down": 133,
-      "flat": 77,
+      "total": 289,
+      "new": 11,
+      "up": 148,
+      "down": 104,
+      "flat": 26,
       "no_history": 0
     },
     "security": {
-      "total": 37,
-      "new": 0,
-      "up": 12,
-      "down": 16,
-      "flat": 9,
+      "total": 38,
+      "new": 1,
+      "up": 26,
+      "down": 9,
+      "flat": 2,
       "no_history": 0
     },
     "lifestyle": {
-      "total": 32,
-      "new": 0,
-      "up": 5,
-      "down": 18,
-      "flat": 9,
+      "total": 34,
+      "new": 2,
+      "up": 15,
+      "down": 13,
+      "flat": 4,
       "no_history": 0
     },
     "software": {
-      "total": 243,
-      "new": 1,
-      "up": 73,
-      "down": 124,
-      "flat": 45,
+      "total": 253,
+      "new": 18,
+      "up": 172,
+      "down": 55,
+      "flat": 8,
       "no_history": 0
     },
     "creative": {
-      "total": 281,
-      "new": 0,
-      "up": 105,
-      "down": 122,
-      "flat": 54,
+      "total": 244,
+      "new": 14,
+      "up": 149,
+      "down": 67,
+      "flat": 14,
       "no_history": 0
     },
     "business": {
-      "total": 137,
-      "new": 0,
-      "up": 43,
-      "down": 62,
-      "flat": 32,
+      "total": 135,
+      "new": 7,
+      "up": 71,
+      "down": 52,
+      "flat": 5,
       "no_history": 0
     },
     "office": {
-      "total": 255,
-      "new": 0,
-      "up": 87,
-      "down": 100,
-      "flat": 68,
+      "total": 239,
+      "new": 12,
+      "up": 149,
+      "down": 63,
+      "flat": 15,
       "no_history": 0
     },
     "finance_legal": {
       "total": 81,
       "new": 0,
-      "up": 20,
-      "down": 40,
-      "flat": 21,
+      "up": 57,
+      "down": 18,
+      "flat": 6,
       "no_history": 0
     },
     "data_ai": {
-      "total": 54,
-      "new": 0,
-      "up": 10,
-      "down": 35,
-      "flat": 9,
+      "total": 56,
+      "new": 2,
+      "up": 27,
+      "down": 23,
+      "flat": 4,
       "no_history": 0
     },
     "research": {
-      "total": 71,
-      "new": 0,
-      "up": 14,
-      "down": 43,
-      "flat": 14,
+      "total": 70,
+      "new": 2,
+      "up": 38,
+      "down": 29,
+      "flat": 1,
       "no_history": 0
     },
     "unsorted": {
-      "total": 363,
-      "new": 1,
-      "up": 91,
-      "down": 181,
-      "flat": 90,
+      "total": 408,
+      "new": 89,
+      "up": 275,
+      "down": 40,
+      "flat": 4,
       "no_history": 0
     },
     "engineering": {
-      "total": 5,
-      "new": 0,
-      "up": 1,
-      "down": 4,
+      "total": 6,
+      "new": 1,
+      "up": 4,
+      "down": 1,
       "flat": 0,
       "no_history": 0
     },
     "education": {
       "total": 49,
       "new": 0,
-      "up": 12,
-      "down": 36,
+      "up": 41,
+      "down": 7,
       "flat": 1,
       "no_history": 0
     }
   },
   "removed": [
     {
-      "display_name": "懂车帝实时热榜采集工具",
-      "domain": "agent_tools",
-      "domain_label": "智能体与工具",
-      "previous_rank": 1028,
-      "previous_score": 0.4685,
+      "display_name": "design-mobile-apps",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 168,
+      "previous_score": 0.6625,
       "previous_coverage": 1,
-      "last_seen_day": "2026-12-21"
+      "last_seen_day": "2026-12-22"
     },
     {
-      "display_name": "google-docs",
+      "display_name": "reddit-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 193,
+      "previous_score": 0.656,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ui-taste",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 219,
+      "previous_score": 0.6463,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 230,
+      "previous_score": 0.6435,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 232,
+      "previous_score": 0.6429,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 234,
+      "previous_score": 0.6423,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 235,
+      "previous_score": 0.6417,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-doc",
       "domain": "office",
       "domain_label": "办公",
-      "previous_rank": 1400,
-      "previous_score": 0.3961,
+      "previous_rank": 253,
+      "previous_score": 0.6354,
       "previous_coverage": 1,
-      "last_seen_day": "2026-12-21"
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-shared",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 255,
+      "previous_score": 0.6348,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-drive",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 258,
+      "previous_score": 0.6342,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-sheets",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 261,
+      "previous_score": 0.6336,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-base",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 262,
+      "previous_score": 0.633,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-wiki",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 264,
+      "previous_score": 0.6324,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-im",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 267,
+      "previous_score": 0.6318,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-calendar",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 270,
+      "previous_score": 0.6312,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-approval",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 272,
+      "previous_score": 0.6306,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-contact",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 276,
+      "previous_score": 0.63,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-task",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 279,
+      "previous_score": 0.6294,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-slides",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 282,
+      "previous_score": 0.6288,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-mail",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 283,
+      "previous_score": 0.6282,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-whiteboard",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 286,
+      "previous_score": 0.6276,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-event",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 290,
+      "previous_score": 0.627,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-openapi-explorer",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 294,
+      "previous_score": 0.6264,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-attendance",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 296,
+      "previous_score": 0.6258,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-skill-maker",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 299,
+      "previous_score": 0.6252,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-workflow-meeting-summary",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 301,
+      "previous_score": 0.6246,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-workflow-standup-report",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 303,
+      "previous_score": 0.6241,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-okr",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 319,
+      "previous_score": 0.6208,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 322,
+      "previous_score": 0.6202,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 324,
+      "previous_score": 0.6196,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 325,
+      "previous_score": 0.619,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 328,
+      "previous_score": 0.6184,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-markdown",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 330,
+      "previous_score": 0.6177,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 331,
+      "previous_score": 0.617,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-minutes",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 333,
+      "previous_score": 0.6164,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 334,
+      "previous_score": 0.6158,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 339,
+      "previous_score": 0.6152,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 344,
+      "previous_score": 0.6146,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-vc",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 347,
+      "previous_score": 0.614,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 353,
+      "previous_score": 0.6128,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 356,
+      "previous_score": 0.6122,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 358,
+      "previous_score": 0.6116,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 360,
+      "previous_score": 0.611,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 362,
+      "previous_score": 0.6101,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 366,
+      "previous_score": 0.6089,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 367,
+      "previous_score": 0.6083,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 372,
+      "previous_score": 0.6077,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-apps",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 415,
+      "previous_score": 0.595,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-music",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 421,
+      "previous_score": 0.5937,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "video-edit",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 423,
+      "previous_score": 0.5931,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 425,
+      "previous_score": 0.5925,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-vc-agent",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 428,
+      "previous_score": 0.5919,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 430,
+      "previous_score": 0.5913,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "image-to-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 433,
+      "previous_score": 0.5907,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-note",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 453,
+      "previous_score": 0.5844,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 473,
+      "previous_score": 0.5797,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 475,
+      "previous_score": 0.5791,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 480,
+      "previous_score": 0.5786,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 484,
+      "previous_score": 0.578,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 499,
+      "previous_score": 0.5736,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "twitter-automation",
+      "domain": "business",
+      "domain_label": "商业与运营",
+      "previous_rank": 503,
+      "previous_score": 0.573,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 505,
+      "previous_score": 0.5724,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 510,
+      "previous_score": 0.5718,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "paper-context-resolver",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 600,
+      "previous_score": 0.5451,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "repo-intake-and-plan",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 603,
+      "previous_score": 0.5445,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "minimal-run-and-audit",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 606,
+      "previous_score": 0.5439,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "env-and-assets-bootstrap",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 611,
+      "previous_score": 0.5433,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "video-edit",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 766,
+      "previous_score": 0.5131,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "uizze-ui",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 770,
+      "previous_score": 0.5125,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "image-to-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 774,
+      "previous_score": 0.5119,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "nano-banana-2",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 780,
+      "previous_score": 0.5113,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "image-edit",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 783,
+      "previous_score": 0.5107,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "nano-banana-edit",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 788,
+      "previous_score": 0.5101,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "flux-kontext",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 789,
+      "previous_score": 0.5095,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "wan-2-7",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 797,
+      "previous_score": 0.5083,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "gpt-image-edit",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 804,
+      "previous_score": 0.5071,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "seedance-v2",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 806,
+      "previous_score": 0.5065,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "happyhorse-1-0",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 808,
+      "previous_score": 0.5059,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "flux-2-klein",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 809,
+      "previous_score": 0.5053,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "kling-3-0",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 833,
+      "previous_score": 0.501,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "codex-pet",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 842,
+      "previous_score": 0.4988,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ios-design",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 846,
+      "previous_score": 0.4982,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "website-builder",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 859,
+      "previous_score": 0.4954,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lark-meeting",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 863,
+      "previous_score": 0.4948,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-image-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 872,
+      "previous_score": 0.4928,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-video-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 879,
+      "previous_score": 0.4922,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "runcomfy-cli",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 882,
+      "previous_score": 0.4915,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-avatar-video",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 885,
+      "previous_score": 0.491,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "face-swap",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 889,
+      "previous_score": 0.4904,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "video-inpainting",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 898,
+      "previous_score": 0.4891,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "image-inpainting",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 901,
+      "previous_score": 0.4885,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "lipsync",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 907,
+      "previous_score": 0.4879,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "controlnet-pose",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 911,
+      "previous_score": 0.4873,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "video-extend",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 916,
+      "previous_score": 0.4861,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "elevenlabs-music-generation",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 922,
+      "previous_score": 0.4855,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "image-outpainting",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 924,
+      "previous_score": 0.485,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "relight",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 929,
+      "previous_score": 0.4844,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "video-outpainting",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 931,
+      "previous_score": 0.4837,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ai-music",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 954,
+      "previous_score": 0.4793,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
+    },
+    {
+      "display_name": "ace-step",
+      "domain": "unsorted",
+      "domain_label": "待分类",
+      "previous_rank": 956,
+      "previous_score": 0.4787,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-22"
     }
   ]
 }

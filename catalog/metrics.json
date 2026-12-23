@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261222-v02-daily",
-  "candidate_run_id": "edu-20261222-v02-published-r9",
-  "github_run_id": "edu-20261222-v02-daily",
-  "generated_at": "2026-12-22T05:33:56.930424+00:00",
-  "finished_at": "2026-12-22T02:47:19.534876+00:00",
+  "run_id": "edu-20261223-v02-daily",
+  "candidate_run_id": "edu-20261223-v02-daily-published",
+  "github_run_id": "edu-20261223-v02-daily",
+  "generated_at": "2026-12-23T03:05:41.790228+00:00",
+  "finished_at": "2026-12-23T03:05:40.572329+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -26,26 +26,27 @@
       "verified_top": true,
       "metric": "computed downloads descending from ModelScope public catalog",
       "rank_source": "computed_public_catalog",
-      "catalog_total": 89659,
-      "covered": 89645,
-      "coverage": 0.999844,
+      "catalog_total": 89673,
+      "covered": 89658,
+      "coverage": 0.999833,
       "coverage_complete": false,
-      "uncovered": 14,
-      "cache_used": true,
-      "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89645/89659, 99.98%); 14 unclassified rows not reachable via L1 filters"
+      "uncovered": 15,
+      "cache_used": false,
+      "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89658/89673, 99.98%); 15 unclassified rows not reachable via L1 filters"
     },
     "skills_sh": {
       "requested": 500,
       "obtained": 500,
       "missing": 0,
-      "verified_top": true,
-      "metric": "Skills.sh lifetime installs via public API"
+      "verified_top": false,
+      "metric": "Skills.sh lifetime installs, LinklyAI mirror snapshot",
+      "blocker": "Skills.sh public API unavailable; using LinklyAI snapshot: ValueError: Skills.sh public API is not sorted by installs"
     }
   },
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 198,
+    "raw_search_rows": 222,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -60,21 +61,21 @@
       "tools_integration": 10
     }
   },
-  "selected": 0,
-  "packages": 0,
-  "static_attempts": 0,
-  "static_passes": 0,
-  "high_quality_candidates": 128,
-  "unsorted": 7,
-  "rejected": 66,
-  "errors": 0,
-  "blockers": 0,
+  "selected": 60,
+  "packages": 53,
+  "static_attempts": 31,
+  "static_passes": 10,
+  "high_quality_candidates": 132,
+  "unsorted": 218,
+  "rejected": 2176,
+  "errors": 15,
+  "blockers": 4,
   "category_counts": {
     "courseware": 28,
-    "lesson_design": 10,
-    "assessment": 13,
+    "lesson_design": 11,
+    "assessment": 15,
     "grading": 7,
-    "tutoring": 18,
+    "tutoring": 19,
     "document": 13,
     "data_visual": 12,
     "communication_admin": 6,
@@ -82,60 +83,90 @@
     "tools_integration": 11
   },
   "priority_counts": {
-    "P0": 51,
-    "P1": 50,
+    "P0": 54,
+    "P1": 51,
     "P2": 27
   },
   "tiers": {
     "T1_official_benchmark": 20,
     "T2_verified_registry": 2,
-    "T3_high_star_repo": 51,
-    "T4_long_tail": 55
+    "T3_high_star_repo": 53,
+    "T4_long_tail": 57
   },
   "authority": {
     "official_org": 20,
-    "community": 83,
+    "community": 87,
     "known_maintainer": 23,
     "curated_registry": 2
   },
   "freshness_bands": {
-    "0-30": 68,
+    "0-30": 70,
     "31-120": 35,
-    "181-365": 17,
-    "121-180": 8
+    "181-365": 18,
+    "121-180": 9
   },
   "repo_stars_bands": {
     "1000+": 42,
-    "100-999": 30,
+    "100-999": 32,
     "unknown": 12,
-    "20-99": 29,
+    "20-99": 31,
     "<20": 15
   },
-  "gates": {},
-  "unsorted_rate": 0.0348,
-  "duplicate_rate": 0.0588,
+  "gates": {
+    "spec_valid": {
+      "pass_rate": 0.8302,
+      "attempted": 53,
+      "passed": 44,
+      "failed": 9,
+      "unknown": 0
+    },
+    "license_clear": {
+      "pass_rate": 0.6981,
+      "attempted": 53,
+      "passed": 37,
+      "failed": 16,
+      "unknown": 0
+    },
+    "security_pass": {
+      "pass_rate": 0.3226,
+      "attempted": 31,
+      "passed": 10,
+      "failed": 17,
+      "unknown": 4
+    },
+    "static_quality_pass": {
+      "pass_rate": 0.9355,
+      "attempted": 31,
+      "passed": 29,
+      "failed": 0,
+      "unknown": 2
+    }
+  },
+  "unsorted_rate": 0.0863,
+  "duplicate_rate": 0.0959,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 377,
+    "discovered_repos": 1003,
     "validation_attempts": 60,
-    "validated": 24,
-    "new_sources": 1,
-    "needs_spec": 2,
+    "validated": 23,
+    "new_sources": 0,
+    "needs_spec": 1,
     "api_blocked": false,
     "cache_fallback_validated": 0
   },
   "snapshot_validation": {
     "status": "pass",
     "errors": 0,
-    "warnings": 0
+    "warnings": 1
   },
   "source_health": {
-    "total": 404,
-    "enabled": 341,
+    "total": 486,
+    "enabled": 417,
     "health": {
-      "active": 341,
-      "stale": 40,
-      "disabled": 23
+      "active": 374,
+      "stale": 47,
+      "pending": 43,
+      "disabled": 22
     }
   },
   "external_model_tokens": 0,
@@ -144,16 +175,16 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261222-v02-published-r9",
-    "identities": 128,
+    "source_run_id": "edu-20261223-v02-daily-published",
+    "identities": 132,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
       "inno-spark-only": 0,
       "commercial-apply": 0,
-      "open-source": 128
+      "open-source": 132
     },
     "domain_counts": {
-      "education": 128,
+      "education": 132,
       "research": 0,
       "office": 0,
       "software": 0,
@@ -168,10 +199,10 @@
     },
     "category_counts": {
       "courseware": 28,
-      "lesson_design": 10,
-      "assessment": 13,
+      "lesson_design": 11,
+      "assessment": 15,
       "grading": 7,
-      "tutoring": 18,
+      "tutoring": 19,
       "document": 13,
       "data_visual": 12,
       "communication_admin": 6,
@@ -180,10 +211,10 @@
     },
     "education_subcategory_counts": {
       "courseware": 28,
-      "lesson_design": 10,
-      "assessment": 13,
+      "lesson_design": 11,
+      "assessment": 15,
       "grading": 7,
-      "tutoring": 18,
+      "tutoring": 19,
       "document": 13,
       "data_visual": 12,
       "communication_admin": 6,
@@ -191,105 +222,105 @@
       "tools_integration": 11
     },
     "license_status_counts": {
-      "verified_file": 116,
+      "verified_file": 120,
       "frontmatter_declared": 12
     },
     "priority_counts": {
-      "P0": 51,
-      "P1": 50,
+      "P0": 54,
+      "P1": 51,
       "P2": 27
     },
-    "teacher_specific_count": 79,
+    "teacher_specific_count": 83,
     "also_general_count": 49,
     "frontmatter_only": [
-      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication",
-      "open-source:registry:skillhub:org-ln4nqpas/pptx-generator",
-      "open-source:registry:skillhub:user_87f6522b/excel-xlsx",
-      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-renewal-report",
-      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-solo-dashboard",
-      "open-source:github:overmind1980/office_file_skill:skills/excel",
+      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
       "open-source:registry:skillhub:user_c113f555/chuti-zujuan",
       "open-source:registry:skillhub:user_638acef9/curriculum-standard",
       "open-source:registry:skillhub:u_441b0ae9/lesson-plan",
+      "open-source:registry:skillhub:org-ln4nqpas/pptx-generator",
       "open-source:registry:skillhub:user_1ad64560/teaching-lesson-plan",
-      "open-source:registry:clawhub:abill6688/chuti-strategy-case-gen",
-      "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan"
+      "open-source:registry:skillhub:user_87f6522b/excel-xlsx",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-parent-communication",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-renewal-report",
+      "open-source:registry:clawhub:qizhitang/xiaozhi-teach-solo-dashboard",
+      "open-source:github:overmind1980/office_file_skill:skills/excel",
+      "open-source:registry:clawhub:abill6688/chuti-strategy-case-gen"
     ]
   },
   "observed_pool": {
-    "identities": 1990,
+    "identities": 1992,
     "raw_rows": 2100,
     "platform_top_rows": 2000,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 1908,
+      "1": 1910,
       "2": 75,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
-      "education": 98,
-      "research": 78,
-      "office": 277,
-      "software": 244,
-      "data_ai": 59,
-      "creative": 281,
-      "business": 137,
-      "finance_legal": 82,
-      "security": 37,
-      "agent_tools": 295,
-      "engineering": 5,
-      "lifestyle": 32,
-      "unsorted": 365
+      "education": 105,
+      "research": 77,
+      "office": 256,
+      "software": 253,
+      "data_ai": 62,
+      "creative": 245,
+      "business": 135,
+      "finance_legal": 81,
+      "security": 38,
+      "agent_tools": 290,
+      "engineering": 6,
+      "lifestyle": 34,
+      "unsorted": 410
     },
-    "unsorted": 365,
-    "unsorted_rate": 0.1834,
+    "unsorted": 410,
+    "unsorted_rate": 0.2058,
     "authority_counts": {
-      "official_org": 168,
-      "verified_publisher": 213,
-      "community": 1609
+      "official_org": 200,
+      "verified_publisher": 215,
+      "community": 1577
     },
     "repo_star_band_counts": {
-      "1000+": 143,
-      "100-999": 35,
-      "20-99": 40,
-      "<20": 413,
-      "unknown": 1359
+      "1000+": 173,
+      "100-999": 28,
+      "20-99": 38,
+      "<20": 417,
+      "unknown": 1336
     },
     "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261222-v02-daily",
-    "repositories": 191,
-    "sampled_skills": 959,
+    "run_id": "edu-20261223-v02-daily",
+    "repositories": 208,
+    "sampled_skills": 999,
     "domain_counts": {
-      "office": 31,
-      "software": 50,
-      "agent_tools": 14,
+      "office": 38,
+      "software": 52,
+      "agent_tools": 13,
       "research": 9,
       "creative": 15,
       "security": 4,
-      "data_ai": 9,
-      "education": 51,
+      "data_ai": 10,
+      "education": 59,
       "lifestyle": 1,
       "business": 7
     },
     "authority_counts": {
       "official_org": 33,
       "known_maintainer": 25,
-      "community": 133
+      "community": 150
     },
     "star_band_counts": {
       "1000+": 124,
-      "100-999": 26,
-      "20-99": 18,
-      "<20": 23
+      "100-999": 33,
+      "20-99": 23,
+      "<20": 28
     },
-    "query_count": 55,
-    "discovered_repos": 250,
-    "new_sources": 1,
+    "query_count": 59,
+    "discovered_repos": 1010,
+    "new_sources": 76,
     "api_blocked": false,
     "token_present": true
   },
@@ -305,30 +336,30 @@
     },
     "domain_counts": {
       "education": 49,
-      "research": 71,
-      "office": 255,
-      "software": 243,
-      "data_ai": 54,
-      "creative": 281,
-      "business": 137,
+      "research": 70,
+      "office": 239,
+      "software": 253,
+      "data_ai": 56,
+      "creative": 244,
+      "business": 135,
       "finance_legal": 81,
-      "security": 37,
-      "agent_tools": 294,
-      "engineering": 5,
-      "lifestyle": 32,
-      "unsorted": 363
+      "security": 38,
+      "agent_tools": 289,
+      "engineering": 6,
+      "lifestyle": 34,
+      "unsorted": 408
     },
     "authority_counts": {
-      "official_org": 167,
+      "official_org": 199,
       "verified_publisher": 201,
-      "community": 1534
+      "community": 1502
     },
     "repo_star_band_counts": {
-      "1000+": 142,
+      "1000+": 172,
       "100-999": 26,
-      "20-99": 39,
-      "<20": 399,
-      "unknown": 1296
+      "20-99": 38,
+      "<20": 400,
+      "unknown": 1266
     },
     "weights": {
       "platform_coverage": 0.3,
@@ -341,21 +372,21 @@
   },
   "history": {
     "has_history": true,
-    "current_snapshot_id": "edu-20261222-v02-daily",
-    "previous_snapshot_id": "edu-20261221-v02-top500-gate-3",
-    "snapshot_count": 2,
+    "current_snapshot_id": "edu-20261223-v02-daily",
+    "previous_snapshot_id": "edu-20261222-v02-daily",
+    "snapshot_count": 3,
     "counts": {
       "current_identities": 1902,
-      "previous_identities": 1901,
-      "new": 3,
-      "removed": 2,
-      "up": 556,
-      "down": 914,
-      "flat": 429,
+      "previous_identities": 1902,
+      "new": 159,
+      "removed": 159,
+      "up": 1172,
+      "down": 481,
+      "flat": 90,
       "no_history": 0,
       "coverage_up": 0,
-      "coverage_down": 1,
-      "coverage_flat": 1898,
+      "coverage_down": 0,
+      "coverage_flat": 1743,
       "unmatched_current_items": 0
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"
