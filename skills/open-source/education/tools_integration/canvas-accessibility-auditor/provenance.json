@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-23T03:03:34.729084+00:00",
-  "run_id": "edu-20261223-v02-daily-published",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
   "source_link": "https://github.com/vishalsachdev/canvas-mcp/tree/e2dfe533564c330bc550b383262f8a6433f40969/skills/canvas-accessibility-auditor"
 }

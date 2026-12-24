@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-23T03:03:34.729084+00:00",
-  "run_id": "edu-20261223-v02-daily-published",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
   "source_link": "https://github.com/KeWang0622/kaogong-skill/tree/51c8ebef1a8c079bbc998b9be3bad4643ed91e78/skills/kaogong"
 }

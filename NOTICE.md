@@ -67,6 +67,7 @@
 | canvas-peer-review-manager | vishalsachdev/canvas-mcp/skills/canvas-peer-review-manager | `e2dfe533564c330bc550b383262f8a6433f40969` | MIT | verified_file | [`skills/open-source/education/research_teaching/canvas-peer-review-manager/`](skills/open-source/education/research_teaching/canvas-peer-review-manager/) |
 | ai-hive-assistant-ppt-create | wubin1836/ai-hive-agent-skills/skills/ai-hive-assistant-ppt-create | `769b697f97059bfe1ff4b5a5202499946b4aa2de` | MIT | verified_file | [`skills/open-source/education/courseware/ai-hive-assistant-ppt-create/`](skills/open-source/education/courseware/ai-hive-assistant-ppt-create/) |
 | ai-hive-assistant-teaching-slides | wubin1836/ai-hive-agent-skills/skills/ai-hive-assistant-teaching-slides | `769b697f97059bfe1ff4b5a5202499946b4aa2de` | MIT | verified_file | [`skills/open-source/education/courseware/ai-hive-assistant-teaching-slides/`](skills/open-source/education/courseware/ai-hive-assistant-teaching-slides/) |
+| tutor | bevibing/tutor-skills/skills/tutor | `397110c9fefbc6bd5444277686600aec28063c05` | MIT | verified_file | [`skills/open-source/education/tutoring/tutor-82cb0326/`](skills/open-source/education/tutoring/tutor-82cb0326/) |
 | assessment-architect | YujxZJCN/teaching-skills/assessment-architect | `4aea4999c5694768b8ba5d565bfdc5a09e41fe9a` | MIT | verified_file | [`skills/open-source/education/assessment/assessment-architect/`](skills/open-source/education/assessment/assessment-architect/) |
 | cohort-analyst | YujxZJCN/teaching-skills/cohort-analyst | `4aea4999c5694768b8ba5d565bfdc5a09e41fe9a` | MIT | verified_file | [`skills/open-source/education/lesson_design/cohort-analyst/`](skills/open-source/education/lesson_design/cohort-analyst/) |
 | student-mentor | YujxZJCN/teaching-skills/student-mentor | `4aea4999c5694768b8ba5d565bfdc5a09e41fe9a` | MIT | verified_file | [`skills/open-source/education/grading/student-mentor/`](skills/open-source/education/grading/student-mentor/) |
@@ -74,6 +75,7 @@
 | ta-coordinator | YujxZJCN/teaching-skills/ta-coordinator | `4aea4999c5694768b8ba5d565bfdc5a09e41fe9a` | MIT | verified_file | [`skills/open-source/education/grading/ta-coordinator/`](skills/open-source/education/grading/ta-coordinator/) |
 | lesson-plan | EtherealMingo/university-teacher-skills/skills/lesson-plan | `7770729dae8226637355e78e2d0f5a10c2e52c49` | MIT | verified_file | [`skills/open-source/education/lesson_design/lesson-plan-968bab77/`](skills/open-source/education/lesson_design/lesson-plan-968bab77/) |
 | xiaozhi-teach-renewal-report | clawhub | `3.0.5` | MIT | frontmatter_declared | [`skills/open-source/education/communication_admin/xiaozhi-teach-renewal-report/`](skills/open-source/education/communication_admin/xiaozhi-teach-renewal-report/) |
+| tutor-setup | bevibing/tutor-skills/skills/tutor-setup | `397110c9fefbc6bd5444277686600aec28063c05` | MIT | verified_file | [`skills/open-source/education/tutoring/tutor-setup/`](skills/open-source/education/tutoring/tutor-setup/) |
 | chuti-strategy-case-gen | clawhub | `1.1.0` | MIT-0 | frontmatter_declared | [`skills/open-source/education/document/chuti-strategy-case-gen/`](skills/open-source/education/document/chuti-strategy-case-gen/) |
 | socratic-questioner | clawhub | `0.1.0` | MIT | verified_file | [`skills/open-source/education/tutoring/socratic-questioner/`](skills/open-source/education/tutoring/socratic-questioner/) |
 | moodle-accessibility | SaadRahman01/claude-moodle-dev/skills/moodle-accessibility | `8d4e160450a0537c16b98b3286fcd3b85fc047a9` | MIT | verified_file | [`skills/open-source/education/tools_integration/moodle-accessibility/`](skills/open-source/education/tools_integration/moodle-accessibility/) |
@@ -141,4 +143,4 @@
 
 ## 观察池元数据
 
-`catalog/observed.json` 包含 1992 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。
+`catalog/observed.json` 包含 1994 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。

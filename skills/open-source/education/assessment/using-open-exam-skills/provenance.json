@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-23T03:03:34.729084+00:00",
-  "run_id": "edu-20261223-v02-daily-published",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
   "source_link": "https://github.com/serenakeyitan/open-exam-skills/tree/fe13bb2239c45aa7674e08e22e46e9dea7d12f9b/skills/using-open-exam-skills"
 }

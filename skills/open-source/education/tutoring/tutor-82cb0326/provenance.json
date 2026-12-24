@@ -1,0 +1,47 @@
+{
+  "display_name": "tutor",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tutoring",
+  "primary_category": "tutoring",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "bevibing/tutor-skills",
+  "repo_path": "skills/tutor",
+  "commit": "397110c9fefbc6bd5444277686600aec28063c05",
+  "source_url": "https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor",
+  "author": "bevibing",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "4dc9b3281747b467dda20fe7f21ce5f5a3f80a1c0a36cba947828310b3d75d12",
+  "source_files": 2,
+  "source_bytes": 7827,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
+  "source_link": "https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor"
+}

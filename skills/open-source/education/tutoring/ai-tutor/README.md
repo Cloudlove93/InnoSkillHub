@@ -53,4 +53,4 @@ A study agent for the user's own materials (notes, PDFs, slides, transcripts in 
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-23T03:03:34.729084+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-24T03:03:22.202358+00:00`。第三方内容版权归原作者，按原许可证使用。

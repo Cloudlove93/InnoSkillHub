@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-23T03:03:34.729084+00:00",
-  "run_id": "edu-20261223-v02-daily-published",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
   "source_link": "https://github.com/nuwaves/socratic-tutor/tree/2e34df6e23bd5688d0c20c61f53a69d2ecd0bb71"
 }

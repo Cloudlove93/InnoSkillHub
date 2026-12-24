@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-23T03:03:34.729084+00:00",
-  "run_id": "edu-20261223-v02-daily-published",
+  "collected_at": "2026-12-24T03:03:22.202358+00:00",
+  "run_id": "edu-20261224-v02-daily-published",
   "source_link": "https://github.com/bytedance/deer-flow/tree/9e1a85a840da5a69efbdfef12a2a6254fcfb6e5e/skills/public/systematic-literature-review"
 }
