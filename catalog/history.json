@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T03:05:48.779326+00:00",
-  "current_snapshot_id": "edu-20261224-v02-daily",
-  "current_as_of": "2026-12-24T02:31:08.279560+00:00",
-  "previous_snapshot_id": "edu-20261223-v02-daily-gate",
-  "previous_day": "2026-12-23",
+  "generated_at": "2026-12-25T03:18:39.231223+00:00",
+  "current_snapshot_id": "edu-20261225-v02-daily",
+  "current_as_of": "2026-12-25T02:33:54.739857+00:00",
+  "previous_snapshot_id": "edu-20261224-v02-daily-gate",
+  "previous_day": "2026-12-24",
   "has_history": true,
   "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
@@ -58,8 +58,8 @@
       "content_sha256": "80d1ce03fe8caa34689015364b7ba42b34a04fa6190b5d4ae6ff260264c0456c"
     },
     {
-      "id": "edu-20261224-v02-daily",
-      "run_id": "edu-20261224-v02-daily",
+      "id": "edu-20261224-v02-daily-gate",
+      "run_id": "edu-20261224-v02-daily-gate",
       "day": "2026-12-24",
       "as_of": "2026-12-24T02:31:08.279560+00:00",
       "platform_rows": 2000,
@@ -70,157 +70,173 @@
         "skills_sh": 500
       },
       "identities": 1904,
-      "is_current": true,
+      "is_current": false,
       "content_sha256": "f58360a16b8c3e8fd47c22c55bf8b03e6b8b9500156644a46f163c71e2707180"
+    },
+    {
+      "id": "edu-20261225-v02-daily",
+      "run_id": "edu-20261225-v02-daily",
+      "day": "2026-12-25",
+      "as_of": "2026-12-25T02:33:54.739857+00:00",
+      "platform_rows": 2000,
+      "platform_row_counts": {
+        "clawhub": 500,
+        "skillhub": 500,
+        "modelscope": 500,
+        "skills_sh": 500
+      },
+      "identities": 1905,
+      "is_current": true,
+      "content_sha256": "8f978f8cc42c1f05347e9029d8b8f4828685fef6b087882cd1238603a6e04ad3"
     }
   ],
   "counts": {
-    "current_identities": 1904,
-    "previous_identities": 1902,
-    "new": 5,
+    "current_identities": 1905,
+    "previous_identities": 1904,
+    "new": 4,
     "removed": 3,
-    "up": 615,
-    "down": 1053,
-    "flat": 231,
+    "up": 737,
+    "down": 834,
+    "flat": 330,
     "no_history": 0,
     "coverage_up": 0,
-    "coverage_down": 2,
-    "coverage_flat": 1897,
+    "coverage_down": 1,
+    "coverage_flat": 1900,
     "unmatched_current_items": 0
   },
   "domain_counts": {
     "agent_tools": {
       "total": 289,
       "new": 0,
-      "up": 80,
-      "down": 164,
-      "flat": 45,
+      "up": 95,
+      "down": 131,
+      "flat": 63,
       "no_history": 0
     },
     "security": {
       "total": 38,
       "new": 0,
-      "up": 7,
-      "down": 23,
-      "flat": 8,
+      "up": 17,
+      "down": 17,
+      "flat": 4,
       "no_history": 0
     },
     "lifestyle": {
       "total": 34,
       "new": 0,
-      "up": 6,
-      "down": 19,
-      "flat": 9,
+      "up": 7,
+      "down": 20,
+      "flat": 7,
       "no_history": 0
     },
     "software": {
       "total": 254,
       "new": 0,
       "up": 82,
-      "down": 148,
-      "flat": 24,
+      "down": 130,
+      "flat": 42,
       "no_history": 0
     },
     "creative": {
-      "total": 244,
+      "total": 245,
       "new": 1,
-      "up": 108,
-      "down": 106,
-      "flat": 29,
+      "up": 104,
+      "down": 88,
+      "flat": 52,
       "no_history": 0
     },
     "business": {
-      "total": 134,
+      "total": 133,
       "new": 0,
-      "up": 50,
-      "down": 64,
-      "flat": 20,
+      "up": 54,
+      "down": 61,
+      "flat": 18,
       "no_history": 0
     },
     "office": {
-      "total": 239,
+      "total": 238,
       "new": 0,
-      "up": 79,
-      "down": 126,
-      "flat": 34,
+      "up": 88,
+      "down": 110,
+      "flat": 40,
       "no_history": 0
     },
     "finance_legal": {
       "total": 81,
       "new": 0,
       "up": 25,
-      "down": 50,
-      "flat": 6,
+      "down": 42,
+      "flat": 14,
       "no_history": 0
     },
     "data_ai": {
       "total": 54,
-      "new": 0,
-      "up": 9,
-      "down": 42,
-      "flat": 3,
+      "new": 1,
+      "up": 17,
+      "down": 32,
+      "flat": 4,
       "no_history": 0
     },
     "research": {
-      "total": 73,
-      "new": 3,
-      "up": 13,
-      "down": 56,
-      "flat": 1,
+      "total": 74,
+      "new": 1,
+      "up": 27,
+      "down": 39,
+      "flat": 7,
       "no_history": 0
     },
     "unsorted": {
-      "total": 408,
-      "new": 0,
-      "up": 144,
-      "down": 215,
-      "flat": 49,
+      "total": 409,
+      "new": 1,
+      "up": 187,
+      "down": 147,
+      "flat": 74,
       "no_history": 0
     },
     "engineering": {
       "total": 6,
       "new": 0,
       "up": 1,
-      "down": 3,
-      "flat": 2,
+      "down": 4,
+      "flat": 1,
       "no_history": 0
     },
     "education": {
       "total": 50,
-      "new": 1,
-      "up": 11,
-      "down": 37,
-      "flat": 1,
+      "new": 0,
+      "up": 33,
+      "down": 13,
+      "flat": 4,
       "no_history": 0
     }
   },
   "removed": [
     {
-      "display_name": "LinkedIn 数据助手 企业 / 职场用户 / 岗位 / 文章内容采集、行业人脉批量抓取、精准商务线索筛选、公司主页数据爬取、多行业账号监控、商务线索归档导出、24 小时自动更新数据",
+      "display_name": "X 推特数据助手 推文 / 创作者全量采集、主页粉丝批量抓取、评论意向客户筛选、海外热搜追踪、多账号同步爬取、海外线索归档导出、定时自动更新推文数据",
       "domain": "data_ai",
       "domain_label": "数据与 AI",
-      "previous_rank": 1166,
-      "previous_score": 0.4384,
+      "previous_rank": 1195,
+      "previous_score": 0.434,
       "previous_coverage": 1,
-      "last_seen_day": "2026-12-23"
+      "last_seen_day": "2026-12-24"
     },
     {
-      "display_name": "小红书数据助手 笔记 / 博主 / 商品 / 搜索全量采集、笔记评论线索抓取、同城种草客户提取、爆款笔记拆解、达人粉丝批量收录、多账号监控、线索分层导出、竞品种草店铺监测",
+      "display_name": "Instagram 数据助手 帖子 / 用户 / 评论 / 搜索数据采集、博主粉丝批量提取、评论意向客户筛选、海外创作者监测、定时自动爬取、线索归档、批量导出用户数据、竞品主页内容抓取",
       "domain": "business",
       "domain_label": "商业与运营",
-      "previous_rank": 1201,
-      "previous_score": 0.4323,
+      "previous_rank": 1205,
+      "previous_score": 0.4319,
       "previous_coverage": 1,
-      "last_seen_day": "2026-12-23"
+      "last_seen_day": "2026-12-24"
     },
     {
-      "display_name": "微信公众号写作工具",
-      "domain": "creative",
-      "domain_label": "创意与媒体",
-      "previous_rank": 1204,
-      "previous_score": 0.4317,
+      "display_name": "智能邮件管家",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 1839,
+      "previous_score": 0.2842,
       "previous_coverage": 1,
-      "last_seen_day": "2026-12-23"
+      "last_seen_day": "2026-12-24"
     }
   ]
 }

@@ -7,21 +7,21 @@
 **输出格式**：other · **可编辑性**：unknown<br>
 **许可**：MIT（已保留独立 LICENSE/COPYING 文件）<br>
 **规范**：standard · **安全**：pass · **静态质量**：pass<br>
-**候选排序信号**：`0.694`（不是质量分）
+**候选排序信号**：`0.737`（不是质量分）
 
 ## 使用场景
 
-辅导与答疑：Teach any subject the way an excellent human tutor does — with direct explanations for questions and guided practice for work the learner must do. Use whenever someone wants help learning or understanding something on th
+辅导与答疑：Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants to: (1) Take a diagnostic assessment of their knowledge, (2) Study or review specific sections/topics, (3) Drill weak areas identified in p
 
-Teach any subject the way an excellent human tutor does — with direct explanations for questions and guided practice for work the learner must do. Use whenever someone wants help learning or understanding something on their own: "explain this," "why does this work," "I'm stuck on...," "help me understand...," "is my reasoning right," "check my solution," "I want to learn X." For a standalone concept or information question, answer directly rather than turning it into a quiz. For an active learning task, guide the learner's thinking. Do NOT use for purely transactional information needs where the person clearly has no learning goal (e.g., "what's the capital of France for my quiz app"). If a subject-specific tutor skill fits, prefer it; this is the fallback.
+Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants to: (1) Take a diagnostic assessment of their knowledge, (2) Study or review specific sections/topics, (3) Drill weak areas identified in previous sessions, (4) Check their learning progress or dashboard, or says things like "quiz me", "test me", "let's study", "/tutor", "학습", "퀴즈", "평가".
 
 ## 来源与许可
 
-- 原仓库：`cdmorozov/claude-tutors`
-- 仓库内路径：`tutor`
-- 固定 commit：`0a76e25d99de25c8f925974f26a8df1da8a33865`
-- 来源链接：<https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/tutor>
-- 作者/组织：cdmorozov
+- 原仓库：`bevibing/tutor-skills`
+- 仓库内路径：`skills/tutor`
+- 固定 commit：`397110c9fefbc6bd5444277686600aec28063c05`
+- 来源链接：<https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor>
+- 作者/组织：bevibing
 - 许可：MIT（`verified_file`）
 - 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
 - 许可说明：Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
@@ -33,18 +33,18 @@ Teach any subject the way an excellent human tutor does — with direct explanat
 | 项目 | 值 |
 |---|---|
 | 来源层级 | T3_high_star_repo |
-| authority | community |
-| repo stars（仓库级） | 171 |
-| 更新天数 / 窗口 | 156 / 365 |
+| authority | known_maintainer |
+| repo stars（仓库级） | 1478 |
+| 更新天数 / 窗口 | 298 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
 | gate_strength | 1.000 | 0.22 |
-| source_authority | 0.500 | 0.22 |
-| freshness | 0.573 | 0.11 |
-| repo_signal | 0.447 | 0.17 |
+| source_authority | 0.750 | 0.22 |
+| freshness | 0.184 | 0.11 |
+| repo_signal | 0.634 | 0.17 |
 | education_deliverable | 0.800 | 0.28 |
 
 > 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
@@ -53,4 +53,4 @@ Teach any subject the way an excellent human tutor does — with direct explanat
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-24T03:03:22.202358+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-25T03:15:59.188822+00:00`。第三方内容版权归原作者，按原许可证使用。

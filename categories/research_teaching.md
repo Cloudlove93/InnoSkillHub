@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**10** 条
-- 教育观察池：**3** 条（未门禁，只有元数据）
+- 教育观察池：**4** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -24,8 +24,9 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | ModelScope #295 | 1/4 | newdeme/monograph-writing |
-| [专利论文助手](https://skillhub.cn/skills/patent-thesis-assistant) | SkillHub #489 | 1/4 | SkillHub:user_947372bf/patent-thesis-assistant |
-| [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | ModelScope #384 | 1/4 | voidful/academic-skills |
+| [monograph-writing \| 学术书稿批次化写作系统](https://modelscope.cn/skills/newdeme/monograph-writing) | ModelScope #292 | 1/4 | newdeme/monograph-writing |
+| [专利论文助手](https://skillhub.cn/skills/patent-thesis-assistant) | SkillHub #456 | 1/4 | SkillHub:user_947372bf/patent-thesis-assistant |
+| [academic-research](https://modelscope.cn/skills/OpenScientificSkills/academic-research) | ModelScope #375 | 1/4 | voidful/academic-skills |
+| [引用守门人 · 专著参考文献生成与核查引擎](https://skillhub.cn/skills/citation-guard) | SkillHub 搜索#3 | 1/4 | SkillHub:user_fa14b5bc/citation-guard |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

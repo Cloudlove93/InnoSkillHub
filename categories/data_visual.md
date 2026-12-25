@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**12** 条
-- 教育观察池：**2** 条（未门禁，只有元数据）
+- 教育观察池：**3** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -27,6 +27,7 @@
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
 | [microsoft-excel](https://clawhub.ai/byungkyu/skills/microsoft-excel) | ClawHub #121 | 1/4 | ClawHub:byungkyu/microsoft-excel |
-| [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | ModelScope #447 | 1/4 | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
+| [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | ModelScope #451 | 1/4 | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
+| [双色球统计分析](https://skillhub.cn/skills/shuangseqiu) | SkillHub 搜索#5 | 1/4 | SkillHub:user_b35a0bc0/shuangseqiu |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

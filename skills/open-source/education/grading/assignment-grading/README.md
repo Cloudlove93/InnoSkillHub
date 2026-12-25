@@ -7,7 +7,7 @@
 **输出格式**：other · **可编辑性**：unknown<br>
 **许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）<br>
 **规范**：standard · **安全**：pass · **静态质量**：pass<br>
-**候选排序信号**：`0.629`（不是质量分）
+**候选排序信号**：`0.633`（不是质量分）
 
 ## 使用场景
 
@@ -36,7 +36,7 @@ Grade a batch of assignments against a teacher's rubric, record each student's p
 | authority | community |
 | repo stars（仓库级） | 0 |
 | 更新天数 / 窗口 | 1 / 365 |
-| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}] |
+| 平台下载/安装 | [{"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "platform_id": "jefsky/assignment-grading", "downloads": 13, "installs": null, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": null, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-22T02:31:32.689597+00:00"}, {"platform": "modelscope", "pla… |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -44,7 +44,7 @@ Grade a batch of assignments against a teacher's rubric, record each student's p
 | gate_strength | 1.000 | 0.20 |
 | source_authority | 0.500 | 0.20 |
 | freshness | 0.997 | 0.10 |
-| skill_popularity | 0.164 | 0.10 |
+| skill_popularity | 0.213 | 0.10 |
 | repo_signal | 0.000 | 0.15 |
 | education_deliverable | 0.850 | 0.25 |
 
@@ -54,4 +54,4 @@ Grade a batch of assignments against a teacher's rubric, record each student's p
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-24T03:03:22.202358+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-25T03:15:59.188822+00:00`。第三方内容版权归原作者，按原许可证使用。

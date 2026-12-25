@@ -4,10 +4,10 @@
 - Evidence status: `verified_file`
 - Basis: Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
 - Note: Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
-- Source: https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor
-- Repository: `bevibing/tutor-skills`
-- Repository path: `skills/tutor`
-- Fixed revision: `397110c9fefbc6bd5444277686600aec28063c05`
+- Source: https://github.com/cdmorozov/claude-tutors/tree/0a76e25d99de25c8f925974f26a8df1da8a33865/tutor
+- Repository: `cdmorozov/claude-tutors`
+- Repository path: `tutor`
+- Fixed revision: `0a76e25d99de25c8f925974f26a8df1da8a33865`
 
 License/notice files copied into this directory:
 - `licenses/upstream/LICENSE` (source: upstream)

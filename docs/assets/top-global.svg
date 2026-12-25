@@ -23,7 +23,7 @@
 <text x="56" y="169" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" opacity="1.0">Self-Improving + Proactive Ag…</text>
 <text x="402" y="169" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#a5b4fc" text-anchor="start" opacity="1.0">智能体与工具</text>
 <rect x="575" y="157" width="360" height="10" rx="5" fill="#17283c"/>
-<rect x="575" y="157" width="301.9" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
+<rect x="575" y="157" width="302.0" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
 <text x="946" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.839</text>
 <text x="1030" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">覆盖</text>
 <circle cx="1071" cy="163" r="4" fill="#34d399"/>
@@ -65,7 +65,7 @@
 <text x="56" y="313" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" opacity="1.0">Github</text>
 <text x="402" y="313" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#cbd5e1" text-anchor="start" opacity="1.0">研发 / 软件</text>
 <rect x="575" y="301" width="360" height="10" rx="5" fill="#17283c"/>
-<rect x="575" y="301" width="296.3" height="10" rx="5" fill="#94a3b8" opacity="0.92"/>
+<rect x="575" y="301" width="296.4" height="10" rx="5" fill="#94a3b8" opacity="0.92"/>
 <text x="946" y="312" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.823</text>
 <text x="1030" y="312" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">覆盖</text>
 <circle cx="1071" cy="307" r="4" fill="#34d399"/>
@@ -107,8 +107,8 @@
 <text x="56" y="457" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" opacity="1.0">find-skills</text>
 <text x="402" y="457" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#a5b4fc" text-anchor="start" opacity="1.0">智能体与工具</text>
 <rect x="575" y="445" width="360" height="10" rx="5" fill="#17283c"/>
-<rect x="575" y="445" width="289.4" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
-<text x="946" y="456" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.804</text>
+<rect x="575" y="445" width="289.1" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
+<text x="946" y="456" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.803</text>
 <text x="1030" y="456" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">覆盖</text>
 <circle cx="1071" cy="451" r="4" fill="#34d399"/>
 <circle cx="1085" cy="451" r="4" fill="#34d399"/>
@@ -121,8 +121,8 @@
 <text x="56" y="505" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" opacity="1.0">frontend-design</text>
 <text x="402" y="505" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#f9a8d4" text-anchor="start" opacity="1.0">创意与媒体</text>
 <rect x="575" y="493" width="360" height="10" rx="5" fill="#17283c"/>
-<rect x="575" y="493" width="286.6" height="10" rx="5" fill="#f472b6" opacity="0.92"/>
-<text x="946" y="504" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.796</text>
+<rect x="575" y="493" width="286.3" height="10" rx="5" fill="#f472b6" opacity="0.92"/>
+<text x="946" y="504" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.795</text>
 <text x="1030" y="504" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">覆盖</text>
 <circle cx="1071" cy="499" r="4" fill="#34d399"/>
 <circle cx="1085" cy="499" r="4" fill="#34d399"/>
@@ -135,8 +135,8 @@
 <text x="56" y="553" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" opacity="1.0">skill-creator</text>
 <text x="402" y="553" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="400" fill="#a5b4fc" text-anchor="start" opacity="1.0">智能体与工具</text>
 <rect x="575" y="541" width="360" height="10" rx="5" fill="#17283c"/>
-<rect x="575" y="541" width="280.7" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
-<text x="946" y="552" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.780</text>
+<rect x="575" y="541" width="280.4" height="10" rx="5" fill="#818cf8" opacity="0.92"/>
+<text x="946" y="552" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#dbeafe" text-anchor="end" opacity="1.0">0.779</text>
 <text x="1030" y="552" font-family="ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="400" fill="#71849a" text-anchor="start" opacity="1.0">覆盖</text>
 <circle cx="1071" cy="547" r="4" fill="#34d399"/>
 <circle cx="1085" cy="547" r="4" fill="#34d399"/>

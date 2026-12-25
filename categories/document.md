@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**13** 条
-- 教育观察池：**3** 条（未门禁，只有元数据）
+- 教育观察池：**2** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -27,8 +27,7 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [数学讲义质检](https://skillhub.cn/skills/math-lecture-qc) | SkillHub 搜索#3 | 1/4 | SkillHub:user_b375a36c/math-lecture-qc |
-| [讲义排版](https://skillhub.cn/skills/train14-006) | SkillHub 搜索#2 | 1/4 | SkillHub:org-a21diyhe/train14-006 |
-| [讲义错题专用排版](https://skillhub.cn/skills/beike) | SkillHub 搜索#1 | 1/4 | SkillHub:user_4f61b06e/beike |
+| [Chinese PDF to Word · 中文讲义转 Word](https://clawhub.ai/starcarlos/skills/pdf2word-cn) | ClawHub 搜索#1 | 1/4 | ClawHub:starcarlos/pdf2word-cn |
+| [tutorial-docs](https://modelscope.cn/skills/@existential-birds/tutorial-docs) | ModelScope 搜索#7 | 1/4 | existential-birds/beagle/plugins/beagle-docs/skills/tutorial-docs |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。
