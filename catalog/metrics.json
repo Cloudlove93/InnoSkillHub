@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261225-v02-daily",
-  "candidate_run_id": "edu-20261225-v02-daily-published",
-  "github_run_id": "edu-20261225-v02-daily",
-  "generated_at": "2026-12-25T03:18:39.231223+00:00",
-  "finished_at": "2026-12-25T03:18:37.136969+00:00",
+  "run_id": "edu-20261226-v02-daily",
+  "candidate_run_id": "edu-20261226-v02-daily-published",
+  "github_run_id": "edu-20261226-v02-daily",
+  "generated_at": "2026-12-26T02:53:19.796255+00:00",
+  "finished_at": "2026-12-26T02:53:18.628060+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -31,7 +31,7 @@
       "coverage": 0.999844,
       "coverage_complete": false,
       "uncovered": 14,
-      "cache_used": false,
+      "cache_used": true,
       "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89787/89801, 99.98%); 14 unclassified rows not reachable via L1 filters"
     },
     "skills_sh": {
@@ -46,7 +46,7 @@
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 195,
+    "raw_search_rows": 219,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -62,13 +62,13 @@
     }
   },
   "selected": 60,
-  "packages": 51,
-  "static_attempts": 30,
-  "static_passes": 5,
+  "packages": 27,
+  "static_attempts": 3,
+  "static_passes": 0,
   "high_quality_candidates": 136,
-  "unsorted": 223,
-  "rejected": 2180,
-  "errors": 15,
+  "unsorted": 200,
+  "rejected": 1978,
+  "errors": 266,
   "blockers": 4,
   "category_counts": {
     "courseware": 28,
@@ -114,42 +114,42 @@
   },
   "gates": {
     "spec_valid": {
-      "pass_rate": 0.8235,
-      "attempted": 51,
-      "passed": 42,
-      "failed": 9,
+      "pass_rate": 0.9259,
+      "attempted": 27,
+      "passed": 25,
+      "failed": 2,
       "unknown": 0
     },
     "license_clear": {
-      "pass_rate": 0.7255,
-      "attempted": 51,
-      "passed": 37,
-      "failed": 14,
+      "pass_rate": 0.1852,
+      "attempted": 27,
+      "passed": 5,
+      "failed": 22,
       "unknown": 0
     },
     "security_pass": {
-      "pass_rate": 0.1667,
-      "attempted": 30,
-      "passed": 5,
-      "failed": 21,
-      "unknown": 4
+      "pass_rate": 0.0,
+      "attempted": 3,
+      "passed": 0,
+      "failed": 3,
+      "unknown": 0
     },
     "static_quality_pass": {
-      "pass_rate": 0.8667,
-      "attempted": 30,
-      "passed": 26,
+      "pass_rate": 1.0,
+      "attempted": 3,
+      "passed": 3,
       "failed": 0,
-      "unknown": 4
+      "unknown": 0
     }
   },
-  "unsorted_rate": 0.0878,
-  "duplicate_rate": 0.0993,
+  "unsorted_rate": 0.0864,
+  "duplicate_rate": 0.0872,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 1406,
+    "discovered_repos": 1445,
     "validation_attempts": 60,
-    "validated": 25,
-    "new_sources": 2,
+    "validated": 23,
+    "new_sources": 0,
     "needs_spec": 1,
     "api_blocked": false,
     "cache_fallback_validated": 0
@@ -160,10 +160,10 @@
     "warnings": 1
   },
   "source_health": {
-    "total": 616,
-    "enabled": 540,
+    "total": 626,
+    "enabled": 550,
     "health": {
-      "active": 540,
+      "active": 550,
       "stale": 54,
       "disabled": 22
     }
@@ -174,7 +174,7 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261225-v02-daily-published",
+    "source_run_id": "edu-20261226-v02-daily-published",
     "identities": 136,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
@@ -247,61 +247,61 @@
     ]
   },
   "observed_pool": {
-    "identities": 1993,
+    "identities": 1995,
     "raw_rows": 2100,
     "platform_top_rows": 2000,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 1914,
-      "2": 72,
+      "1": 1918,
+      "2": 70,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
-      "education": 107,
-      "research": 81,
-      "office": 251,
-      "software": 255,
-      "data_ai": 59,
+      "education": 106,
+      "research": 84,
+      "office": 253,
+      "software": 254,
+      "data_ai": 60,
       "creative": 245,
-      "business": 133,
-      "finance_legal": 82,
+      "business": 130,
+      "finance_legal": 81,
       "security": 38,
-      "agent_tools": 291,
+      "agent_tools": 292,
       "engineering": 6,
       "lifestyle": 34,
-      "unsorted": 411
+      "unsorted": 412
     },
-    "unsorted": 411,
-    "unsorted_rate": 0.2062,
+    "unsorted": 412,
+    "unsorted_rate": 0.2065,
     "authority_counts": {
       "official_org": 200,
-      "verified_publisher": 215,
-      "community": 1578
+      "verified_publisher": 214,
+      "community": 1581
     },
     "repo_star_band_counts": {
       "1000+": 173,
-      "100-999": 35,
-      "20-99": 39,
-      "<20": 414,
-      "unknown": 1332
+      "100-999": 30,
+      "20-99": 38,
+      "<20": 417,
+      "unknown": 1337
     },
     "domain_count": 12,
     "has_source": false,
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261225-v02-daily",
-    "repositories": 252,
-    "sampled_skills": 1130,
+    "run_id": "edu-20261226-v02-daily",
+    "repositories": 260,
+    "sampled_skills": 1150,
     "domain_counts": {
-      "office": 64,
+      "office": 70,
       "software": 58,
       "agent_tools": 13,
       "research": 11,
       "creative": 20,
       "security": 4,
-      "education": 63,
+      "education": 65,
       "data_ai": 11,
       "lifestyle": 1,
       "business": 7
@@ -309,48 +309,48 @@
     "authority_counts": {
       "official_org": 33,
       "known_maintainer": 26,
-      "community": 193
+      "community": 201
     },
     "star_band_counts": {
-      "1000+": 128,
+      "1000+": 129,
       "100-999": 61,
       "20-99": 32,
-      "<20": 31
+      "<20": 38
     },
     "query_count": 59,
-    "discovered_repos": 963,
-    "new_sources": 17,
+    "discovered_repos": 1028,
+    "new_sources": 10,
     "api_blocked": false,
     "token_present": true
   },
   "global_leaderboard": {
     "raw_rows": 2000,
     "requested_per_platform": 500,
-    "identities": 1905,
+    "identities": 1907,
     "cross_platform_counts": {
-      "1": 1826,
-      "2": 72,
+      "1": 1830,
+      "2": 70,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
       "education": 50,
-      "research": 74,
-      "office": 238,
+      "research": 77,
+      "office": 239,
       "software": 254,
       "data_ai": 54,
-      "creative": 245,
-      "business": 133,
+      "creative": 244,
+      "business": 130,
       "finance_legal": 81,
       "security": 38,
-      "agent_tools": 289,
+      "agent_tools": 291,
       "engineering": 6,
       "lifestyle": 34,
       "unsorted": 409
     },
     "authority_counts": {
       "official_org": 199,
-      "verified_publisher": 201,
+      "verified_publisher": 203,
       "community": 1505
     },
     "repo_star_band_counts": {
@@ -358,7 +358,7 @@
       "100-999": 26,
       "20-99": 38,
       "<20": 400,
-      "unknown": 1269
+      "unknown": 1271
     },
     "weights": {
       "platform_coverage": 0.3,
@@ -371,21 +371,21 @@
   },
   "history": {
     "has_history": true,
-    "current_snapshot_id": "edu-20261225-v02-daily",
-    "previous_snapshot_id": "edu-20261224-v02-daily-gate",
-    "snapshot_count": 5,
+    "current_snapshot_id": "edu-20261226-v02-daily",
+    "previous_snapshot_id": "edu-20261225-v02-daily-gate",
+    "snapshot_count": 6,
     "counts": {
-      "current_identities": 1905,
-      "previous_identities": 1904,
-      "new": 4,
-      "removed": 3,
-      "up": 737,
-      "down": 834,
-      "flat": 330,
+      "current_identities": 1907,
+      "previous_identities": 1905,
+      "new": 6,
+      "removed": 4,
+      "up": 738,
+      "down": 917,
+      "flat": 246,
       "no_history": 0,
       "coverage_up": 0,
-      "coverage_down": 1,
-      "coverage_flat": 1900,
+      "coverage_down": 2,
+      "coverage_flat": 1899,
       "unmatched_current_items": 0
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"

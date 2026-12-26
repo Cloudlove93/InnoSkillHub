@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-25T03:15:59.188822+00:00",
-  "run_id": "edu-20261225-v02-daily-published",
+  "collected_at": "2026-12-26T02:52:16.870190+00:00",
+  "run_id": "edu-20261226-v02-daily-published",
   "source_link": "https://github.com/wubin1836/ai-hive-agent-skills/tree/769b697f97059bfe1ff4b5a5202499946b4aa2de/skills/ai-hive-assistant-teaching-slides"
 }

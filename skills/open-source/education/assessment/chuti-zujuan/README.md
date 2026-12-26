@@ -33,7 +33,7 @@ Generate exams with script-verified blueprint and paper. 用于出题、组卷�
 | authority | registry_author |
 | repo stars（仓库级） | 未知 |
 | 更新天数 / 窗口 | 0 / None |
-| 平台下载/安装 | [{"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}] |
+| 平台下载/安装 | [{"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_yesterday": null, "install_change": null, "weekly_installs": null, "stars": 2, "raw_rank": null, "raw_rank_metric": null, "listing_at": "2026-12-18T17:19:35.175622+00:00"}, {"platform": "skillhub", "platform_id": "chuti-zujuan", "downloads": 13036, "installs": 0, "installs_ye… |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
@@ -50,4 +50,4 @@ Generate exams with script-verified blueprint and paper. 用于出题、组卷�
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-25T03:15:59.188822+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-26T02:52:16.870190+00:00`。第三方内容版权归原作者，按原许可证使用。

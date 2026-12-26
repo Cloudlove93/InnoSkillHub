@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T03:18:39.231223+00:00",
+  "generated_at": "2026-12-26T02:53:19.796255+00:00",
   "scope": "published_education_candidate_board",
   "is_quality_score": false,
   "note": "已发布教育候选榜：四门禁 + 候选信号排序；不参与全平台总榜。",
@@ -1100,6 +1100,32 @@
           "raw_rank": 69,
           "raw_rank_metric": "catalog_default_order",
           "listing_at": "2026-12-19T10:45:28.250861+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@bytedance/ppt-generation",
+          "downloads": 2166,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 69,
+          "raw_rank_metric": "catalog_default_order",
+          "listing_at": "2026-12-19T09:30:31.951530+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@bytedance/ppt-generation",
+          "downloads": 2166,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 69,
+          "raw_rank_metric": "catalog_default_order",
+          "listing_at": "2026-12-19T10:45:28.250861+00:00"
         }
       ],
       "published_signal_score": 0.8333,
@@ -1868,6 +1894,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-18T17:19:35.175622+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "chuti-zujuan",
+          "downloads": 13036,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 2,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-18T17:19:35.175622+00:00"
         }
       ],
       "published_signal_score": 0.8015,
@@ -1933,6 +1972,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "curriculum-standard",
+          "downloads": 10864,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 6,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-18T17:19:33.227722+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "curriculum-standard",
@@ -2415,6 +2467,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-19T10:05:03.869984+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "teaching-lesson-plan",
+          "downloads": 3417,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:03.869984+00:00"
         }
       ],
       "published_signal_score": 0.78,
@@ -2800,6 +2865,28 @@
           "raw_rank": 237,
           "raw_rank_metric": "Skills.sh lifetime installs via public API",
           "listing_at": "2026-12-21T17:39:00.569749+00:00"
+        },
+        {
+          "platform": "skills_sh",
+          "platform_id": "larksuite/cli/lark-markdown",
+          "downloads": null,
+          "installs": 431616.0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": [
+            6059,
+            5233,
+            5479,
+            6157,
+            5212,
+            5231,
+            7252,
+            5093
+          ],
+          "stars": null,
+          "raw_rank": 237,
+          "raw_rank_metric": "Skills.sh lifetime installs via public API",
+          "listing_at": "2026-12-21T17:39:00.569749+00:00"
         }
       ],
       "published_signal_score": 0.7735,
@@ -2869,6 +2956,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "lesson-plan",
+          "downloads": 1303,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:03.869984+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "lesson-plan",
@@ -3111,6 +3211,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "pptx-generator",
+          "downloads": 22169,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 1,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:08.917299+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "pptx-generator",
@@ -3708,6 +3821,19 @@
           "raw_rank": 266,
           "raw_rank_metric": "downloads",
           "listing_at": "2026-12-21T17:36:49.183976+00:00"
+        },
+        {
+          "platform": "skillhub",
+          "platform_id": "excel-xlsx",
+          "downloads": 212141,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": 266,
+          "raw_rank_metric": "downloads",
+          "listing_at": "2026-12-21T17:36:49.183976+00:00"
         }
       ],
       "published_signal_score": 0.7542,
@@ -3899,6 +4025,19 @@
       "repo_stars": null,
       "freshness_days": 0,
       "platform_metrics": [
+        {
+          "platform": "skillhub",
+          "platform_id": "course-scheduling-plan",
+          "downloads": 1296,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-20T05:30:02.109150+00:00"
+        },
         {
           "platform": "skillhub",
           "platform_id": "course-scheduling-plan",
@@ -5163,6 +5302,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-renewal-report",
+          "downloads": 2216,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
         }
       ],
       "published_signal_score": 0.72,
@@ -5405,6 +5557,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-19T10:05:04.281909+00:00"
+        },
+        {
+          "platform": "clawhub",
+          "platform_id": "chuti-strategy-case-gen",
+          "downloads": 94,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:04.281909+00:00"
         }
       ],
       "published_signal_score": 0.7136,
@@ -5470,6 +5635,19 @@
       "repo_stars": null,
       "freshness_days": 82,
       "platform_metrics": [
+        {
+          "platform": "clawhub",
+          "platform_id": "socratic-questioner",
+          "downloads": 467,
+          "installs": 0,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-19T10:05:07.064782+00:00"
+        },
         {
           "platform": "clawhub",
           "platform_id": "socratic-questioner",
@@ -6608,6 +6786,19 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-parent-communication",
+          "downloads": 2518,
+          "installs": 7,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
         }
       ],
       "published_signal_score": 0.6789,
@@ -7114,6 +7305,19 @@
       "repo_stars": null,
       "freshness_days": 15,
       "platform_metrics": [
+        {
+          "platform": "clawhub",
+          "platform_id": "xiaozhi-teach-solo-dashboard",
+          "downloads": 2489,
+          "installs": 5,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": 0,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-21T17:39:21.165994+00:00"
+        },
         {
           "platform": "clawhub",
           "platform_id": "xiaozhi-teach-solo-dashboard",
@@ -8278,6 +8482,19 @@
           "raw_rank": 375,
           "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
           "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "OpenScientificSkills/arxiv-preflight",
+          "downloads": 949,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 375,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
         }
       ],
       "published_signal_score": 0.6518,
@@ -8852,6 +9069,32 @@
           "raw_rank": null,
           "raw_rank_metric": null,
           "listing_at": "2026-12-22T02:31:32.689597+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "jefsky/assignment-grading",
+          "downloads": 13,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-22T02:31:32.689597+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "jefsky/assignment-grading",
+          "downloads": 30,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": null,
+          "raw_rank_metric": null,
+          "listing_at": "2026-12-25T02:33:59.155632+00:00"
         },
         {
           "platform": "modelscope",
@@ -9767,6 +10010,19 @@
           "raw_rank": 321,
           "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
           "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
+        {
+          "platform": "modelscope",
+          "platform_id": "@zai-org/glmv-pdf-to-ppt",
+          "downloads": 1080,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 321,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
         }
       ],
       "published_signal_score": 0.5354,
@@ -9836,6 +10092,19 @@
       "repo_stars": 0,
       "freshness_days": 108,
       "platform_metrics": [
+        {
+          "platform": "modelscope",
+          "platform_id": "overmind1980/excel",
+          "downloads": 797,
+          "installs": null,
+          "installs_yesterday": null,
+          "install_change": null,
+          "weekly_installs": null,
+          "stars": null,
+          "raw_rank": 487,
+          "raw_rank_metric": "computed downloads descending from ModelScope public catalog",
+          "listing_at": "2026-12-21T17:38:58.528950+00:00"
+        },
         {
           "platform": "modelscope",
           "platform_id": "overmind1980/excel",

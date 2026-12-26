@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**15** 条
-- 教育观察池：**10** 条（未门禁，只有元数据）
+- 教育观察池：**4** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -30,14 +30,8 @@
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
 | [Qwen-Image全类型提示词直出](https://modelscope.cn/skills/zuiqingfeng6/qwen-image-direct) | ModelScope #401 | 1/4 | tangwenqing123/qwen-image-direct |
-| [child-support-worksheet](https://modelscope.cn/skills/@casemark/child-support-worksheet) | ModelScope 搜索#1 | 1/4 | casemark/skills/skills/legal/child-support-worksheet |
-| [QuickClass作业转换器](https://clawhub.ai/makerguan/skills/quickclass-quiz-converter) | ClawHub 搜索#6 | 1/4 | ClawHub:makerguan/quickclass-quiz-converter |
-| [中国财税考试专家团](https://modelscope.cn/skills/ZTCCloud/china-tax-exam-team) | ModelScope 搜索#1 | 1/4 | Oxforce/china-tax-mcp/skills/china-tax-exam-team |
-| [中小学各科老师·学情分析师](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-student-analyzer) | ClawHub 搜索#1 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-student-analyzer |
-| [出题组卷](https://skillhub.cn/skills/lls-timu) | SkillHub 搜索#4 | 1/4 | SkillHub:indiv-lls/lls-timu |
-| [出题组卷专家](https://skillhub.cn/skills/education-6examgen-s3) | SkillHub 搜索#3 | 1/4 | SkillHub:mengyingavatar/education-6examgen-s3 |
-| [出题组卷专家](https://skillhub.cn/skills/education-6examgen-s6) | SkillHub 搜索#5 | 1/4 | SkillHub:mengyingavatar/education-6examgen-s6 |
-| [出题组卷助手｜细目表·难度分层·组卷](https://skillhub.cn/skills/chuti-zujuan) | SkillHub 搜索#1 | 1/4 | SkillHub:user_c113f555/chuti-zujuan |
-| [智能出题与评测系统](https://skillhub.cn/skills/smart-question-generator) | SkillHub 搜索#2 | 1/4 | SkillHub:user_f37e97ba/smart-question-generator |
+| [quiz-system](https://modelscope.cn/skills/@majiayu000/quiz-system) | ModelScope 搜索#7 | 1/4 | majiayu000/claude-skill-registry/skills/data/quiz-system |
+| [出题策略专题化案例生成](https://clawhub.ai/abill6688/skills/chuti-strategy-case-gen) | ClawHub 搜索#1 | 1/4 | ClawHub:abill6688/chuti-strategy-case-gen |
+| [汉字描红字帖（含笔顺示意）](https://skillhub.cn/skills/chinese-tracing-worksheet) | SkillHub 搜索#6 | 1/4 | SkillHub:indiv-guang/chinese-tracing-worksheet |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

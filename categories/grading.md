@@ -23,16 +23,16 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [K12智能老师](https://skillhub.cn/skills/k12-smart-teacher) | SkillHub #219 | 1/4 | SkillHub:user_6d79eef2/k12-smart-teacher |
-| [assignment-grading](https://modelscope.cn/skills/jefsky/assignment-grading) | ModelScope 搜索#3 | 1/4 | Jefsky/qwenpaw-skills/assignment-grading |
-| [edu-homework-grader](https://skillhub.cn/skills/edu-homework-grader) | SkillHub 搜索#5 | 1/4 | SkillHub:user_e9af5021/edu-homework-grader |
-| [grading](https://modelscope.cn/skills/@majiayu000/grading) | ModelScope 搜索#1 | 1/4 | majiayu000/claude-skill-registry/skills/data/grading |
-| [homework-grading-workflow](https://modelscope.cn/skills/@majiayu000/homework-grading-workflow) | ModelScope 搜索#5 | 1/4 | majiayu000/claude-skill-registry/skills/data/homework-grading-workflow |
-| [WPS 作业自动批改](https://skillhub.cn/skills/wps-homework-grader) | SkillHub 搜索#4 | 1/4 | SkillHub:user_9a3f494d/wps-homework-grader |
-| [中小学作业智能批改](https://skillhub.cn/skills/k12-homework-grader) | SkillHub 搜索#3 | 1/4 | SkillHub:indiv-yuxianlaowei/k12-homework-grader |
-| [作业作文批改与期末错题寒假补弱大师-增长飞轮AI](https://skillhub.cn/skills/kunlun-edu-homework-grader) | SkillHub 搜索#1 | 1/4 | SkillHub:kunlungrowth/kunlun-edu-homework-grader |
-| [初高中数学老师·班级错因分析](https://clawhub.ai/qizhitang/skills/xiaozhi-teach-math-error-analyzer) | ClawHub 搜索#2 | 1/4 | ClawHub:qizhitang/xiaozhi-teach-math-error-analyzer |
-| [多模态作业批改](https://skillhub.cn/skills/multimodal-homework-grader) | SkillHub 搜索#2 | 1/4 | SkillHub:user_16e0b496/multimodal-homework-grader |
-| [雨课堂批改指令生成器](https://modelscope.cn/skills/christinzhou/yuketang-grading-prompt) | ModelScope 搜索#8 | 1/4 | ModelScope:christinzhou/christinzhou/yuketang-grading-prompt |
+| [K12智能老师](https://skillhub.cn/skills/k12-smart-teacher) | SkillHub #217 | 1/4 | SkillHub:user_6d79eef2/k12-smart-teacher |
+| [edu-homework-grader](https://clawhub.ai/boboy-j/skills/edu-homework-grader) | ClawHub 搜索#5 | 1/4 | ClawHub:boboy-j/edu-homework-grader |
+| [English Homework Grader](https://clawhub.ai/terrycarter1985/skills/eng-hw-grader) | ClawHub 搜索#3 | 1/4 | ClawHub:terrycarter1985/eng-hw-grader |
+| [English Homework Grader](https://clawhub.ai/terrycarter1985/skills/eng-homework-grader) | ClawHub 搜索#4 | 1/4 | ClawHub:terrycarter1985/eng-homework-grader |
+| [English Homework Grader (G3-6)](https://clawhub.ai/terrycarter1985/skills/english-homework-grader) | ClawHub 搜索#2 | 1/4 | ClawHub:terrycarter1985/english-homework-grader |
+| [homework-grader](https://clawhub.ai/lhy123456lhy/skills/homework-grader) | ClawHub 搜索#1 | 1/4 | ClawHub:lhy123456lhy/homework-grader |
+| [作业批改](https://skillhub.cn/skills/kunlun-homework-grading) | SkillHub 搜索#8 | 1/4 | SkillHub:kunlungrowth/kunlun-homework-grading |
+| [学页｜AI作业批改与助教台](https://skillhub.cn/skills/ai-grading-desk) | SkillHub 搜索#5 | 1/4 | SkillHub:xuyeedu/ai-grading-desk |
+| [宝厂新闻实务批改工具](https://skillhub.cn/skills/baochang-journalism-grading) | SkillHub 搜索#4 | 1/4 | SkillHub:user_4b916a4a/baochang-journalism-grading |
+| [宝厂考研英语作文与翻译批改skill](https://skillhub.cn/skills/baochang-english-grading) | SkillHub 搜索#7 | 1/4 | SkillHub:user_4b916a4a/baochang-english-grading |
+| [宝厂论述、名词解释、简答、案例分析题批改助手](https://skillhub.cn/skills/baochang-theory-grading) | SkillHub 搜索#6 | 1/4 | SkillHub:user_4b916a4a/baochang-theory-grading |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。
