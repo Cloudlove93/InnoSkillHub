@@ -3,7 +3,7 @@
 > 返回教育领域：[../domains/education.md](../domains/education.md) · 全部教育主类：[categories/README.md](README.md) · 总览：[../README.md](../README.md)
 
 - 已发布 `high_quality_candidate`：**11** 条
-- 教育观察池：**9** 条（未门禁，只有元数据）
+- 教育观察池：**5** 条（未门禁，只有元数据）
 
 ## 已发布源码候选（按教育候选信号排序，不是质量分）
 
@@ -25,14 +25,10 @@
 
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
-| [ACG-Rust 教学工具](https://clawhub.ai/eightroad/skills/acg-rust-teacher) | ClawHub 搜索#1 | 1/4 | ClawHub:eightroad/acg-rust-teacher |
-| [Canvas LMS](https://skillhub.cn/skills/canvas-lms) | SkillHub 搜索#6 | 1/4 | SkillHub:clawhub_pranavkarthik10/canvas-lms |
-| [Canvas LMS IDP Auto Token Refresh](https://skillhub.cn/skills/canvas-lms-idp-auto-refresh) | SkillHub 搜索#8 | 1/4 | SkillHub:clawhub_summers-tars/canvas-lms-idp-auto-refresh |
+| [Canvas LMS](https://clawhub.ai/pranavkarthik10/skills/canvas-lms) | ClawHub 搜索#5 | 1/4 | ClawHub:pranavkarthik10/canvas-lms |
+| [Canvas LMS IDP Auto Token Refresh](https://clawhub.ai/summers-tars/skills/canvas-lms-idp-auto-refresh) | ClawHub 搜索#3 | 1/4 | ClawHub:summers-tars/canvas-lms-idp-auto-refresh |
 | [Canvas LMS Navigation](https://clawhub.ai/jjjhenriksen/skills/canvas-lms-navigation) | ClawHub 搜索#1 | 1/4 | ClawHub:jjjhenriksen/canvas-lms-navigation |
-| [Canvas LMS Skill](https://skillhub.cn/skills/sundial-org-awesome-openclaw-skills-canvas-lms) | SkillHub 搜索#1 | 1/4 | SkillHub:org-eyw2ohcx/sundial-org-awesome-openclaw-skills-canvas-lms |
-| [hoseo-lms](https://skillhub.cn/skills/hoseo-lms) | SkillHub 搜索#7 | 1/4 | SkillHub:clawhub_acogkr/hoseo-lms |
-| [TRN-20 LMS 与学习平台](https://skillhub.cn/skills/trn-20-lms-learning-platform) | SkillHub 搜索#2 | 1/4 | SkillHub:baitongai/trn-20-lms-learning-platform |
-| [杰哥教学系统](https://skillhub.cn/skills/frappe-lms-api) | SkillHub 搜索#3 | 1/4 | SkillHub:indiv-tan/frappe-lms-api |
-| [杰哥教学系统](https://skillhub.cn/skills/jiege-lms) | SkillHub 搜索#4 | 1/4 | SkillHub:indiv-tan/jiege-lms |
+| [Canvas LMS Student Skill](https://clawhub.ai/efan404/skills/canvas-lms-student) | ClawHub 搜索#4 | 1/4 | ClawHub:efan404/canvas-lms-student |
+| [hoseo-lms](https://clawhub.ai/acogkr/skills/hoseo-lms) | ClawHub 搜索#2 | 1/4 | ClawHub:acogkr/hoseo-lms |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

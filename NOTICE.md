@@ -104,6 +104,7 @@
 | paper-lookup | zLanqing/codex-claude-academic-skills/scientific-toolkit-skill/references/scientific-skills/paper-lookup | `7ed6377f0efb6a38951b48ef03b19d996e454b1f` | MIT | verified_file | [`skills/open-source/education/research_teaching/paper-lookup/`](skills/open-source/education/research_teaching/paper-lookup/) |
 | statistical-analysis | zLanqing/codex-claude-academic-skills/scientific-toolkit-skill/references/scientific-skills/statistical-analysis | `7ed6377f0efb6a38951b48ef03b19d996e454b1f` | MIT | verified_file | [`skills/open-source/education/data_visual/statistical-analysis/`](skills/open-source/education/data_visual/statistical-analysis/) |
 | xiaozhi-teach-solo-dashboard | clawhub | `3.0.5` | MIT | frontmatter_declared | [`skills/open-source/education/communication_admin/xiaozhi-teach-solo-dashboard/`](skills/open-source/education/communication_admin/xiaozhi-teach-solo-dashboard/) |
+| teacher-lesson-prep | pylon12345/teacher-lesson-prep-skill | `f02e75b06a73613c27a78739f57c450088cb402b` | MIT | verified_file | [`skills/open-source/education/lesson_design/teacher-lesson-prep/`](skills/open-source/education/lesson_design/teacher-lesson-prep/) |
 | edu-learning-analytics | EtherealMingo/university-teacher-skills/skills/education-skills/edu-learning-analytics | `7770729dae8226637355e78e2d0f5a10c2e52c49` | MIT | verified_file | [`skills/open-source/education/data_visual/edu-learning-analytics/`](skills/open-source/education/data_visual/edu-learning-analytics/) |
 | open-book-exam-pack | X1a0heZzzz/open-book-exam-pack/skills/open-book-exam-pack | `a61da53e83c1db7302c134407249c85f43406aad` | MIT | verified_file | [`skills/open-source/education/assessment/open-book-exam-pack/`](skills/open-source/education/assessment/open-book-exam-pack/) |
 | textbook-to-courseware | DongFFF/courseware-skills/skills/textbook-to-courseware | `b6c40eaff133a90854527698b141601f053e9cd0` | MIT | verified_file | [`skills/open-source/education/courseware/textbook-to-courseware/`](skills/open-source/education/courseware/textbook-to-courseware/) |
@@ -145,4 +146,4 @@
 
 ## 观察池元数据
 
-`catalog/observed.json` 包含 1995 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。
+`catalog/observed.json` 包含 1998 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。

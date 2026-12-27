@@ -9,7 +9,7 @@
 - 观察池：**6** 条（全平台总榜命中 6 条）
 - 已发布源码候选：**0** 条
 - 子类：5 个
-- 历史趋势：6 个每日快照；上一期新上榜 **0**、上升 **2**、下降 **4**
+- 历史趋势：7 个每日快照；上一期新上榜 **0**、上升 **3**、下降 **3**
 
 ## 子类
 
@@ -25,10 +25,10 @@
 
 | 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |
 |---:|---|---|---|---:|---|---:|---:|---|---|
-| #1 | [CAD 设计与制图](https://skillhub.cn/skills/cad-design-and-drafting) | 制造与工业自动化 | SkillHub #157 | 1/4 | 认证发布者 | — | 0.653 | – | SkillHub:org-qu1qhx78/cad-design-and-drafting |
-| #2 | [Product Evidence Guard 2.0.1｜本地商品事实核验](https://modelscope.cn/skills/tianhao8687/product-evidence-guard-v2) | 产品与质量核验 | ModelScope #94 | 1/4 | 社区 / 个人 | 0 | 0.590 | – | tianhao8687/product-evidence-guard |
+| #1 | [CAD 设计与制图](https://skillhub.cn/skills/cad-design-and-drafting) | 制造与工业自动化 | SkillHub #153 | 1/4 | 认证发布者 | — | 0.655 | – | SkillHub:org-qu1qhx78/cad-design-and-drafting |
+| #2 | [Product Evidence Guard 2.0.1｜本地商品事实核验](https://modelscope.cn/skills/tianhao8687/product-evidence-guard-v2) | 产品与质量核验 | ModelScope #91 | 1/4 | 社区 / 个人 | 0 | 0.593 | – | tianhao8687/product-evidence-guard |
 | #3 | [本地生产力质检官](https://modelscope.cn/skills/Drpeng/qoder-local-productivity-inspector) | 产品与质量核验 | ModelScope #120 | 1/4 | 社区 / 个人 | 0 | 0.435 | – | ModelScope:Drpeng/Drpeng/qoder-local-productivity-inspector |
-| #4 | [本地商品事实核验](https://modelscope.cn/skills/tianhao8687/local-product-evidence-guard) | 产品与质量核验 | ModelScope #199 | 1/4 | 社区 / 个人 | 0 | 0.429 | – | tianhao8687/product-evidence-guard |
+| #4 | [本地商品事实核验](https://modelscope.cn/skills/tianhao8687/local-product-evidence-guard) | 产品与质量核验 | ModelScope #198 | 1/4 | 社区 / 个人 | 0 | 0.429 | – | tianhao8687/product-evidence-guard |
 | #5 | [EcomSeer](https://clawhub.ai/fly0pants/skills/ecomseer) | 制造与工业自动化 | ClawHub #465 | 1/4 | 社区 / 个人 | — | 0.395 | – | ClawHub:fly0pants/ecomseer |
 | #6 | [context-engineering](https://skills.sh/addyosmani/agent-skills/context-engineering) | 其他工程 | Skills.sh #403 | 1/4 | 社区 / 个人 | — | 0.379 | – | addyosmani/agent-skills |
 

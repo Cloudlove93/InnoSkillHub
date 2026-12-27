@@ -27,6 +27,6 @@
 | Skill | 平台 / 名次 | 跨平台 | 来源 |
 |---|---|---:|---|
 | [microsoft-excel](https://clawhub.ai/byungkyu/skills/microsoft-excel) | ClawHub #121 | 1/4 | ClawHub:byungkyu/microsoft-excel |
-| [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | ModelScope #451 | 1/4 | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
+| [SpreadJS 开发 Skill](https://modelscope.cn/skills/GrapeCity/spreadjs-dev-skill) | ModelScope #454 | 1/4 | ModelScope:GrapeCity/GrapeCity/spreadjs-dev-skill |
 
 > 教育 10 个主类看主导交付物；科研教学归 `research_teaching`，通用科研归独立 `research` 领域。通用型只在标签中记 `also_general`，不设 general 类别。

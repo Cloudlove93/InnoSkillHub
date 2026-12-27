@@ -1,0 +1,47 @@
+{
+  "display_name": "teacher-lesson-prep",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "pylon12345/teacher-lesson-prep-skill",
+  "repo_path": ".",
+  "commit": "f02e75b06a73613c27a78739f57c450088cb402b",
+  "source_url": "https://github.com/pylon12345/teacher-lesson-prep-skill/tree/f02e75b06a73613c27a78739f57c450088cb402b",
+  "author": "pylon12345",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/package/LICENSE",
+      "source": "package",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "fd969abc1a24f9d25654f8c69c7728df38bf8533383280303e367c09f66529df",
+  "source_files": 33,
+  "source_bytes": 48565,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-27T03:12:50.254165+00:00",
+  "run_id": "edu-20261227-v02-daily-published",
+  "source_link": "https://github.com/pylon12345/teacher-lesson-prep-skill/tree/f02e75b06a73613c27a78739f57c450088cb402b"
+}

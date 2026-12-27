@@ -53,4 +53,4 @@ Searches BGPT scientific papers by topic or DOI and retrieves claim-level eviden
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-26T02:52:16.870190+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-27T03:12:50.254165+00:00`。第三方内容版权归原作者，按原许可证使用。

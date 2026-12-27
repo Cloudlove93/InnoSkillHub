@@ -36,7 +36,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-26T02:52:16.870190+00:00",
-  "run_id": "edu-20261226-v02-daily-published",
+  "collected_at": "2026-12-27T03:12:50.254165+00:00",
+  "run_id": "edu-20261227-v02-daily-published",
   "source_link": "https://skillhub.cn/skills/pptx-generator"
 }
