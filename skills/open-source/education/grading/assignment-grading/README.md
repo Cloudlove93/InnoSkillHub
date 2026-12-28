@@ -7,7 +7,7 @@
 **输出格式**：other · **可编辑性**：unknown<br>
 **许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）<br>
 **规范**：standard · **安全**：pass · **静态质量**：pass<br>
-**候选排序信号**：`0.633`（不是质量分）
+**候选排序信号**：`0.635`（不是质量分）
 
 ## 使用场景
 
@@ -44,7 +44,7 @@ Grade a batch of assignments against a teacher's rubric, record each student's p
 | gate_strength | 1.000 | 0.20 |
 | source_authority | 0.500 | 0.20 |
 | freshness | 0.997 | 0.10 |
-| skill_popularity | 0.213 | 0.10 |
+| skill_popularity | 0.230 | 0.10 |
 | repo_signal | 0.000 | 0.15 |
 | education_deliverable | 0.850 | 0.25 |
 
@@ -54,4 +54,4 @@ Grade a batch of assignments against a teacher's rubric, record each student's p
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-27T03:12:50.254165+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-28T03:08:42.080814+00:00`。第三方内容版权归原作者，按原许可证使用。

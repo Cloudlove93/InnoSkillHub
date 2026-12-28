@@ -46,7 +46,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-27T03:12:50.254165+00:00",
-  "run_id": "edu-20261227-v02-daily-published",
+  "collected_at": "2026-12-28T03:08:42.080814+00:00",
+  "run_id": "edu-20261228-v02-daily-published",
   "source_link": "https://github.com/ichangting/taotao-skills/tree/4d6f67f4d88bcabc1f4f1fd857e0d92e7fb67575/skills/curriculum-standard"
 }

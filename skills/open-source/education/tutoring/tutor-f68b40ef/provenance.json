@@ -1,0 +1,47 @@
+{
+  "display_name": "tutor",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "tutoring",
+  "primary_category": "tutoring",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "worktutor/skills",
+  "repo_path": "skills/tutor",
+  "commit": "39c379163ffc8ab04c14c17353b3d4a8b9df7593",
+  "source_url": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor",
+  "author": "worktutor",
+  "license": [
+    "Apache-2.0"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "3f5b3f30e8456d45bf76b361ec2c4f30645a4d5695d71725ed3715613cf2f62f",
+  "source_files": 2,
+  "source_bytes": 5895,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-28T03:08:42.080814+00:00",
+  "run_id": "edu-20261228-v02-daily-published",
+  "source_link": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor"
+}

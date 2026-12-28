@@ -1,9 +1,9 @@
 {
-  "run_id": "edu-20261227-v02-daily",
-  "candidate_run_id": "edu-20261227-v02-daily-published",
-  "github_run_id": "edu-20261227-v02-daily",
-  "generated_at": "2026-12-27T03:14:39.453090+00:00",
-  "finished_at": "2026-12-27T03:14:38.244369+00:00",
+  "run_id": "edu-20261228-v02-daily",
+  "candidate_run_id": "edu-20261228-v02-daily-published",
+  "github_run_id": "edu-20261228-v02-daily",
+  "generated_at": "2026-12-28T03:12:06.300386+00:00",
+  "finished_at": "2026-12-28T03:12:05.059481+00:00",
   "platforms": {
     "clawhub": {
       "requested": 500,
@@ -31,7 +31,7 @@
       "coverage": 0.999844,
       "coverage_complete": false,
       "uncovered": 14,
-      "cache_used": false,
+      "cache_used": true,
       "blocker": "not an official ModelScope leaderboard: downloads Top-N computed from the public catalog (89854/89868, 99.98%); 14 unclassified rows not reachable via L1 filters"
     },
     "skills_sh": {
@@ -46,7 +46,7 @@
   "targeted": {
     "requested": 100,
     "obtained": 100,
-    "raw_search_rows": 225,
+    "raw_search_rows": 182,
     "missing": 0,
     "by_category": {
       "courseware": 10,
@@ -62,46 +62,46 @@
     }
   },
   "selected": 60,
-  "packages": 49,
-  "static_attempts": 27,
-  "static_passes": 3,
-  "high_quality_candidates": 137,
-  "unsorted": 219,
+  "packages": 50,
+  "static_attempts": 29,
+  "static_passes": 5,
+  "high_quality_candidates": 140,
+  "unsorted": 221,
   "rejected": 2186,
-  "errors": 16,
+  "errors": 15,
   "blockers": 4,
   "category_counts": {
     "courseware": 28,
     "lesson_design": 12,
     "assessment": 15,
     "grading": 9,
-    "tutoring": 21,
-    "document": 13,
+    "tutoring": 22,
+    "document": 14,
     "data_visual": 12,
-    "communication_admin": 6,
+    "communication_admin": 7,
     "research_teaching": 10,
     "tools_integration": 11
   },
   "priority_counts": {
     "P0": 55,
-    "P1": 55,
-    "P2": 27
+    "P1": 57,
+    "P2": 28
   },
   "tiers": {
     "T1_official_benchmark": 20,
     "T2_verified_registry": 2,
     "T3_high_star_repo": 57,
-    "T4_long_tail": 58
+    "T4_long_tail": 61
   },
   "authority": {
     "official_org": 20,
-    "community": 90,
+    "community": 93,
     "known_maintainer": 25,
     "curated_registry": 2
   },
   "freshness_bands": {
-    "0-30": 70,
-    "31-120": 38,
+    "0-30": 72,
+    "31-120": 39,
     "181-365": 20,
     "121-180": 9
   },
@@ -109,47 +109,47 @@
     "1000+": 44,
     "100-999": 34,
     "unknown": 12,
-    "20-99": 31,
-    "<20": 16
+    "20-99": 32,
+    "<20": 18
   },
   "gates": {
     "spec_valid": {
-      "pass_rate": 0.8163,
-      "attempted": 49,
-      "passed": 40,
+      "pass_rate": 0.82,
+      "attempted": 50,
+      "passed": 41,
       "failed": 9,
       "unknown": 0
     },
     "license_clear": {
-      "pass_rate": 0.6735,
-      "attempted": 49,
-      "passed": 33,
-      "failed": 16,
+      "pass_rate": 0.7,
+      "attempted": 50,
+      "passed": 35,
+      "failed": 15,
       "unknown": 0
     },
     "security_pass": {
-      "pass_rate": 0.1111,
-      "attempted": 27,
-      "passed": 3,
-      "failed": 21,
-      "unknown": 3
+      "pass_rate": 0.1724,
+      "attempted": 29,
+      "passed": 5,
+      "failed": 20,
+      "unknown": 4
     },
     "static_quality_pass": {
-      "pass_rate": 0.8519,
-      "attempted": 27,
-      "passed": 23,
+      "pass_rate": 0.8621,
+      "attempted": 29,
+      "passed": 25,
       "failed": 0,
       "unknown": 4
     }
   },
-  "unsorted_rate": 0.0862,
-  "duplicate_rate": 0.0987,
+  "unsorted_rate": 0.0868,
+  "duplicate_rate": 0.1083,
   "source_discovery": {
     "query_count": 25,
-    "discovered_repos": 1460,
+    "discovered_repos": 1404,
     "validation_attempts": 60,
-    "validated": 23,
-    "new_sources": 0,
+    "validated": 25,
+    "new_sources": 2,
     "needs_spec": 1,
     "api_blocked": false,
     "cache_fallback_validated": 0
@@ -160,11 +160,11 @@
     "warnings": 1
   },
   "source_health": {
-    "total": 631,
-    "enabled": 484,
+    "total": 645,
+    "enabled": 489,
     "health": {
-      "active": 484,
-      "stale": 125,
+      "active": 489,
+      "stale": 134,
       "disabled": 22
     }
   },
@@ -174,16 +174,16 @@
   "judge_calls": 0,
   "bench_runs": 0,
   "published": {
-    "source_run_id": "edu-20261227-v02-daily-published",
-    "identities": 137,
+    "source_run_id": "edu-20261228-v02-daily-published",
+    "identities": 140,
     "candidate_status": "high_quality_candidate",
     "class_counts": {
       "inno-spark-only": 0,
       "commercial-apply": 0,
-      "open-source": 137
+      "open-source": 140
     },
     "domain_counts": {
-      "education": 137,
+      "education": 140,
       "research": 0,
       "office": 0,
       "software": 0,
@@ -201,10 +201,10 @@
       "lesson_design": 12,
       "assessment": 15,
       "grading": 9,
-      "tutoring": 21,
-      "document": 13,
+      "tutoring": 22,
+      "document": 14,
       "data_visual": 12,
-      "communication_admin": 6,
+      "communication_admin": 7,
       "research_teaching": 10,
       "tools_integration": 11
     },
@@ -213,24 +213,24 @@
       "lesson_design": 12,
       "assessment": 15,
       "grading": 9,
-      "tutoring": 21,
-      "document": 13,
+      "tutoring": 22,
+      "document": 14,
       "data_visual": 12,
-      "communication_admin": 6,
+      "communication_admin": 7,
       "research_teaching": 10,
       "tools_integration": 11
     },
     "license_status_counts": {
-      "verified_file": 125,
+      "verified_file": 128,
       "frontmatter_declared": 12
     },
     "priority_counts": {
       "P0": 55,
-      "P1": 55,
-      "P2": 27
+      "P1": 57,
+      "P2": 28
     },
-    "teacher_specific_count": 88,
-    "also_general_count": 49,
+    "teacher_specific_count": 90,
+    "also_general_count": 50,
     "frontmatter_only": [
       "open-source:registry:skillhub:user_c774f8e9/course-scheduling-plan",
       "open-source:registry:skillhub:user_c113f555/chuti-zujuan",
@@ -247,43 +247,43 @@
     ]
   },
   "observed_pool": {
-    "identities": 1998,
+    "identities": 1996,
     "raw_rows": 2100,
     "platform_top_rows": 2000,
     "targeted_rows": 100,
     "cross_platform_counts": {
-      "1": 1921,
-      "2": 70,
+      "1": 1920,
+      "2": 69,
       "3": 7,
       "4": 0
     },
     "domain_counts": {
-      "education": 108,
-      "research": 86,
-      "office": 252,
+      "education": 99,
+      "research": 84,
+      "office": 260,
       "software": 255,
       "data_ai": 60,
       "creative": 244,
-      "business": 134,
-      "finance_legal": 80,
+      "business": 132,
+      "finance_legal": 81,
       "security": 38,
       "agent_tools": 293,
       "engineering": 6,
       "lifestyle": 34,
-      "unsorted": 408
+      "unsorted": 410
     },
-    "unsorted": 408,
-    "unsorted_rate": 0.2042,
+    "unsorted": 410,
+    "unsorted_rate": 0.2054,
     "authority_counts": {
-      "official_org": 198,
-      "verified_publisher": 214,
-      "community": 1586
+      "official_org": 199,
+      "verified_publisher": 216,
+      "community": 1581
     },
     "repo_star_band_counts": {
-      "1000+": 175,
+      "1000+": 174,
       "100-999": 35,
       "20-99": 37,
-      "<20": 416,
+      "<20": 415,
       "unknown": 1335
     },
     "domain_count": 12,
@@ -291,35 +291,35 @@
     "gate_status": "not_evaluated"
   },
   "github": {
-    "run_id": "edu-20261227-v02-daily",
-    "repositories": 265,
-    "sampled_skills": 1155,
+    "run_id": "edu-20261228-v02-daily",
+    "repositories": 276,
+    "sampled_skills": 1194,
     "domain_counts": {
-      "office": 75,
+      "office": 77,
       "software": 56,
       "agent_tools": 13,
       "research": 11,
-      "creative": 20,
+      "creative": 21,
       "security": 4,
-      "education": 66,
-      "data_ai": 12,
+      "education": 73,
+      "data_ai": 13,
       "lifestyle": 1,
       "business": 7
     },
     "authority_counts": {
       "official_org": 33,
       "known_maintainer": 26,
-      "community": 206
+      "community": 217
     },
     "star_band_counts": {
       "1000+": 129,
-      "100-999": 62,
-      "20-99": 34,
-      "<20": 40
+      "100-999": 63,
+      "20-99": 38,
+      "<20": 46
     },
-    "query_count": 58,
-    "discovered_repos": 985,
-    "new_sources": 5,
+    "query_count": 59,
+    "discovered_repos": 1022,
+    "new_sources": 14,
     "api_blocked": false,
     "token_present": true
   },
@@ -371,21 +371,21 @@
   },
   "history": {
     "has_history": true,
-    "current_snapshot_id": "edu-20261227-v02-daily",
-    "previous_snapshot_id": "edu-20261226-v02-daily-gate",
-    "snapshot_count": 7,
+    "current_snapshot_id": "edu-20261228-v02-daily",
+    "previous_snapshot_id": "edu-20261227-v02-daily-gate",
+    "snapshot_count": 8,
     "counts": {
       "current_identities": 1908,
-      "previous_identities": 1907,
-      "new": 6,
-      "removed": 5,
-      "up": 630,
-      "down": 1014,
-      "flat": 258,
+      "previous_identities": 1908,
+      "new": 0,
+      "removed": 0,
+      "up": 707,
+      "down": 720,
+      "flat": 481,
       "no_history": 0,
       "coverage_up": 0,
-      "coverage_down": 1,
-      "coverage_flat": 1901,
+      "coverage_down": 0,
+      "coverage_flat": 1908,
       "unmatched_current_items": 0
     },
     "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history"

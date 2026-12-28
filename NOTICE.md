@@ -79,6 +79,7 @@
 | shenlun-dawenti | coffe-d/Shenlun.skill/skills/shenlun-dawenti | `354341cdce1f357bb78c24f05a929a339cd7f4cf` | MIT | verified_file | [`skills/open-source/education/grading/shenlun-dawenti/`](skills/open-source/education/grading/shenlun-dawenti/) |
 | tutor-setup | bevibing/tutor-skills/skills/tutor-setup | `397110c9fefbc6bd5444277686600aec28063c05` | MIT | verified_file | [`skills/open-source/education/tutoring/tutor-setup/`](skills/open-source/education/tutoring/tutor-setup/) |
 | chuti-strategy-case-gen | clawhub | `1.1.0` | MIT-0 | frontmatter_declared | [`skills/open-source/education/document/chuti-strategy-case-gen/`](skills/open-source/education/document/chuti-strategy-case-gen/) |
+| tutor | worktutor/skills/skills/tutor | `39c379163ffc8ab04c14c17353b3d4a8b9df7593` | Apache-2.0 | verified_file | [`skills/open-source/education/tutoring/tutor-f68b40ef/`](skills/open-source/education/tutoring/tutor-f68b40ef/) |
 | socratic-questioner | clawhub | `0.1.0` | MIT | verified_file | [`skills/open-source/education/tutoring/socratic-questioner/`](skills/open-source/education/tutoring/socratic-questioner/) |
 | moodle-accessibility | SaadRahman01/claude-moodle-dev/skills/moodle-accessibility | `8d4e160450a0537c16b98b3286fcd3b85fc047a9` | MIT | verified_file | [`skills/open-source/education/tools_integration/moodle-accessibility/`](skills/open-source/education/tools_integration/moodle-accessibility/) |
 | moodle-amd-javascript | SaadRahman01/claude-moodle-dev/skills/moodle-amd-javascript | `8d4e160450a0537c16b98b3286fcd3b85fc047a9` | MIT | verified_file | [`skills/open-source/education/tools_integration/moodle-amd-javascript/`](skills/open-source/education/tools_integration/moodle-amd-javascript/) |
@@ -114,6 +115,7 @@
 | coursecoach | Alamoooooooo/alamo-skills/packages/coursecoach/coursecoach | `2fc61aa93e90b63afdec9b72713cba9ee6b1eff3` | Apache-2.0 | verified_file | [`skills/open-source/education/grading/coursecoach/`](skills/open-source/education/grading/coursecoach/) |
 | lecture-to-hw | vect-G/lecture-to-hw | `75654b2e4ed12d739969cb9058f9771140dee788` | MIT | verified_file | [`skills/open-source/education/document/lecture-to-hw/`](skills/open-source/education/document/lecture-to-hw/) |
 | using-open-exam-skills | serenakeyitan/open-exam-skills/skills/using-open-exam-skills | `fe13bb2239c45aa7674e08e22e46e9dea7d12f9b` | MIT | verified_file | [`skills/open-source/education/assessment/using-open-exam-skills/`](skills/open-source/education/assessment/using-open-exam-skills/) |
+| teacher-a10-parent-feedback | huapg/teacher-workflow-skills/teacher-a10-parent-feedback | `31871dbd6c917f8c24fdadb94dcb6dcfe5cd0e6c` | MIT | verified_file | [`skills/open-source/education/communication_admin/teacher-a10-parent-feedback/`](skills/open-source/education/communication_admin/teacher-a10-parent-feedback/) |
 | build-tutoring-handout | potergh/build-tutoring-handout | `af91b853aefd8f0be048e54ea593578c5af81a7a` | MIT | verified_file | [`skills/open-source/education/document/build-tutoring-handout/`](skills/open-source/education/document/build-tutoring-handout/) |
 | quiz-generator | Simooo45/quiz-generator | `60478730ac96fe6687578019ece4fff244a83ea7` | MIT | verified_file | [`skills/open-source/education/assessment/quiz-generator/`](skills/open-source/education/assessment/quiz-generator/) |
 | interactive-courseware | liangdabiao/dsh-interactive-courseware/skills/interactive-courseware | `a1cdf7211761bdadc70786d8f0ccc28637350b20` | MIT | verified_file | [`skills/open-source/education/courseware/interactive-courseware/`](skills/open-source/education/courseware/interactive-courseware/) |
@@ -134,6 +136,7 @@
 | generate-ai-presentations | hsuliang/generate-ai-presentations-skill/skills/generate-ai-presentations | `b8ef2590072f2805742100ecaac323c3173b4339` | MIT | verified_file | [`skills/open-source/education/courseware/generate-ai-presentations/`](skills/open-source/education/courseware/generate-ai-presentations/) |
 | ielts-tutor | cooolink/ai-en-teacher/ielts-tutor | `07d1033b44c0d562fcd46e17907a4d552c14755c` | MIT | verified_file | [`skills/open-source/education/tutoring/ielts-tutor/`](skills/open-source/education/tutoring/ielts-tutor/) |
 | extract-slide-text | pamelafox/presentation-skills/skills/extract-slide-text | `bf3c70946541814a62a240f12293de39f1858875` | MIT | verified_file | [`skills/open-source/education/document/extract-slide-text/`](skills/open-source/education/document/extract-slide-text/) |
+| colamd-themes | byteuser1977/ColaMD-themes/.dsh/skills/colamd-themes | `39949a984d17302e9e26c9fb56e98b0b410b165a` | MIT | verified_file | [`skills/open-source/education/document/colamd-themes/`](skills/open-source/education/document/colamd-themes/) |
 | convert-slides-to-images | pamelafox/presentation-skills/skills/convert-slides-to-images | `bf3c70946541814a62a240f12293de39f1858875` | MIT | verified_file | [`skills/open-source/education/courseware/convert-slides-to-images/`](skills/open-source/education/courseware/convert-slides-to-images/) |
 | homework-grader | ChantillyAn/homework-grader | `5e9aab47822f87075c355c9bd661f8e073f8830a` | MIT | verified_file | [`skills/open-source/education/grading/homework-grader/`](skills/open-source/education/grading/homework-grader/) |
 | powerpoint-slides | Noi1r/powerpoint-skill/powerpoint-slides | `a39cd8cfba332741a96d52bebd2bb378b638364e` | MIT | verified_file | [`skills/open-source/education/courseware/powerpoint-slides/`](skills/open-source/education/courseware/powerpoint-slides/) |
@@ -146,4 +149,4 @@
 
 ## 观察池元数据
 
-`catalog/observed.json` 包含 1998 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。
+`catalog/observed.json` 包含 1996 个平台观察身份（2000 条 Top-500 + 100 条教育定向），只保存名称、描述摘要、排名/指标、来源链接和分类，不复制第三方源码。名称、描述和商标归原作者/平台所有，仅用于发现与导航。

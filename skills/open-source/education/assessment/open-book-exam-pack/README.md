@@ -53,4 +53,4 @@ Build reusable open-book exam review packages from courseware, past papers, text
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-27T03:12:50.254165+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-28T03:08:42.080814+00:00`。第三方内容版权归原作者，按原许可证使用。
