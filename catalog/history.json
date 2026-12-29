@@ -1,46 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T03:12:06.300386+00:00",
-  "current_snapshot_id": "edu-20261228-v02-daily",
-  "current_as_of": "2026-12-28T02:30:44.905598+00:00",
-  "previous_snapshot_id": "edu-20261227-v02-daily-gate",
-  "previous_day": "2026-12-27",
+  "generated_at": "2026-12-29T03:15:56.514729+00:00",
+  "current_snapshot_id": "edu-20261229-v02-daily",
+  "current_as_of": "2026-12-29T02:33:05.030267+00:00",
+  "previous_snapshot_id": "edu-20261228-v02-daily-gate",
+  "previous_day": "2026-12-28",
   "has_history": true,
   "policy": "one latest complete snapshot per UTC day, same 4-platform row scope; current day always uses the current run; no synthetic history",
   "caveat": "历史趋势来自本项目真实 4 平台 Top-500 每日快照（每个 UTC 日取最新完整快照，仅与同规模快照对比）；平台榜单变化与采集/回源修正都会反映到趋势里，不按同名合并，也不代表质量分。",
   "snapshots": [
-    {
-      "id": "edu-20261221-v02-top500-gate-3",
-      "run_id": "edu-20261221-v02-top500-gate-3",
-      "day": "2026-12-21",
-      "as_of": "2026-12-21T17:39:03.328913+00:00",
-      "platform_rows": 2000,
-      "platform_row_counts": {
-        "clawhub": 500,
-        "skillhub": 500,
-        "modelscope": 500,
-        "skills_sh": 500
-      },
-      "identities": 1901,
-      "is_current": false,
-      "content_sha256": "1cadd235805fa1f8590a23ac0d45b31eb27a461fc8ba06ad9028761e16878ef4"
-    },
-    {
-      "id": "edu-20261222-v02-daily",
-      "run_id": "edu-20261222-v02-daily",
-      "day": "2026-12-22",
-      "as_of": "2026-12-22T02:30:54.630043+00:00",
-      "platform_rows": 2000,
-      "platform_row_counts": {
-        "clawhub": 500,
-        "skillhub": 500,
-        "modelscope": 500,
-        "skills_sh": 500
-      },
-      "identities": 1902,
-      "is_current": false,
-      "content_sha256": "69faa16acfe33ac67d1465369a243cb33f85ec4be8e5db8863ddb3915045dbae"
-    },
     {
       "id": "edu-20261223-v02-daily-gate",
       "run_id": "edu-20261223-v02-daily-gate",
@@ -122,8 +90,8 @@
       "content_sha256": "005e03947af876ea24ee1b036a7aff953c2b1e6d0ee435c3caddcea615f81135"
     },
     {
-      "id": "edu-20261228-v02-daily",
-      "run_id": "edu-20261228-v02-daily",
+      "id": "edu-20261228-v02-daily-gate",
+      "run_id": "edu-20261228-v02-daily-gate",
       "day": "2026-12-28",
       "as_of": "2026-12-28T02:30:44.905598+00:00",
       "platform_rows": 2000,
@@ -134,129 +102,200 @@
         "skills_sh": 500
       },
       "identities": 1908,
-      "is_current": true,
+      "is_current": false,
       "content_sha256": "c97b44552e40d86d506815e72149285ad23888c9030752913c68fe9fd3fad358"
+    },
+    {
+      "id": "edu-20261229-v02-daily",
+      "run_id": "edu-20261229-v02-daily",
+      "day": "2026-12-29",
+      "as_of": "2026-12-29T02:33:05.030267+00:00",
+      "platform_rows": 2000,
+      "platform_row_counts": {
+        "clawhub": 500,
+        "skillhub": 500,
+        "modelscope": 500,
+        "skills_sh": 500
+      },
+      "identities": 1910,
+      "is_current": true,
+      "content_sha256": "acdeb2e5bd78ebb23b6b28b1904408779f4b7d15a85ebdd98bbc02b68452e049"
     }
   ],
   "counts": {
-    "current_identities": 1908,
+    "current_identities": 1910,
     "previous_identities": 1908,
-    "new": 0,
-    "removed": 0,
-    "up": 707,
-    "down": 720,
-    "flat": 481,
+    "new": 8,
+    "removed": 6,
+    "up": 589,
+    "down": 1041,
+    "flat": 272,
     "no_history": 0,
     "coverage_up": 0,
-    "coverage_down": 0,
-    "coverage_flat": 1908,
+    "coverage_down": 2,
+    "coverage_flat": 1900,
     "unmatched_current_items": 0
   },
   "domain_counts": {
     "agent_tools": {
-      "total": 292,
-      "new": 0,
-      "up": 120,
-      "down": 77,
-      "flat": 95,
+      "total": 293,
+      "new": 2,
+      "up": 73,
+      "down": 165,
+      "flat": 53,
       "no_history": 0
     },
     "security": {
       "total": 38,
       "new": 0,
-      "up": 18,
-      "down": 13,
-      "flat": 7,
+      "up": 9,
+      "down": 27,
+      "flat": 2,
       "no_history": 0
     },
     "lifestyle": {
-      "total": 34,
+      "total": 33,
       "new": 0,
-      "up": 10,
-      "down": 13,
-      "flat": 11,
+      "up": 6,
+      "down": 21,
+      "flat": 6,
       "no_history": 0
     },
     "software": {
-      "total": 254,
-      "new": 0,
-      "up": 68,
-      "down": 121,
-      "flat": 65,
+      "total": 255,
+      "new": 1,
+      "up": 70,
+      "down": 142,
+      "flat": 42,
       "no_history": 0
     },
     "creative": {
       "total": 244,
-      "new": 0,
-      "up": 81,
-      "down": 95,
-      "flat": 68,
+      "new": 1,
+      "up": 76,
+      "down": 131,
+      "flat": 36,
       "no_history": 0
     },
     "business": {
       "total": 132,
       "new": 0,
-      "up": 50,
-      "down": 57,
-      "flat": 25,
+      "up": 31,
+      "down": 84,
+      "flat": 17,
       "no_history": 0
     },
     "office": {
-      "total": 238,
-      "new": 0,
-      "up": 75,
-      "down": 98,
-      "flat": 65,
+      "total": 239,
+      "new": 2,
+      "up": 78,
+      "down": 117,
+      "flat": 42,
       "no_history": 0
     },
     "finance_legal": {
-      "total": 80,
-      "new": 0,
-      "up": 28,
-      "down": 34,
-      "flat": 18,
+      "total": 81,
+      "new": 1,
+      "up": 19,
+      "down": 47,
+      "flat": 14,
       "no_history": 0
     },
     "data_ai": {
-      "total": 55,
+      "total": 54,
       "new": 0,
-      "up": 14,
-      "down": 32,
-      "flat": 9,
+      "up": 11,
+      "down": 38,
+      "flat": 5,
       "no_history": 0
     },
     "research": {
-      "total": 77,
+      "total": 76,
       "new": 0,
       "up": 19,
-      "down": 43,
-      "flat": 15,
+      "down": 53,
+      "flat": 4,
       "no_history": 0
     },
     "unsorted": {
       "total": 408,
       "new": 0,
-      "up": 218,
-      "down": 93,
-      "flat": 97,
+      "up": 167,
+      "down": 193,
+      "flat": 48,
       "no_history": 0
     },
     "engineering": {
       "total": 6,
       "new": 0,
       "up": 1,
-      "down": 5,
-      "flat": 0,
+      "down": 4,
+      "flat": 1,
       "no_history": 0
     },
     "education": {
-      "total": 50,
-      "new": 0,
-      "up": 5,
-      "down": 39,
-      "flat": 6,
+      "total": 51,
+      "new": 1,
+      "up": 29,
+      "down": 19,
+      "flat": 2,
       "no_history": 0
     }
   },
-  "removed": []
+  "removed": [
+    {
+      "display_name": "才谷网投票",
+      "domain": "lifestyle",
+      "domain_label": "生活与健康",
+      "previous_rank": 1009,
+      "previous_score": 0.4688,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    },
+    {
+      "display_name": "peft-fine-tuning",
+      "domain": "data_ai",
+      "domain_label": "数据与 AI",
+      "previous_rank": 1874,
+      "previous_score": 0.2686,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    },
+    {
+      "display_name": "gzh-design",
+      "domain": "office",
+      "domain_label": "办公",
+      "previous_rank": 1882,
+      "previous_score": 0.2584,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    },
+    {
+      "display_name": "darwin-skill",
+      "domain": "research",
+      "domain_label": "科研",
+      "previous_rank": 1905,
+      "previous_score": 0.2247,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    },
+    {
+      "display_name": "drama-writer",
+      "domain": "creative",
+      "domain_label": "创意与媒体",
+      "previous_rank": 1906,
+      "previous_score": 0.2236,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    },
+    {
+      "display_name": "WinApp MCP - Windows桌面自动化",
+      "domain": "agent_tools",
+      "domain_label": "智能体与工具",
+      "previous_rank": 1907,
+      "previous_score": 0.2221,
+      "previous_coverage": 1,
+      "last_seen_day": "2026-12-28"
+    }
+  ]
 }

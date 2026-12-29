@@ -1,13 +1,13 @@
 # License information
 
-- Upstream license identifiers: MIT
+- Upstream license identifiers: Apache-2.0
 - Evidence status: `verified_file`
 - Basis: Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
 - Note: Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
-- Source: https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor
-- Repository: `bevibing/tutor-skills`
+- Source: https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor
+- Repository: `worktutor/skills`
 - Repository path: `skills/tutor`
-- Fixed revision: `397110c9fefbc6bd5444277686600aec28063c05`
+- Fixed revision: `39c379163ffc8ab04c14c17353b3d4a8b9df7593`
 
 License/notice files copied into this directory:
 - `licenses/upstream/LICENSE` (source: upstream)

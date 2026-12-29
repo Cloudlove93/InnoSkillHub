@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass_with_caveat",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-28T03:08:42.080814+00:00",
-  "run_id": "edu-20261228-v02-daily-published",
+  "collected_at": "2026-12-29T03:11:40.718168+00:00",
+  "run_id": "edu-20261229-v02-daily-published",
   "source_link": "https://github.com/potergh/build-tutoring-handout/tree/af91b853aefd8f0be048e54ea593578c5af81a7a"
 }

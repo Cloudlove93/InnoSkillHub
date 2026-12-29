@@ -6,13 +6,13 @@
   "primary_category": "tutoring",
   "candidate_status": "high_quality_candidate",
   "source_platform": "github",
-  "repo": "bevibing/tutor-skills",
+  "repo": "worktutor/skills",
   "repo_path": "skills/tutor",
-  "commit": "397110c9fefbc6bd5444277686600aec28063c05",
-  "source_url": "https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor",
-  "author": "bevibing",
+  "commit": "39c379163ffc8ab04c14c17353b3d4a8b9df7593",
+  "source_url": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor",
+  "author": "worktutor",
   "license": [
-    "MIT"
+    "Apache-2.0"
   ],
   "license_status": "verified_file",
   "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
@@ -29,9 +29,9 @@
       "upstream_path": null
     }
   ],
-  "package_manifest_sha256": "4dc9b3281747b467dda20fe7f21ce5f5a3f80a1c0a36cba947828310b3d75d12",
+  "package_manifest_sha256": "3f5b3f30e8456d45bf76b361ec2c4f30645a4d5695d71725ed3715613cf2f62f",
   "source_files": 2,
-  "source_bytes": 7827,
+  "source_bytes": 5895,
   "gates": {
     "spec_valid": "pass",
     "license_clear": "pass",
@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-28T03:08:42.080814+00:00",
-  "run_id": "edu-20261228-v02-daily-published",
-  "source_link": "https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor"
+  "collected_at": "2026-12-29T03:11:40.718168+00:00",
+  "run_id": "edu-20261229-v02-daily-published",
+  "source_link": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor"
 }

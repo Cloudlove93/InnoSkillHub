@@ -5,24 +5,24 @@
 **收录类别**：第三类：开源溯源 · **按原许可证使用**<br>
 **受众**：student<br>
 **输出格式**：other · **可编辑性**：unknown<br>
-**许可**：MIT（已保留独立 LICENSE/COPYING 文件）<br>
+**许可**：Apache-2.0（已保留独立 LICENSE/COPYING 文件）<br>
 **规范**：standard · **安全**：pass · **静态质量**：pass<br>
-**候选排序信号**：`0.737`（不是质量分）
+**候选排序信号**：`0.714`（不是质量分）
 
 ## 使用场景
 
-辅导与答疑：Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants to: (1) Take a diagnostic assessment of their knowledge, (2) Study or review specific sections/topics, (3) Drill weak areas identified in p
+辅导与答疑：Help people see what they can do next with AI and practise on a real task. Use when the user invokes $tutor or asks to learn, practise, or get feedback on directing and checking AI work.
 
-Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants to: (1) Take a diagnostic assessment of their knowledge, (2) Study or review specific sections/topics, (3) Drill weak areas identified in previous sessions, (4) Check their learning progress or dashboard, or says things like "quiz me", "test me", "let's study", "/tutor", "학습", "퀴즈", "평가".
+Help people see what they can do next with AI and practise on a real task. Use when the user invokes $tutor or asks to learn, practise, or get feedback on directing and checking AI work.
 
 ## 来源与许可
 
-- 原仓库：`bevibing/tutor-skills`
+- 原仓库：`worktutor/skills`
 - 仓库内路径：`skills/tutor`
-- 固定 commit：`397110c9fefbc6bd5444277686600aec28063c05`
-- 来源链接：<https://github.com/bevibing/tutor-skills/tree/397110c9fefbc6bd5444277686600aec28063c05/skills/tutor>
-- 作者/组织：bevibing
-- 许可：MIT（`verified_file`）
+- 固定 commit：`39c379163ffc8ab04c14c17353b3d4a8b9df7593`
+- 来源链接：<https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor>
+- 作者/组织：worktutor
+- 许可：Apache-2.0（`verified_file`）
 - 许可依据：Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.
 - 许可说明：Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.
 - 许可证文件：`licenses/upstream/LICENSE`、`licenses/README.md`
@@ -32,19 +32,19 @@ Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants
 
 | 项目 | 值 |
 |---|---|
-| 来源层级 | T3_high_star_repo |
-| authority | known_maintainer |
-| repo stars（仓库级） | 1478 |
-| 更新天数 / 窗口 | 298 / 365 |
+| 来源层级 | T4_long_tail |
+| authority | community |
+| repo stars（仓库级） | 29 |
+| 更新天数 / 窗口 | 8 / 365 |
 | 平台下载/安装 | [] |
 | spec / license / security / static | {"spec_valid": "pass", "license_clear": "pass", "security_pass": "pass", "static_quality_pass": "pass"} |
 
 | 候选信号分量 | 归一化值 | 权重 |
 |---|---:|---:|
 | gate_strength | 1.000 | 0.22 |
-| source_authority | 0.750 | 0.22 |
-| freshness | 0.184 | 0.11 |
-| repo_signal | 0.634 | 0.17 |
+| source_authority | 0.500 | 0.22 |
+| freshness | 0.978 | 0.11 |
+| repo_signal | 0.295 | 0.17 |
 | education_deliverable | 0.800 | 0.28 |
 
 > 该候选排序只用于教育候选目录展示（来源权威、更新、门禁、平台热度、仓库信号、教育交付物匹配）；本阶段未做 LLM rubric、Bench 或最终质量评分。它不参与全平台总榜。
@@ -53,4 +53,4 @@ Interactive quiz tutor for Obsidian StudyVault learning. Use when the user wants
 
 - [`provenance.json`](provenance.json) · [`source/`](source/) · [`licenses/`](licenses/)
 
-> 目录生成时间：`2026-12-28T03:08:42.080814+00:00`。第三方内容版权归原作者，按原许可证使用。
+> 目录生成时间：`2026-12-29T03:11:40.718168+00:00`。第三方内容版权归原作者，按原许可证使用。

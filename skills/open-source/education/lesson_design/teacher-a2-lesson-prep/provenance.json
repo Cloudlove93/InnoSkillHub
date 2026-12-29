@@ -1,18 +1,18 @@
 {
-  "display_name": "tutor",
+  "display_name": "teacher-a2-lesson-prep",
   "class": "open-source",
   "domain": "education",
-  "subcategory": "tutoring",
-  "primary_category": "tutoring",
+  "subcategory": "lesson_design",
+  "primary_category": "lesson_design",
   "candidate_status": "high_quality_candidate",
   "source_platform": "github",
-  "repo": "worktutor/skills",
-  "repo_path": "skills/tutor",
-  "commit": "39c379163ffc8ab04c14c17353b3d4a8b9df7593",
-  "source_url": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor",
-  "author": "worktutor",
+  "repo": "huapg/teacher-workflow-skills",
+  "repo_path": "teacher-a2-lesson-prep",
+  "commit": "31871dbd6c917f8c24fdadb94dcb6dcfe5cd0e6c",
+  "source_url": "https://github.com/huapg/teacher-workflow-skills/tree/31871dbd6c917f8c24fdadb94dcb6dcfe5cd0e6c/teacher-a2-lesson-prep",
+  "author": "huapg",
   "license": [
-    "Apache-2.0"
+    "MIT"
   ],
   "license_status": "verified_file",
   "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
@@ -29,9 +29,9 @@
       "upstream_path": null
     }
   ],
-  "package_manifest_sha256": "3f5b3f30e8456d45bf76b361ec2c4f30645a4d5695d71725ed3715613cf2f62f",
-  "source_files": 2,
-  "source_bytes": 5895,
+  "package_manifest_sha256": "58f7effb25943fee0f5907397208317b8c6ee7a3aeb85eb3ef815b38f7c402e7",
+  "source_files": 1,
+  "source_bytes": 2408,
   "gates": {
     "spec_valid": "pass",
     "license_clear": "pass",
@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-28T03:08:42.080814+00:00",
-  "run_id": "edu-20261228-v02-daily-published",
-  "source_link": "https://github.com/worktutor/skills/tree/39c379163ffc8ab04c14c17353b3d4a8b9df7593/skills/tutor"
+  "collected_at": "2026-12-29T03:11:40.718168+00:00",
+  "run_id": "edu-20261229-v02-daily-published",
+  "source_link": "https://github.com/huapg/teacher-workflow-skills/tree/31871dbd6c917f8c24fdadb94dcb6dcfe5cd0e6c/teacher-a2-lesson-prep"
 }
