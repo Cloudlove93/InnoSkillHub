@@ -41,7 +41,7 @@
   "spec_status": "standard",
   "security_status": "pass",
   "static_quality_status": "pass",
-  "collected_at": "2026-12-29T03:11:40.718168+00:00",
-  "run_id": "edu-20261229-v02-daily-published",
+  "collected_at": "2026-12-30T04:09:52.208025+00:00",
+  "run_id": "edu-20261230-v02-daily-2-published",
   "source_link": "https://github.com/larksuite/cli/tree/ed1250820a5838b150a94488a8ecde50a0bdf009/skills/lark-markdown"
 }

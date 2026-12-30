@@ -9,7 +9,7 @@
 - 观察池：**38** 条（全平台总榜命中 38 条）
 - 已发布源码候选：**0** 条
 - 子类：5 个
-- 历史趋势：7 个每日快照；上一期新上榜 **0**、上升 **9**、下降 **27**
+- 历史趋势：7 个每日快照；上一期新上榜 **0**、上升 **15**、下降 **16**
 
 ## 子类
 
@@ -25,43 +25,43 @@
 
 | 分榜 # | Skill | 子类 | 平台 / 名次 | 跨平台 | 权威 | 仓库 star | 信号 | 趋势 | 来源 |
 |---:|---|---|---|---:|---|---:|---:|---|---|
-| #1 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 漏洞 / 安全扫描 | ClawHub #2、ModelScope #52、SkillHub #92 | 3/4 | 社区 / 个人 | 0 | 0.828 | – | ClawHub:spclaudehome/skill-vetter |
+| #1 | [Skill Vetter](https://clawhub.ai/spclaudehome/skills/skill-vetter) | 漏洞 / 安全扫描 | ClawHub #2、ModelScope #52、SkillHub #93 | 3/4 | 社区 / 个人 | 0 | 0.828 | – | ClawHub:spclaudehome/skill-vetter |
 | #2 | [钟馗.skill](https://skillhub.cn/skills/zhongkui-skill) | 应用安全 / 代码审计 | SkillHub #150 | 1/4 | 社区 / 个人 | — | 0.622 | – | SkillHub:indiv-ebandao/zhongkui-skill |
-| #3 | [vuln-research](https://modelscope.cn/skills/@lu1sdv/vuln-research) | 应用安全 / 代码审计 | ModelScope #57 | 1/4 | 社区 / 个人 | 1 | 0.614 | – | lu1sdv/skillsmd/vuln-research |
-| #4 | [Skill Scanner](https://skillhub.cn/skills/skill-security-scan) | 漏洞 / 安全扫描 | SkillHub #226 | 1/4 | 社区 / 个人 | — | 0.578 | – | SkillHub:clawhub_sudhindrat/skill-security-scan |
+| #3 | [vuln-research](https://modelscope.cn/skills/@lu1sdv/vuln-research) | 应用安全 / 代码审计 | ModelScope #57 | 1/4 | 社区 / 个人 | 1 | 0.613 | – | lu1sdv/skillsmd/vuln-research |
+| #4 | [Skill Scanner](https://skillhub.cn/skills/skill-security-scan) | 漏洞 / 安全扫描 | SkillHub #228 | 1/4 | 社区 / 个人 | — | 0.577 | – | SkillHub:clawhub_sudhindrat/skill-security-scan |
 | #5 | [SkillScan](https://clawhub.ai/tokauthai/skills/skillscan) | 漏洞 / 安全扫描 | ClawHub #7 | 1/4 | 社区 / 个人 | — | 0.557 | – | ClawHub:tokauthai/skillscan |
 | #6 | [Grill Me](https://skillhub.cn/skills/grill-me-ytang) | 应用安全 / 代码审计 | SkillHub #279 | 1/4 | 社区 / 个人 | — | 0.550 | – | SkillHub:user_310a65be/grill-me-ytang |
 | #7 | [firebase-security-rules-auditor](https://skills.sh/firebase/agent-skills/firebase-security-rules-auditor) | 其他安全 | Skills.sh #278 | 1/4 | 官方组织 | — | 0.520 | – | firebase/agent-skills |
-| #8 | [AI漫剧剧本合规审查](https://modelscope.cn/skills/xnmodel/ai-script-reviewer) | 合规 / 隐私 / 凭证 | ModelScope #184 | 1/4 | 社区 / 个人 | 0 | 0.518 | – | pynooblin/ai-script-reviewer |
+| #8 | [AI漫剧剧本合规审查](https://modelscope.cn/skills/xnmodel/ai-script-reviewer) | 合规 / 隐私 / 凭证 | ModelScope #182 | 1/4 | 社区 / 个人 | 0 | 0.518 | – | pynooblin/ai-script-reviewer |
 | #9 | [security-audit](https://skills.sh/cloudflare/security-audit-skill/security-audit) | 应用安全 / 代码审计 | Skills.sh #297 | 1/4 | 官方组织 | — | 0.509 | – | cloudflare/security-audit-skill |
-| #10 | [安全校验](https://skillhub.cn/skills/skill-vetter) | 漏洞 / 安全扫描 | SkillHub #430 | 1/4 | 认证发布者 | — | 0.504 | – | SkillHub:org-pqka8yp5/skill-vetter |
-| #11 | [ai-insurance-advisor](https://clawhub.ai/mnetfairy/skills/ai-insurance-advisor) | 合规 / 隐私 / 凭证 | ClawHub #355 | 1/4 | 社区 / 个人 | — | 0.493 | – | ClawHub:mnetfairy/ai-insurance-advisor |
+| #10 | [安全校验](https://skillhub.cn/skills/skill-vetter) | 漏洞 / 安全扫描 | SkillHub #432 | 1/4 | 认证发布者 | — | 0.503 | – | SkillHub:org-pqka8yp5/skill-vetter |
+| #11 | [ai-insurance-advisor](https://clawhub.ai/mnetfairy/skills/ai-insurance-advisor) | 合规 / 隐私 / 凭证 | ClawHub #352 | 1/4 | 社区 / 个人 | — | 0.495 | – | ClawHub:mnetfairy/ai-insurance-advisor |
 | #12 | [1password](https://clawhub.ai/steipete/skills/1password) | 合规 / 隐私 / 凭证 | ClawHub #89 | 1/4 | 社区 / 个人 | — | 0.491 | – | ClawHub:steipete/1password |
-| #13 | [skill-vetter](https://skillhub.cn/skills/skill-vetter) | 漏洞 / 安全扫描 | SkillHub #400 | 1/4 | 社区 / 个人 | — | 0.485 | – | SkillHub:user_814dbe54/skill-vetter |
-| #14 | [网安技能](https://skillhub.cn/skills/cybersec-learning) | 应用安全 / 代码审计 | SkillHub #416 | 1/4 | 社区 / 个人 | — | 0.476 | – | SkillHub:user_d2cc4baf/cybersec-learning |
-| #15 | [VoiceGuard 端侧语音合规质检助手](https://modelscope.cn/skills/gsym236998/voiceguard) | 合规 / 隐私 / 凭证 | ModelScope #313 | 1/4 | 社区 / 个人 | 0 | 0.469 | ▲2 | yigenfeng0707-netizen/voiceguard |
-| #16 | [Security Auditor](https://clawhub.ai/jgarrison929/skills/security-auditor) | 合规 / 隐私 / 凭证 | ClawHub #126 | 1/4 | 社区 / 个人 | — | 0.469 | ▼1 | ClawHub:jgarrison929/security-auditor |
-| #17 | [MoltGuard - Security &amp; Antivirus &amp; Guardrails](https://clawhub.ai/thomaslwang/skills/moltguard) | 其他安全 | ClawHub #130 | 1/4 | 社区 / 个人 | — | 0.466 | ▼1 | ClawHub:thomaslwang/moltguard |
+| #13 | [skill-vetter](https://skillhub.cn/skills/skill-vetter) | 漏洞 / 安全扫描 | SkillHub #399 | 1/4 | 社区 / 个人 | — | 0.486 | – | SkillHub:user_814dbe54/skill-vetter |
+| #14 | [网安技能](https://skillhub.cn/skills/cybersec-learning) | 应用安全 / 代码审计 | SkillHub #421 | 1/4 | 社区 / 个人 | — | 0.474 | – | SkillHub:user_d2cc4baf/cybersec-learning |
+| #15 | [VoiceGuard 端侧语音合规质检助手](https://modelscope.cn/skills/gsym236998/voiceguard) | 合规 / 隐私 / 凭证 | ModelScope #307 | 1/4 | 社区 / 个人 | 0 | 0.472 | – | yigenfeng0707-netizen/voiceguard |
+| #16 | [Security Auditor](https://clawhub.ai/jgarrison929/skills/security-auditor) | 合规 / 隐私 / 凭证 | ClawHub #126 | 1/4 | 社区 / 个人 | — | 0.469 | – | ClawHub:jgarrison929/security-auditor |
+| #17 | [MoltGuard - Security &amp; Antivirus &amp; Guardrails](https://clawhub.ai/thomaslwang/skills/moltguard) | 其他安全 | ClawHub #130 | 1/4 | 社区 / 个人 | — | 0.466 | – | ClawHub:thomaslwang/moltguard |
 | #18 | [Skill Vetter - Pre-Install Security Review](https://clawhub.ai/donovanpankratz-del/skills/openclaw-skill-vetter) | 漏洞 / 安全扫描 | ClawHub #138 | 1/4 | 社区 / 个人 | — | 0.462 | – | ClawHub:donovanpankratz-del/openclaw-skill-vetter |
-| #19 | [skill-guard](https://clawhub.ai/jamesouttake/skills/skill-guard) | 其他安全 | ClawHub #291 | 1/4 | 社区 / 个人 | — | 0.441 | – | ClawHub:jamesouttake/skill-guard |
-| #20 | [ShieldCortex](https://clawhub.ai/jarvis-drakon/skills/shieldcortex) | 合规 / 隐私 / 凭证 | ClawHub #460 | 1/4 | 社区 / 个人 | — | 0.437 | – | ClawHub:jarvis-drakon/shieldcortex |
-| #21 | [CTF Web &amp; Reverse Audit (Qwen)](https://modelscope.cn/skills/yxy050208/ctf-web-reverse-audit) | 应用安全 / 代码审计 | ModelScope #236 | 1/4 | 社区 / 个人 | 0 | 0.409 | – | yxy050208/qwen-ctf-skills/skills/ctf-web-reverse-audit |
+| #19 | [skill-guard](https://clawhub.ai/jamesouttake/skills/skill-guard) | 其他安全 | ClawHub #291 | 1/4 | 社区 / 个人 | — | 0.440 | – | ClawHub:jamesouttake/skill-guard |
+| #20 | [ShieldCortex](https://clawhub.ai/jarvis-drakon/skills/shieldcortex) | 合规 / 隐私 / 凭证 | ClawHub #458 | 1/4 | 社区 / 个人 | — | 0.438 | – | ClawHub:jarvis-drakon/shieldcortex |
+| #21 | [CTF Web &amp; Reverse Audit (Qwen)](https://modelscope.cn/skills/yxy050208/ctf-web-reverse-audit) | 应用安全 / 代码审计 | ModelScope #234 | 1/4 | 社区 / 个人 | 0 | 0.409 | – | yxy050208/qwen-ctf-skills/skills/ctf-web-reverse-audit |
 | #22 | [Skill Vetting](https://clawhub.ai/eddygk/skills/skill-vetting) | 漏洞 / 安全扫描 | ClawHub #241 | 1/4 | 社区 / 个人 | — | 0.405 | – | ClawHub:eddygk/skill-vetting |
 | #23 | [security-and-hardening](https://skills.sh/addyosmani/agent-skills/security-and-hardening) | 其他安全 | Skills.sh #366 | 1/4 | 社区 / 个人 | — | 0.403 | – | addyosmani/agent-skills |
 | #24 | [Security Audit Toolkit](https://clawhub.ai/gitgoodordietrying/skills/security-audit-toolkit) | 应用安全 / 代码审计 | ClawHub #286 | 1/4 | 社区 / 个人 | — | 0.379 | – | ClawHub:gitgoodordietrying/security-audit-toolkit |
-| #25 | [安全资讯订阅](https://modelscope.cn/skills/SecNews/news-subscription-lite) | 其他安全 | ModelScope #217 | 1/4 | 社区 / 个人 | 0 | 0.372 | – | ModelScope:SecNews/SecNews/news-subscription-lite |
+| #25 | [安全资讯订阅](https://modelscope.cn/skills/SecNews/news-subscription-lite) | 其他安全 | ModelScope #219 | 1/4 | 社区 / 个人 | 0 | 0.371 | – | ModelScope:SecNews/SecNews/news-subscription-lite |
 | #26 | [🧠 Thinking Frameworks](https://clawhub.ai/wanikua/skills/thinking-frameworks) | 应用安全 / 代码审计 | ClawHub #308 | 1/4 | 社区 / 个人 | — | 0.368 | – | ClawHub:wanikua/thinking-frameworks |
-| #27 | [LocalShield 本地出站隐私与合规预检](https://modelscope.cn/skills/wzf794/localshield) | 合规 / 隐私 / 凭证 | ModelScope #344 | 1/4 | 社区 / 个人 | 0 | 0.360 | – | ModelScope:wzf794/wzf794/localshield |
+| #27 | [LocalShield 本地出站隐私与合规预检](https://modelscope.cn/skills/wzf794/localshield) | 合规 / 隐私 / 凭证 | ModelScope #345 | 1/4 | 社区 / 个人 | 0 | 0.359 | – | ModelScope:wzf794/wzf794/localshield |
 | #28 | [Prompt Injection Guard](https://clawhub.ai/maorun/skills/prompt-injection-guard) | 其他安全 | ClawHub #362 | 1/4 | 社区 / 个人 | — | 0.339 | – | ClawHub:maorun/prompt-injection-guard |
 | #29 | [Security Audit](https://clawhub.ai/chandrasekar-r/skills/security-audit) | 应用安全 / 代码审计 | ClawHub #364 | 1/4 | 社区 / 个人 | — | 0.338 | – | ClawHub:chandrasekar-r/security-audit |
 | #30 | [Security Scanner](https://clawhub.ai/dmx64/skills/security-scanner) | 漏洞 / 安全扫描 | ClawHub #376 | 1/4 | 社区 / 个人 | — | 0.332 | – | ClawHub:dmx64/security-scanner |
 | #31 | [Ai Act Risk Check](https://clawhub.ai/bluesbell/skills/ai-act-risk-check) | 其他安全 | ClawHub #377 | 1/4 | 社区 / 个人 | — | 0.331 | – | ClawHub:bluesbell/ai-act-risk-check |
-| #32 | [全球酒店实时查询与预订-RollingGo新版](https://modelscope.cn/skills/yorklu/rollinggo-hotel-booking) | 合规 / 隐私 / 凭证 | ModelScope #300 | 1/4 | 社区 / 个人 | 0 | 0.327 | – | RollingGo-AI/rollinggo-hotel-booking-skill/skills/hotel-core |
+| #32 | [全球酒店实时查询与预订-RollingGo新版](https://modelscope.cn/skills/yorklu/rollinggo-hotel-booking) | 合规 / 隐私 / 凭证 | ModelScope #299 | 1/4 | 社区 / 个人 | 0 | 0.327 | – | RollingGo-AI/rollinggo-hotel-booking-skill/skills/hotel-core |
 | #33 | [ClawDefender - OpenClaw Security - Prompt injection, rogue skills etc](https://clawhub.ai/nukewire/skills/clawdefender) | 应用安全 / 代码审计 | ClawHub #415 | 1/4 | 社区 / 个人 | — | 0.311 | – | ClawHub:nukewire/clawdefender |
 | #34 | [Scrape](https://clawhub.ai/ivangdavila/skills/scrape) | 合规 / 隐私 / 凭证 | ClawHub #438 | 1/4 | 社区 / 个人 | — | 0.299 | – | ClawHub:ivangdavila/scrape |
 | #35 | [Skill Vetter 1.0.0](https://clawhub.ai/fedrov2025/skills/skill-vetter-1-0-0) | 漏洞 / 安全扫描 | ClawHub #449 | 1/4 | 社区 / 个人 | — | 0.293 | – | ClawHub:fedrov2025/skill-vetter-1-0-0 |
 | #36 | [Anti-Injection-Skill](https://clawhub.ai/georges91560/skills/security-sentinel-skill) | 其他安全 | ClawHub #450 | 1/4 | 社区 / 个人 | — | 0.292 | – | ClawHub:georges91560/security-sentinel-skill |
 | #37 | [Figma](https://clawhub.ai/maddiedreese/skills/figma) | 合规 / 隐私 / 凭证 | ClawHub #465 | 1/4 | 社区 / 个人 | — | 0.284 | – | ClawHub:maddiedreese/figma |
-| #38 | [skill-criticagent](https://modelscope.cn/skills/Tashanworld/skill-criticagent) | 合规 / 隐私 / 凭证 | ModelScope #497 | 1/4 | 社区 / 个人 | 0 | 0.242 | – | local/skill-criticagent |
+| #38 | [skill-criticagent](https://modelscope.cn/skills/Tashanworld/skill-criticagent) | 合规 / 隐私 / 凭证 | ModelScope #498 | 1/4 | 社区 / 个人 | 0 | 0.241 | – | local/skill-criticagent |
 
 > 趋势为真实每日快照之间的 `domain_rank` 变化（`NEW` / `▲n` / `▼n` / `–`）；定向发现、未进入全平台 Top-500 的条目不强行计算排名。

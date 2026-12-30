@@ -14,14 +14,14 @@
 
 | 场景组 | 领域 | 观察池 | 全平台总榜 | 子类数 |
 |---|---|---:|---:|---:|
-| 学习与科研 | **教育** (`education`) | 107 | 51 | 10 |
-| 学习与科研 | **科研** (`research`) | 83 | 76 | 9 |
-| 工作与研发 | **办公** (`office`) | 256 | 239 | 8 |
+| 学习与科研 | **教育** (`education`) | 109 | 51 | 10 |
+| 学习与科研 | **科研** (`research`) | 86 | 76 | 9 |
+| 工作与研发 | **办公** (`office`) | 252 | 238 | 8 |
 | 工作与研发 | **研发 / 软件** (`software`) | 255 | 255 | 6 |
-| 工作与研发 | **数据与 AI** (`data_ai`) | 60 | 54 | 7 |
-| 工作与研发 | **智能体与工具** (`agent_tools`) | 295 | 293 | 5 |
-| 内容与商业 | **创意与媒体** (`creative`) | 245 | 244 | 6 |
-| 内容与商业 | **商业与运营** (`business`) | 132 | 132 | 6 |
+| 工作与研发 | **数据与 AI** (`data_ai`) | 59 | 54 | 7 |
+| 工作与研发 | **智能体与工具** (`agent_tools`) | 294 | 293 | 5 |
+| 内容与商业 | **创意与媒体** (`creative`) | 244 | 244 | 6 |
+| 内容与商业 | **商业与运营** (`business`) | 136 | 133 | 6 |
 | 内容与商业 | **金融与法务** (`finance_legal`) | 81 | 81 | 5 |
 | 专业与生活 | **安全与合规** (`security`) | 38 | 38 | 5 |
 | 专业与生活 | **工程与制造** (`engineering`) | 6 | 6 | 5 |
@@ -37,14 +37,14 @@
 |---|---|---:|
 | `courseware` | 课件 / PPT | 9 |
 | `lesson_design` | 教案与教学设计 | 14 |
-| `assessment` | 出题 / 作业 / 测评 | 4 |
-| `grading` | 批改与反馈 | 11 |
-| `tutoring` | 辅导与答疑 | 38 |
-| `document` | 文档与讲义 | 5 |
-| `data_visual` | 成绩 / 学情数据与图表 | 2 |
-| `communication_admin` | 家校沟通与教务 | 8 |
-| `research_teaching` | 教研与教育科研 | 7 |
-| `tools_integration` | 教学工具与平台集成 | 9 |
+| `assessment` | 出题 / 作业 / 测评 | 10 |
+| `grading` | 批改与反馈 | 8 |
+| `tutoring` | 辅导与答疑 | 39 |
+| `document` | 文档与讲义 | 3 |
+| `data_visual` | 成绩 / 学情数据与图表 | 3 |
+| `communication_admin` | 家校沟通与教务 | 14 |
+| `research_teaching` | 教研与教育科研 | 4 |
+| `tools_integration` | 教学工具与平台集成 | 5 |
 
 ### 科研 (`research`)
 
@@ -52,11 +52,11 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `literature_review` | 文献检索与综述 | 12 |
+| `literature_review` | 文献检索与综述 | 14 |
 | `paper_reading` | 论文阅读与解析 | 4 |
 | `experiment_design` | 实验设计与方法 | 1 |
 | `scientific_writing` | 科研写作与投稿 | 15 |
-| `citation_management` | 引用与文献管理 | 14 |
+| `citation_management` | 引用与文献管理 | 15 |
 | `peer_review` | 同行评审与审稿 | 2 |
 | `research_data` | 科研数据、复现与计算 | 1 |
 | `research_projects` | 科研项目、专利与成果管理 | 33 |
@@ -68,12 +68,12 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `documents` | 文档 / Word | 67 |
-| `spreadsheets` | 表格 / Excel | 26 |
-| `presentations` | 演示 / PPT | 48 |
-| `pdf_ocr` | PDF / OCR | 14 |
-| `email_calendar_meetings` | 邮件 / 日历 / 会议 | 53 |
-| `project_admin` | 项目 / 知识库 / 文件管理 | 35 |
+| `documents` | 文档 / Word | 70 |
+| `spreadsheets` | 表格 / Excel | 27 |
+| `presentations` | 演示 / PPT | 45 |
+| `pdf_ocr` | PDF / OCR | 12 |
+| `email_calendar_meetings` | 邮件 / 日历 / 会议 | 49 |
+| `project_admin` | 项目 / 知识库 / 文件管理 | 36 |
 | `office_automation` | 办公自动化与套件集成 | 11 |
 | `other` | 其他办公 | 2 |
 
@@ -102,7 +102,7 @@
 | `llm_agents` | LLM / 提示词 / 智能体框架 | 15 |
 | `evaluation` | 评测 / Benchmark | 7 |
 | `databases` | 数据库与 SQL | 2 |
-| `other` | 其他数据与 AI | 6 |
+| `other` | 其他数据与 AI | 5 |
 
 ### 创意与媒体 (`creative`)
 
@@ -111,7 +111,7 @@
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
 | `image_generation` | 图像生成与编辑 | 14 |
-| `video_audio` | 视频 / 音频 / 动画 | 133 |
+| `video_audio` | 视频 / 音频 / 动画 | 132 |
 | `design_visual` | 视觉 / UI 设计 | 46 |
 | `writing_copy` | 文案 / 写作 / 润色 | 32 |
 | `media_processing` | 媒体处理与转写 | 2 |
@@ -123,12 +123,12 @@
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `marketing_growth` | 营销 / 增长 / 社媒 | 46 |
+| `marketing_growth` | 营销 / 增长 / 社媒 | 48 |
 | `sales_crm` | 销售 / CRM | 10 |
 | `bidding_procurement` | 招投标 / 采购 / 商机 | 46 |
 | `customer_support` | 客服与支持 | 9 |
-| `operations_hr` | 运营 / 人事 / 行政 | 13 |
-| `other` | 其他商业 | 8 |
+| `operations_hr` | 运营 / 人事 / 行政 | 14 |
+| `other` | 其他商业 | 9 |
 
 ### 金融与法务 (`finance_legal`)
 
@@ -160,9 +160,9 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 
 | 子类 | 中文 | 观察池 |
 |---|---|---:|
-| `skill_meta` | Skill 发现 / 创建 / 记忆 | 64 |
-| `browser_search` | 浏览器 / 搜索 | 150 |
-| `automation_integration` | 自动化 / 连接器 / 工作流 | 64 |
+| `skill_meta` | Skill 发现 / 创建 / 记忆 | 63 |
+| `browser_search` | 浏览器 / 搜索 | 151 |
+| `automation_integration` | 自动化 / 连接器 / 工作流 | 63 |
 | `communication` | 通讯 / 消息 / 电话 | 10 |
 | `other` | 其他智能体工具 | 7 |
 
@@ -192,4 +192,4 @@ Skill 发现/创建/记忆、浏览器搜索、自动化连接器、通讯与个
 | `leisure_culture` | 文化 / 娱乐 | 3 |
 | `other` | 其他生活服务 | 1 |
 
-待分类：**409** 个（20.45%）。
+待分类：**407** 个（20.35%）。

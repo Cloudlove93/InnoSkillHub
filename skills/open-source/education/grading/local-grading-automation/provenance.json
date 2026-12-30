@@ -1,0 +1,47 @@
+{
+  "display_name": "local-grading-automation",
+  "class": "open-source",
+  "domain": "education",
+  "subcategory": "grading",
+  "primary_category": "grading",
+  "candidate_status": "high_quality_candidate",
+  "source_platform": "github",
+  "repo": "Liuhe808/local-grading-automation",
+  "repo_path": "skill/local-grading-automation",
+  "commit": "c8f380d22c707afcd514e1ae858e035147afa047",
+  "source_url": "https://github.com/Liuhe808/local-grading-automation/tree/c8f380d22c707afcd514e1ae858e035147afa047/skill/local-grading-automation",
+  "author": "Liuhe808",
+  "license": [
+    "MIT"
+  ],
+  "license_status": "verified_file",
+  "license_basis": "Per-skill LICENSE/COPYING file(s) copied from package or upstream repository.",
+  "license_note": "Standalone license file found and preserved under licenses/; NOTICE files are kept alongside it.",
+  "license_files": [
+    {
+      "path": "licenses/upstream/LICENSE",
+      "source": "upstream",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "licenses/README.md",
+      "source": "generated",
+      "upstream_path": null
+    }
+  ],
+  "package_manifest_sha256": "26962c3dac13106ad034643aa8d28ba2c972d8925e95df6cbe4a70beab7938de",
+  "source_files": 7,
+  "source_bytes": 10306,
+  "gates": {
+    "spec_valid": "pass",
+    "license_clear": "pass",
+    "security_pass": "pass",
+    "static_quality_pass": "pass"
+  },
+  "spec_status": "standard",
+  "security_status": "pass",
+  "static_quality_status": "pass",
+  "collected_at": "2026-12-30T04:09:52.208025+00:00",
+  "run_id": "edu-20261230-v02-daily-2-published",
+  "source_link": "https://github.com/Liuhe808/local-grading-automation/tree/c8f380d22c707afcd514e1ae858e035147afa047/skill/local-grading-automation"
+}
